@@ -24,7 +24,14 @@
     coming:{t:'Sắp cập nhật', ic:'clock'},
     planned:{t:'Trong lộ trình', ic:'map'}
   };
-  const statusChip = st => `<span class="chip st-${st}">${svg(STATUS[st].ic)}${STATUS[st].t}</span>`;
+  ICON.hw = '<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>';
+  ICON.copy = '<rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>';
+  const HW_TXT = { open:'Đang mở', closed:'Đã đóng', soon:'Sắp có' };
+  const hwButton = (x, cls) => {
+    const st = (x.homework && x.homework.status) || 'soon';
+    return `<a class="${cls} hw-${st}" href="homework/?lesson=${encodeURIComponent(x.slug)}">${svg('hw')}Homework<small>${HW_TXT[st] || HW_TXT.soon}</small></a>`;
+  };
+  const statusChip = st =>`<span class="chip st-${st}">${svg(STATUS[st].ic)}${STATUS[st].t}</span>`;
   const strip = s => s.replace(/^(P\d|Part \d)\s+/,'');
 
   /* ---------- hero numbers ---------- */
@@ -53,7 +60,11 @@
         <p class="vi">${esc(latest.vi)}</p>
         <div class="gram"><b>Trọng tâm ngữ pháp</b>${esc(latest.grammar)}</div>
         <p class="muted">${latest.questions} câu hỏi · ${esc(latest.review)} · có audio mp3 cho cả 4 part Listening.</p>
-        <a class="btn btn-primary" href="${esc(latest.path)}">Vào học bài ${latest.n} ${svg('arrow')}</a>
+        <div class="prog" data-prog="${esc(latest.slug)}"></div>
+        <div class="feature-cta">
+          <a class="btn btn-primary" href="${esc(latest.path)}">Vào học bài ${latest.n} ${svg('arrow')}</a>
+          ${hwButton(latest, 'btn btn-hw')}
+        </div>
       </div>
       <div class="feature-side">
         <h4>Trong bài này</h4>
@@ -112,7 +123,8 @@
           ${list('s','Speaking',x.speaking)}
         </div>
       </details>
-      ${isPub ? `<div class="card-foot"><span class="go">Vào học ${svg('arrow')}</span></div>` : ''}
+      ${isPub ? `<div class="prog" data-prog="${esc(x.slug)}"></div>
+      <div class="card-foot"><span class="go">Vào học ${svg('arrow')}</span>${hwButton(x, 'hw-sm')}</div>` : ''}
     </article>`;
   }
 
@@ -125,7 +137,81 @@
     $('#count').textContent = `Hiển thị ${rows.length}/${L.length} chủ đề · ${counts.published} đã có · ${counts.coming} sắp cập nhật · ${counts.planned} trong lộ trình`;
     /* khi đang tìm, mở sẵn phần nội dung để thấy chỗ khớp */
     if(q) document.querySelectorAll('#grid details.more').forEach(d=>{ if(d.querySelector('mark.q')) d.open = true; });
+    paintProgress();
   }
+
+  /* ---------- học viên & tiến độ ---------- */
+  const R = window.RTI;
+  const fmt = iso => iso ? new Date(iso).toLocaleString('vi-VN',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}) : '—';
+  function scoreList(L, kind, skill){
+    if(!L || !L.labels) return '<span class="muted">—</span>';
+    const items = L.labels.filter(l => l[2]===kind && (!skill || l[3]===skill));
+    if(!items.length) return '<span class="muted">—</span>';
+    return items.map(([id,label]) => {
+      const u = L.units[id]; const short = label.replace(/^(Listening|Reading) /,'').replace(/ · Test$/,'').replace(/^Review · /,'');
+      if(!u) return `<span class="sc sc-none" title="${esc(label)}">${esc(short)}: —</span>`;
+      if(kind==='review'){ const l = u.last||{}; return `<span class="sc ${u.complete?'sc-ok':'sc-part'}" title="${esc(label)}">${esc(short)}: ${l.n??0}/${l.m??'?'}${u.complete?'':` (${l.done??0} câu)`}${u.revealed?' · xem đáp án':''}</span>`; }
+      if(!u.best) return `<span class="sc sc-part" title="${esc(label)}">${esc(short)}: xem đáp án</span>`;
+      return `<span class="sc sc-ok" title="${esc(label)} · ${u.attempts} lần">${esc(short)}: ${u.best.n}/${u.best.m}</span>`;
+    }).join('');
+  }
+  function paintProgress(){
+    const s = R && R.student();
+    $('#whoName').textContent = s ? s.name : 'Nhập tên';
+    $('#meName').textContent = s ? s.name : 'bạn';
+    document.querySelectorAll('[data-prog]').forEach(el => {
+      const sm = R ? R.summary(el.dataset.prog) : null;
+      if(!s || !sm || !sm.started){ el.innerHTML = '<span class="prog-t">Chưa bắt đầu</span><span class="prog-bar"><i style="width:0"></i></span>'; return; }
+      el.innerHTML = `<span class="prog-t"><b>${sm.pct}%</b> · đã làm ${sm.done}/${sm.total} mục</span><span class="prog-bar"><i style="width:${sm.pct}%"></i></span>`;
+    });
+    const body = $('#meBody');
+    if(!s){ body.innerHTML = '<p class="empty">Nhập tên để bắt đầu lưu tiến độ.</p>'; return; }
+    const rows = pub.map(x => ({ x, sm: R.summary(x.slug) }));
+    const started = rows.filter(r => r.sm.started);
+    const allUnits = rows.reduce((a,r)=>a+r.sm.total,0), allDone = rows.reduce((a,r)=>a+r.sm.done,0);
+    body.innerHTML = `
+      <div class="me-stats">
+        <div><b>${started.length}/${pub.length}</b><span>bài đã bắt đầu</span></div>
+        <div><b>${allDone}${allUnits?'/'+allUnits:''}</b><span>mục đã làm</span></div>
+        <div><b>${rows.filter(r=>r.sm.total && r.sm.done>=r.sm.total).length}</b><span>bài đã hoàn thành</span></div>
+      </div>
+      <div class="tbl-wrap"><table class="tbl">
+        <thead><tr><th scope="col">Bài</th><th scope="col">Tiến độ</th><th scope="col">Listening · Test</th><th scope="col">Reading · Test</th><th scope="col">Review</th><th scope="col">Học gần nhất</th></tr></thead>
+        <tbody>${rows.map(({x,sm}) => `<tr>
+          <th scope="row"><a href="${esc(x.path)}">${pad(x.n)} · ${esc(x.topic)}</a></th>
+          <td>${sm.started ? `<div class="mini-prog"><span class="prog-bar"><i style="width:${sm.pct}%"></i></span><b>${sm.pct}%</b></div><small class="muted">${sm.done}/${sm.total} mục</small>` : '<span class="muted">Chưa bắt đầu</span>'}</td>
+          <td><div class="scs">${scoreList(sm.L,'test','Listening')}</div></td>
+          <td><div class="scs">${scoreList(sm.L,'test','Reading')}</div></td>
+          <td><div class="scs">${scoreList(sm.L,'review')}</div></td>
+          <td class="nowrap">${sm.started ? fmt(sm.lastSeen) : '—'}</td>
+        </tr>`).join('')}</tbody>
+      </table></div>`;
+  }
+  function reportText(){
+    const s = R.student(); if(!s) return '';
+    const lines = [`Báo cáo tiến độ IELTS · ${s.name}`, `Ngày: ${new Date().toLocaleString('vi-VN')}`, ''];
+    pub.forEach(x => {
+      const sm = R.summary(x.slug), L = sm.L;
+      lines.push(`Bài ${x.n} · ${x.topic}: ${sm.started ? `${sm.pct}% (${sm.done}/${sm.total} mục)` : 'chưa bắt đầu'}`);
+      if(L && L.labels) L.labels.forEach(([id,label,kind]) => {
+        const u = L.units[id]; if(!u) return;
+        let t = kind==='review' ? `${u.last.n}/${u.last.m} đúng, đã làm ${u.last.done}/${u.last.m}` : (u.best ? `${u.best.n}/${u.best.m} (${u.attempts} lần)` : 'chỉ xem đáp án');
+        if(u.revealed && kind==='review') t += ', có xem đáp án';
+        lines.push(`  - ${label}: ${t}`);
+      });
+    });
+    return lines.join('\n');
+  }
+  $('#copyReport').addEventListener('click', async e => {
+    const b = e.currentTarget, txt = reportText(), old = b.innerHTML;
+    try{ await navigator.clipboard.writeText(txt); b.innerHTML = svg('check') + 'Đã sao chép'; }
+    catch(_){ prompt('Sao chép báo cáo dưới đây:', txt); }
+    setTimeout(()=>{ b.innerHTML = old; }, 1800);
+  });
+  const switchUser = () => R.requireName({ force:true });
+  $('#whoBtn').addEventListener('click', switchUser);
+  $('#switchBtn').addEventListener('click', switchUser);
+  if(R){ R.onChange(paintProgress); R.requireName(); }
 
   document.querySelectorAll('#filters button').forEach(b => b.addEventListener('click', () => {
     filter = b.dataset.f;

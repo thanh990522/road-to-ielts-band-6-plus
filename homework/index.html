@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Homework · Road to IELTS 6.0+</title>
+<meta name="theme-color" content="#0a4f54">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+<script>try{const t=localStorage.getItem('rti-theme'); if(t) document.documentElement.dataset.theme=t;}catch(_){}</script>
+<style>
+.hw-hero{padding:40px 0 34px}
+.hw-hero h1{font-size:clamp(28px,4vw,42px);margin:14px 0 8px}
+.hw-main{padding-top:32px}
+.hw-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);padding:30px;display:flex;flex-direction:column;gap:14px;max-width:760px}
+.hw-card .ill{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:var(--warn-soft);color:var(--warn)}
+.hw-card .ill .i{width:32px;height:32px}
+.hw-card.st-open .ill{background:var(--ok-soft);color:var(--ok)}
+.hw-card.st-closed .ill{background:var(--plan-soft);color:var(--plan)}
+.hw-card h2{font-size:24px}
+.hw-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin-top:8px}
+.hw-item{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--fg);transition:border-color .2s}
+.hw-item:hover{border-color:var(--accent)}
+.hw-item b{font-family:var(--f-head)}
+.hw-item .chip{margin-left:auto}
+.back{display:inline-flex;align-items:center;gap:6px;color:#fff;text-decoration:none;font-weight:600;opacity:.9}
+.back:hover{opacity:1;text-decoration:underline}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../" aria-label="Road to IELTS 6.0+ — trang chủ">
+      <img src="../assets/favicon.svg" width="34" height="34" alt="">
+      <span>Road to IELTS <b>6.0+</b></span>
+    </a>
+    <button class="who" id="whoBtn" type="button" title="Đổi học viên">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <span id="whoName">Nhập tên</span>
+    </button>
+  </div>
+</header>
+
+<section class="hero hw-hero">
+  <div class="wrap">
+    <a class="back" href="../">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>Về thư viện
+    </a>
+    <h1>Homework</h1>
+    <p class="hero-lead" id="hwLead">Bài tập về nhà theo từng chủ đề.</p>
+  </div>
+</section>
+
+<main class="wrap hw-main">
+  <div id="hwBody"></div>
+  <section class="block" aria-labelledby="all-h">
+    <div class="block-head"><h2 id="all-h">Homework các bài đã xuất bản</h2></div>
+    <div class="hw-list" id="hwList"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in"><p><b>Road to IELTS 6.0+</b> · Homework</p></div>
+</footer>
+
+<script src="../data/lessons.js"></script>
+<script src="../assets/rti-core.js"></script>
+<script>
+(function(){
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const L = (window.LESSONS||[]).slice().sort((a,b)=>a.n-b.n);
+  const pub = L.filter(x => x.status === 'published');
+  const slug = new URLSearchParams(location.search).get('lesson');
+  const x = L.find(l => l.slug === slug);
+  const ST = { soon:['Sắp có','st-coming'], open:['Đang mở','st-published'], closed:['Đã đóng','st-planned'] };
+  const icon = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>';
+  const hwOf = l => (l.homework && l.homework.status) || 'soon';
+
+  if(x){
+    const st = hwOf(x);
+    $('#hwLead').textContent = `Bài ${x.n} · ${x.topic}`;
+    document.title = `Homework · Bài ${x.n} · Road to IELTS 6.0+`;
+    let body = '';
+    if(st === 'open' && x.homework.path){
+      body = `<h2>Homework bài ${x.n} đang mở</h2><p class="muted">Làm bài và nộp trước hạn giáo viên đưa ra.</p>
+        <a class="btn btn-primary" style="align-self:flex-start;background:var(--accent);color:#fff" href="../${esc(x.homework.path)}">Làm homework</a>`;
+    } else if(st === 'closed'){
+      body = `<h2>Homework bài ${x.n} đã đóng</h2><p class="muted">Thời gian nộp bài đã kết thúc. Liên hệ giáo viên nếu bạn cần làm bù.</p>`;
+    } else {
+      body = `<h2>Homework bài ${x.n} đang được chuẩn bị</h2>
+        <p class="muted">Giáo viên sẽ cập nhật bài tập về nhà cho chủ đề <b>${esc(x.topic)}</b> tại đây. Trong lúc chờ, bạn hãy hoàn thành các phần của bài học.</p>
+        ${x.path ? `<a class="btn btn-primary" style="align-self:flex-start;background:var(--accent);color:#fff" href="../${esc(x.path)}">Quay lại bài ${x.n}</a>` : ''}`;
+    }
+    $('#hwBody').innerHTML = `<article class="hw-card st-${st}"><span class="ill">${icon}</span>
+      <span class="chip ${ST[st][1]}" style="align-self:flex-start">${ST[st][0]}</span>${body}</article>`;
+  } else {
+    $('#hwBody').hidden = true;
+  }
+  $('#hwList').innerHTML = pub.length ? pub.map(l => { const st = hwOf(l); return `<a class="hw-item" href="?lesson=${encodeURIComponent(l.slug)}"><span class="num">${String(l.n).padStart(2,'0')}</span><b>${esc(l.topic)}</b><span class="chip ${ST[st][1]}">${ST[st][0]}</span></a>`; }).join('')
+    : '<p class="empty">Chưa có bài nào được xuất bản.</p>';
+
+  const paint = () => { const s = RTI.student(); $('#whoName').textContent = s ? s.name : 'Nhập tên'; };
+  $('#whoBtn').onclick = () => RTI.requireName({ force:true });
+  RTI.onChange(paint); paint(); RTI.requireName();
+})();
+</script>
+</body>
+</html>

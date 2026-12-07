@@ -26,8 +26,13 @@ try{const t=localStorage.getItem('rti-theme'); if(t) document.documentElement.da
     <nav class="topnav" aria-label="Điều hướng chính">
       <a href="#latest">Bài mới</a>
       <a href="#structure">Cấu trúc buổi học</a>
+      <a href="#progress-me">Tiến độ</a>
       <a href="#library">Thư viện</a>
     </nav>
+    <button class="who" id="whoBtn" type="button" title="Đổi học viên">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <span id="whoName">Nhập tên</span>
+    </button>
     <button class="icon-btn" id="themeBtn" type="button" aria-label="Đổi giao diện sáng / tối">
       <svg class="i i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
       <svg class="i i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
@@ -67,6 +72,23 @@ try{const t=localStorage.getItem('rti-theme'); if(t) document.documentElement.da
       <h2 id="latest-h">Bài mới nhất</h2>
     </div>
     <div id="featured"></div>
+  </section>
+
+  <section class="wrap block" id="progress-me" aria-labelledby="me-h">
+    <div class="block-head head-row">
+      <div>
+        <h2 id="me-h">Tiến độ của <span id="meName">bạn</span></h2>
+        <p class="muted">Ghi lại khi bạn bấm <b>Check</b> ở bài điền từ, <b>Submit</b> ở bài test và trả lời hết bộ Review. Lưu trên trình duyệt của máy này.</p>
+      </div>
+      <div class="head-actions">
+        <button class="btn-sm" id="copyReport" type="button">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+          Sao chép báo cáo
+        </button>
+        <button class="btn-sm ghost" id="switchBtn" type="button">Đổi học viên</button>
+      </div>
+    </div>
+    <div id="meBody"></div>
   </section>
 
   <section class="wrap block" id="structure" aria-labelledby="structure-h">
@@ -141,6 +163,7 @@ try{const t=localStorage.getItem('rti-theme'); if(t) document.documentElement.da
 </footer>
 
 <script src="data/lessons.js"></script>
+<script src="assets/rti-core.js"></script>
 <script src="assets/site.js"></script>
 </body>
 </html>

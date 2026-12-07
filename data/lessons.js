@@ -4,6 +4,7 @@
      1. đặt file vào lessons/<slug>/index.html (audio vào lessons/<slug>/audio/)
      2. đổi status của bài đó thành "published" và điền path: "lessons/<slug>/" và publishedAt: "YYYY-MM-DD"
      (bài có publishedAt mới nhất sẽ hiện ở mục "Bài mới nhất")
+   homework: status "soon" = sắp có · "open" = đang mở (điền path tới trang bài tập) · "closed" = đã đóng
    status: "published" = đã có · "coming" = sắp cập nhật · "planned" = trong lộ trình */
 window.LESSONS = [
  {
@@ -35,6 +36,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "coming",
   "path": null,
   "slug": "topic-01-people-identity-relationships"
@@ -68,6 +70,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "coming",
   "path": null,
   "slug": "topic-02-home-neighbourhood-city-life"
@@ -101,6 +104,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "coming",
   "path": null,
   "slug": "topic-03-work-study-the-changing-workplace"
@@ -134,6 +138,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "published",
   "path": "lessons/topic-04-food-diet-daily-routine/",
   "slug": "topic-04-food-diet-daily-routine",
@@ -168,6 +173,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-05-travel-holidays-transport"
@@ -201,6 +207,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-06-technology-everyday-devices"
@@ -234,6 +241,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-07-health-exercise-well-being"
@@ -267,6 +275,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-08-shopping-money-consumer-habits"
@@ -300,6 +309,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-09-education-systems-learning-online"
@@ -333,6 +343,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-10-the-environment-daily-choices"
@@ -366,6 +377,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-11-media-news-reliability"
@@ -399,6 +411,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-12-sport-leisure-free-time"
@@ -432,6 +445,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-13-family-change-ageing-populations"
@@ -465,6 +479,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-14-tourism-its-effects-on-places"
@@ -498,6 +513,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-15-advertising-consumer-behaviour"
@@ -531,6 +547,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-16-crime-law-community-safety"
@@ -564,6 +581,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-17-architecture-housing-urban-planning"
@@ -597,6 +615,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-18-artificial-intelligence-data-privacy"
@@ -630,6 +649,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-19-renewable-energy-climate-policy"
@@ -663,6 +683,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-20-conservation-endangered-species"
@@ -696,6 +717,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-21-art-museums-cultural-heritage"
@@ -729,6 +751,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-22-globalisation-international-trade"
@@ -762,6 +785,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-23-language-communication-translation"
@@ -795,6 +819,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
+  "homework": { "status": "soon", "path": null },
   "status": "planned",
   "path": null,
   "slug": "topic-24-science-space-research-methods"
