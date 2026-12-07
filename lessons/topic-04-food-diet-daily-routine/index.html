@@ -69,6 +69,13 @@ section.pane{display:flex;flex-direction:column;gap:16px}
 
 /* ---------- blocks ---------- */
 .box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+.critbox>summary{cursor:pointer;font-family:var(--f-head);font-weight:700;font-size:17px;list-style-position:inside}
+.critbox[open]>summary{margin-bottom:10px}
+table.crit td{vertical-align:top;font-size:14px;line-height:1.55}
+table.crit td.q6{background:#fff8e6} table.crit td.q7{background:#eef7f1}
+table.crit .cm{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);color:var(--ok)}
+.target{font-size:13px;font-weight:700;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.exheader{flex-wrap:wrap;gap:8px}
 .box>*+*{margin-top:12px}
 .tag{align-self:flex-start;display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:3px 9px;border-radius:5px}
 .tag.sun{color:var(--warn);background:var(--warn-soft)}
@@ -510,6 +517,81 @@ function wireLegend(pane){
     const host=b.closest('.blurbox')||b.closest('.box'); b.classList.toggle('off');
     host.classList.toggle('no'+b.dataset.k, b.classList.contains('off'));
   });
+}
+
+/* ---------- band 6+ criteria (official IELTS band descriptors, updated May 2023) ---------- */
+const CRIT_SRC = 'Trích nguyên văn từ IELTS Writing / Speaking Band Descriptors (bản cập nhật 05/2023, ielts.org). Phần tiếng Việt là giải thích của giáo viên, không phải bản dịch chính thức.';
+const CRIT = {
+ wt1:[
+  {c:'Task Achievement', b6:'Key features which are selected are covered and adequately highlighted. A relevant overview is attempted. Information is appropriately selected and supported using figures/data.',
+   b7:'It presents a clear overview, the data are appropriately categorised, and main trends or differences are identified.',
+   vi:'Phải có đoạn overview (không số liệu) và chọn đúng đặc điểm chính. Số liệu phải chính xác: band 6 vẫn chấp nhận vài lỗi nhỏ ở chi tiết, nhưng một overview sai sự thật làm mất điểm nặng.',
+   m:'Overview nêu 2 đặc điểm: ba nhóm trẻ tăng, nhóm 60+ giảm; khoảng cách giữa nhóm trẻ nhất và già nhất thu hẹp (21 → 12 điểm) nhưng nhóm 60+ vẫn cao nhất. Mọi con số trong bài đều khớp với bảng.'},
+  {c:'Coherence & Cohesion', b6:'Information and ideas are generally arranged coherently and there is a clear overall progression. Cohesive devices are used to some good effect but cohesion within and/or between sentences may be faulty or mechanical due to misuse, overuse or omission.',
+   b7:'Information and ideas are logically organised and there is a clear progression throughout the response. A few lapses may occur. A range of cohesive devices including reference and substitution is used flexibly but with some inaccuracies or some over/under use.',
+   vi:'Chia đoạn rõ ràng, từ nối đúng chỗ, không nhồi. Band 7 cần thêm phép quy chiếu/thay thế (this figure, they, do so) thay vì lặp lại danh từ.',
+   m:'4 đoạn: mở bài · overview · nhóm trẻ · nhóm 60+. Từ nối: Overall, As a result, while, although. Quy chiếu: “This figure”, “to do so”, “they”.'},
+  {c:'Lexical Resource', b6:'The resource is generally adequate and appropriate for the task. The meaning is generally clear in spite of a rather restricted range or a lack of precision in word choice.',
+   b7:'The resource is sufficient to allow some flexibility and precision. There is some ability to use less common and/or idiomatic items. An awareness of style and collocation is evident, though inappropriacies occur.',
+   vi:'Từ vựng đủ để mô tả số liệu, nghĩa rõ. Muốn lên 7 cần cụm từ chính xác (collocation) và đổi cách diễn đạt.',
+   m:'Cụm mô tả xu hướng: edged down slightly, saw the largest rise, narrowed considerably, percentage points, the proportion meeting the target (tô vàng).'},
+  {c:'Grammatical Range & Accuracy', b6:'A mix of simple and complex sentence forms is used but flexibility is limited. Examples of more complex structures are not marked by the same level of accuracy as in simple structures.',
+   b7:'A variety of complex structures is used with some flexibility and accuracy. Grammar and punctuation are generally well controlled, and error-free sentences are frequent.',
+   vi:'Phải có cả câu đơn và câu phức. Band 6 vẫn có lỗi ở câu phức; band 7 phần lớn câu không lỗi.',
+   m:'Mệnh đề quan hệ (who ate, which was still the highest), mệnh đề nhượng bộ (although), so sánh nhất (the least likely, the most likely), cụm phân từ (climbing from…) — tô xanh.'}
+ ],
+ wt2:[
+  {c:'Task Response', b6:'The main parts of the prompt are addressed (though some may be more fully covered than others). A position is presented that is directly relevant to the prompt, although the conclusions drawn may be unclear, unjustified or repetitive. Main ideas are relevant, but some may be insufficiently developed or may lack clarity.',
+   b7:'The main parts of the prompt are appropriately addressed. A clear and developed position is presented. Main ideas are extended and supported but there may be a tendency to over-generalise or there may be a lack of focus and precision in supporting ideas/material.',
+   vi:'Đề “Discuss both views and give your opinion” có 3 phần: quan điểm 1, quan điểm 2, ý kiến riêng — thiếu phần nào là khó qua band 6. Ý kiến phải xuất hiện ở mở bài và kết bài, và mỗi ý chính cần được giải thích + ví dụ.',
+   m:'Đoạn 2 bàn quan điểm “chính phủ chịu trách nhiệm”, đoạn 3 bàn “lựa chọn cá nhân”, mở bài và kết bài nêu cùng một ý kiến (trách nhiệm chung). Ý được phát triển bằng lý do + ví dụ: thuế đồ uống có đường, nhãn mác, hạn chế quảng cáo cho trẻ em.'},
+  {c:'Coherence & Cohesion', b6:'Information and ideas are generally arranged coherently and there is a clear overall progression. Cohesive devices are used to some good effect but cohesion within and/or between sentences may be faulty or mechanical due to misuse, overuse or omission. Paragraphing may not always be logical and/or the central topic may not always be clear.',
+   b7:'Information and ideas are logically organised and there is a clear progression throughout the response. A range of cohesive devices including reference and substitution is used flexibly but with some inaccuracies or some over/under use. Paragraphing is generally used effectively to support overall coherence, and the sequencing of ideas within a paragraph is generally logical.',
+   vi:'Mỗi đoạn một ý trung tâm, câu chủ đề ở đầu đoạn; từ nối dùng tự nhiên, không máy móc.',
+   m:'Câu chủ đề mở mỗi đoạn: “There is a strong case for…”, “The opposing view also deserves weight.”, “In my view these positions are less opposed than they appear.” (tô xanh dương).'},
+  {c:'Lexical Resource', b6:'The resource is generally adequate and appropriate for the task. The meaning is generally clear in spite of a rather restricted range or a lack of precision in word choice.',
+   b7:'The resource is sufficient to allow some flexibility and precision. There is some ability to use less common and/or idiomatic items. An awareness of style and collocation is evident, though inappropriacies occur.',
+   vi:'Dùng từ đúng chủ đề, đúng văn phong học thuật.',
+   m:'impose a tax on, restrict advertising, are entitled to, heavy-handed, a significant proportion of, address the problem.'},
+  {c:'Grammatical Range & Accuracy', b6:'A mix of simple and complex sentence forms is used but flexibility is limited. Examples of more complex structures are not marked by the same level of accuracy as in simple structures.',
+   b7:'A variety of complex structures is used with some flexibility and accuracy. Grammar and punctuation are generally well controlled, and error-free sentences are frequent.',
+   vi:'Kết hợp câu đơn với câu phức; ưu tiên câu phức mà bạn viết đúng được.',
+   m:'Bị động (is ultimately paid for), mệnh đề quan hệ với giới từ (in which choices are made), mệnh đề trạng ngữ (where individuals cannot), so sánh (a larger share… than…).'}
+ ],
+ speaking:[
+  {c:'Fluency & Coherence', b6:'Able to keep going and demonstrates a willingness to produce long turns. Coherence may be lost at times as a result of hesitation, repetition and/or self-correction. Uses a range of spoken discourse markers, connectives and cohesive features though not always appropriately.',
+   b7:'Able to keep going and readily produce long turns without noticeable effort. Some hesitation, repetition and/or self-correction may occur, often mid-sentence and indicate problems with accessing appropriate language. However, these will not affect coherence. Flexible use of spoken discourse markers, connectives and cohesive features.',
+   vi:'Nói dài, không dừng ở một câu. Dùng từ nối khi nói (I’d say, That said, On top of that, So…).'},
+  {c:'Lexical Resource', b6:'Resource sufficient to discuss topics at length. Vocabulary use may be inappropriate but meaning is clear. Generally able to paraphrase successfully.',
+   b7:'Resource flexibly used to discuss a variety of topics. Some ability to use less common and idiomatic items and an awareness of style and collocation is evident though inappropriacies occur. Effective use of paraphrase as required.',
+   vi:'Đủ từ để nói lâu về chủ đề; không lặp lại từ trong câu hỏi mà diễn đạt lại.'},
+  {c:'Grammatical Range & Accuracy', b6:'Produces a mix of short and complex sentence forms and a variety of structures with limited flexibility. Though errors frequently occur in complex structures, these rarely impede communication.',
+   b7:'A range of structures flexibly used. Error-free sentences are frequent. Both simple and complex sentences are used effectively despite some errors. A few basic errors persist.',
+   vi:'Trộn câu ngắn với câu phức: câu điều kiện, mệnh đề quan hệ, bị động, so sánh.'},
+  {c:'Pronunciation', b6:'Uses a range of phonological features, but control is variable. Chunking is generally appropriate, but rhythm may be affected by a lack of stress-timing and/or a rapid speech rate. Some effective use of intonation and stress, but this is not sustained. Can generally be understood throughout without much effort.',
+   b7:'Displays all the positive features of band 6, and some, but not all, of the positive features of band 8.',
+   vi:'Ngắt cụm từ hợp lý, nhấn trọng âm từ khoá, người nghe hiểu mà không phải cố. Hãy đọc to câu mẫu theo từng cụm (chunk).'}
+ ]
+};
+const SPK_WHERE = {
+ sp1:'Part 1: trả lời 2–4 câu — ý chính, lý do, một chi tiết cụ thể. Đây là phần thể hiện “keep going” (Fluency) ngay từ đầu.',
+ sp2:'Part 2: nói đủ 2 phút theo các gợi ý trên thẻ, có thì quá khứ + hiện tại hoàn thành, kết bằng cảm nhận — thể hiện “long turns” và nhiều cấu trúc ngữ pháp.',
+ sp3:'Part 3: 4 bước — quan điểm · giải thích + ví dụ cụ thể · phản biện · kết có điều kiện. Câu mẫu khoảng 90–115 từ: đây là độ dài “discuss topics at length” mà band 6 yêu cầu. Lưu ý: điểm Speaking là trung bình của cả 3 phần.'
+};
+function critTable(rows, withModel){
+  return `<div class="tablewrap"><table class="crit"><thead><tr><th style="width:150px">Tiêu chí</th><th>Band 6 · official</th><th>Band 7 · official</th><th style="width:26%">Nghĩa là gì${withModel?' · bài mẫu làm thế nào':''}</th></tr></thead>
+   <tbody>${rows.map(r=>`<tr><td><b>${esc(r.c)}</b></td><td class="q6">“${esc(r.b6)}”</td><td class="q7">“${esc(r.b7)}”</td>
+   <td>${esc(r.vi)}${withModel&&r.m?`<div class="cm"><b>Trong bài mẫu:</b> ${esc(r.m)}</div>`:''}</td></tr>`).join('')}</tbody></table></div>
+   <p class="ex">${CRIT_SRC} Một bài chỉ được chấm band 6 khi đáp ứng <b>đầy đủ</b> các đặc điểm tích cực của band 6 (“A script must fully fit the positive features of the descriptor at a particular level”).</p>`;
+}
+function critBox(key, title, withModel){
+  return `<details class="box critbox"><summary>🎯 ${title}</summary>${critTable(CRIT[key], withModel)}</details>`;
+}
+/* Listening & Academic Reading: ielts.org “IELTS scoring in detail” gives average raw marks out of 40:
+   band 6 ≈ 23/40, band 7 ≈ 30/40 (varies slightly by test version). Scaled to one part/passage. */
+function targetChip(n){
+  const b6=Math.round(n*23/40), b7=Math.round(n*30/40);
+  return `<span class="target" title="Quy đổi theo tỉ lệ từ bảng điểm chính thức của ielts.org: band 6 ≈ 23/40, band 7 ≈ 30/40 (thay đổi nhẹ theo từng đề).">🎯 Band 6 ≈ ${b6}/${n} · Band 7 ≈ ${b7}/${n}</span>`;
 }
 </script>
 <script>
@@ -1034,9 +1116,9 @@ wt1:{ words:[
   {w:'percentage points', pos:'n', vn:'điểm phần trăm (24% → 31% là 7 điểm)'},
   {w:'saw the largest rise', pos:'v', vn:'có mức tăng lớn nhất (see → saw)'},
   {w:'edge down slightly', pos:'v', vn:'nhích xuống một chút'},
-  {w:'overtake', pos:'v', vn:'vượt lên trên, qua mặt'}],
+  {w:'the gap narrowed', pos:'v', vn:'khoảng cách thu hẹp lại (narrow = thu hẹp)'}],
  drill:{ title:'Gap fill · 8 items', instr:'Every phrase below comes from the Task 1 model answer. Eight phrases, eight gaps — the order is shuffled.',
-  words:['the proportion meeting the target','the least likely to','by far the most likely to','an increase of','percentage points','saw the largest rise','edged down slightly','had overtaken'],
+  words:['the proportion meeting the target','the least likely to','by far the most likely to','an increase of','percentage points','saw the largest rise','edged down slightly','narrowed considerably'],
   items:[
    {t:'Overall, ___ rose in the three younger groups.', a:'the proportion meeting the target'},
    {t:'In 2010 the youngest adults were ___ eat five portions, at 24%.', a:'the least likely to'},
@@ -1044,8 +1126,8 @@ wt1:{ words:[
    {t:'A move from 24% to 31% is seven ___, not seven per cent.', a:'percentage points'},
    {t:'The 30 to 44 group ___ of all, climbing from 29% to 38%.', a:'saw the largest rise'},
    {t:'In 2010 they were ___ meet the recommendation, at 45%.', a:'by far the most likely to'},
-   {t:'This figure ___ to 43%, leaving them below the 45 to 59 group.', a:'edged down slightly'},
-   {t:'By 2025 adults aged 45 to 59 ___ those aged 60 and over.', a:'had overtaken'}]}},
+   {t:'This figure ___ to 43%, but it was still the highest in 2025.', a:'edged down slightly'},
+   {t:'As a result, the gap between the youngest and oldest adults ___.', a:'narrowed considerably'}]}},
 
 wt2:{ words:[
   {w:'be linked to', pos:'v', vn:'có liên hệ với (an toàn hơn “cause”)'},
@@ -1174,35 +1256,35 @@ parts:[
  items:[
   {q:'Why do people cook less than they used to?',
    fw:[['1 · Main cause',['simply time','how people work now']],
-       ['2 · Explain it',['both parents work full time','very little energy left']],
+       ['2 · Explain + example',['both parents work full time','very little energy left','take a typical office worker','an hour in traffic each way']],
        ['3 · Second cause',['ready meals much cheaper','far more widely available']],
        ['4 · Counter-trend',['a bit of a swing back','a hobby rather than a chore']]],
-   model:'<span class="ht">I’d say the main reason is simply time.</span> <span class="ht">In most families now</span> both parents work full time, so by the time they get home they’ve got very little energy left for cooking. <span class="ht">On top of that,</span> <span class="hv">ready meals</span> <span class="hg">have become much cheaper</span> and <span class="hg">far more</span> widely available <span class="hg">than</span> they were twenty years ago. <span class="ht">That said,</span> I think there’s been a bit of a swing back recently — a lot of younger people <span class="hg">have started</span> cooking as a hobby rather than <span class="hv">a chore</span>.',
-   vocab:[['ready meals','đồ ăn chế biến sẵn'],['widely available','bán ở khắp nơi'],['a chore','việc vặt chán ngắt'],['a swing back','sự quay ngược trở lại'],['much cheaper · far more','rẻ hơn nhiều · nhiều hơn hẳn']]},
+   model:'<span class="ht">I’d say the main reason is simply time.</span> <span class="ht">In most families now</span> both parents work full time, so by the time they get home they’ve got very little energy left for cooking. <span class="ht">Take</span> a typical office worker in a big city: <span class="hg">if they spend an hour in traffic each way</span>, a ready meal or <span class="hv">a delivery app</span> is just the easiest option. <span class="ht">On top of that,</span> <span class="hv">ready meals</span> <span class="hg">have become much cheaper</span> and <span class="hg">far more</span> widely available <span class="hg">than</span> they were twenty years ago. <span class="ht">That said,</span> I think there’s been a bit of a swing back recently — a lot of younger people <span class="hg">have started</span> cooking as a hobby rather than <span class="hv">a chore</span>, especially at the weekend.',
+   vocab:[['ready meals','đồ ăn chế biến sẵn'],['widely available','bán ở khắp nơi'],['a chore','việc vặt chán ngắt'],['a swing back','sự quay ngược trở lại'],['Take … : if …','lấy ví dụ cụ thể … : nếu … (câu điều kiện)'],['much cheaper · far more','rẻ hơn nhiều · nhiều hơn hẳn']]},
 
   {q:'Should governments tax unhealthy food?',
    fw:[['1 · Position + concede',['on balance, I’d support it','I can see why it’s controversial']],
-       ['2 · Evidence for',['shown to cut consumption','money spent on school meals']],
+       ['2 · Evidence + example',['shown to cut consumption','in Britain, for example','reduced the sugar','so that they wouldn’t have to pay']],
        ['3 · Strongest objection',['hits lower-income households hardest','a bigger proportion of their income']],
        ['4 · Conditional close',['only works if','subsidies on healthy food']]],
-   model:'<span class="ht"><span class="hv">On balance</span>, I’d support it, although I can see why it’s controversial.</span> Taxing sugary drinks <span class="hg">has been shown</span> to <span class="hv">cut consumption</span> in several countries, and the money raised can be spent on things like school meals. <span class="ht">The main argument against it is that</span> it hits <span class="hv">lower-income households</span> hardest, since they spend a bigger proportion of their income on food. <span class="ht">So I’d say</span> a tax <span class="hg">only works if</span> it comes with <span class="hv">subsidies</span> on healthy food at the same time.',
-   vocab:[['on balance','cân nhắc mọi mặt thì'],['cut consumption','làm giảm mức tiêu thụ'],['lower-income households','hộ thu nhập thấp'],['subsidies','tiền trợ giá'],['has been shown to','đã được chứng minh là (bị động)']]},
+   model:'<span class="ht"><span class="hv">On balance</span>, I’d support it, although I can see why it’s controversial.</span> Taxing sugary drinks <span class="hg">has been shown</span> to <span class="hv">cut consumption</span> in several countries. <span class="ht">In Britain, for example,</span> a lot of manufacturers <span class="hv">reduced the sugar</span> in their drinks <span class="hg">so that they wouldn’t have to pay</span> the tax, <span class="hg">which meant</span> people ended up consuming less sugar without really changing their habits. <span class="ht">The main argument against it is that</span> it hits <span class="hv">lower-income households</span> hardest, since they spend a bigger proportion of their income on food. <span class="ht">So I’d say</span> a tax <span class="hg">only works if</span> it comes with <span class="hv">subsidies</span> on healthy food at the same time.',
+   vocab:[['on balance','cân nhắc mọi mặt thì'],['cut consumption','làm giảm mức tiêu thụ'],['lower-income households','hộ thu nhập thấp'],['subsidies','tiền trợ giá'],['so that … wouldn’t have to','để khỏi phải … (mệnh đề mục đích)'],['has been shown to','đã được chứng minh là (bị động)']]},
 
   {q:'Is a traditional diet always healthier than a modern one?',
    fw:[['1 · Refuse the absolute',['not always','depends what you compare','“always” is too strong']],
-       ['2 · Point in its favour',['less processed','far less sugar']],
+       ['2 · Point in its favour + example',['less processed','a traditional Vietnamese meal, for instance','rice, vegetables and fish']],
        ['3 · Point against',['far less varied','deficiencies of iron or vitamin A']],
-       ['4 · Reframe the question',['not the type of food','the quantity','portion sizes']]],
-   model:'<span class="ht">Not always, no — it depends on</span> what you compare. Traditional diets <span class="hg">tend to</span> be less <span class="hv">processed</span>, which is clearly an advantage. <span class="ht">But</span> they were also far less varied, and <span class="hv">deficiencies</span> of iron or vitamin A were common in a way they simply are not now. <span class="ht">I’d say</span> the problem today isn’t really the type of food <span class="hg">so much as</span> the quantity and the <span class="hv">portion sizes</span>.',
-   vocab:[['processed','đã qua chế biến'],['deficiency','sự thiếu hụt (chất)'],['portion sizes','khẩu phần'],['tend to','có khuynh hướng'],['not so much X as Y','không phải X cho bằng Y']]},
+       ['4 · Reframe the question',['not the type of food','the quantity','portion sizes','if people ate … I doubt …']]],
+   model:'<span class="ht">Not always, no — it depends on</span> what you compare. Traditional diets <span class="hg">tend to</span> be less <span class="hv">processed</span>, which is clearly an advantage. <span class="ht">A traditional Vietnamese meal, for instance,</span> is mostly rice, vegetables and fish, with relatively little sugar. <span class="ht">But</span> traditional diets were also far less varied, and <span class="hv">deficiencies</span> of iron or vitamin A were common in a way they simply are not now. <span class="ht">So I’d say</span> the problem today isn’t really the type of food <span class="hg">so much as</span> the quantity and the <span class="hv">portion sizes</span>. <span class="hg">If people ate modern food in traditional amounts, I doubt</span> we’d be having this conversation at all.',
+   vocab:[['processed','đã qua chế biến'],['deficiency','sự thiếu hụt (chất)'],['portion sizes','khẩu phần'],['tend to','có khuynh hướng'],['not so much X as Y','không phải X cho bằng Y'],['If people ate …, I doubt we’d …','câu điều kiện loại 2: giả định trái thực tế']]},
 
   {q:'Will people eat less meat in the future?',
    fw:[['1 · Hedged prediction',['I’d expect so','though probably slowly','rich countries, yes']],
-       ['2 · Evidence',['younger consumers cutting back','on environmental grounds']],
-       ['3 · Opposite trend',['middle-income countries','rises as incomes rise']],
+       ['2 · Evidence + example',['younger consumers cutting back','on environmental grounds','plant-based burgers','in ordinary supermarkets']],
+       ['3 · Opposite trend + reason',['middle-income countries','rises as incomes rise','once families can afford it','a sign that life is getting better']],
        ['4 · What decides it',['it’ll be price','if alternatives get cheap enough']]],
-   model:'<span class="ht">I’d expect so, though probably slowly.</span> Surveys suggest younger consumers <span class="hg">are already cutting back</span>, mainly <span class="hv">on environmental grounds</span>. <span class="ht">That said,</span> the opposite is happening in a lot of <span class="hv">middle-income countries</span>, where meat consumption <span class="hg">rises as incomes rise</span>. <span class="ht">So I’d say</span> what decides it won’t be argument at all — it’ll be price, and whether the alternatives get cheap enough.',
-   vocab:[['cut back','cắt giảm'],['on environmental grounds','vì lý do môi trường'],['middle-income countries','các nước thu nhập trung bình'],['rises as incomes rise','tăng theo thu nhập']]}
+   model:'<span class="ht">I’d expect so, though probably slowly.</span> Surveys suggest younger consumers <span class="hg">are already cutting back</span>, mainly <span class="hv">on environmental grounds</span>, and you can now find <span class="hv">plant-based</span> burgers in ordinary supermarkets, <span class="hg">which was quite rare</span> not so long ago. <span class="ht">That said,</span> the opposite is happening in a lot of <span class="hv">middle-income countries</span>, where meat consumption <span class="hg">rises as incomes rise</span> — <span class="hg">once families can afford it</span>, meat becomes <span class="hv">a sign that</span> life is getting better. <span class="ht">So I’d say</span> what decides it won’t be argument at all — it’ll be price, and whether the alternatives <span class="hg">get cheap enough to compete</span>.',
+   vocab:[['cut back','cắt giảm'],['on environmental grounds','vì lý do môi trường'],['middle-income countries','các nước thu nhập trung bình'],['rises as incomes rise','tăng theo thu nhập'],['plant-based','làm từ thực vật'],['cheap enough to compete','đủ rẻ để cạnh tranh']]}
  ],
  extra:['How far does income affect what people eat?','Should schools teach children to cook?']
 }
@@ -1219,7 +1301,7 @@ tasks:[
  table:{head:['Age group','2010','2025'], rows:[['18–29','24%','31%'],['30–44','29%','38%'],['45–59','33%','41%'],['60 and over','45%','43%']],
         note:'Figures written for classroom use.'},
  steps:['Underline the unit and both years',
-        'Two overview points: the general trend, and the change of order',
+        'Two overview points: the general trend, and how the gap between the groups changed',
         'Group the three younger bands together; keep 60 and over separate',
         'Four paragraphs, then two minutes on prepositions and tenses'],
  outline:[
@@ -1228,7 +1310,7 @@ tasks:[
   ]},
   {p:'Overview · no figures', s:[
    {fn:'The general trend, both directions', k:['overall','the proportion meeting the target','rose in the three younger groups','the only one to fall']},
-   {fn:'Second main feature · the new order', k:['as a result','had overtaken','by the end of the period']}
+   {fn:'Second main feature · the gap narrowed', k:['as a result','the gap between','narrowed considerably','still the most likely']}
   ]},
   {p:'Body 1 · the three younger groups', s:[
    {fn:'Where the lowest group started', k:['in 2010','the youngest adults','the least likely to','at 24%']},
@@ -1237,14 +1319,14 @@ tasks:[
   ]},
   {p:'Body 2 · the 60 and over group', s:[
    {fn:'Topic sentence · this group is different', k:['adults aged 60 and over','moved in the opposite direction']},
-   {fn:'The two figures and what they cause', k:['by far the most likely to','at 45%','edged down slightly','leaving them below','for the first time']}
+   {fn:'The two figures, then how close the next group came', k:['by far the most likely to','at 45%','edged down slightly','which was still the highest','only two percentage points ahead of']}
   ]}
  ],
  model:'<p><span class="ht">The table compares</span> the percentage of adults in four age groups in one country <span class="hg">who ate</span> at least five portions of fruit and vegetables a day, in 2010 and 2025.</p>'
-  +'<p><span class="ht">Overall,</span> <span class="hv">the proportion meeting the target</span> <span class="hg">rose</span> in the three younger groups, <span class="ht">while</span> the oldest group was <span class="hv">the only one to fall</span>. <span class="ht">As a result,</span> adults aged 45 to 59 <span class="hg">had overtaken</span> those aged 60 and over by the end of the period.</p>'
+  +'<p><span class="ht">Overall,</span> <span class="hv">the proportion meeting the target</span> <span class="hg">rose</span> in the three younger groups, <span class="ht">while</span> the oldest group was <span class="hv">the only one to fall</span>. <span class="ht">As a result,</span> <span class="hv">the gap between</span> the youngest and oldest adults <span class="hv">narrowed considerably</span>, <span class="ht">although</span> the over-60s <span class="hg">were still the most likely</span> to do so in 2025.</p>'
   +'<p>In 2010 the youngest adults were <span class="hv">the least likely to</span> eat five portions, <span class="hg">at 24%</span>. This figure <span class="hg">rose to</span> 31% in 2025, <span class="hv">an increase of</span> seven <span class="hv">percentage points</span>. The 30 to 44 group <span class="hv">saw the largest rise</span> of all, <span class="hg">climbing from 29% to 38%</span>, <span class="ht">while</span> the 45 to 59 group increased <span class="hg">from 33% to 41%</span>.</p>'
-  +'<p>Adults aged 60 and over <span class="ht">moved in the opposite direction</span>. In 2010 they were <span class="hv">by far the most likely to</span> meet the recommendation, at 45%, <span class="ht">but</span> this figure <span class="hv">edged down slightly</span> to 43%, <span class="hg">leaving them below</span> the 45 to 59 group for the first time.</p>',
- wc:'173 words'
+  +'<p>Adults aged 60 and over <span class="ht">moved in the opposite direction</span>. In 2010 they were <span class="hv">by far the most likely to</span> meet the recommendation, at 45%. This figure <span class="hv">edged down slightly</span> to 43%, <span class="hg">which was still the highest</span> in 2025 <span class="ht">but</span> <span class="hv">only two percentage points ahead of</span> the 45 to 59 group.</p>',
+ wc:'184 words'
 },
 {
  id:'wt2', title:'Writing Task 2',
@@ -1293,7 +1375,8 @@ templates:[
  {h:'Task 1 · Overview · no figures here', rows:[
    ['General trend','Overall, the proportion ____ in ____, while ____ was the only group to ____.'],
    ['Highest or lowest','____ was by far the most likely to ____ in both years.'],
-   ['Change of order','As a result, ____ had overtaken ____ by the end of the period.']]},
+   ['Gap narrows or widens','As a result, the gap between ____ and ____ <u>narrowed</u> / <u>widened</u> from ____ to ____ percentage points.'],
+   ['Change of order · only if the order really changes','As a result, ____ had overtaken ____ by the end of the period. <u>Check the figures first.</u>']]},
  {h:'Task 1 · Body', rows:[
    ['A single figure','The figure for ____ stood at ____ in ____.'],
    ['A rise','____ rose from ____ to ____, an increase of ____.'],
@@ -1339,7 +1422,7 @@ const REVIEW = { items:[
 {g:'V',q:'Places on the course usually go within a ______.',o:['fortnight','deposit','pantry','portion'],a:0,w:'a fortnight = hai tuần.'},
 {g:'V',q:'You must pay a £5 ______ to hold your place.',o:['subsidy','deposit','portion','intake'],a:1,w:'deposit = tiền đặt cọc.'},
 {g:'V',q:'Two people from the same household who ______ together get 10% off.',o:['enrol','impose','hinder','overtake'],a:0,w:'enrol = ghi danh, đăng ký.'},
-{g:'V',q:'By 2025 the 45–59 group had ______ the over-60s.',o:['overtaken','accounted','remained','imposed'],a:0,w:'overtake = vượt lên trên. Đây là câu overview ăn điểm của Task 1.'},
+{g:'V',q:'Between 2010 and 2025 the gap between the youngest and oldest groups ______ from 21 to 12 percentage points.',o:['narrowed','overtook','imposed','accounted'],a:0,w:'narrow = thu hẹp. Nhóm 60+ vẫn cao nhất (43%) nên không thể dùng overtook; câu overview tốt nêu khoảng cách giữa các nhóm thay đổi thế nào.'},
 {g:'V',q:'The oldest group ______, falling by only two points.',o:['peaked','remained stable','overtook','cut down'],a:1,w:'remain stable = giữ nguyên, gần như không đổi.'},
 {g:'V',q:'A lack of food can ______ a child’s development.',o:['hinder','impose','enrol','preserve'],a:0,w:'hinder = cản trở, kìm hãm.'},
 {g:'V',q:'______ of adults still do not eat enough vegetables.',o:['A significant proportion','An intake','A deposit','A fortnight'],a:0,w:'a significant proportion of = một tỷ lệ đáng kể — thay cho “many people”.'},
@@ -1427,7 +1510,7 @@ function framework(fw){
         {tab:'Vocabulary', html: preteach(PRE[p.id], p.id)},
         {tab:`Listening test · Q${from}–${to}`, html:`
           <div class="qpanel" id="pan-${p.id}">
-            <div class="exheader"><h4>Questions ${from}–${to}</h4><span class="score" data-score></span></div>
+            <div class="exheader"><h4>Questions ${from}–${to}</h4>${targetChip(n)}<span class="score" data-score></span></div>
             ${qs}
             <div class="row"><button class="btn sun" data-submit type="button">✅ Submit &amp; show answers</button>
               <button class="btn ghost" data-reset-test type="button">Reset</button></div>
@@ -1468,7 +1551,7 @@ function framework(fw){
               <p class="srcnote"><b>Source</b> ${p.source}</p>
             </div>
             <div class="qpanel" id="pan-${p.id}">
-              <div class="exheader"><h4>Questions ${from}–${to}</h4><span class="score" data-score></span></div>
+              <div class="exheader"><h4>Questions ${from}–${to}</h4>${targetChip(n)}<span class="score" data-score></span></div>
               ${qs}
               <div class="row"><button class="btn sun" data-submit type="button">✅ Submit &amp; show answers</button>
                 <button class="btn ghost" data-reset-test type="button">Reset</button></div>
@@ -1499,7 +1582,8 @@ function framework(fw){
               <p class="ex" style="text-align:center">${esc(t.table.note)}</p>`:''}
             <h4>Four steps</h4>
             ${bullets(t.steps.map(esc))}
-          </div>`},
+          </div>
+          ${critBox(t.id, 'Tiêu chí chấm band 6+ cho '+t.title+' (bấm để mở)', false)}`},
         {tab:'Outline', html:`
           <div class="box blurbox" data-blur>
             <div class="cover">👁 Outline hidden<br><span style="font-weight:500;color:var(--muted)">Write your own outline first, then open this one</span></div>
@@ -1517,7 +1601,8 @@ function framework(fw){
             <div class="exheader"><h3>Model answer · ${esc(t.wc)}</h3></div>
             ${LEGEND}
             <div class="mdl">${t.model}</div>
-          </div>`}
+          </div>
+          ${critBox(t.id, 'Vì sao bài mẫu đạt band 6+ · đối chiếu từng tiêu chí', true)}`}
       ])}`});
   });
   subs.push({tab:'🧩 Sentence templates', html:`
@@ -1561,7 +1646,9 @@ function framework(fw){
   const subs=[];
   SPEAKING.parts.forEach((p,pi)=>{
     const how=`<div class="box"><h3>🗣 ${esc(p.title)}</h3>
-      <h4>How to answer</h4>${bullets(p.method.map(esc))}</div>`;
+      <h4>How to answer</h4>${bullets(p.method.map(esc))}
+      ${SPK_WHERE[p.id]?`<p class="ex" style="margin-top:10px">🎯 ${esc(SPK_WHERE[p.id])}</p>`:''}</div>
+      ${critBox('speaking', 'Tiêu chí chấm Speaking band 6+ (bấm để mở)', false)}`;
     let st=[{tab:'Vocabulary', html: preteach(PRE[p.id], p.id)}];
     if(p.cue){
       st.push({tab:'Cue card', html:`
