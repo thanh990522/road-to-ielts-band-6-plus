@@ -2,5 +2,5 @@
    Dán URL Web app của Apps Script (dạng https://script.google.com/macros/s/.../exec) vào endpoint.
    Để trống: trang vẫn chạy bình thường, tiến độ chỉ lưu trên máy học viên. */
 window.RTI_CONFIG = {
-  endpoint: ""
+  endpoint: "https://script.google.com/macros/s/AKfycbxChZTXZGqa6-uoWL5eICqAdOcgsmnvgmZnkXW-4wSTLnFozbEJZ_ohmLewjijeUcs/exec"
 };
