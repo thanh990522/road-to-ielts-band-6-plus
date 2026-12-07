@@ -33,14 +33,17 @@
 .btnx{display:inline-flex;align-items:center;gap:6px;border-radius:12px;padding:10px 16px;font-weight:700;font-family:var(--f-head);text-decoration:none;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer;font-size:15px}
 .btnx.pri{background:var(--accent);border-color:var(--accent);color:#fff}
 .btnx.pri:hover{background:var(--accent-hover)}
-.self{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:var(--surface-2);border:1px dashed var(--line);border-radius:14px;padding:12px 14px}
-.self label{font-weight:600}
-.self input{width:70px;border:1px solid var(--line);border-radius:8px;padding:7px 8px;font:inherit;background:var(--surface);color:var(--fg)}
-.self .st{font-size:14px}
-.self .st.err{color:var(--bad)}
-.self .st.ok{color:var(--ok)}
 .soon{opacity:.75}
-.note{font-size:13px;color:var(--muted);line-height:1.5}
+.hwprog{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:20px 24px;display:grid;gap:10px}
+.hwprog-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.hwprog h2{font-size:18px;margin:0}
+.hwprog-top b{font-family:var(--f-head);font-size:22px;color:var(--accent)}
+.hwprog-bar{height:12px;border-radius:999px;background:var(--plan-soft);overflow:hidden}
+.hwprog-bar i{display:block;height:100%;width:0;border-radius:999px;background:var(--accent);transition:width .4s}
+.hwprog.full .hwprog-bar i{background:var(--ok)}
+.hwprog.full .hwprog-top b{color:var(--ok)}
+.hwprog p{margin:0;color:var(--muted);font-size:14px}
+.task .done-mark{color:var(--ok);font-weight:700;font-size:14px}
 </style>
 </head>
 <body>
@@ -63,30 +66,23 @@
       <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>Về bài 4
     </a>
     <h1>Homework · Bài 4</h1>
-    <p class="hero-lead">Food, Diet &amp; Daily Routine · làm theo dạng bài thi thật, không giới hạn thời gian.</p>
+    <p class="hero-lead">Food, Diet &amp; Daily Routine · làm theo dạng bài thi thật, mỗi passage 20 phút.</p>
   </div>
 </section>
 
 <main class="wrap hw-main">
+  <section class="hwprog" aria-labelledby="hwp-h">
+    <div class="hwprog-top"><h2 id="hwp-h">Tiến độ homework</h2><b id="hwpPct">0%</b></div>
+    <div class="hwprog-bar" role="progressbar" aria-labelledby="hwp-h" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="hwpBar"></i></div>
+    <p id="hwpTxt">Đã hoàn thành 0/0 bài</p>
+  </section>
   <article class="task">
     <div class="top"><span class="sk r">Reading</span><span class="score" data-unit="hw-reading-1" data-m="13">Chưa làm</span></div>
     <h2>Part 1 · From Pond to Freezer</h2>
-    <p>Bài đọc về lịch sử bảo quản lạnh và thực phẩm đông lạnh · 13 câu: Note completion (1–7) và TRUE / FALSE / NOT GIVEN (8–13). Giao diện như thi trên máy: tô sáng, đánh dấu câu, chấm điểm và giải thích sau khi nộp.</p>
+    <p>Bài đọc về lịch sử bảo quản lạnh và thực phẩm đông lạnh · 13 câu: Note completion (1–7) và TRUE / FALSE / NOT GIVEN (8–13). Làm trong <b>20 phút</b> như thi trên máy: tô sáng, đánh dấu câu, tự nộp khi hết giờ, chấm điểm và giải thích sau khi nộp.</p>
     <div class="acts"><a class="btnx pri" href="reading.html">Làm bài Reading</a><span class="meta">Điểm tự động lưu cho giáo viên khi bạn bấm “Nộp bài”.</span></div>
   </article>
 
-  <article class="task">
-    <div class="top"><span class="sk r">Reading · luyện thêm</span><span class="score" data-unit="hw-cam20-r3-p1" data-m="13">Chưa nhập điểm</span></div>
-    <h2>Cambridge IELTS 20 · Test 3 · Passage 1</h2>
-    <p>Làm đề trên engnovate.com (cần tài khoản engnovate). Chỉ làm <b>Passage 1 (câu 1–13)</b>, xong quay lại đây nhập số câu đúng để giáo viên ghi nhận.</p>
-    <div class="acts"><a class="btnx" href="https://engnovate.com/ielts-reading-tests/cambridge-ielts-20-academic-reading-test-3/" target="_blank" rel="noopener">Mở đề trên engnovate ↗</a></div>
-    <form class="self" data-unit="hw-cam20-r3-p1" data-m="13" data-label="Homework · Reading · Cambridge 20 Test 3 P1 (tự nhập)">
-      <label for="cam20n">Số câu đúng:</label>
-      <input id="cam20n" type="number" min="0" max="13" step="1" inputmode="numeric" required><span>/ 13</span>
-      <button class="btnx" type="submit">Lưu điểm</button>
-      <span class="st" aria-live="polite"></span>
-    </form>
-  </article>
 
   <article class="task soon">
     <div class="top"><span class="sk l">Listening</span><span class="sk w">Writing</span><span class="sk s">Speaking</span></div>
@@ -94,7 +90,6 @@
     <p>Giáo viên sẽ bổ sung homework Listening, Writing và Speaking cho bài 4 tại trang này.</p>
   </article>
 
-  <p class="note">Bài “From Pond to Freezer” do Road to IELTS 6.0+ biên soạn. Đề Cambridge thuộc bản quyền Cambridge University Press và được mở trên engnovate.com; trang này chỉ dẫn link, không lưu nội dung đề.</p>
 </main>
 
 <footer class="foot">
@@ -109,6 +104,19 @@
   const SLUG = 'topic-04-food-diet-daily-routine';
   const $ = (s, r) => (r||document).querySelector(s), $$ = (s, r) => [...(r||document).querySelectorAll(s)];
 
+  /* các bài homework đang giao của bài 4 (thêm bài mới vào đây) */
+  const TASKS = [ { unit:'hw-reading-1', label:'Reading · From Pond to Freezer' } ];
+
+  function paintProgress(){
+    const L = RTI.peek(SLUG), done = TASKS.filter(t => L && L.units && L.units[t.unit] && L.units[t.unit].complete).length;
+    const pct = TASKS.length ? Math.round(done / TASKS.length * 100) : 0;
+    $('#hwpPct').textContent = pct + '%';
+    $('#hwpBar').style.width = pct + '%';
+    $('.hwprog-bar').setAttribute('aria-valuenow', pct);
+    $('#hwpTxt').textContent = RTI.student() ? `Đã hoàn thành ${done}/${TASKS.length} bài` + (done === TASKS.length && done ? ' · Hoàn thành homework bài 4!' : '') : 'Nhập tên để lưu tiến độ homework.';
+    $('.hwprog').classList.toggle('full', done === TASKS.length && done > 0);
+  }
+
   function paintScores(){
     const L = RTI.peek(SLUG);
     $$('.score[data-unit]').forEach(el => {
@@ -116,21 +124,12 @@
       if(u && u.last){
         el.textContent = `Lần gần nhất ${u.last.n}/${u.last.m}` + (u.best && (u.best.n !== u.last.n) ? ` · cao nhất ${u.best.n}/${u.best.m}` : '');
         el.classList.add('done');
-      } else { el.textContent = el.dataset.unit.startsWith('hw-cam') ? 'Chưa nhập điểm' : 'Chưa làm'; el.classList.remove('done'); }
+      } else { el.textContent = 'Chưa làm'; el.classList.remove('done'); }
     });
   }
 
-  $$('form.self').forEach(f => f.addEventListener('submit', e => {
-    e.preventDefault();
-    const st = $('.st', f), inp = $('input', f), m = +f.dataset.m;
-    const n = Number(inp.value);
-    if(inp.value === '' || !Number.isInteger(n) || n < 0 || n > m){ st.textContent = `Nhập số nguyên từ 0 đến ${m}.`; st.className = 'st err'; return; }
-    if(!RTI.student()){ RTI.requireName({ force:true }); st.textContent = 'Nhập tên trước khi lưu điểm.'; st.className = 'st err'; return; }
-    RTI.record(SLUG, f.dataset.unit, 'test', f.dataset.label, { n, m });
-    st.textContent = `Đã lưu ${n}/${m}.`; st.className = 'st ok'; inp.value = '';
-  }));
 
-  const paint = () => { const s = RTI.student(); $('#whoName').textContent = s ? s.name : 'Nhập tên'; paintScores(); };
+  const paint = () => { const s = RTI.student(); $('#whoName').textContent = s ? s.name : 'Nhập tên'; paintScores(); paintProgress(); };
   $('#whoBtn').onclick = () => RTI.requireName({ force:true });
   RTI.onChange(paint); paint(); RTI.requireName();
   RTI.view(SLUG, 'homework');

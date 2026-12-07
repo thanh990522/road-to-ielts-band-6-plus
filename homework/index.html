@@ -56,7 +56,7 @@
 
 <main class="wrap hw-main">
   <div id="hwBody"></div>
-  <section class="block" aria-labelledby="all-h">
+  <section class="block" aria-labelledby="all-h" id="allSec">
     <div class="block-head"><h2 id="all-h">Homework các bài đã xuất bản</h2></div>
     <div class="hw-list" id="hwList"></div>
   </section>
@@ -100,6 +100,7 @@
     }
     $('#hwBody').innerHTML = `<article class="hw-card st-${st}"><span class="ill">${icon}</span>
       <span class="chip ${ST[st][1]}" style="align-self:flex-start">${ST[st][0]}</span>${body}</article>`;
+    $('#allSec').hidden = true;   /* trang homework của một bài chỉ hiện bài đó */
   } else {
     $('#hwBody').hidden = true;
   }

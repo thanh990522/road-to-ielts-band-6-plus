@@ -17,7 +17,10 @@ body.exam{margin:0;background:#e9ecee;color:#1b1f23;font-family:Arial,Helvetica,
 .ex-top .logo small{font-weight:400;opacity:.75;margin-left:8px}
 .ex-top .cand{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:14px}
 .ex-top .cand b{font-weight:700}
-.ex-top .nt{font-size:13px;background:#33434b;border-radius:4px;padding:4px 10px}
+.ex-top .timer{font-size:15px;font-weight:700;background:#33434b;border-radius:4px;padding:5px 12px;font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;gap:6px}
+.ex-top .timer.warn{background:#b8650f}
+.ex-top .timer.end{background:#c2412f}
+.ex-top .timer.stop{background:#33434b;opacity:.85;font-weight:400}
 .ex-top button,.ex-top a{background:none;border:1px solid #6b7c85;color:#fff;border-radius:4px;padding:5px 10px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}
 .ex-top button:hover,.ex-top a:hover{background:#33434b}
 .ex-part{background:#f3f4f5;border-bottom:1px solid #c9ced2;padding:10px 18px;flex:none}
@@ -91,7 +94,6 @@ mark.hl{background:#fff176;color:inherit;padding:0}
 .locked input,.locked label{pointer-events:none}
 .gap input.ok{border-color:#1d7a4a;background:#e5f4ec}
 .gap input.no{border-color:#c2412f;background:#fdece8}
-.src{font-size:12px;color:#5a646b;margin-top:24px;line-height:1.5}
 dialog.cf{border:1px solid #9aa3a9;border-radius:8px;padding:22px 24px;max-width:420px;font-family:Arial,Helvetica,sans-serif}
 dialog.cf::backdrop{background:rgba(20,28,32,.45)}
 dialog.cf h3{margin:0 0 8px}
@@ -103,7 +105,7 @@ dialog.cf button.pri{background:#1f2a30;color:#fff;border-color:#1f2a30}
   html.exam-html{overflow:auto}
   body.exam{overflow:auto;height:auto}
   .ex-top{height:auto;padding:8px 12px;flex-wrap:wrap;gap:6px}
-  .ex-top .logo small,.ex-top .nt{display:none}
+  .ex-top .logo small{display:none}
   .ex-top .cand{margin-left:auto}
   .ex-nav{position:sticky;bottom:0}
   .ex-body{flex-direction:column}
@@ -117,7 +119,7 @@ dialog.cf button.pri{background:#1f2a30;color:#fff;border-color:#1f2a30}
 <body class="exam">
 <header class="ex-top">
   <span class="logo">IELTS Reading <small>Homework · Bài 4 · Food, Diet &amp; Daily Routine</small></span>
-  <span class="cand"><span class="nt">Không giới hạn thời gian</span>Thí sinh: <b id="whoName">—</b><button type="button" id="whoBtn">Đổi</button><a href="./">Thoát</a></span>
+  <span class="cand"><span class="timer" id="timer" role="timer" aria-live="off" title="Thời gian còn lại cho Part 1">⏱ <span id="tLeft">20:00</span></span>Thí sinh: <b id="whoName">—</b><button type="button" id="whoBtn">Đổi</button><a href="./">Thoát</a></span>
 </header>
 
 <div class="ex-part">
@@ -150,8 +152,6 @@ dialog.cf button.pri{background:#1f2a30;color:#fff;border-color:#1f2a30}
       <p><b class="pl">F</b> Today the ice house has been replaced by the ‘cold chain’ – the linked series of refrigerated stores, vehicles and display cabinets that keeps a product at a controlled temperature from the place where it is produced to the place where it is consumed. Fresh fruit and vegetables, seafood and frozen meals all travel this way, and so do many medicines; a common range for pharmaceutical products is 2 to 8 °C. A break anywhere in the chain can make an entire delivery worthless. For products that must be kept extremely cold, the necessary infrastructure exists in only an estimated 25 to 30 countries.</p>
 
       <p><b class="pl">G</b> Refrigeration has also become a weapon against waste. Specialists in food security point out that adequate cold storage can be crucial in preventing food from being lost before it is eaten. In the UK in 2012, a supermarket group, supported by the Waste &amp; Resources Action Programme, began encouraging customers to freeze food as soon as possible, up to its ‘use by’ date, rather than throw it away. Two centuries after Tudor’s first cargo, the problem he struggled with – how to stop the cold from leaking away – is still shaping what we eat.</p>
-
-      <p class="src">Bài đọc do Road to IELTS 6.0+ biên soạn cho homework bài 4. Dữ kiện lịch sử được đối chiếu với các bài Wikipedia: Frederic Tudor, Ice trade, James Harrison (engineer), Clarence Birdseye, Frozen food, Cold chain.</p>
     </article>
   </section>
 
@@ -256,7 +256,7 @@ dialog.cf button.pri{background:#1f2a30;color:#fff;border-color:#1f2a30}
   const elOf = n => n <= 7 ? $(`.gap[data-q="${n}"]`) : $('#tf' + n);
 
   /* lưu nháp trên máy để lỡ tải lại trang không mất bài */
-  let state = { ans:{}, flags:[], done:null };
+  let state = { ans:{}, flags:[], done:null, elapsed:0 };
   try{ const s = JSON.parse(localStorage.getItem(SAVE)); if(s && s.ans) state = Object.assign(state, s); }catch(_){}
   const persist = () => { try{ localStorage.setItem(SAVE, JSON.stringify(state)); }catch(_){} };
   QN.forEach(n => {
@@ -307,6 +307,30 @@ dialog.cf button.pri{background:#1f2a30;color:#fff;border-color:#1f2a30}
     cur = +box.dataset.q; $$('.gap.cur,.tfq.cur').forEach(x => x.classList.remove('cur')); box.classList.add('cur'); paintNums();
   });
 
+
+  /* đồng hồ 20 phút cho passage: chỉ chạy khi trang đang mở, tải lại trang vẫn giữ thời gian đã dùng */
+  const LIMIT = 20 * 60;
+  const fmt = sec => { sec = Math.max(0, Math.round(sec)); return String(Math.floor(sec/60)).padStart(2,'0') + ':' + String(sec%60).padStart(2,'0'); };
+  let tick = null, lastT = 0;
+  function paintTimer(){
+    const left = LIMIT - (state.elapsed||0), t = $('#timer');
+    if(state.done){ t.className = 'timer stop'; $('#tLeft').textContent = 'Đã dùng ' + fmt(Math.min(LIMIT, state.done.used ?? state.elapsed ?? 0)); return; }
+    $('#tLeft').textContent = fmt(left);
+    t.className = 'timer' + (left <= 60 ? ' end' : left <= 300 ? ' warn' : '');
+    t.title = left <= 300 ? 'Sắp hết giờ' : 'Thời gian còn lại cho Part 1';
+  }
+  function startTimer(){
+    if(state.done || tick) return;
+    lastT = Date.now();
+    tick = setInterval(() => {
+      const nowT = Date.now(), d = Math.min(5, (nowT - lastT) / 1000); lastT = nowT;   /* máy ngủ/tab treo không bị trừ giờ */
+      state.elapsed = (state.elapsed||0) + d; persist(); paintTimer();
+      if(state.elapsed >= LIMIT){ stopTimer(); state.elapsed = LIMIT; timeUp = true; if(dlg.open) dlg.close(); grade(); }
+    }, 1000);
+  }
+  function stopTimer(){ clearInterval(tick); tick = null; }
+  let timeUp = false;
+
   /* nộp bài */
   const dlg = $('#confirm');
   $('#submitBtn').onclick = () => {
@@ -326,7 +350,8 @@ dialog.cf button.pri{background:#1f2a30;color:#fff;border-color:#1f2a30}
       const right = n <= 7 ? GAP[n].a.includes(norm(v)) : v === TF.find(t => t.q === n).a;
       if(right) ok.push(n);
     });
-    state.done = { ok, n: ok.length, at: new Date().toISOString() };
+    stopTimer();
+    state.done = { ok, n: ok.length, at: new Date().toISOString(), used: Math.round(Math.min(LIMIT, state.elapsed||0)), timeUp };
     QN.forEach(n => { state.ans[n] = valOf(n); });
     persist();
     RTI.record(SLUG, UNIT, 'test', LABEL, { n: ok.length, m: M });
@@ -360,15 +385,16 @@ dialog.cf button.pri{background:#1f2a30;color:#fff;border-color:#1f2a30}
     });
     $('#result').innerHTML = `<div class="res" role="status">
       <div class="big">${d.n} / ${M} câu đúng</div>
+      <p>${d.timeUp ? '<b>Hết giờ</b> – bài được nộp tự động sau 20 phút.' : `Thời gian làm bài: <b>${fmt(d.used ?? 0)}</b> / 20:00.`}</p>
       <p>Quy đổi tham khảo: khoảng band <b>${band(d.n)}</b> (ước lượng theo tỉ lệ, 1 passage không đủ để tính band chính thức).</p>
       <p>Điểm đã được lưu vào tiến độ của <b>${esc((RTI.student()||{}).name || '')}</b> và gửi cho giáo viên. Xem giải thích ngay dưới từng câu.</p>
       <div class="row"><button type="button" id="retry">Làm lại</button><a href="./">Về trang homework</a></div></div>`;
     $('#retry').onclick = () => {
       if(!confirm('Xoá bài làm hiện tại để làm lại? Điểm đã nộp vẫn được lưu; lần nộp mới sẽ được ghi thêm.')) return;
-      state = { ans:{}, flags:[], done:null }; persist(); location.reload();
+      state = { ans:{}, flags:[], done:null, elapsed:0 }; persist(); location.reload();
     };
     $('#paneR').scrollTop = 0;
-    paintNums();
+    paintNums(); paintTimer();
   }
 
   /* tô sáng trong bài đọc */
@@ -426,7 +452,8 @@ dialog.cf button.pri{background:#1f2a30;color:#fff;border-color:#1f2a30}
   RTI.onChange(paint); paint(); RTI.requireName();
   RTI.view(SLUG, 'homework-reading');
 
-  if(state.done) showResult(); else paintNums();
+  if(state.done) showResult(); else { paintNums(); startTimer(); }
+  paintTimer();
   elOf(1).classList.add('cur');
 })();
 </script>
