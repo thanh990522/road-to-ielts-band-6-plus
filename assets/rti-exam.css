@@ -1,0 +1,117 @@
+/* Giao diện mô phỏng IELTS trên máy tính: tông trung tính, không đổi theo theme sáng/tối của thư viện */
+html,body{height:100%}
+html.exam-html{overflow:hidden}
+body.exam{margin:0;background:#e9ecee;color:#1b1f23;font-family:Arial,Helvetica,sans-serif;font-size:16px;display:flex;flex-direction:column;overflow:hidden}
+.ex-top{background:#1f2a30;color:#fff;display:flex;align-items:center;gap:16px;padding:0 18px;height:52px;flex:none}
+.ex-top .logo{font-weight:700;letter-spacing:.3px}
+.ex-top .logo small{font-weight:400;opacity:.75;margin-left:8px}
+.ex-top .cand{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:14px}
+.ex-top .cand b{font-weight:700}
+.ex-top .timer{font-size:15px;font-weight:700;background:#33434b;border-radius:4px;padding:5px 12px;font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;gap:6px}
+.ex-top .timer.warn{background:#b8650f}
+.ex-top .timer.end{background:#c2412f}
+.ex-top .timer.stop{background:#33434b;opacity:.85;font-weight:400}
+.ex-top button,.ex-top a{background:none;border:1px solid #6b7c85;color:#fff;border-radius:4px;padding:5px 10px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}
+.ex-top button:hover,.ex-top a:hover{background:#33434b}
+.ex-part{background:#f3f4f5;border-bottom:1px solid #c9ced2;padding:10px 18px;flex:none}
+.ex-part b{font-size:17px}
+.ex-part span{display:block;font-size:14px;color:#3b4248;margin-top:2px}
+.ex-tools{display:flex;gap:8px;align-items:center;float:right}
+.ex-tools button{border:1px solid #9aa3a9;background:#fff;border-radius:4px;padding:5px 10px;font:inherit;font-size:13px;cursor:pointer}
+.ex-tools button:hover{background:#eef1f3}
+.ex-tools button[aria-pressed="true"]{background:#fff3b0;border-color:#d8b400}
+.ex-body{flex:1;display:flex;min-height:0;background:#fff}
+.pane{overflow:auto;padding:22px 28px 40px;min-width:240px}
+.pane.left{flex:0 0 50%}
+.pane.right{flex:1}
+.divider{flex:none;width:10px;background:#dfe3e6;cursor:col-resize;position:relative;border-left:1px solid #c9ced2;border-right:1px solid #c9ced2}
+.divider::after{content:"";position:absolute;left:3px;top:50%;width:2px;height:34px;margin-top:-17px;border-left:1px solid #8b959c;border-right:1px solid #8b959c}
+.passage h2{font-size:22px;margin:0 0 4px}
+.passage .sub{font-style:italic;color:#3b4248;margin:0 0 16px}
+.passage p{line-height:1.65;margin:0 0 14px}
+.passage p b.pl{display:inline-block;min-width:22px}
+mark.hl{background:#fff176;color:inherit;padding:0}
+.qblock{margin:0 0 28px}
+.qblock h3{font-size:17px;margin:0 0 6px}
+.qblock .ins{margin:0 0 10px;line-height:1.5}
+.qblock .ins i{font-style:normal;font-weight:700}
+.notes{border:1px solid #9aa3a9;padding:16px 20px;border-radius:2px}
+.notes h4{text-align:center;font-size:17px;margin:0 0 12px}
+.notes h5{font-size:15px;margin:14px 0 6px}
+.notes ul{margin:0;padding-left:22px}
+.notes li{line-height:2.1}
+.gap{display:inline-flex;align-items:center;gap:4px}
+.gap .qn{font-weight:700}
+.gap input{width:150px;border:1px solid #6d777e;border-radius:3px;padding:3px 6px;font:inherit;font-size:15px}
+.gap input:focus,.tf input:focus+span{outline:2px solid #2f6fd6;outline-offset:1px}
+.tfkey{border-collapse:collapse;margin:0 0 14px;font-size:15px}
+.tfkey td{padding:2px 14px 2px 0;vertical-align:top}
+.tfkey td:first-child{font-weight:700;white-space:nowrap}
+.tfq{margin:0 0 16px;padding:8px 10px;border-radius:4px}
+.tfq.cur,.gap.cur input{box-shadow:0 0 0 2px #2f6fd6}
+.tfq p{margin:0 0 6px;line-height:1.5}
+.tfq p .qn{font-weight:700;margin-right:6px}
+.tf{display:flex;gap:6px;flex-wrap:wrap}
+.tf label{display:inline-flex;align-items:center;gap:6px;border:1px solid #9aa3a9;border-radius:4px;padding:4px 10px;cursor:pointer;font-size:14px;background:#fff}
+.tf input{position:absolute;opacity:0;pointer-events:none}
+.tf label:has(input:checked){background:#dbe8ff;border-color:#2f6fd6;font-weight:700}
+.ex-nav{flex:none;background:#f3f4f5;border-top:1px solid #c9ced2;display:flex;align-items:center;gap:10px;padding:8px 14px;flex-wrap:wrap}
+.ex-nav .lab{font-weight:700;font-size:14px;margin-right:4px}
+.nums{display:flex;gap:4px;flex-wrap:wrap}
+.nums button{width:32px;height:32px;border:1px solid #8b959c;background:#fff;border-radius:3px;font:inherit;font-size:14px;cursor:pointer;position:relative}
+.nums button.ans{background:#1f2a30;color:#fff;border-color:#1f2a30}
+.nums button.cur{outline:2px solid #2f6fd6;outline-offset:1px}
+.nums button.flag::after{content:"";position:absolute;top:-4px;right:-4px;width:9px;height:9px;border-radius:50%;background:#e2681d;border:1px solid #fff}
+.nums button.ok{background:#1d7a4a;color:#fff;border-color:#1d7a4a}
+.nums button.no{background:#c2412f;color:#fff;border-color:#c2412f}
+.ex-nav .sp{flex:1}
+.ex-nav .btn2{border:1px solid #8b959c;background:#fff;border-radius:4px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer}
+.ex-nav .btn2:hover{background:#eef1f3}
+.ex-nav .btn2[aria-pressed="true"]{background:#fde3d2;border-color:#e2681d}
+.ex-nav .submit{background:#1f2a30;color:#fff;border-color:#1f2a30;font-weight:700}
+.ex-nav .submit:hover{background:#33434b}
+/* sau khi nộp */
+.res{margin:0 0 22px;border:1px solid #c9ced2;border-radius:6px;padding:16px 18px;background:#f7f9fa}
+.res .big{font-size:26px;font-weight:700}
+.res p{margin:6px 0 0;line-height:1.5}
+.res .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.res .row button,.res .row a{border:1px solid #8b959c;background:#fff;border-radius:4px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer;text-decoration:none;color:inherit}
+.fb{display:block;margin-top:6px;font-size:14px;line-height:1.5;border-left:3px solid #9aa3a9;padding:4px 10px;background:#f7f9fa}
+.fb.ok{border-color:#1d7a4a}
+.fb.no{border-color:#c2412f}
+.fb b.k{font-weight:700}
+.fb q{font-style:italic;quotes:"“" "”"}
+.locked input,.locked label{pointer-events:none}
+.gap input.ok{border-color:#1d7a4a;background:#e5f4ec}
+.gap input.no{border-color:#c2412f;background:#fdece8}
+dialog.cf{border:1px solid #9aa3a9;border-radius:8px;padding:22px 24px;max-width:420px;font-family:Arial,Helvetica,sans-serif}
+dialog.cf::backdrop{background:rgba(20,28,32,.45)}
+dialog.cf h3{margin:0 0 8px}
+dialog.cf p{margin:0 0 16px;line-height:1.5}
+dialog.cf .row{display:flex;gap:8px;justify-content:flex-end}
+dialog.cf button{border:1px solid #8b959c;background:#fff;border-radius:4px;padding:7px 14px;font:inherit;cursor:pointer}
+dialog.cf button.pri{background:#1f2a30;color:#fff;border-color:#1f2a30}
+@media (max-width:820px){
+  html.exam-html{overflow:auto}
+  body.exam{overflow:auto;height:auto}
+  .ex-top{height:auto;padding:8px 12px;flex-wrap:wrap;gap:6px}
+  .ex-top .logo small{display:none}
+  .ex-top .cand{margin-left:auto}
+  .ex-nav{position:sticky;bottom:0}
+  .ex-body{flex-direction:column}
+  .pane.left{flex:none}
+  .divider{display:none}
+  .pane{padding:18px 16px 28px}
+  .ex-tools{float:none;margin-top:8px}
+}
+/* bổ sung cho các dạng câu hỏi khác */
+.summary{border:1px solid #9aa3a9;padding:16px 20px;border-radius:2px;line-height:2.2}
+.summary h4{text-align:center;font-size:17px;margin:0 0 8px;line-height:1.4}
+.summary p{margin:0 0 6px}
+.optlist{border:1px solid #9aa3a9;border-radius:2px;padding:10px 16px;margin:0 0 14px;display:inline-block;min-width:240px}
+.optlist h4{font-size:15px;margin:0 0 6px}
+.optlist div{line-height:1.8}
+.optlist b{display:inline-block;width:24px}
+.tf.letters label{min-width:38px;justify-content:center}
+.fbs{margin-top:10px}
+.fbs .fb b.qn2{font-weight:700;margin-right:6px}

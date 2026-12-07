@@ -80,9 +80,16 @@
     <div class="top"><span class="sk r">Reading</span><span class="score" data-unit="hw-reading-1" data-m="13">Chưa làm</span></div>
     <h2>Part 1 · From Pond to Freezer</h2>
     <p>Bài đọc về lịch sử bảo quản lạnh và thực phẩm đông lạnh · 13 câu: Note completion (1–7) và TRUE / FALSE / NOT GIVEN (8–13). Làm trong <b>20 phút</b> như thi trên máy: tô sáng, đánh dấu câu, tự nộp khi hết giờ, chấm điểm và giải thích sau khi nộp.</p>
-    <div class="acts"><a class="btnx pri" href="reading.html">Làm bài Reading</a><span class="meta">Điểm tự động lưu cho giáo viên khi bạn bấm “Nộp bài”.</span></div>
+    <div class="acts"><a class="btnx pri" href="reading.html">Làm bài Reading Part 1</a><span class="meta">Điểm tự động lưu cho giáo viên khi bạn bấm “Nộp bài”.</span></div>
   </article>
 
+
+  <article class="task">
+    <div class="top"><span class="sk r">Reading</span><span class="score" data-unit="hw-reading-2" data-m="13">Chưa làm</span></div>
+    <h2>Part 2 · Counting the Cost of What We Eat</h2>
+    <p>Bài đọc về tác động của thực phẩm, nhất là thịt, tới môi trường · 13 câu: Matching paragraph information (14–17), Summary completion (18–22) và Matching people (23–26). Làm trong <b>20 phút</b>, tự nộp khi hết giờ.</p>
+    <div class="acts"><a class="btnx pri" href="reading-2.html">Làm bài Reading Part 2</a><span class="meta">Điểm tự động lưu cho giáo viên khi bạn bấm “Nộp bài”.</span></div>
+  </article>
 
   <article class="task soon">
     <div class="top"><span class="sk l">Listening</span><span class="sk w">Writing</span><span class="sk s">Speaking</span></div>
@@ -105,7 +112,10 @@
   const $ = (s, r) => (r||document).querySelector(s), $$ = (s, r) => [...(r||document).querySelectorAll(s)];
 
   /* các bài homework đang giao của bài 4 (thêm bài mới vào đây) */
-  const TASKS = [ { unit:'hw-reading-1', label:'Reading · From Pond to Freezer' } ];
+  const TASKS = [
+    { unit:'hw-reading-1', label:'Reading Part 1 · From Pond to Freezer' },
+    { unit:'hw-reading-2', label:'Reading Part 2 · Counting the Cost of What We Eat' }
+  ];
 
   function paintProgress(){
     const L = RTI.peek(SLUG), done = TASKS.filter(t => L && L.units && L.units[t.unit] && L.units[t.unit].complete).length;

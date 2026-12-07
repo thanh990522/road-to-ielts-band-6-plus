@@ -1,231 +1,36 @@
 <!DOCTYPE html>
-<html lang="vi" class="exam-html">
+<html lang="vi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Homework Reading · Bài 4 · Road to IELTS 6.0+</title>
+<title>Homework Reading · Part 1 · Road to IELTS 6.0+</title>
 <meta name="theme-color" content="#1f2a30">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
-<style>
-/* Giao diện mô phỏng IELTS trên máy tính: tông trung tính, không đổi theo theme sáng/tối của thư viện */
-html,body{height:100%}
-html.exam-html{overflow:hidden}
-body.exam{margin:0;background:#e9ecee;color:#1b1f23;font-family:Arial,Helvetica,sans-serif;font-size:16px;display:flex;flex-direction:column;overflow:hidden}
-.ex-top{background:#1f2a30;color:#fff;display:flex;align-items:center;gap:16px;padding:0 18px;height:52px;flex:none}
-.ex-top .logo{font-weight:700;letter-spacing:.3px}
-.ex-top .logo small{font-weight:400;opacity:.75;margin-left:8px}
-.ex-top .cand{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:14px}
-.ex-top .cand b{font-weight:700}
-.ex-top .timer{font-size:15px;font-weight:700;background:#33434b;border-radius:4px;padding:5px 12px;font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;gap:6px}
-.ex-top .timer.warn{background:#b8650f}
-.ex-top .timer.end{background:#c2412f}
-.ex-top .timer.stop{background:#33434b;opacity:.85;font-weight:400}
-.ex-top button,.ex-top a{background:none;border:1px solid #6b7c85;color:#fff;border-radius:4px;padding:5px 10px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}
-.ex-top button:hover,.ex-top a:hover{background:#33434b}
-.ex-part{background:#f3f4f5;border-bottom:1px solid #c9ced2;padding:10px 18px;flex:none}
-.ex-part b{font-size:17px}
-.ex-part span{display:block;font-size:14px;color:#3b4248;margin-top:2px}
-.ex-tools{display:flex;gap:8px;align-items:center;float:right}
-.ex-tools button{border:1px solid #9aa3a9;background:#fff;border-radius:4px;padding:5px 10px;font:inherit;font-size:13px;cursor:pointer}
-.ex-tools button:hover{background:#eef1f3}
-.ex-tools button[aria-pressed="true"]{background:#fff3b0;border-color:#d8b400}
-.ex-body{flex:1;display:flex;min-height:0;background:#fff}
-.pane{overflow:auto;padding:22px 28px 40px;min-width:240px}
-.pane.left{flex:0 0 50%}
-.pane.right{flex:1}
-.divider{flex:none;width:10px;background:#dfe3e6;cursor:col-resize;position:relative;border-left:1px solid #c9ced2;border-right:1px solid #c9ced2}
-.divider::after{content:"";position:absolute;left:3px;top:50%;width:2px;height:34px;margin-top:-17px;border-left:1px solid #8b959c;border-right:1px solid #8b959c}
-.passage h2{font-size:22px;margin:0 0 4px}
-.passage .sub{font-style:italic;color:#3b4248;margin:0 0 16px}
-.passage p{line-height:1.65;margin:0 0 14px}
-.passage p b.pl{display:inline-block;min-width:22px}
-mark.hl{background:#fff176;color:inherit;padding:0}
-.qblock{margin:0 0 28px}
-.qblock h3{font-size:17px;margin:0 0 6px}
-.qblock .ins{margin:0 0 10px;line-height:1.5}
-.qblock .ins i{font-style:normal;font-weight:700}
-.notes{border:1px solid #9aa3a9;padding:16px 20px;border-radius:2px}
-.notes h4{text-align:center;font-size:17px;margin:0 0 12px}
-.notes h5{font-size:15px;margin:14px 0 6px}
-.notes ul{margin:0;padding-left:22px}
-.notes li{line-height:2.1}
-.gap{display:inline-flex;align-items:center;gap:4px}
-.gap .qn{font-weight:700}
-.gap input{width:150px;border:1px solid #6d777e;border-radius:3px;padding:3px 6px;font:inherit;font-size:15px}
-.gap input:focus,.tf input:focus+span{outline:2px solid #2f6fd6;outline-offset:1px}
-.tfkey{border-collapse:collapse;margin:0 0 14px;font-size:15px}
-.tfkey td{padding:2px 14px 2px 0;vertical-align:top}
-.tfkey td:first-child{font-weight:700;white-space:nowrap}
-.tfq{margin:0 0 16px;padding:8px 10px;border-radius:4px}
-.tfq.cur,.gap.cur input{box-shadow:0 0 0 2px #2f6fd6}
-.tfq p{margin:0 0 6px;line-height:1.5}
-.tfq p .qn{font-weight:700;margin-right:6px}
-.tf{display:flex;gap:6px;flex-wrap:wrap}
-.tf label{display:inline-flex;align-items:center;gap:6px;border:1px solid #9aa3a9;border-radius:4px;padding:4px 10px;cursor:pointer;font-size:14px;background:#fff}
-.tf input{position:absolute;opacity:0;pointer-events:none}
-.tf label:has(input:checked){background:#dbe8ff;border-color:#2f6fd6;font-weight:700}
-.ex-nav{flex:none;background:#f3f4f5;border-top:1px solid #c9ced2;display:flex;align-items:center;gap:10px;padding:8px 14px;flex-wrap:wrap}
-.ex-nav .lab{font-weight:700;font-size:14px;margin-right:4px}
-.nums{display:flex;gap:4px;flex-wrap:wrap}
-.nums button{width:32px;height:32px;border:1px solid #8b959c;background:#fff;border-radius:3px;font:inherit;font-size:14px;cursor:pointer;position:relative}
-.nums button.ans{background:#1f2a30;color:#fff;border-color:#1f2a30}
-.nums button.cur{outline:2px solid #2f6fd6;outline-offset:1px}
-.nums button.flag::after{content:"";position:absolute;top:-4px;right:-4px;width:9px;height:9px;border-radius:50%;background:#e2681d;border:1px solid #fff}
-.nums button.ok{background:#1d7a4a;color:#fff;border-color:#1d7a4a}
-.nums button.no{background:#c2412f;color:#fff;border-color:#c2412f}
-.ex-nav .sp{flex:1}
-.ex-nav .btn2{border:1px solid #8b959c;background:#fff;border-radius:4px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer}
-.ex-nav .btn2:hover{background:#eef1f3}
-.ex-nav .btn2[aria-pressed="true"]{background:#fde3d2;border-color:#e2681d}
-.ex-nav .submit{background:#1f2a30;color:#fff;border-color:#1f2a30;font-weight:700}
-.ex-nav .submit:hover{background:#33434b}
-/* sau khi nộp */
-.res{margin:0 0 22px;border:1px solid #c9ced2;border-radius:6px;padding:16px 18px;background:#f7f9fa}
-.res .big{font-size:26px;font-weight:700}
-.res p{margin:6px 0 0;line-height:1.5}
-.res .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.res .row button,.res .row a{border:1px solid #8b959c;background:#fff;border-radius:4px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer;text-decoration:none;color:inherit}
-.fb{display:block;margin-top:6px;font-size:14px;line-height:1.5;border-left:3px solid #9aa3a9;padding:4px 10px;background:#f7f9fa}
-.fb.ok{border-color:#1d7a4a}
-.fb.no{border-color:#c2412f}
-.fb b.k{font-weight:700}
-.fb q{font-style:italic;quotes:"“" "”"}
-.locked input,.locked label{pointer-events:none}
-.gap input.ok{border-color:#1d7a4a;background:#e5f4ec}
-.gap input.no{border-color:#c2412f;background:#fdece8}
-dialog.cf{border:1px solid #9aa3a9;border-radius:8px;padding:22px 24px;max-width:420px;font-family:Arial,Helvetica,sans-serif}
-dialog.cf::backdrop{background:rgba(20,28,32,.45)}
-dialog.cf h3{margin:0 0 8px}
-dialog.cf p{margin:0 0 16px;line-height:1.5}
-dialog.cf .row{display:flex;gap:8px;justify-content:flex-end}
-dialog.cf button{border:1px solid #8b959c;background:#fff;border-radius:4px;padding:7px 14px;font:inherit;cursor:pointer}
-dialog.cf button.pri{background:#1f2a30;color:#fff;border-color:#1f2a30}
-@media (max-width:820px){
-  html.exam-html{overflow:auto}
-  body.exam{overflow:auto;height:auto}
-  .ex-top{height:auto;padding:8px 12px;flex-wrap:wrap;gap:6px}
-  .ex-top .logo small{display:none}
-  .ex-top .cand{margin-left:auto}
-  .ex-nav{position:sticky;bottom:0}
-  .ex-body{flex-direction:column}
-  .pane.left{flex:none}
-  .divider{display:none}
-  .pane{padding:18px 16px 28px}
-  .ex-tools{float:none;margin-top:8px}
-}
-</style>
+<link rel="stylesheet" href="../../assets/rti-exam.css">
 </head>
 <body class="exam">
-<header class="ex-top">
-  <span class="logo">IELTS Reading <small>Homework · Bài 4 · Food, Diet &amp; Daily Routine</small></span>
-  <span class="cand"><span class="timer" id="timer" role="timer" aria-live="off" title="Thời gian còn lại cho Part 1">⏱ <span id="tLeft">20:00</span></span>Thí sinh: <b id="whoName">—</b><button type="button" id="whoBtn">Đổi</button><a href="./">Thoát</a></span>
-</header>
-
-<div class="ex-part">
-  <div class="ex-tools">
-    <button type="button" id="hlBtn" aria-pressed="false" title="Bôi đen chữ trong bài đọc rồi bấm để tô sáng">Tô sáng</button>
-    <button type="button" id="hlClear">Xoá tô sáng</button>
-    <button type="button" id="fsDown" aria-label="Chữ nhỏ hơn">A−</button>
-    <button type="button" id="fsUp" aria-label="Chữ lớn hơn">A+</button>
-  </div>
-  <b>Part 1</b>
-  <span>Read the text and answer Questions 1–13.</span>
-</div>
-
-<main class="ex-body" id="exBody">
-  <section class="pane left" id="paneL" aria-label="Reading passage">
-    <article class="passage" id="passage">
-      <h2>From Pond to Freezer</h2>
-      <p class="sub">How the world learned to keep food cold</p>
-
-      <p><b class="pl">A</b> Long before electricity, anyone who wanted cold food in summer depended on winter. By 1800, many wealthy families in Europe and North America owned an ice house – an insulated store, often partly underground, which was filled each winter with blocks cut from the frozen surface of nearby ponds and streams. Ice was a luxury. Only households that could afford their own store had any in July, and even they accepted that much of it would turn to water before it was used.</p>
-
-      <p><b class="pl">B</b> The man who turned this luxury into an international commodity was a Boston businessman, Frederic Tudor. In February 1806 he sent a ship loaded with New England ice to the Caribbean island of Martinique. A Boston newspaper reported the departure with the comment that it hoped the venture would not prove ‘a slippery speculation’. Much of the cargo melted during the three-week voyage south, and although Tudor sold what remained, he lost money on the trip. The following years were no better, and in 1815 he was chased to the harbour by officials trying to recover his debts. Yet he kept experimenting. He discovered that sawdust, which sawmills threw away as waste, was a cheap and effective insulator, and the ice houses he built in Cuba, with double timber walls packed with peat and sawdust, became the model for storage buildings for the rest of the century. Harvesting also became more efficient after Nathaniel Wyeth, one of Tudor’s suppliers, began using horses to pull a metal blade across the frozen surface, cutting regular blocks that could be stacked tightly together.</p>
-
-      <p><b class="pl">C</b> Losses, however, remained enormous. In the 1820s and 1830s, only around a tenth of the ice harvested in winter was eventually sold to a customer; the rest melted somewhere along the way. Tudor’s boldest voyage shows both the risk and the reward. In May 1833 the ship <i>Tuscany</i> left Boston for Calcutta in India with 180 tons of ice in its hold. When it reached the city four months later, many people assumed the delivery was an elaborate joke, but there were still 100 tons of ice on board. Calcutta went on to become Tudor’s most profitable market for the next twenty years.</p>
-
-      <p><b class="pl">D</b> Natural ice was eventually defeated not by melting but by machinery. In the 1850s James Harrison, a Scottish-born newspaper editor living in Geelong, Australia, designed a machine that produced ice mechanically, and in 1856 he patented the process in London. Australia was an obvious place for factory-made ice to succeed. Ships from New England could take up to 115 days to reach Sydney, and of the first 400-ton cargo sent there, 150 tons melted on the way. Ice made locally did not have to cross an ocean, so it could easily compete with imports. In Europe, the German engineer Carl von Linde applied mechanical refrigeration to brewing, ending the industry’s dependence on winter ice, and before long warehouses and meat packers were relying on chilling plants as well.</p>
-
-      <p><b class="pl">E</b> Keeping food cold, though, is not the same as freezing it well. Early frozen products were often unappetising, because slow freezing allows large ice crystals to form inside food and damage its texture. The solution came from an American naturalist, Clarence Birdseye, who worked on and off in Labrador, in what is now Canada, between 1912 and 1915. There he watched local Inuit people freeze freshly caught fish in the extreme cold, and he noticed that, once thawed, it was far better than the frozen seafood on sale in New York. The key, he realised, was speed: the faster food is frozen, the smaller the crystals and the better the result. Birdseye’s first frozen-fish company went bankrupt in 1924 – not because of the quality of its fish, but because few shoppers were yet interested in buying frozen food. He kept going, however, patenting machines that froze food more and more quickly, and in 1929 he sold his business and his patents for $22 million.</p>
-
-      <p><b class="pl">F</b> Today the ice house has been replaced by the ‘cold chain’ – the linked series of refrigerated stores, vehicles and display cabinets that keeps a product at a controlled temperature from the place where it is produced to the place where it is consumed. Fresh fruit and vegetables, seafood and frozen meals all travel this way, and so do many medicines; a common range for pharmaceutical products is 2 to 8 °C. A break anywhere in the chain can make an entire delivery worthless. For products that must be kept extremely cold, the necessary infrastructure exists in only an estimated 25 to 30 countries.</p>
-
-      <p><b class="pl">G</b> Refrigeration has also become a weapon against waste. Specialists in food security point out that adequate cold storage can be crucial in preventing food from being lost before it is eaten. In the UK in 2012, a supermarket group, supported by the Waste &amp; Resources Action Programme, began encouraging customers to freeze food as soon as possible, up to its ‘use by’ date, rather than throw it away. Two centuries after Tudor’s first cargo, the problem he struggled with – how to stop the cold from leaking away – is still shaping what we eat.</p>
-    </article>
-  </section>
-
-  <div class="divider" id="divider" role="separator" aria-orientation="vertical" aria-label="Kéo để đổi độ rộng hai khung" tabindex="0"></div>
-
-  <section class="pane right" id="paneR" aria-label="Questions">
-    <div id="result"></div>
-    <form id="qform" autocomplete="off" onsubmit="return false">
-      <div class="qblock">
-        <h3>Questions 1–7</h3>
-        <p class="ins">Complete the notes below.<br>Choose <i>ONE WORD ONLY</i> from the passage for each answer.</p>
-        <div class="notes">
-          <h4>Keeping food cold: a short history</h4>
-          <h5>Before the 19th century</h5>
-          <ul>
-            <li>Rich families stored winter ice in an insulated building called an ice <span class="gap" data-q="1"><span class="qn">1</span><input type="text" aria-label="Question 1"></span></li>
-          </ul>
-          <h5>Frederic Tudor’s ice business</h5>
-          <ul>
-            <li>1806: his first cargo of ice was sent to the island of <span class="gap" data-q="2"><span class="qn">2</span><input type="text" aria-label="Question 2"></span></li>
-            <li>he insulated ice with <span class="gap" data-q="3"><span class="qn">3</span><input type="text" aria-label="Question 3"></span> , a waste material from sawmills</li>
-            <li>one of his suppliers used <span class="gap" data-q="4"><span class="qn">4</span><input type="text" aria-label="Question 4"></span> to pull a cutting blade</li>
-            <li>1833: a ship took 180 tons of ice to the Indian city of <span class="gap" data-q="5"><span class="qn">5</span><input type="text" aria-label="Question 5"></span></li>
-          </ul>
-          <h5>Mechanical ice</h5>
-          <ul>
-            <li>1856: James Harrison’s process was patented in <span class="gap" data-q="6"><span class="qn">6</span><input type="text" aria-label="Question 6"></span></li>
-          </ul>
-          <h5>Clarence Birdseye</h5>
-          <ul>
-            <li>he realised that <span class="gap" data-q="7"><span class="qn">7</span><input type="text" aria-label="Question 7"></span> was the key to good-quality frozen food</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="qblock">
-        <h3>Questions 8–13</h3>
-        <p class="ins">Do the following statements agree with the information given in the passage?<br>Choose</p>
-        <table class="tfkey"><tr><td>TRUE</td><td>if the statement agrees with the information</td></tr><tr><td>FALSE</td><td>if the statement contradicts the information</td></tr><tr><td>NOT GIVEN</td><td>if there is no information on this</td></tr></table>
-        <div id="tfList"></div>
-      </div>
-    </form>
-  </section>
-</main>
-
-<nav class="ex-nav" aria-label="Điều hướng câu hỏi">
-  <span class="lab">Part 1</span>
-  <div class="nums" id="nums"></div>
-  <span class="sp"></span>
-  <button type="button" class="btn2" id="flagBtn" aria-pressed="false" title="Đánh dấu câu đang làm để xem lại">Đánh dấu xem lại</button>
-  <button type="button" class="btn2" id="prevBtn" aria-label="Câu trước">◀</button>
-  <button type="button" class="btn2" id="nextBtn" aria-label="Câu sau">▶</button>
-  <button type="button" class="btn2 submit" id="submitBtn">Nộp bài</button>
-</nav>
-
-<dialog class="cf" id="confirm">
-  <h3>Nộp bài?</h3>
-  <p id="cfText"></p>
-  <div class="row"><button type="button" value="no" id="cfNo">Làm tiếp</button><button type="button" class="pri" id="cfYes">Nộp bài</button></div>
-</dialog>
-
+<noscript>Trang làm bài cần bật JavaScript.</noscript>
 <script src="../../data/lessons.js"></script>
 <script src="../../data/config.js"></script>
 <script src="../../assets/rti-core.js"></script>
 <script>
-(function(){
-  const SLUG = 'topic-04-food-diet-daily-routine';
-  const UNIT = 'hw-reading-1', LABEL = 'Homework · Reading · From Pond to Freezer';
-  const SAVE = 'rti-hw-' + SLUG + '-reading-1';
-  const $ = (s, r) => (r||document).querySelector(s), $$ = (s, r) => [...(r||document).querySelectorAll(s)];
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-  /* đáp án + giải thích (trích đúng câu trong bài) */
-  const GAP = {
+window.EXAM = {
+  slug: 'topic-04-food-diet-daily-routine',
+  unit: 'hw-reading-1',
+  label: 'Homework · Reading · From Pond to Freezer',
+  save: 'rti-hw-topic-04-food-diet-daily-routine-reading-1',
+  title: 'Homework · Bài 4 · Food, Diet & Daily Routine',
+  part: 'Part 1',
+  partNote: 'Read the text and answer Questions 1–13.',
+  limit: 20 * 60,
+  back: './',
+  passage: "<h2>From Pond to Freezer</h2>\n<p class=\"sub\">How the world learned to keep food cold</p>\n\n<p><b class=\"pl\">A</b> Long before electricity, anyone who wanted cold food in summer depended on winter. By 1800, many wealthy families in Europe and North America owned an ice house – an insulated store, often partly underground, which was filled each winter with blocks cut from the frozen surface of nearby ponds and streams. Ice was a luxury. Only households that could afford their own store had any in July, and even they accepted that much of it would turn to water before it was used.</p>\n\n<p><b class=\"pl\">B</b> The man who turned this luxury into an international commodity was a Boston businessman, Frederic Tudor. In February 1806 he sent a ship loaded with New England ice to the Caribbean island of Martinique. A Boston newspaper reported the departure with the comment that it hoped the venture would not prove ‘a slippery speculation’. Much of the cargo melted during the three-week voyage south, and although Tudor sold what remained, he lost money on the trip. The following years were no better, and in 1815 he was chased to the harbour by officials trying to recover his debts. Yet he kept experimenting. He discovered that sawdust, which sawmills threw away as waste, was a cheap and effective insulator, and the ice houses he built in Cuba, with double timber walls packed with peat and sawdust, became the model for storage buildings for the rest of the century. Harvesting also became more efficient after Nathaniel Wyeth, one of Tudor’s suppliers, began using horses to pull a metal blade across the frozen surface, cutting regular blocks that could be stacked tightly together.</p>\n\n<p><b class=\"pl\">C</b> Losses, however, remained enormous. In the 1820s and 1830s, only around a tenth of the ice harvested in winter was eventually sold to a customer; the rest melted somewhere along the way. Tudor’s boldest voyage shows both the risk and the reward. In May 1833 the ship <i>Tuscany</i> left Boston for Calcutta in India with 180 tons of ice in its hold. When it reached the city four months later, many people assumed the delivery was an elaborate joke, but there were still 100 tons of ice on board. Calcutta went on to become Tudor’s most profitable market for the next twenty years.</p>\n\n<p><b class=\"pl\">D</b> Natural ice was eventually defeated not by melting but by machinery. In the 1850s James Harrison, a Scottish-born newspaper editor living in Geelong, Australia, designed a machine that produced ice mechanically, and in 1856 he patented the process in London. Australia was an obvious place for factory-made ice to succeed. Ships from New England could take up to 115 days to reach Sydney, and of the first 400-ton cargo sent there, 150 tons melted on the way. Ice made locally did not have to cross an ocean, so it could easily compete with imports. In Europe, the German engineer Carl von Linde applied mechanical refrigeration to brewing, ending the industry’s dependence on winter ice, and before long warehouses and meat packers were relying on chilling plants as well.</p>\n\n<p><b class=\"pl\">E</b> Keeping food cold, though, is not the same as freezing it well. Early frozen products were often unappetising, because slow freezing allows large ice crystals to form inside food and damage its texture. The solution came from an American naturalist, Clarence Birdseye, who worked on and off in Labrador, in what is now Canada, between 1912 and 1915. There he watched local Inuit people freeze freshly caught fish in the extreme cold, and he noticed that, once thawed, it was far better than the frozen seafood on sale in New York. The key, he realised, was speed: the faster food is frozen, the smaller the crystals and the better the result. Birdseye’s first frozen-fish company went bankrupt in 1924 – not because of the quality of its fish, but because few shoppers were yet interested in buying frozen food. He kept going, however, patenting machines that froze food more and more quickly, and in 1929 he sold his business and his patents for $22 million.</p>\n\n<p><b class=\"pl\">F</b> Today the ice house has been replaced by the ‘cold chain’ – the linked series of refrigerated stores, vehicles and display cabinets that keeps a product at a controlled temperature from the place where it is produced to the place where it is consumed. Fresh fruit and vegetables, seafood and frozen meals all travel this way, and so do many medicines; a common range for pharmaceutical products is 2 to 8 °C. A break anywhere in the chain can make an entire delivery worthless. For products that must be kept extremely cold, the necessary infrastructure exists in only an estimated 25 to 30 countries.</p>\n\n<p><b class=\"pl\">G</b> Refrigeration has also become a weapon against waste. Specialists in food security point out that adequate cold storage can be crucial in preventing food from being lost before it is eaten. In the UK in 2012, a supermarket group, supported by the Waste &amp; Resources Action Programme, began encouraging customers to freeze food as soon as possible, up to its ‘use by’ date, rather than throw it away. Two centuries after Tudor’s first cargo, the problem he struggled with – how to stop the cold from leaking away – is still shaping what we eat.</p>",
+  blocks: [
+    { kind:'gaps', box:'notes', head:'Questions 1–7',
+      ins:'Complete the notes below.<br>Choose <i>ONE WORD ONLY</i> from the passage for each answer.',
+      html: "<h4>Keeping food cold: a short history</h4>\n<h5>Before the 19th century</h5>\n<ul>\n  <li>Rich families stored winter ice in an insulated building called an ice {{1}}</li>\n</ul>\n<h5>Frederic Tudor’s ice business</h5>\n<ul>\n  <li>1806: his first cargo of ice was sent to the island of {{2}}</li>\n  <li>he insulated ice with {{3}} , a waste material from sawmills</li>\n  <li>one of his suppliers used {{4}} to pull a cutting blade</li>\n  <li>1833: a ship took 180 tons of ice to the Indian city of {{5}}</li>\n</ul>\n<h5>Mechanical ice</h5>\n<ul>\n  <li>1856: James Harrison’s process was patented in {{6}}</li>\n</ul>\n<h5>Clarence Birdseye</h5>\n<ul>\n  <li>he realised that {{7}} was the key to good-quality frozen food</li>\n</ul>",
+      ans: {
     1: { a:['house'], para:'A', ev:'many wealthy families in Europe and North America owned an ice house – an insulated store', why:'“an insulated building called an ice …” ứng với “an ice house – an insulated store”. Chỉ điền 1 từ: house.' },
     2: { a:['martinique'], para:'B', ev:'In February 1806 he sent a ship loaded with New England ice to the Caribbean island of Martinique.', why:'“the island of …” → tên hòn đảo là Martinique (Caribbean chỉ là tên vùng biển).' },
     3: { a:['sawdust'], para:'B', ev:'He discovered that sawdust, which sawmills threw away as waste, was a cheap and effective insulator', why:'“a waste material from sawmills” = “which sawmills threw away as waste”. Peat cũng được nhắc tới nhưng không phải phế liệu của xưởng cưa.' },
@@ -233,229 +38,22 @@ dialog.cf button.pri{background:#1f2a30;color:#fff;border-color:#1f2a30}
     5: { a:['calcutta'], para:'C', ev:'In May 1833 the ship Tuscany left Boston for Calcutta in India with 180 tons of ice in its hold.', why:'“the Indian city of …” → tên thành phố là Calcutta (India là tên nước, đã có sẵn trong câu).' },
     6: { a:['london'], para:'D', ev:'in 1856 he patented the process in London', why:'Geelong là nơi Harrison sống; nơi đăng ký bằng sáng chế năm 1856 là London.' },
     7: { a:['speed'], para:'E', ev:'The key, he realised, was speed: the faster food is frozen, the smaller the crystals and the better the result.', why:'“he realised that … was the key” = “The key, he realised, was speed”.' }
-  };
-  const TF = [
+  } },
+    { kind:'choice', head:'Questions 8–13',
+      ins:'Do the following statements agree with the information given in the passage?<br>Choose',
+      extra:'<table class="tfkey"><tr><td>TRUE</td><td>if the statement agrees with the information</td></tr><tr><td>FALSE</td><td>if the statement contradicts the information</td></tr><tr><td>NOT GIVEN</td><td>if there is no information on this</td></tr></table>',
+      opts:['TRUE','FALSE','NOT GIVEN'],
+      items: [
     { q:8,  s:'Tudor made a profit on his first shipment of ice to the Caribbean.', a:'FALSE', para:'B', ev:'although Tudor sold what remained, he lost money on the trip', why:'Bài nói rõ ông bị lỗ (lost money) → mâu thuẫn với “made a profit”.' },
     { q:9,  s:'Most of the ice harvested in the 1820s and 1830s never reached a customer.', a:'TRUE', para:'C', ev:'only around a tenth of the ice harvested in winter was eventually sold to a customer; the rest melted somewhere along the way', why:'Chỉ khoảng 1/10 được bán → phần lớn (khoảng 9/10) không tới tay khách hàng.' },
     { q:10, s:'More than half of the Tuscany’s cargo was still ice when the ship reached Calcutta.', a:'TRUE', para:'C', ev:'with 180 tons of ice in its hold … there were still 100 tons of ice on board', why:'100/180 tấn > một nửa → TRUE.' },
     { q:11, s:'The Inuit people in Labrador also used the cold to preserve meat.', a:'NOT GIVEN', para:'E', ev:'There he watched local Inuit people freeze freshly caught fish in the extreme cold', why:'Bài chỉ nói về cá (fish); không có thông tin gì về thịt → NOT GIVEN.' },
     { q:12, s:'Birdseye’s first frozen-fish company failed because its products were of poor quality.', a:'FALSE', para:'E', ev:'went bankrupt in 1924 – not because of the quality of its fish, but because few shoppers were yet interested', why:'Bài phủ định trực tiếp lý do “chất lượng kém”; nguyên nhân là ít người mua quan tâm → FALSE.' },
     { q:13, s:'The 2012 supermarket campaign led to a significant fall in the amount of food thrown away.', a:'NOT GIVEN', para:'G', ev:'began encouraging customers to freeze food as soon as possible, up to its ‘use by’ date, rather than throw it away', why:'Bài chỉ nói chiến dịch khuyến khích khách hàng đông lạnh thực phẩm; không cho biết kết quả có làm lượng rác thực phẩm giảm hay không → NOT GIVEN.' }
-  ];
-  const QN = [1,2,3,4,5,6,7,8,9,10,11,12,13], M = QN.length;
-
-  /* dựng câu TFNG */
-  $('#tfList').innerHTML = TF.map(t => `<div class="tfq" data-q="${t.q}" id="tf${t.q}"><p><span class="qn">${t.q}</span>${esc(t.s)}</p>
-    <div class="tf" role="radiogroup" aria-label="Question ${t.q}">${['TRUE','FALSE','NOT GIVEN'].map(v => `<label><input type="radio" name="q${t.q}" value="${v}"><span>${v}</span></label>`).join('')}</div></div>`).join('');
-
-  /* thanh số câu */
-  $('#nums').innerHTML = QN.map(n => `<button type="button" data-n="${n}" aria-label="Câu ${n}">${n}</button>`).join('');
-
-  const norm = s => String(s||'').normalize('NFC').toLowerCase().replace(/[‘’'"“”.,;:!?()]/g,'').replace(/\s+/g,' ').trim();
-  const valOf = n => n <= 7 ? ($(`.gap[data-q="${n}"] input`).value || '') : (($(`input[name="q${n}"]:checked`)||{}).value || '');
-  const elOf = n => n <= 7 ? $(`.gap[data-q="${n}"]`) : $('#tf' + n);
-
-  /* lưu nháp trên máy để lỡ tải lại trang không mất bài */
-  let state = { ans:{}, flags:[], done:null, elapsed:0 };
-  try{ const s = JSON.parse(localStorage.getItem(SAVE)); if(s && s.ans) state = Object.assign(state, s); }catch(_){}
-  const persist = () => { try{ localStorage.setItem(SAVE, JSON.stringify(state)); }catch(_){} };
-  QN.forEach(n => {
-    const v = state.ans[n]; if(!v) return;
-    if(n <= 7) $(`.gap[data-q="${n}"] input`).value = v;
-    else { const r = $(`input[name="q${n}"][value="${v}"]`); if(r) r.checked = true; }
-  });
-
-  let cur = 1;
-  function paintNums(){
-    $$('#nums button').forEach(b => {
-      const n = +b.dataset.n;
-      b.classList.toggle('ans', !!valOf(n).trim() && !state.done);
-      b.classList.toggle('cur', n === cur);
-      b.classList.toggle('flag', state.flags.includes(n) && !state.done);
-      if(state.done){ b.classList.toggle('ok', state.done.ok.includes(n)); b.classList.toggle('no', !state.done.ok.includes(n)); }
-    });
-    $('#flagBtn').setAttribute('aria-pressed', state.flags.includes(cur));
-  }
-  /* chỉ cuộn khung câu hỏi, không cuộn cả trang */
-  function scrollPane(el){
-    const pane = $('#paneR');
-    if(getComputedStyle(pane).overflowY === 'visible' || innerWidth <= 820){ el.scrollIntoView({ block:'center', behavior:'smooth' }); return; }
-    const pr = pane.getBoundingClientRect(), er = el.getBoundingClientRect();
-    if(er.top < pr.top + 10 || er.bottom > pr.bottom - 10)
-      pane.scrollTo({ top: pane.scrollTop + (er.top - pr.top) - pane.clientHeight / 2 + er.height / 2, behavior:'smooth' });
-  }
-  function go(n, focus){
-    cur = Math.min(M, Math.max(1, n));
-    $$('.gap.cur,.tfq.cur').forEach(e => e.classList.remove('cur'));
-    const el = elOf(cur); el.classList.add('cur');
-    scrollPane(el);
-    if(focus !== false){ const i = cur <= 7 ? $('input', el) : ($('input:checked', el) || $('input', el)); if(i && !state.done) i.focus({ preventScroll:true }); }
-    paintNums();
-  }
-  $('#nums').addEventListener('click', e => { const b = e.target.closest('button'); if(b) go(+b.dataset.n); });
-  $('#prevBtn').onclick = () => go(cur - 1);
-  $('#nextBtn').onclick = () => go(cur + 1);
-  $('#flagBtn').onclick = () => { const i = state.flags.indexOf(cur); if(i < 0) state.flags.push(cur); else state.flags.splice(i, 1); persist(); paintNums(); };
-  $('#qform').addEventListener('input', e => {
-    const box = e.target.closest('[data-q]'); if(!box) return;
-    const n = +box.dataset.q; state.ans[n] = valOf(n); persist();
-    if(n !== cur){ cur = n; $$('.gap.cur,.tfq.cur').forEach(x => x.classList.remove('cur')); box.classList.add('cur'); }
-    paintNums();
-  });
-  $('#qform').addEventListener('focusin', e => {
-    const box = e.target.closest('[data-q]'); if(!box) return;
-    cur = +box.dataset.q; $$('.gap.cur,.tfq.cur').forEach(x => x.classList.remove('cur')); box.classList.add('cur'); paintNums();
-  });
-
-
-  /* đồng hồ 20 phút cho passage: chỉ chạy khi trang đang mở, tải lại trang vẫn giữ thời gian đã dùng */
-  const LIMIT = 20 * 60;
-  const fmt = sec => { sec = Math.max(0, Math.round(sec)); return String(Math.floor(sec/60)).padStart(2,'0') + ':' + String(sec%60).padStart(2,'0'); };
-  let tick = null, lastT = 0;
-  function paintTimer(){
-    const left = LIMIT - (state.elapsed||0), t = $('#timer');
-    if(state.done){ t.className = 'timer stop'; $('#tLeft').textContent = 'Đã dùng ' + fmt(Math.min(LIMIT, state.done.used ?? state.elapsed ?? 0)); return; }
-    $('#tLeft').textContent = fmt(left);
-    t.className = 'timer' + (left <= 60 ? ' end' : left <= 300 ? ' warn' : '');
-    t.title = left <= 300 ? 'Sắp hết giờ' : 'Thời gian còn lại cho Part 1';
-  }
-  function startTimer(){
-    if(state.done || tick) return;
-    lastT = Date.now();
-    tick = setInterval(() => {
-      const nowT = Date.now(), d = Math.min(5, (nowT - lastT) / 1000); lastT = nowT;   /* máy ngủ/tab treo không bị trừ giờ */
-      state.elapsed = (state.elapsed||0) + d; persist(); paintTimer();
-      if(state.elapsed >= LIMIT){ stopTimer(); state.elapsed = LIMIT; timeUp = true; if(dlg.open) dlg.close(); grade(); }
-    }, 1000);
-  }
-  function stopTimer(){ clearInterval(tick); tick = null; }
-  let timeUp = false;
-
-  /* nộp bài */
-  const dlg = $('#confirm');
-  $('#submitBtn').onclick = () => {
-    if(state.done) return;
-    if(!RTI.student()){ RTI.requireName({ force:true }); return; }
-    const empty = QN.filter(n => !valOf(n).trim());
-    $('#cfText').textContent = empty.length ? `Bạn còn ${empty.length} câu chưa trả lời (${empty.join(', ')}). Sau khi nộp sẽ không sửa được đáp án.` : 'Bạn đã trả lời đủ 13 câu. Sau khi nộp sẽ không sửa được đáp án.';
-    if(dlg.showModal) dlg.showModal(); else if(confirm($('#cfText').textContent)) grade();
-  };
-  $('#cfNo').onclick = () => dlg.close();
-  $('#cfYes').onclick = () => { dlg.close(); grade(); };
-
-  function grade(){
-    const ok = [];
-    QN.forEach(n => {
-      const v = valOf(n);
-      const right = n <= 7 ? GAP[n].a.includes(norm(v)) : v === TF.find(t => t.q === n).a;
-      if(right) ok.push(n);
-    });
-    stopTimer();
-    state.done = { ok, n: ok.length, at: new Date().toISOString(), used: Math.round(Math.min(LIMIT, state.elapsed||0)), timeUp };
-    QN.forEach(n => { state.ans[n] = valOf(n); });
-    persist();
-    RTI.record(SLUG, UNIT, 'test', LABEL, { n: ok.length, m: M });
-    showResult();
-  }
-
-  function band(n){ /* quy đổi tham khảo theo tỉ lệ tương đương 40 câu Academic */
-    const r = Math.round(n / M * 40);
-    return r >= 39 ? '9.0' : r >= 37 ? '8.5' : r >= 35 ? '8.0' : r >= 33 ? '7.5' : r >= 30 ? '7.0' : r >= 27 ? '6.5' : r >= 23 ? '6.0' : r >= 19 ? '5.5' : r >= 15 ? '5.0' : r >= 13 ? '4.5' : r >= 10 ? '4.0' : '< 4.0';
-  }
-
-  function showResult(){
-    const d = state.done; if(!d) return;
-    $('#qform').classList.add('locked');
-    $$('#qform input').forEach(i => { i.readOnly = true; if(i.type === 'radio') i.disabled = true; });
-    $('#submitBtn').disabled = true; $('#submitBtn').textContent = 'Đã nộp';
-    $$('.fb').forEach(e => e.remove());
-    QN.forEach(n => {
-      const good = d.ok.includes(n), el = elOf(n);
-      let html;
-      if(n <= 7){
-        const g = GAP[n], inp = $('input', el);
-        inp.classList.add(good ? 'ok' : 'no');
-        html = `<span class="fb ${good?'ok':'no'}">${good ? '✓ Đúng' : '✗ Sai'} · Đáp án: <b class="k">${esc(g.a[0])}</b> · Đoạn ${g.para}<br><q>${esc(g.ev)}</q><br>${esc(g.why)}</span>`;
-        const li = el.closest('li'); li.insertAdjacentHTML('beforeend', html);
-      } else {
-        const t = TF.find(x => x.q === n);
-        html = `<span class="fb ${good?'ok':'no'}">${good ? '✓ Đúng' : '✗ Sai'}${state.ans[n] ? '' : ' (bỏ trống)'} · Đáp án: <b class="k">${t.a}</b> · Đoạn ${t.para}<br><q>${esc(t.ev)}</q><br>${esc(t.why)}</span>`;
-        el.insertAdjacentHTML('beforeend', html);
-      }
-    });
-    $('#result').innerHTML = `<div class="res" role="status">
-      <div class="big">${d.n} / ${M} câu đúng</div>
-      <p>${d.timeUp ? '<b>Hết giờ</b> – bài được nộp tự động sau 20 phút.' : `Thời gian làm bài: <b>${fmt(d.used ?? 0)}</b> / 20:00.`}</p>
-      <p>Quy đổi tham khảo: khoảng band <b>${band(d.n)}</b> (ước lượng theo tỉ lệ, 1 passage không đủ để tính band chính thức).</p>
-      <p>Điểm đã được lưu vào tiến độ của <b>${esc((RTI.student()||{}).name || '')}</b> và gửi cho giáo viên. Xem giải thích ngay dưới từng câu.</p>
-      <div class="row"><button type="button" id="retry">Làm lại</button><a href="./">Về trang homework</a></div></div>`;
-    $('#retry').onclick = () => {
-      if(!confirm('Xoá bài làm hiện tại để làm lại? Điểm đã nộp vẫn được lưu; lần nộp mới sẽ được ghi thêm.')) return;
-      state = { ans:{}, flags:[], done:null, elapsed:0 }; persist(); location.reload();
-    };
-    $('#paneR').scrollTop = 0;
-    paintNums(); paintTimer();
-  }
-
-  /* tô sáng trong bài đọc */
-  const passage = $('#passage');
-  function highlight(){
-    const sel = getSelection(); if(!sel.rangeCount || sel.isCollapsed) return false;
-    const rg = sel.getRangeAt(0);
-    if(!passage.contains(rg.commonAncestorContainer)) return false;
-    /* bọc từng đoạn text nằm trong vùng chọn (an toàn khi chọn qua nhiều thẻ) */
-    const walker = document.createTreeWalker(passage, NodeFilter.SHOW_TEXT, { acceptNode: n => rg.intersectsNode(n) && n.textContent.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT });
-    const nodes = []; while(walker.nextNode()) nodes.push(walker.currentNode);
-    nodes.forEach(node => {
-      let s = 0, e = node.length;
-      if(node === rg.startContainer) s = rg.startOffset;
-      if(node === rg.endContainer) e = rg.endOffset;
-      if(e <= s) return;
-      const mid = node.splitText(s); mid.splitText(e - s);
-      const m = document.createElement('mark'); m.className = 'hl'; mid.parentNode.replaceChild(m, mid); m.appendChild(mid);
-    });
-    sel.removeAllRanges(); return true;
-  }
-  let hlMode = false;
-  $('#hlBtn').onclick = () => {
-    if(highlight()) return;
-    hlMode = !hlMode; $('#hlBtn').setAttribute('aria-pressed', hlMode);
-  };
-  passage.addEventListener('mouseup', () => { if(hlMode) highlight(); });
-  passage.addEventListener('click', e => { const m = e.target.closest('mark.hl'); if(m && !getSelection().toString()){ m.replaceWith(...m.childNodes); passage.normalize(); } });
-  $('#hlClear').onclick = () => { $$('mark.hl', passage).forEach(m => m.replaceWith(...m.childNodes)); passage.normalize(); };
-
-  /* cỡ chữ */
-  let fs = 16; try{ fs = +localStorage.getItem('rti-exam-fs') || 16; }catch(_){}
-  const setFs = v => { fs = Math.min(22, Math.max(13, v)); document.body.style.fontSize = fs + 'px'; try{ localStorage.setItem('rti-exam-fs', fs); }catch(_){} };
-  setFs(fs);
-  $('#fsUp').onclick = () => setFs(fs + 1);
-  $('#fsDown').onclick = () => setFs(fs - 1);
-
-  /* kéo thanh chia hai khung */
-  const div = $('#divider'), L = $('#paneL'), body = $('#exBody');
-  const setW = pct => { L.style.flex = '0 0 ' + Math.min(75, Math.max(25, pct)) + '%'; };
-  div.addEventListener('pointerdown', e => {
-    div.setPointerCapture(e.pointerId);
-    const mv = ev => { const r = body.getBoundingClientRect(); setW((ev.clientX - r.left) / r.width * 100); };
-    const up = () => { div.removeEventListener('pointermove', mv); div.removeEventListener('pointerup', up); };
-    div.addEventListener('pointermove', mv); div.addEventListener('pointerup', up);
-  });
-  div.addEventListener('keydown', e => {
-    const cur = L.getBoundingClientRect().width / body.getBoundingClientRect().width * 100;
-    if(e.key === 'ArrowLeft') setW(cur - 3); if(e.key === 'ArrowRight') setW(cur + 3);
-  });
-
-  /* học viên */
-  const paint = () => { const s = RTI.student(); $('#whoName').textContent = s ? s.name : 'Chưa nhập tên'; };
-  $('#whoBtn').onclick = () => RTI.requireName({ force:true });
-  RTI.onChange(paint); paint(); RTI.requireName();
-  RTI.view(SLUG, 'homework-reading');
-
-  if(state.done) showResult(); else { paintNums(); startTimer(); }
-  paintTimer();
-  elOf(1).classList.add('cur');
-})();
+  ] }
+  ]
+};
 </script>
+<script src="../../assets/rti-exam.js"></script>
 </body>
 </html>
