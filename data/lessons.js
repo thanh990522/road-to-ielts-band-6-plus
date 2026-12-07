@@ -138,7 +138,7 @@ window.LESSONS = [
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
-  "homework": { "status": "soon", "path": null },
+  "homework": { "status": "open", "path": "homework/topic-04-food-diet-daily-routine/" },
   "status": "published",
   "path": "lessons/topic-04-food-diet-daily-routine/",
   "slug": "topic-04-food-diet-daily-routine",
