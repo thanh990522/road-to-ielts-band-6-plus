@@ -12,7 +12,7 @@
   const Q = {};   /* n -> { type:'text'|'choice', a:[...], para, ev, why, block } */
   X.blocks.forEach((b, bi) => {
     if(b.kind === 'gaps') Object.entries(b.ans).forEach(([n, v]) => { Q[n] = Object.assign({ type:'text', block:bi }, v); });
-    else b.items.forEach(it => { Q[it.q] = { type:'choice', a:[it.a], para:it.para, ev:it.ev, why:it.why, block:bi }; });
+    else b.items.forEach(it => { const o = it.opts && it.opts.find(x => x[0] === it.a); Q[it.q] = { type:'choice', a:[it.a], show: o ? `${o[0]} – ${o[1]}` : it.a, para:it.para, ev:it.ev, why:it.why, block:bi }; });
   });
   const QN = Object.keys(Q).map(Number).sort((a,b) => a-b), M = QN.length, FIRST = QN[0], LAST = QN[QN.length-1];
 
@@ -25,7 +25,9 @@
       inner = `<div class="${b.box === 'summary' ? 'summary' : 'notes'}">${body}</div><div class="fbs"></div>`;
     } else {
       inner = (b.extra || '') + b.items.map(it => `<div class="tfq" data-q="${it.q}" id="q${it.q}"><p><span class="qn">${it.q}</span>${esc(it.s)}</p>
-        <div class="tf${b.letters ? ' letters' : ''}" role="radiogroup" aria-label="Question ${it.q}">${b.opts.map(v => `<label><input type="radio" name="q${it.q}" value="${esc(v)}"><span>${esc(v)}</span></label>`).join('')}</div></div>`).join('');
+        ${it.opts
+          ? `<div class="tf mcq" role="radiogroup" aria-label="Question ${it.q}">${it.opts.map(([k, t]) => `<label><input type="radio" name="q${it.q}" value="${esc(k)}"><b>${esc(k)}</b><span>${esc(t)}</span></label>`).join('')}</div>`
+          : `<div class="tf${b.letters ? ' letters' : ''}" role="radiogroup" aria-label="Question ${it.q}">${b.opts.map(v => `<label><input type="radio" name="q${it.q}" value="${esc(v)}"><span>${esc(v)}</span></label>`).join('')}</div>`}</div>`).join('');
     }
     return `<div class="qblock"><h3>${esc(b.head)}</h3><p class="ins">${b.ins}</p>${inner}</div>`;
   }
@@ -175,7 +177,7 @@
     QN.forEach(n => {
       const q = Q[n], good = d.ok.includes(n), el = elOf(n), li = q.type === 'text' ? el.closest('li') : null;
       const pre = q.type === 'text' && !li ? `<b class="qn2">${n}.</b>` : '';
-      const fb = `<span class="fb ${good?'ok':'no'}">${pre}${good ? '✓ Đúng' : '✗ Sai'}${state.ans[n] ? '' : ' (bỏ trống)'} · Đáp án: <b class="k">${esc(q.a[0])}</b> · Đoạn ${esc(q.para)}<br><q>${esc(q.ev)}</q><br>${esc(q.why)}</span>`;
+      const fb = `<span class="fb ${good?'ok':'no'}">${pre}${good ? '✓ Đúng' : '✗ Sai'}${state.ans[n] ? '' : ' (bỏ trống)'} · Đáp án: <b class="k">${esc(q.show || q.a[0])}</b> · Đoạn ${esc(q.para)}<br><q>${esc(q.ev)}</q><br>${esc(q.why)}</span>`;
       if(q.type === 'text'){
         $('input', el).classList.add(good ? 'ok' : 'no');
         if(li) li.insertAdjacentHTML('beforeend', fb);
