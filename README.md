@@ -12,6 +12,9 @@ assets/site.js             vẽ danh sách từ data/lessons.js
 assets/rti-core.js         học viên + lưu tiến độ (dùng chung mọi trang)
 assets/rti-lesson.js       gắn vào trang bài: hỏi tên, ghi nhận kết quả, nút Homework, bảng Tiến độ
 homework/index.html        trang Homework (hiện trạng thái từng bài)
+admin/                     trang Admin (đọc kết quả từ Google Sheet)
+apps-script/               mã Google Apps Script + hướng dẫn cài đặt
+data/config.js             URL Web app của Apps Script
 assets/favicon.svg
 data/lessons.js            dữ liệu 24 buổi (lấy từ sheet Syllabus của file kế hoạch Phase 1)
 lessons/
@@ -47,6 +50,7 @@ Mỗi bài nằm trong `lessons/topic-NN-<tên-chủ-đề>/index.html`. Tên đ
 4. Dán 3 dòng sau ngay trước `</body>` của bài để có hỏi tên, theo dõi tiến độ và nút Homework:
    ```html
    <script src="../../data/lessons.js"></script>
+   <script src="../../data/config.js"></script>
    <script src="../../assets/rti-core.js"></script>
    <script src="../../assets/rti-lesson.js" data-root="../../"></script>
    ```
@@ -63,7 +67,7 @@ Trạng thái trong `data/lessons.js`: `published` = đã có · `coming` = sắ
   Chỉ bấm “Show answers” thì không tính. Bài 4 có 21 mục: 12 bài điền từ, 7 bài test, 2 bộ Review.
 - Điểm cao nhất, số lần làm, thời gian làm gần nhất và các tab đã mở đều được lưu.
 - Trang chủ có mục **Tiến độ của tôi** (bảng tổng hợp theo bài) và nút **Sao chép báo cáo** để học viên gửi cho giáo viên.
-- Giới hạn hiện tại: dữ liệu nằm trong trình duyệt (localStorage, khoá `rti-v1`) của từng máy. Đổi máy, đổi trình duyệt hoặc xoá dữ liệu trình duyệt thì không còn. Giáo viên chưa xem được trực tiếp; cần phần admin bên dưới.
+- Dữ liệu luôn lưu trong trình duyệt (localStorage, khoá `rti-v1`); khi đã kết nối Google Sheets thì được gửi lên để giáo viên xem ở trang Admin.
 
 ## Homework
 
@@ -75,20 +79,16 @@ Mỗi bài trong `data/lessons.js` có `"homework": { "status": "soon", "path": 
 | `open` | Đang mở; điền `path` tới trang bài tập, ví dụ `"lessons/topic-04-food-diet-daily-routine/homework/"` |
 | `closed` | Đã đóng |
 
-Hiện tại đóng/mở bằng cách sửa file này. Khi có tài khoản admin, việc đóng/mở sẽ chuyển sang dashboard.
+Khi chưa kết nối Google Sheets, đóng/mở bằng cách sửa file này. Khi đã kết nối, dùng trang Admin.
 
-## Kết nối tài khoản admin (giai đoạn sau)
+## Admin & Google Sheets
 
-GitHub Pages chỉ phục vụ file tĩnh, nên phần admin cần thêm một nơi lưu dữ liệu chung. Code đã chuẩn bị sẵn:
+- `apps-script/Code.gs`: máy chủ Google Apps Script (dán vào Google Sheet). Lưu học viên, kết quả, nhật ký thao tác, đóng/mở bài và homework.
+- `data/config.js`: dán URL Web app vào `endpoint`. Để trống thì trang chạy như cũ, chỉ lưu trên máy học viên.
+- `admin/`: trang Admin (đăng nhập bằng mật khẩu): tổng quan từng học viên, chi tiết từng mục, đóng/mở bài & homework, hoạt động gần đây, tải CSV.
+- Hướng dẫn cài đặt từng bước: **[apps-script/HUONG-DAN.md](apps-script/HUONG-DAN.md)**.
 
-- Mỗi thao tác (đăng nhập tên, mở phần học, kết quả bài) được ghi vào hàng đợi `outbox` theo dạng
-  `{ type, at, student, name, lesson, unit, kind, n, m, done, revealed }` (xem `RTI.outbox()` trong `assets/rti-core.js`).
-  Khi có máy chủ, chỉ cần gửi hàng đợi này lên.
-- Mỗi học viên có mã riêng (`student`), mỗi bài một `slug`, mỗi mục một mã cố định (`drill:lp1`, `test:rp2`, `review:0`…),
-  nên dashboard admin có thể dựng bảng: học viên × bài × mục.
-
-Các việc phần admin sẽ làm: đăng nhập admin, xem kết quả homework và bài học của từng học viên, đóng/mở bài và homework,
-bảng tổng quan theo học viên.
+Khi đã kết nối, trạng thái bài học và homework lấy từ sheet **Lessons** (trang Admin) thay cho `data/lessons.js`.
 
 ## Xuất bản bằng GitHub Pages
 

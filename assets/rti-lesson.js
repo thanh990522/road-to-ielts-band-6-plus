@@ -5,6 +5,7 @@
    Không sửa logic chấm điểm của bài: script chỉ đọc điểm bài đã hiển thị.
    Cách gắn (cuối thẻ <body> của bài):
      <script src="../../data/lessons.js"></script>
+     <script src="../../data/config.js"></script>
      <script src="../../assets/rti-core.js"></script>
      <script src="../../assets/rti-lesson.js" data-root="../../"></script> */
 (function(){
@@ -105,18 +106,25 @@
   .rti-panel .bar i{display:block;height:100%;background:var(--accent,#0d7277);border-radius:inherit}
   .rti-panel .ft{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
   .rti-panel .ft a,.rti-panel .ft button{min-height:42px;display:inline-flex;align-items:center;padding:0 14px;border-radius:10px;border:1px solid var(--line,#d6e5e3);background:none;color:var(--accent,#0d7277);font:inherit;font-weight:700;font-size:14px;text-decoration:none;cursor:pointer}
+  .rti-lock{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:20px;background:rgba(6,30,32,.72);backdrop-filter:blur(8px)}
+  .rti-lock-card{background:var(--surface,#fff);color:var(--fg,#17292b);border-radius:20px;padding:30px;max-width:420px;text-align:center;display:flex;flex-direction:column;gap:12px;align-items:center;box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+  .rti-lock-ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--accent-soft,#e0f2f0);color:var(--accent,#0d7277)}
+  .rti-lock-ic svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .rti-lock-card h2{margin:0;font-size:21px}
+  .rti-lock-card p{margin:0;color:var(--muted,#557074)}
+  .rti-lock-card a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:12px;background:var(--accent,#0d7277);color:#fff;font-weight:700;text-decoration:none}
   @media (max-width:560px){.rti-fab{right:12px;bottom:12px}}
   @media print{.rti-fab{display:none}}`;
   const st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
 
   const ICON_USER = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>';
   const ICON_HW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>';
-  const HW = INFO && INFO.homework || { status:'soon' };
   const HW_TXT = { open:'Mở', closed:'Đã đóng', soon:'Sắp có' };
+  const hwStatus = () => INFO ? RTI.lessonState(INFO).homework.status : 'soon';
 
   const tools = $('.hero .tools') || $('header') || document.body;
   const box = document.createElement('span'); box.className = 'rti-tools';
-  box.innerHTML = `<a class="rti-chip hw" href="${ROOT}homework/?lesson=${encodeURIComponent(SLUG)}">${ICON_HW}Homework<small>${HW_TXT[HW.status] || HW_TXT.soon}</small></a>
+  box.innerHTML = `<a class="rti-chip hw" href="${ROOT}homework/?lesson=${encodeURIComponent(SLUG)}">${ICON_HW}Homework<small data-rti-hw>${HW_TXT[hwStatus()] || HW_TXT.soon}</small></a>
     <button class="rti-chip" type="button" data-rti-who title="Đổi học viên">${ICON_USER}<span></span></button>`;
   const home = $('a.home', tools);
   if(home) home.after(box); else tools.prepend(box);
@@ -131,6 +139,8 @@
   function paint(){
     const s = RTI.student();
     $('[data-rti-who] span', box).textContent = s ? s.name : 'Nhập tên';
+    $('[data-rti-hw]', box).textContent = HW_TXT[hwStatus()] || HW_TXT.soon;
+    paintLock();
     const sm = RTI.summary(SLUG);
     const total = UNITS.length || sm.total;
     const done = Math.min(sm.done, total);
@@ -177,7 +187,26 @@
     d.showModal();
   }
 
+  /* ---------- bài bị admin tạm khoá ---------- */
+  let lockEl = null;
+  function paintLock(){
+    const locked = INFO && !RTI.lessonState(INFO).open;
+    if(locked && !lockEl){
+      lockEl = document.createElement('div');
+      lockEl.className = 'rti-lock';
+      lockEl.setAttribute('role','alertdialog'); lockEl.setAttribute('aria-labelledby','rti-lock-h');
+      lockEl.innerHTML = `<div class="rti-lock-card"><span class="rti-lock-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+        <h2 id="rti-lock-h">Bài học đang tạm khoá</h2><p>Giáo viên chưa mở bài này. Bạn quay lại sau hoặc liên hệ giáo viên nhé.</p>
+        <a href="${ROOT}">← Về thư viện</a></div>`;
+      document.body.appendChild(lockEl);
+      document.documentElement.style.overflow = 'hidden';
+    } else if(!locked && lockEl){
+      lockEl.remove(); lockEl = null; document.documentElement.style.overflow = '';
+    }
+  }
+
   RTI.onChange(paint);
   paint();
+  RTI.loadConfig();
   RTI.requireName().then(() => { syncTotal(); RTI.view(SLUG, 'open'); paint(); });
 })();

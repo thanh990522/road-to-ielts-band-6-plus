@@ -67,6 +67,7 @@
 </footer>
 
 <script src="../data/lessons.js"></script>
+<script src="../data/config.js"></script>
 <script src="../assets/rti-core.js"></script>
 <script>
 (function(){
@@ -78,16 +79,18 @@
   const x = L.find(l => l.slug === slug);
   const ST = { soon:['Sắp có','st-coming'], open:['Đang mở','st-published'], closed:['Đã đóng','st-planned'] };
   const icon = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>';
-  const hwOf = l => (l.homework && l.homework.status) || 'soon';
+  const hwOf = l => RTI.lessonState(l).homework.status || 'soon';
+  const hwPath = l => RTI.lessonState(l).homework.path;
+  function draw(){
 
   if(x){
     const st = hwOf(x);
     $('#hwLead').textContent = `Bài ${x.n} · ${x.topic}`;
     document.title = `Homework · Bài ${x.n} · Road to IELTS 6.0+`;
     let body = '';
-    if(st === 'open' && x.homework.path){
+    if(st === 'open' && hwPath(x)){
       body = `<h2>Homework bài ${x.n} đang mở</h2><p class="muted">Làm bài và nộp trước hạn giáo viên đưa ra.</p>
-        <a class="btn btn-primary" style="align-self:flex-start;background:var(--accent);color:#fff" href="../${esc(x.homework.path)}">Làm homework</a>`;
+        <a class="btn btn-primary" style="align-self:flex-start;background:var(--accent);color:#fff" href="${/^https?:\/\//.test(hwPath(x)) ? esc(hwPath(x)) : '../' + esc(hwPath(x))}">Làm homework</a>`;
     } else if(st === 'closed'){
       body = `<h2>Homework bài ${x.n} đã đóng</h2><p class="muted">Thời gian nộp bài đã kết thúc. Liên hệ giáo viên nếu bạn cần làm bù.</p>`;
     } else {
@@ -102,6 +105,9 @@
   }
   $('#hwList').innerHTML = pub.length ? pub.map(l => { const st = hwOf(l); return `<a class="hw-item" href="?lesson=${encodeURIComponent(l.slug)}"><span class="num">${String(l.n).padStart(2,'0')}</span><b>${esc(l.topic)}</b><span class="chip ${ST[st][1]}">${ST[st][0]}</span></a>`; }).join('')
     : '<p class="empty">Chưa có bài nào được xuất bản.</p>';
+  }
+  draw();
+  RTI.loadConfig().then(cfg => { if(cfg) draw(); });
 
   const paint = () => { const s = RTI.student(); $('#whoName').textContent = s ? s.name : 'Nhập tên'; };
   $('#whoBtn').onclick = () => RTI.requireName({ force:true });

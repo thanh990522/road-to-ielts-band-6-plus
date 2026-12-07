@@ -1,14 +1,23 @@
 /* Road to IELTS 6.0+ · lõi dùng chung: học viên, tiến độ, hộp nhập tên.
-   Lưu trong localStorage của trình duyệt (khoá "rti-v1"), nên chỉ thấy trên máy đang dùng.
-   Mỗi thao tác cũng được ghi vào hàng đợi "outbox" để sau này gửi lên máy chủ của admin
-   (xem README · "Kết nối tài khoản admin"). */
+   Luôn lưu trong localStorage của trình duyệt (khoá "rti-v1").
+   Mỗi thao tác được ghi vào hàng đợi "outbox"; nếu data/config.js có endpoint (Google Apps Script)
+   thì hàng đợi được gửi lên Google Sheet, và trang đọc cấu hình đóng/mở bài, homework từ đó. */
 (function(){
   const KEY = 'rti-v1';
-  const OUTBOX_MAX = 500;
+  const OUTBOX_MAX = 1000;
+  const CFG_KEY = 'rti-config';
+  const EP = String((window.RTI_CONFIG && window.RTI_CONFIG.endpoint) || '').trim();
   const blank = () => ({ v:1, current:null, students:{}, progress:{}, outbox:[] });
 
   function load(){
-    try{ const d = JSON.parse(localStorage.getItem(KEY)); if(d && d.v===1) return Object.assign(blank(), d); }catch(_){}
+    try{
+      const d = JSON.parse(localStorage.getItem(KEY));
+      if(d && d.v===1){
+        const o = Object.assign(blank(), d);
+        o.outbox.forEach(e => { if(!e.id) e.id = 'm' + Math.random().toString(36).slice(2,12); }); /* dữ liệu từ bản cũ */
+        return o;
+      }
+    }catch(_){}
     return blank();
   }
   let db = load();
@@ -25,9 +34,61 @@
 
   function log(type, data){
     const s = RTI.student(); if(!s) return;
-    db.outbox.push(Object.assign({ type, at: now(), student: s.id, name: s.name }, data));
-    if(db.outbox.length > OUTBOX_MAX) db.outbox.splice(0, db.outbox.length - OUTBOX_MAX);
+    const id = s.id + '.' + Date.now().toString(36) + Math.random().toString(36).slice(2,6);
+    db.outbox.push(Object.assign({ id, type, at: now(), student: s.id, name: s.name }, data));
+    if(db.outbox.length > OUTBOX_MAX){
+      /* bỏ bớt các mục đã gửi trước, rồi mới tới mục cũ nhất */
+      const sent = db.outbox.filter(e => e.s), extra = db.outbox.length - OUTBOX_MAX;
+      const drop = new Set(sent.slice(0, extra).map(e => e.id));
+      db.outbox = db.outbox.filter(e => !drop.has(e.id));
+      if(db.outbox.length > OUTBOX_MAX) db.outbox.splice(0, db.outbox.length - OUTBOX_MAX);
+    }
+    scheduleSync();
   }
+
+  /* ---------- gửi hàng đợi lên Google Sheet ---------- */
+  let syncTimer = null, syncing = false;
+  let syncInfo = { state: EP ? 'idle' : 'off', at: null, error: null };
+  function scheduleSync(ms){
+    if(!EP) return;
+    clearTimeout(syncTimer); syncTimer = setTimeout(() => sync(false), ms == null ? 1500 : ms);
+  }
+  async function sync(keepalive){
+    if(!EP || syncing) return;
+    db = load();
+    const pending = db.outbox.filter(e => !e.s);
+    if(!pending.length){ if(syncInfo.state !== 'ok'){ syncInfo = { state:'ok', at: syncInfo.at, error:null }; emit(); } return; }
+    syncing = true; syncInfo = Object.assign({}, syncInfo, { state:'sending' }); emit();
+    const batch = pending.slice(0, 100);
+    const body = JSON.stringify({ action:'events', events: batch });
+    try{
+      const res = await fetch(EP, { method:'POST', headers:{ 'Content-Type':'text/plain;charset=utf-8' }, body, keepalive: !!keepalive && body.length < 60000 });
+      const j = await res.json();
+      if(!j || !j.ok) throw new Error((j && j.error) || ('HTTP ' + res.status));
+      const got = new Set(j.ids || []);
+      db = load();
+      const sentIds = new Set(batch.map(b => b.id));
+      /* máy chủ nhận (got) → 1 ; máy chủ trả lời nhưng bỏ qua vì dữ liệu sai → 2, để không gửi lại mãi */
+      db.outbox.forEach(e => { if(sentIds.has(e.id)) e.s = got.has(e.id) ? 1 : 2; });
+      save();
+      syncInfo = { state:'ok', at: now(), error:null };
+      syncing = false; emit();
+      if(pending.length > batch.length) scheduleSync(300);
+    }catch(err){
+      syncing = false;
+      syncInfo = { state:'error', at: syncInfo.at, error: String(err && err.message || err) };
+      emit(); scheduleSync(30000);
+    }
+  }
+  if(EP){
+    addEventListener('online', () => scheduleSync(500));
+    document.addEventListener('visibilitychange', () => { if(document.visibilityState === 'hidden') sync(true); });
+    setTimeout(() => sync(false), 800);
+  }
+
+  /* ---------- cấu hình đóng/mở bài & homework từ Google Sheet ---------- */
+  let remote = null;
+  try{ remote = JSON.parse(localStorage.getItem(CFG_KEY)); }catch(_){}
 
   const RTI = window.RTI = {
     /* ---------- học viên ---------- */
@@ -55,7 +116,10 @@
     },
     setTotal(slug, total, labels){
       const L = RTI.lesson(slug); if(!L) return;
-      L.total = total; if(labels) L.labels = labels; save();
+      const changed = L.total !== total;
+      L.total = total; if(labels) L.labels = labels;
+      if(changed) log('lesson_meta', { lesson: slug, total });
+      save();
     },
     view(slug, section){
       const L = RTI.lesson(slug); if(!L) return;
@@ -83,7 +147,7 @@
       L.lastSeen = now();
       /* Review ghi điểm sau mỗi câu: chỉ đưa vào hàng đợi khi xong cả bộ hoặc bấm xem đáp án */
       if(kind !== 'review' || r.revealed || (u.complete && !wasComplete))
-        log('result', { lesson: slug, unit, kind, n:a.n, m:a.m, done:a.done, revealed: !!r.revealed });
+        log('result', { lesson: slug, unit, kind, label, n:a.n, m:a.m, done:a.done, revealed: !!r.revealed });
       save(); emit();
     },
     isComplete(u){
@@ -101,6 +165,33 @@
     },
     onChange(f){ listeners.add(f); return () => listeners.delete(f); },
     outbox(){ return db.outbox.slice(); },
+    endpoint: EP,
+    syncInfo(){ return Object.assign({ pending: db.outbox.filter(e => !e.s).length }, syncInfo); },
+    syncNow(){ return sync(false); },
+    /* tải cấu hình từ Google Sheet (không có endpoint → dùng data/lessons.js) */
+    loadConfig(){
+      if(!EP) return Promise.resolve(null);
+      return fetch(EP + (EP.includes('?') ? '&' : '?') + 'action=config')
+        .then(r => r.json())
+        .then(j => {
+          if(j && j.ok && Array.isArray(j.lessons)){
+            remote = { at: now(), lessons: j.lessons };
+            try{ localStorage.setItem(CFG_KEY, JSON.stringify(remote)); }catch(_){}
+            emit();
+          }
+          return remote;
+        })
+        .catch(() => remote);
+    },
+    /* trạng thái hiện hành của một bài: mở/khoá và homework */
+    lessonState(x){
+      const row = EP && remote && remote.lessons && remote.lessons.find(r => r.lesson === x.slug);
+      return {
+        open: row ? row.open !== false : true,
+        homework: row && row.homework ? row.homework : (x.homework || { status:'soon', path:null }),
+        fromServer: !!row
+      };
+    },
     raw(){ return JSON.parse(JSON.stringify(db)); },
 
     /* ---------- hộp nhập tên ---------- */

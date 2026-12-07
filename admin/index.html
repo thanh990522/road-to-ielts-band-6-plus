@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin · Road to IELTS 6.0+</title>
+<meta name="theme-color" content="#0a4f54">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="admin.css">
+<script>try{const t=localStorage.getItem('rti-theme'); if(t) document.documentElement.dataset.theme=t;}catch(_){}</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../" aria-label="Về thư viện">
+      <img src="../assets/favicon.svg" width="34" height="34" alt="">
+      <span>Road to IELTS <b>6.0+</b></span>
+      <span class="adm-badge">Admin</span>
+    </a>
+    <button class="btn-sm ghost" id="logoutBtn" type="button" hidden>Đăng xuất</button>
+  </div>
+</header>
+
+<main class="wrap adm-main">
+  <!-- chưa cấu hình -->
+  <section class="adm-card" id="noEndpoint" hidden>
+    <h1>Chưa kết nối Google Sheet</h1>
+    <p class="muted">Mở file <code>data/config.js</code> và dán URL Web app của Apps Script vào <code>endpoint</code>. Hướng dẫn từng bước có trong <code>apps-script/HUONG-DAN.md</code>.</p>
+  </section>
+
+  <!-- đăng nhập -->
+  <section class="adm-card adm-login" id="loginBox" hidden>
+    <span class="adm-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+    <h1>Đăng nhập Admin</h1>
+    <p class="muted">Nhập mật khẩu admin đã đặt trong Apps Script.</p>
+    <form id="loginForm" novalidate>
+      <label for="pw">Mật khẩu</label>
+      <input id="pw" type="password" autocomplete="current-password" required>
+      <p class="adm-err" id="loginErr" aria-live="polite"></p>
+      <button class="btn-sm" type="submit" id="loginBtn">Đăng nhập</button>
+    </form>
+  </section>
+
+  <!-- bảng điều khiển -->
+  <section id="dash" hidden>
+    <div class="adm-head">
+      <div>
+        <h1>Bảng điều khiển</h1>
+        <p class="muted" id="genAt"></p>
+      </div>
+      <div class="head-actions">
+        <button class="btn-sm ghost" id="csvBtn" type="button">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>Tải CSV
+        </button>
+        <button class="btn-sm" id="refreshBtn" type="button">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5"/></svg>Làm mới
+        </button>
+      </div>
+    </div>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="seg adm-tabs" role="tablist" aria-label="Khu vực">
+      <button type="button" role="tab" data-tab="overview" aria-selected="true" aria-pressed="true">Tổng quan học viên</button>
+      <button type="button" role="tab" data-tab="lessons" aria-selected="false" aria-pressed="false">Đóng / mở bài &amp; homework</button>
+      <button type="button" role="tab" data-tab="activity" aria-selected="false" aria-pressed="false">Hoạt động gần đây</button>
+    </div>
+
+    <div class="adm-pane" data-pane="overview">
+      <div class="toolbar">
+        <label class="search">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="sr">Tìm học viên</span>
+          <input id="q" type="search" placeholder="Tìm học viên…" autocomplete="off">
+        </label>
+      </div>
+      <div class="tbl-wrap"><table class="tbl adm-tbl" id="ovTable"></table></div>
+      <p class="muted adm-note">Bấm vào tên học viên để xem chi tiết từng mục. % = số mục đã làm / tổng số mục của bài. “Test TB” = tổng điểm cao nhất các bài test Listening/Reading.</p>
+    </div>
+
+    <div class="adm-pane" data-pane="lessons" hidden>
+      <div class="tbl-wrap"><table class="tbl adm-tbl" id="lsTable"></table></div>
+      <p class="muted adm-note">Thay đổi có hiệu lực khi học viên tải lại trang. Khi bài bị khoá, trang bài hiện thông báo “Bài học đang tạm khoá”.</p>
+    </div>
+
+    <div class="adm-pane" data-pane="activity" hidden>
+      <ul class="activity" id="activity"></ul>
+    </div>
+  </section>
+</main>
+
+<dialog class="adm-dlg" id="detail" aria-labelledby="detailH">
+  <div class="adm-dlg-hd"><h2 id="detailH"></h2><button class="x" type="button" data-close aria-label="Đóng">×</button></div>
+  <div class="adm-dlg-bd" id="detailBody"></div>
+</dialog>
+
+<script src="../data/lessons.js"></script>
+<script src="../data/config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

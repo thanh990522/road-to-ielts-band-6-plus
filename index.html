@@ -78,7 +78,7 @@ try{const t=localStorage.getItem('rti-theme'); if(t) document.documentElement.da
     <div class="block-head head-row">
       <div>
         <h2 id="me-h">Tiến độ của <span id="meName">bạn</span></h2>
-        <p class="muted">Ghi lại khi bạn bấm <b>Check</b> ở bài điền từ, <b>Submit</b> ở bài test và trả lời hết bộ Review. Lưu trên trình duyệt của máy này.</p>
+        <p class="muted">Ghi lại khi bạn bấm <b>Check</b> ở bài điền từ, <b>Submit</b> ở bài test và trả lời hết bộ Review. <span class="sync" id="syncState"></span></p>
       </div>
       <div class="head-actions">
         <button class="btn-sm" id="copyReport" type="button">
@@ -163,6 +163,7 @@ try{const t=localStorage.getItem('rti-theme'); if(t) document.documentElement.da
 </footer>
 
 <script src="data/lessons.js"></script>
+<script src="data/config.js"></script>
 <script src="assets/rti-core.js"></script>
 <script src="assets/site.js"></script>
 </body>

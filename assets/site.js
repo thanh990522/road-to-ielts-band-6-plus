@@ -28,10 +28,12 @@
   ICON.copy = '<rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>';
   const HW_TXT = { open:'Đang mở', closed:'Đã đóng', soon:'Sắp có' };
   const hwButton = (x, cls) => {
-    const st = (x.homework && x.homework.status) || 'soon';
+    const st = (window.RTI ? RTI.lessonState(x).homework.status : (x.homework && x.homework.status)) || 'soon';
     return `<a class="${cls} hw-${st}" href="homework/?lesson=${encodeURIComponent(x.slug)}">${svg('hw')}Homework<small>${HW_TXT[st] || HW_TXT.soon}</small></a>`;
   };
-  const statusChip = st =>`<span class="chip st-${st}">${svg(STATUS[st].ic)}${STATUS[st].t}</span>`;
+  ICON.lock = '<rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>';
+  const lockChip = `<span class="chip st-locked"><svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICON.lock}</svg>Tạm khoá</span>`;
+  const statusChip = st => `<span class="chip st-${st}">${svg(STATUS[st].ic)}${STATUS[st].t}</span>`;
   const strip = s => s.replace(/^(P\d|Part \d)\s+/,'');
 
   /* ---------- hero numbers ---------- */
@@ -45,6 +47,8 @@
 
   /* ---------- featured: newest published lesson ---------- */
   const latest = pub.slice().sort((a,b)=>String(b.publishedAt||'').localeCompare(String(a.publishedAt||'')) || b.n-a.n)[0];
+  const isOpen = x => !window.RTI || RTI.lessonState(x).open;
+  function renderFeatured(){
   if(latest){
     $('#heroCta').href = latest.path;
     const mod = (k,name,detail) => `<li><span class="ic t-${k}">${svg(k)}</span><div><b>${name}</b><span>${esc(detail)}</span></div></li>`;
@@ -53,7 +57,7 @@
       <div class="feature-main">
         <div class="feature-top">
           <span class="num">${pad(latest.n)}</span>
-          ${statusChip('published')}
+          ${isOpen(latest) ? statusChip('published') : lockChip}
           <span class="chip freq">${esc(latest.freqVi)}</span>
         </div>
         <h3>${esc(latest.topic)}</h3>
@@ -80,6 +84,8 @@
   } else {
     $('#latest').hidden = true;
   }
+  }
+  renderFeatured();
 
   /* ---------- library ---------- */
   let filter = 'all', query = '';
@@ -105,7 +111,7 @@
     return `<article class="card ${isPub?'is-pub':''}">
       <div class="card-top">
         <span class="num" aria-label="Buổi ${x.n}">${pad(x.n)}</span>
-        ${statusChip(x.status)}
+        ${isPub && !isOpen(x) ? lockChip : statusChip(x.status)}
         <span class="chip freq">${esc(x.freqVi)}</span>
       </div>
       <h3>${title}</h3>
@@ -211,7 +217,22 @@
   const switchUser = () => R.requireName({ force:true });
   $('#whoBtn').addEventListener('click', switchUser);
   $('#switchBtn').addEventListener('click', switchUser);
-  if(R){ R.onChange(paintProgress); R.requireName(); }
+  if(R){
+    R.onChange(paintProgress); R.requireName();
+    /* đọc đóng/mở bài và homework từ Google Sheet (nếu đã cấu hình) rồi vẽ lại */
+    R.loadConfig().then(cfg => { if(cfg){ renderFeatured(); render(); } });
+    paintSync(); R.onChange(paintSync);
+  }
+  function paintSync(){
+    const el = $('#syncState'); if(!el || !R) return;
+    if(!R.endpoint){ el.textContent = 'Lưu trên trình duyệt của máy này.'; return; }
+    const i = R.syncInfo();
+    const t = i.at ? new Date(i.at).toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit'}) : '';
+    el.textContent = i.state === 'error' ? `Chưa gửi được lên máy chủ (${i.pending} mục đang chờ), sẽ thử lại.`
+      : i.state === 'sending' ? 'Đang đồng bộ với giáo viên…'
+      : i.pending ? `${i.pending} mục đang chờ gửi.` : `Đã đồng bộ với giáo viên${t ? ' lúc ' + t : ''}.`;
+    el.dataset.state = i.state;
+  }
 
   document.querySelectorAll('#filters button').forEach(b => b.addEventListener('click', () => {
     filter = b.dataset.f;

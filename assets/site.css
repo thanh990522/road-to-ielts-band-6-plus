@@ -4,7 +4,7 @@
   --bg:#f3f8f7; --surface:#ffffff; --surface-2:#f8fbfb; --fg:#17292b; --muted:#4f6a6e; --line:#d6e5e3;
   --accent:#0d7277; --accent-hover:#0a5d61; --accent-soft:#e0f2f0;
   --hero:#0a4f54; --hero-2:#0d6b70; --on-hero:#ffffff; --sun:#ffc53d; --coral:#ff7a59; --ink:#163235;
-  --ok:#1d7a4a; --ok-soft:#e5f4ec; --warn:#8a5a00; --warn-soft:#fff3d6; --plan:#55657a; --plan-soft:#eef1f5;
+  --ok:#1d7a4a; --ok-soft:#e5f4ec; --bad:#c2412f; --bad-soft:#fdece8; --warn:#8a5a00; --warn-soft:#fff3d6; --plan:#55657a; --plan-soft:#eef1f5;
   --c-l:#0d7277; --c-l-soft:#d8f0ed; --c-r:#b4432a; --c-r-soft:#ffe3da;
   --c-w:#8a5a00; --c-w-soft:#fff0c7; --c-s:#5a4bd6; --c-s-soft:#e7e3ff; --c-v:#1d7a4a; --c-v-soft:#e5f4ec;
   --shadow:0 1px 2px rgba(16,42,44,.06),0 6px 20px -8px rgba(16,42,44,.16);
@@ -18,7 +18,7 @@
   --bg:#0f1a1b; --surface:#162425; --surface-2:#1a2a2b; --fg:#e3eeed; --muted:#9db4b7; --line:#28393b;
   --accent:#5fd0c7; --accent-hover:#7fdcd5; --accent-soft:#173a3a;
   --hero:#08393d; --hero-2:#0b4f53; --sun:#ffcf5c; --coral:#ff8a6c;
-  --ok:#5cc28c; --ok-soft:#173326; --warn:#f0c060; --warn-soft:#3a2f17; --plan:#a9b6c6; --plan-soft:#222d36;
+  --ok:#5cc28c; --ok-soft:#173326; --bad:#f08a76; --bad-soft:#3b1f1a; --warn:#f0c060; --warn-soft:#3a2f17; --plan:#a9b6c6; --plan-soft:#222d36;
   --c-l:#5fd0c7; --c-l-soft:#163d3b; --c-r:#ff9a80; --c-r-soft:#40261f;
   --c-w:#f0c060; --c-w-soft:#3d3418; --c-s:#a497ff; --c-s-soft:#29264a; --c-v:#5cc28c; --c-v-soft:#173326;
   --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px -8px rgba(0,0,0,.5);
@@ -28,7 +28,7 @@
   --bg:#0f1a1b; --surface:#162425; --surface-2:#1a2a2b; --fg:#e3eeed; --muted:#9db4b7; --line:#28393b;
   --accent:#5fd0c7; --accent-hover:#7fdcd5; --accent-soft:#173a3a;
   --hero:#08393d; --hero-2:#0b4f53; --sun:#ffcf5c; --coral:#ff8a6c;
-  --ok:#5cc28c; --ok-soft:#173326; --warn:#f0c060; --warn-soft:#3a2f17; --plan:#a9b6c6; --plan-soft:#222d36;
+  --ok:#5cc28c; --ok-soft:#173326; --bad:#f08a76; --bad-soft:#3b1f1a; --warn:#f0c060; --warn-soft:#3a2f17; --plan:#a9b6c6; --plan-soft:#222d36;
   --c-l:#5fd0c7; --c-l-soft:#163d3b; --c-r:#ff9a80; --c-r-soft:#40261f;
   --c-w:#f0c060; --c-w-soft:#3d3418; --c-s:#a497ff; --c-s-soft:#29264a; --c-v:#5cc28c; --c-v-soft:#173326;
   --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px -8px rgba(0,0,0,.5);
@@ -162,6 +162,9 @@ main{padding-bottom:40px}
 .st-published{background:var(--ok-soft);color:var(--ok)}
 .st-coming{background:var(--warn-soft);color:var(--warn)}
 .st-planned{background:var(--plan-soft);color:var(--plan)}
+.st-locked{background:var(--bad-soft);color:var(--bad)}
+.sync[data-state="error"]{color:var(--bad);font-weight:600}
+.sync[data-state="ok"]{color:var(--ok)}
 .freq{background:transparent;color:var(--muted);border:1px solid var(--line);font-weight:600}
 .card h3{font-size:19px;font-weight:700}
 .card h3 a{color:inherit;text-decoration:none}
