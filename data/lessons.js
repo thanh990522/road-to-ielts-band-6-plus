@@ -158,9 +158,9 @@ window.LESSONS = [
    "P4 Lecture: why railways were reopened"
   ],
   "reading": [
-   "P1 The effects of tourism on a coastal town",
-   "P2 Is cheap flying worth the cost?",
-   "P3 Measuring how people move"
+   "P1 The Effects of Tourism on a Coastal Town",
+   "P2 Is Cheap Flying Worth the Cost?",
+   "P3 Measuring How People Move"
   ],
   "speaking": [
    "Part 1 Travel and transport",
@@ -174,9 +174,10 @@ window.LESSONS = [
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
   "homework": { "status": "soon", "path": null },
-  "status": "planned",
-  "path": null,
-  "slug": "topic-05-travel-holidays-transport"
+  "status": "published",
+  "path": "lessons/topic-05-travel-holidays-transport/",
+  "slug": "topic-05-travel-holidays-transport",
+  "publishedAt": "2026-12-07"
  },
  {
   "n": 6,
