@@ -152,19 +152,19 @@ window.LESSONS = [
   "freqVi": "Rất hay gặp",
   "grammar": "Articles · countable and uncountable nouns · the number of versus the amount of",
   "listening": [
-   "P1 Booking a coach trip",
-   "P2 A guide to a transport museum",
+   "P1 Lakeside Coach Tours: booking a day trip",
+   "P2 Northgate Transport Museum: a guide",
    "P3 A project on how students travel",
-   "P4 Lecture: why railways were reopened"
+   "P4 Lecture: closing and reopening a railway"
   ],
   "reading": [
-   "P1 The Effects of Tourism on a Coastal Town",
+   "P1 Counting the Visitors",
    "P2 Is Cheap Flying Worth the Cost?",
-   "P3 Measuring How People Move"
+   "P3 The Road That Filled Itself"
   ],
   "speaking": [
    "Part 1 Travel and transport",
-   "Part 2 Describe a journey you remember",
+   "Part 2 Describe a long journey you had",
    "Part 3 Tourism, transport and places"
   ],
   "writing": [
