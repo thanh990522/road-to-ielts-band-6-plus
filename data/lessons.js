@@ -222,19 +222,19 @@ window.LESSONS = [
   "freqVi": "Rất hay gặp",
   "grammar": "Modals of obligation and permission · deductions about the present and the past",
   "listening": [
-   "P1 Registering at a health centre",
-   "P2 A tour of a leisure centre",
+   "P1 Parkside Health Centre: registering as a new patient",
+   "P2 Westbrook Leisure Centre: a tour for new members",
    "P3 A project on sitting and health",
    "P4 Lecture: how sleep research is done"
   ],
   "reading": [
-   "P1 A public-health decision",
-   "P2 Does exercise advice actually work?",
-   "P3 Measuring well-being"
+   "P1 A Tax on Sugar",
+   "P2 Does Exercise Advice Actually Work?",
+   "P3 Measuring Well-being"
   ],
   "speaking": [
    "Part 1 Health and exercise",
-   "Part 2 Describe an activity that keeps you healthy",
+   "Part 2 Describe an activity that you do to keep healthy",
    "Part 3 Health, prevention and the state"
   ],
   "writing": [
@@ -244,9 +244,10 @@ window.LESSONS = [
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
   "homework": { "status": "soon", "path": null },
-  "status": "planned",
-  "path": null,
-  "slug": "topic-07-health-exercise-well-being"
+  "status": "published",
+  "path": "lessons/topic-07-health-exercise-well-being/",
+  "slug": "topic-07-health-exercise-well-being",
+  "publishedAt": "2026-12-17"
  },
  {
   "n": 8,

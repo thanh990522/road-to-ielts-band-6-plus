@@ -1,0 +1,1822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IELTS Topic 7 · Health, Exercise &amp; Well-being</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root{
+  --bg:#f3f8f7; --surface:#ffffff; --fg:#17292b; --muted:#557074; --line:#d6e5e3;
+  --accent:#0d7277; --accent-soft:#e0f2f0; --ok:#1d7a4a; --ok-soft:#e5f4ec; --bad:#c2412f; --bad-soft:#fdece8;
+  --warn:#8a5a00; --warn-soft:#fff3d6; --hl:#ffeaa0;
+  --hero:#0a4f54; --hero-2:#0d6b70; --on-hero:#ffffff; --sun:#ffc53d; --coral:#ff7a59; --lilac:#7c6cf0;
+  --t1:#d8f0ed; --t2:#ffe3da; --t3:#fff0c7; --t4:#e7e3ff; --ink:#163235;
+  --f-head:"Lexend","Source Sans 3","Segoe UI",sans-serif;
+  --f-body:"Source Sans 3","Segoe UI",Roboto,Arial,sans-serif;
+  --f-read:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1a1b; --surface:#162425; --fg:#e3eeed; --muted:#93acaf; --line:#27393b;
+  --accent:#5fd0c7; --accent-soft:#173a3a; --ok:#5cc28c; --ok-soft:#173326; --bad:#f08a76; --bad-soft:#3b1f1a;
+  --warn:#f0c060; --warn-soft:#3a2f17; --hl:#5a4a16;
+  --hero:#08393d; --hero-2:#0b4f53; --sun:#ffcf5c; --coral:#ff8a6c; --lilac:#a497ff;
+  --t1:#163d3b; --t2:#40261f; --t3:#3d3418; --t4:#29264a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1a1b; --surface:#162425; --fg:#e3eeed; --muted:#93acaf; --line:#27393b;
+  --accent:#5fd0c7; --accent-soft:#173a3a; --ok:#5cc28c; --ok-soft:#173326; --bad:#f08a76; --bad-soft:#3b1f1a;
+  --warn:#f0c060; --warn-soft:#3a2f17; --hl:#5a4a16;
+  --hero:#08393d; --hero-2:#0b4f53; --sun:#ffcf5c; --coral:#ff8a6c; --lilac:#a497ff;
+  --t1:#163d3b; --t2:#40261f; --t3:#3d3418; --t4:#29264a; color-scheme:dark}
+html,body{height:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.55;margin:0}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+p{margin:0}
+h2,h3,h4{font-family:var(--f-head);font-weight:600;margin:0;text-wrap:balance}
+h2{font-size:24px} h3{font-size:18px} h4{font-size:16px}
+ul{margin:0;padding-left:20px} li+li{margin-top:3px}
+
+/* ---------- banner ---------- */
+.hero{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.09) 1px,transparent 0) 0 0/22px 22px,linear-gradient(120deg,var(--hero),var(--hero-2));color:var(--on-hero);padding:14px 24px}
+.hero-in{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between}
+.hero .t{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.hero .badge{background:var(--sun);color:var(--ink);font-family:var(--f-head);font-weight:700;padding:3px 11px;border-radius:999px;font-size:14px;align-self:center}
+.hero h1{font-family:var(--f-head);font-weight:800;font-size:clamp(26px,3.6vw,38px);line-height:1.05;margin:0}
+.hero h1 .hl{background:linear-gradient(transparent 62%,var(--coral) 62%,var(--coral) 92%,transparent 92%);padding:0 4px}
+.hero .vi-t{font-family:var(--f-head);color:var(--sun);font-weight:600;font-size:17px}
+.hero .meta{font-size:14px;opacity:.9}
+.hero .tools{display:flex;gap:8px;align-items:center}
+.hero .tools button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:5px 13px;font-weight:600;font-size:14px}
+.hero .tools button:hover{background:rgba(255,255,255,.24)}
+
+/* ---------- tabs ---------- */
+nav.tabs{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs-in{display:flex;padding:0 16px}
+.tab{background:none;border:0;border-bottom:3px solid transparent;padding:9px 13px 7px;color:var(--muted);font-weight:600;white-space:nowrap;font-size:15px;display:flex;gap:7px;align-items:center}
+.tab .dot{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:inline-grid;place-items:center;font-size:14px;background:var(--surface)}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab[aria-selected="true"] .dot{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+main{padding:18px 24px 40px}
+section.pane{display:flex;flex-direction:column;gap:16px}
+.lead{color:var(--muted);margin-top:4px}
+
+/* ---------- blocks ---------- */
+.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+.box>*+*{margin-top:12px}
+.tag{align-self:flex-start;display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:3px 9px;border-radius:5px}
+.tag.sun{color:var(--warn);background:var(--warn-soft)}
+.tag.coral{color:#a2402a;background:var(--t2)}
+.row{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.sub{font-family:var(--f-head);font-size:13px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.stack{display:flex;flex-direction:column;gap:16px;min-width:0}
+.side{display:grid;grid-template-columns:minmax(300px,420px) minmax(0,1fr);gap:16px;align-items:start}
+.side>.sticky{position:sticky;top:62px;max-height:calc(100vh - 78px);overflow:auto;display:flex;flex-direction:column;gap:14px}
+.callout.srcline{border-left-color:var(--lilac);background:var(--surface);font-size:13.5px;color:var(--muted)}
+.hero .tools .home{background:var(--sun);color:var(--ink);border-radius:999px;padding:5px 13px;font-weight:700;font-size:14px;text-decoration:none}
+.hero .tools .home:hover{filter:brightness(1.06)}
+.critbox>summary{cursor:pointer;font-family:var(--f-head);font-weight:700;font-size:17px;list-style-position:inside}
+.critbox[open]>summary{margin-bottom:10px}
+table.crit td{vertical-align:top;font-size:14px;line-height:1.55}
+table.crit td.q6{background:#fff8e6} table.crit td.q7{background:#eef7f1}
+table.crit .cm{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);color:var(--ok)}
+.target{font-size:13px;font-weight:700;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.exheader{flex-wrap:wrap;gap:8px}
+.chartbox{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 10px 6px;margin-top:12px}
+.srcnote{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:9px;line-height:1.5}
+.srcnote b{font-family:var(--f-head);color:var(--fg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{border:1px solid var(--line);background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 10px;font-size:14px;font-weight:600}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.mini{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--surface)}
+.mini b{display:block;color:var(--accent)} .mini span{font-size:12px;color:var(--muted)} .mini p{font-size:14px;margin-top:4px}
+
+/* ---------- sub-tabs ---------- */
+.subtabs{display:flex;gap:8px;flex-wrap:wrap}
+.subtabs button{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:6px 16px;font-weight:600;display:inline-flex;gap:8px;align-items:center}
+.subtabs button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.subtabs button .cnt{font-size:12px;opacity:.8}
+/* second level: steps inside one part */
+.steps{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--surface);flex-wrap:wrap;max-width:100%}
+.steps button{border:0;background:transparent;color:var(--muted);border-radius:999px;padding:6px 15px 6px 7px;font-weight:600;font-size:14.5px;display:inline-flex;gap:8px;align-items:center}
+.steps button b{flex:none;width:21px;height:21px;border-radius:50%;background:var(--bg);border:1px solid var(--line);color:var(--muted);display:grid;place-items:center;font-size:12px}
+.steps button:hover{color:var(--fg)}
+.steps button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
+.steps button[aria-pressed="true"] b{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.steps button.done b{background:var(--ok);border-color:var(--ok);color:#fff}
+.audiobar{position:sticky;top:58px;z-index:12}
+.audiobar .player{box-shadow:0 3px 12px rgba(0,0,0,.08)}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+td.num{color:var(--muted);font-variant-numeric:tabular-nums;width:36px}
+.word{font-weight:700}
+.snum{display:inline-grid;place-items:center;width:19px;height:19px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:11.5px;margin-right:7px;vertical-align:1px}
+.ex{font-family:var(--f-read);font-style:italic;color:var(--muted);font-size:14.5px}
+.pos{color:var(--muted);font-size:13px;margin-left:4px;font-style:italic}
+.vn{filter:blur(5px);cursor:pointer;transition:filter .2s;user-select:none}
+.vn.show,.reveal-all .vn{filter:none;user-select:auto}
+
+/* ---------- exercises ---------- */
+.exheader{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between}
+.score{font-family:var(--f-head);font-weight:700;background:var(--sun);color:var(--ink);border-radius:999px;padding:4px 13px;font-size:14px;white-space:nowrap}
+.score.good{background:var(--ok);color:#fff}
+.score.bad{background:var(--bad);color:#fff}
+.btn{border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:999px;padding:6px 16px;font-weight:600;font-size:14.5px}
+.btn.ghost{background:var(--surface);color:var(--accent)}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.btn:disabled{opacity:.5;cursor:default}
+.bank{display:flex;flex-wrap:wrap;gap:8px;padding:11px;border:2px dashed var(--line);border-radius:12px;background:var(--bg)}
+.tok{border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:5px 14px;font-weight:600;font-size:15px;cursor:grab;user-select:none}
+.tok.sel{background:var(--accent);color:#fff}
+.tok.used{opacity:.25;pointer-events:none}
+.gapline{font-size:16px;line-height:2.3}
+.gap{display:inline-flex;align-items:center;justify-content:center;min-width:120px;height:33px;margin:0 3px;border-bottom:2.5px dashed var(--accent);background:var(--accent-soft);border-radius:6px 6px 0 0;font-weight:700;color:var(--accent);cursor:pointer;padding:0 8px;vertical-align:middle}
+.gap.hot{background:var(--warn-soft);border-color:var(--warn)}
+.gap.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok);border-bottom-style:solid}
+.gap.no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);border-bottom-style:solid}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{border:1.5px solid var(--line);background:var(--surface);color:var(--fg);border-radius:8px;padding:6px 13px;font-size:15px;text-align:left}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.opt.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok);font-weight:700}
+.opt.no{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.qrow{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--surface)}
+.qrow+.qrow{margin-top:8px}
+.qrow .qh{display:flex;gap:10px;align-items:flex-start}
+.qn{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:13px}
+.qrow.ok .qn{background:var(--ok);color:#fff} .qrow.no .qn{background:var(--bad);color:#fff}
+.qbody{flex:1;min-width:0}
+.ti{border:1.5px solid var(--line);border-radius:8px;padding:5px 10px;font-size:15px;font-weight:600;color:var(--fg);background:var(--surface);min-width:170px}
+.ti.ok{border-color:var(--ok);background:var(--ok-soft)} .ti.no{border-color:var(--bad);background:var(--bad-soft)}
+.fb{display:none;margin-top:8px;border-top:1px dashed var(--line);padding-top:8px;font-size:14.5px}
+.qrow.marked .fb{display:block}
+.fb .ans{font-weight:700;color:var(--ok)}
+.fb .why{color:var(--muted);margin-top:3px}
+.locate{border:1px solid var(--lilac);color:var(--lilac);background:var(--surface);border-radius:999px;padding:2px 11px;font-size:13px;font-weight:600;margin-top:6px}
+.locate:hover{background:var(--t4)}
+mark.find{background:var(--hl);color:var(--fg);border-radius:3px;padding:0 2px}
+mark.find.flash{animation:fl 1.4s ease-out}
+@keyframes fl{0%{background:var(--coral);color:#fff}100%{background:var(--hl)}}
+
+/* ---------- reading / listening split ---------- */
+.split{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:16px;align-items:start}
+.passage{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px;max-height:calc(100vh - 150px);overflow:auto;position:sticky;top:62px}
+.passage.flow{max-height:none;overflow:visible;position:static}
+.passage h3{font-family:var(--f-head);margin-bottom:4px}
+.passage .ptxt{font-family:var(--f-read);font-size:16.5px;line-height:1.72}
+.passage .ptxt p{margin-top:12px}
+.passage .pl{font-weight:700;font-family:var(--f-head);color:var(--accent);margin-right:6px}
+.qpanel{display:flex;flex-direction:column;gap:12px;min-width:0}
+.rub{font-size:14.5px;background:var(--accent-soft);border-radius:8px;padding:8px 12px;color:var(--accent);font-weight:600}
+.player{display:flex;flex-wrap:wrap;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:11px 13px;background:var(--surface)}
+.player audio{height:38px;flex:1;min-width:240px}
+.dl{border:1px solid var(--accent);color:var(--accent);background:var(--surface);border-radius:999px;padding:5px 14px;font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
+.dl:hover{background:var(--accent-soft)}
+.tscript{font-family:var(--f-read);font-size:16px;line-height:1.7}
+.tscript p{margin-top:10px}
+.tscript .spk{font-family:var(--f-head);font-weight:700;color:var(--accent);margin-right:5px}
+.locked{display:grid;place-items:center;text-align:center;gap:8px;min-height:220px;color:var(--muted);border:2px dashed var(--line);border-radius:12px;padding:24px}
+
+/* ---------- speaking ---------- */
+.mdl{border:1px solid var(--line);border-left:5px solid var(--ok);border-radius:10px;background:var(--ok-soft);padding:13px 15px;font-size:15.5px;line-height:1.75}
+.mdl p+p{margin-top:11px}
+.hv{background:#ffeaa0;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #e0a800}
+.hg{background:#d3f3e0;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #1d7a4a}
+.ht{background:#d9e6ff;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #1d4ed8}
+:root[data-theme="dark"] .hv,@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hv{color:#20150a}}
+.legend{display:flex;flex-wrap:wrap;gap:8px}
+.legend button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 12px;font-size:13.5px;font-weight:600;color:var(--fg);display:inline-flex;gap:7px;align-items:center}
+.legend button i{width:15px;height:15px;border-radius:4px;display:inline-block}
+.legend button.off{opacity:.42;text-decoration:line-through}
+.noV .hv,.noG .hg,.noT .ht{background:transparent;box-shadow:none}
+.kw{display:flex;flex-wrap:wrap;gap:6px}
+.kw span{border:1px dashed var(--accent);color:var(--accent);border-radius:8px;padding:3px 10px;font-size:14px;font-weight:600}
+.fw{display:flex;flex-direction:column;gap:7px;counter-reset:fwc}
+.fwr{display:grid;grid-template-columns:168px minmax(0,1fr);gap:6px 12px;align-items:start;padding:8px 0;border-top:1px dashed var(--line)}
+.fwr:first-child{border-top:0}
+.fwm{font-family:var(--f-head);font-weight:700;font-size:14px;color:var(--accent);display:flex;gap:7px;align-items:baseline}
+.fwm b{counter-increment:fwc;flex:none;width:21px;height:21px;border-radius:50%;background:var(--accent);color:var(--surface);display:grid;place-items:center;font-size:12px}
+.fwm b::before{content:counter(fwc)}
+.fwr .kw span{background:var(--surface)}
+.bl{display:flex;flex-direction:column;gap:5px;font-size:15px}
+.bl>div{display:grid;grid-template-columns:16px minmax(0,1fr);gap:8px}
+.bl>div::before{content:"\25B8";color:var(--accent);font-weight:700}
+
+/* ---------- writing ---------- */
+.blurbox{position:relative}
+.blurbox .cover{position:absolute;inset:0;display:grid;place-items:center;background:color-mix(in srgb,var(--surface) 72%,transparent);backdrop-filter:blur(6px);border-radius:10px;cursor:pointer;font-weight:700;color:var(--accent);text-align:center;padding:14px;z-index:2}
+.blurbox.open .cover{display:none}
+.datatable td{font-variant-numeric:tabular-nums}
+.prompt{background:var(--accent-soft);border-left:6px solid var(--accent);border-radius:10px;padding:13px 16px;font-size:16px;line-height:1.6}
+.prompt b{display:block;margin-top:6px}
+
+/* ---------- review ---------- */
+.rvgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(32px,1fr));gap:5px}
+.rvgrid button{border:1px solid var(--line);background:var(--surface);border-radius:7px;padding:4px 0;font-size:13px;font-weight:700;color:var(--muted)}
+.rvgrid button.done{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.rvgrid button.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok)}
+.rvgrid button.no{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.bar{height:9px;border-radius:999px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+
+@media (max-width:1000px){
+  .split{grid-template-columns:1fr}
+  .passage{position:static;max-height:none}
+  .side{grid-template-columns:1fr}
+  .side>.sticky{position:static;max-height:none}
+  }
+@media print{nav.tabs,.hero .tools{display:none}}
+.player.tts{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.tts-rate{font-size:14px;color:var(--muted);display:flex;gap:6px;align-items:center}
+.tts-st{font-size:14px;font-weight:600;color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="t">
+      <span class="badge">Topic 7</span>
+      <h1>Health, Exercise &amp; <span class="hl">Well-being</span></h1>
+      <span class="vi-t">Listening · Reading · Writing · Speaking · Review</span>
+    </div>
+    <div class="tools">
+      <a class="home" href="../../" title="Về thư viện bài dạy">← Thư viện</a>
+      <button id="revealAll" type="button">👁 Show Vietnamese</button>
+      <button id="themeBtn" type="button">🌓 Theme</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs"><div class="tabs-in" id="tabbar" role="tablist"></div></nav>
+
+<main>
+  <section class="pane" id="pane-listening" role="tabpanel"></section>
+  <section class="pane" id="pane-reading" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-writing" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-speaking" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-review" role="tabpanel" hidden></section>
+</main>
+<script>
+/* ===================================================================
+   ENGINE — vocabulary tables, gap-fill drills, skill tests, players
+   Nothing here is topic-specific: it renders whatever is in DATA.
+   =================================================================== */
+const $  = (s,r)=> (r||document).querySelector(s);
+const $$ = (s,r)=> [...(r||document).querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm = s => String(s).toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9'\s%.-]/g,' ').replace(/\s+/g,' ').trim();
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=(Math.random()*(i+1))|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+
+/* ---------- theme + global reveal ---------- */
+$('#themeBtn').onclick = ()=>{
+  const r=document.documentElement;
+  const dark = r.getAttribute('data-theme')==='dark' || (!r.getAttribute('data-theme') && matchMedia('(prefers-color-scheme:dark)').matches);
+  r.setAttribute('data-theme', dark?'light':'dark');
+};
+$('#revealAll').onclick = e=>{
+  document.body.classList.toggle('reveal-all');
+  e.target.textContent = document.body.classList.contains('reveal-all') ? '🙈 Hide Vietnamese' : '👁 Show Vietnamese';
+};
+document.addEventListener('click',e=>{ const v=e.target.closest('.vn'); if(v) v.classList.toggle('show'); });
+
+/* ---------- vocabulary table (word · part of speech · Vietnamese) ---------- */
+function vocabTable(words){
+  return `<div class="box">
+    <div class="exheader"><h3>📚 Pre-teach vocabulary · ${words.length} items</h3>
+      <span class="sub">tap a blurred cell for the Vietnamese</span></div>
+    <div class="tablewrap"><table><thead><tr>
+      <th style="width:34px">#</th><th style="width:46%">Word / phrase</th><th>Vietnamese meaning</th>
+    </tr></thead><tbody>
+    ${words.map((w,i)=>`<tr>
+      <td class="num">${i+1}</td>
+      <td><span class="word">${esc(w.w)}</span>${w.pos?`<span class="pos">${esc(w.pos)}</span>`:''}</td>
+      <td><span class="vn">${esc(w.vn)}</span></td></tr>`).join('')}
+    </tbody></table></div></div>`;
+}
+
+/* ---------- drill: gap fill with a shuffled word bank ---------- */
+function exBank(ex,id){
+  const toks = shuffle(ex.words);
+  const items = shuffle(ex.items.map((it,i)=>({it,i})));
+  return `<div class="box" data-ex="${id}" data-kind="bank">
+    <div class="exheader"><h4>${esc(ex.title)}</h4><span class="score" data-sc>0 / ${items.length}</span></div>
+    <p class="lead">${esc(ex.instr)}</p>
+    <div class="bank">${toks.map(w=>`<span class="tok" draggable="true" data-w="${esc(w)}">${esc(w)}</span>`).join('')}</div>
+    <div class="gapline">${items.map((o,i)=>`<div style="margin-top:6px"><b style="color:var(--accent)">${i+1}.</b> ${esc(o.it.t).replace('___',`<span class="gap" data-ans="${esc(o.it.a)}"></span>`)}</div>`).join('')}</div>
+    <div class="row"><button class="btn" data-check type="button">✓ Check</button><button class="btn ghost" data-reveal type="button">Show answers</button><button class="btn ghost" data-reset type="button">Reset</button></div>
+  </div>`;
+}
+function wireBank(box){
+  const gaps=$$('.gap',box), toks=$$('.tok',box), sc=$('[data-sc]',box);
+  let sel=null;
+  const sync=()=>{ const used=gaps.map(g=>g.dataset.tok).filter(Boolean);
+    toks.forEach(t=>t.classList.toggle('used', used.includes(t.dataset.w))); };
+  const put=(tok,gap)=>{ gap.dataset.tok=tok.dataset.w; gap.textContent=tok.dataset.w; gap.classList.remove('ok','no','hot');
+    toks.forEach(t=>t.classList.remove('sel')); sel=null; gaps.forEach(g=>g.classList.remove('hot')); sync(); };
+  box.addEventListener('click',e=>{
+    const t=e.target.closest('.tok');
+    if(t){ toks.forEach(x=>x!==t&&x.classList.remove('sel')); t.classList.toggle('sel'); sel=t.classList.contains('sel')?t:null;
+      gaps.forEach(g=>g.classList.toggle('hot',!!sel)); return; }
+    const g=e.target.closest('.gap');
+    if(g){ if(sel){put(sel,g);return;} if(g.dataset.tok){delete g.dataset.tok;g.textContent='';g.classList.remove('ok','no');sync();} }
+  });
+  box.addEventListener('dragstart',e=>{const t=e.target.closest('.tok'); if(t)e.dataTransfer.setData('text/plain',t.dataset.w);});
+  gaps.forEach(g=>{ g.addEventListener('dragover',e=>{e.preventDefault();g.classList.add('hot');});
+    g.addEventListener('dragleave',()=>g.classList.remove('hot'));
+    g.addEventListener('drop',e=>{e.preventDefault();const t=toks.find(x=>x.dataset.w===e.dataTransfer.getData('text/plain')); if(t)put(t,g);}); });
+  const score=()=>{ let n=0; gaps.forEach(g=>{ g.classList.remove('ok','no'); if(!g.dataset.tok)return;
+      const ok=norm(g.dataset.tok)===norm(g.dataset.ans); g.classList.add(ok?'ok':'no'); if(ok)n++; });
+    sc.textContent=`${n} / ${gaps.length}`; sc.classList.toggle('good',n===gaps.length);
+    sc.classList.toggle('bad',n<gaps.length&&gaps.some(g=>g.classList.contains('no'))); };
+  $('[data-check]',box).onclick=score;
+  $('[data-reveal]',box).onclick=()=>{ gaps.forEach(g=>{g.dataset.tok=g.dataset.ans;g.textContent=g.dataset.ans;g.classList.remove('no');g.classList.add('ok');}); sync();
+    sc.textContent=`${gaps.length} / ${gaps.length}`; sc.classList.add('good'); };
+  $('[data-reset]',box).onclick=()=>{ gaps.forEach(g=>{delete g.dataset.tok;g.textContent='';g.className='gap';}); sc.textContent=`0 / ${gaps.length}`; sc.className='score'; sync(); };
+}
+/* one pre-teach block = vocabulary table + one shuffled gap-fill drill */
+function preteach(pt, id){ return vocabTable(pt.words) + exBank(pt.drill, id); }
+
+/* ===================================================================
+   SECOND-LEVEL TABS — the steps inside one part
+   =================================================================== */
+function steps(key, items){
+  return `<div class="steps" data-steps="${key}" role="tablist">${items.map((s,i)=>
+      `<button type="button" role="tab" data-k="${i}" aria-pressed="${i===0}"><b>${i+1}</b>${s.tab}</button>`).join('')}
+    </div>
+    ${items.map((s,i)=>`<div class="stack" data-kp="${key}:${i}"${i?' hidden':''}>${s.html}</div>`).join('')}`;
+}
+function openStep(key, idx, scroll){
+  const bar=document.querySelector(`.steps[data-steps="${key}"]`); if(!bar) return;
+  $$('button',bar).forEach(b=>b.setAttribute('aria-pressed', b.dataset.k===String(idx)));
+  $$(`[data-kp^="${key}:"]`).forEach(p=>p.hidden = p.dataset.kp!==`${key}:${idx}`);
+  if(scroll && bar.getBoundingClientRect().top<58) bar.scrollIntoView({behavior:'smooth',block:'center'});
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.steps button'); if(!b)return;
+  openStep(b.closest('.steps').dataset.steps, b.dataset.k, true);
+});
+/* make an element visible whatever tab it is parked on */
+function revealPanel(el){
+  let p=el.closest('[data-kp]');
+  while(p){ const [key,idx]=p.dataset.kp.split(':'); openStep(key, idx, false);
+    p = p.parentElement && p.parentElement.closest('[data-kp]'); }
+  const sp=el.closest('[data-sp]');
+  if(sp && sp.hidden){ const pane=sp.closest('.pane');
+    $$('button',$('.subtabs',pane)).forEach(b=>b.setAttribute('aria-pressed', b.dataset.s===sp.dataset.sp));
+    $$('[data-sp]',pane).forEach(x=>x.hidden = x!==sp); }
+}
+
+/* ===================================================================
+   SKILL TEST RUNNER  (Reading passages / Listening parts)
+   =================================================================== */
+function renderGroups(groups, ctxId){
+  let html='', n=0;
+  groups.forEach(g=>{
+    const from = g.from;
+    html += `<div class="rub">${esc(g.instr)}</div>`;
+    if(g.kind==='match' && g.options){
+      html += `<div class="box" style="padding:12px"><div class="chips">${g.options.map(o=>`<span><b>${esc(o.k)}</b> &nbsp;${esc(o.label)}</span>`).join('')}</div></div>`;
+    }
+    g.items.forEach((it,ii)=>{
+      const qid = `${ctxId}-q${from+ii}`;
+      const find = it.find ? ` data-find="${esc(it.find)}"` : '';
+      let input='';
+      if(g.kind==='mcq') input = `<div class="opts" style="margin-top:7px">${it.opts.map((o,j)=>`<button class="opt" data-o="${String.fromCharCode(65+j)}" type="button">${String.fromCharCode(65+j)}. ${esc(o)}</button>`).join('')}</div>`;
+      else if(g.kind==='tfng'||g.kind==='ynng'){
+        const set = g.kind==='tfng'?['TRUE','FALSE','NOT GIVEN']:['YES','NO','NOT GIVEN'];
+        input = `<div class="opts" style="margin-top:7px">${set.map(o=>`<button class="opt" data-o="${o}" type="button">${o}</button>`).join('')}</div>`;
+      } else if(g.kind==='match'){
+        input = `<div class="opts" style="margin-top:7px">${g.options.map(o=>`<button class="opt" data-o="${esc(o.k)}" type="button">${esc(o.k)}</button>`).join('')}</div>`;
+      } else {
+        input = `<div style="margin-top:7px"><input class="ti" type="text" autocomplete="off" placeholder="type your answer"></div>`;
+      }
+      html += `<div class="qrow" id="${qid}" data-ans="${esc(Array.isArray(it.a)?it.a[0]:it.a)}" data-all="${esc((Array.isArray(it.a)?it.a:[it.a]).join('|'))}" data-kind="${g.kind}"${find}>
+        <div class="qh"><span class="qn">${from+ii}</span><div class="qbody">
+          <p>${it.q?esc(String(it.q).replace(/^\s*\d+[.)]\s*/,'')):''}</p>${input}
+          <div class="fb"><div><span class="ans"></span></div><div class="why">${esc(it.why||'')}</div>
+          ${it.find?`<button class="locate" type="button">🔎 Locate in text</button>`:''}</div>
+        </div></div></div>`;
+      n++;
+    });
+  });
+  return {html, n};
+}
+
+function wireTest(panel, srcSel, lockBtnSel){
+  const rows = $$('.qrow',panel);
+  const src = $(srcSel);
+  rows.forEach(r=>{
+    $$('.opt',r).forEach(o=>o.onclick=()=>{ if(r.classList.contains('marked'))return;
+      $$('.opt',r).forEach(x=>x.classList.remove('pick')); o.classList.add('pick'); });
+  });
+  const markAll = ()=>{
+    let n=0;
+    rows.forEach(r=>{
+      const all = r.dataset.all.split('|').map(norm);
+      let given='';
+      const pick=$('.opt.pick',r); const inp=$('.ti',r);
+      if(pick) given=pick.dataset.o; else if(inp) given=inp.value;
+      const ok = given!=='' && all.includes(norm(given));
+      r.classList.add('marked', ok?'ok':'no'); if(ok)n++;
+      $$('.opt',r).forEach(o=>{ o.disabled=true;
+        if(all.includes(norm(o.dataset.o))) o.classList.add('ok');
+        else if(pick===o) o.classList.add('no'); });
+      if(inp){ inp.disabled=true; inp.classList.add(ok?'ok':'no'); }
+      $('.ans',r).textContent = 'Answer: ' + r.dataset.all.split('|').join('  /  ');
+    });
+    return n;
+  };
+  const sc=$('[data-score]',panel), btn=$('[data-submit]',panel);
+  btn.onclick=()=>{
+    const n=markAll();
+    sc.textContent=`${n} / ${rows.length} correct`;
+    sc.classList.add(n>=Math.ceil(rows.length*0.65)?'good':'bad');
+    btn.disabled=true;
+    const locked=src&&$('[data-locked]',src); if(locked) locked.remove();
+    const after=src&&$('[data-afterlock]',src); if(after) after.hidden=false;
+    if(lockBtnSel){ const lb=$(lockBtnSel); if(lb){ lb.classList.add('done'); lb.lastChild.textContent=' Transcript'; } }
+    panel.scrollIntoView({behavior:'smooth',block:'start'});
+  };
+  const reset=$('[data-reset-test]',panel);
+  if(reset) reset.onclick=()=>{ rows.forEach(r=>{ r.classList.remove('marked','ok','no');
+      $$('.opt',r).forEach(o=>{o.disabled=false;o.classList.remove('ok','no','pick');});
+      const i=$('.ti',r); if(i){i.disabled=false;i.value='';i.classList.remove('ok','no');} });
+    sc.textContent=''; sc.className='score'; btn.disabled=false; };
+  // locate + highlight the supporting line in the passage / transcript
+  panel.addEventListener('click',e=>{
+    const b=e.target.closest('.locate'); if(!b)return;
+    const row=b.closest('.qrow'); const needle=row.dataset.find; if(!needle)return;
+    if(!src)return;
+    if($('[data-locked]',src)){ b.textContent='submit first'; return; }
+    revealPanel(src);
+    $$('mark.find',src).forEach(m=>m.replaceWith(document.createTextNode(m.textContent)));
+    src.normalize();
+    const walk=document.createTreeWalker(src,NodeFilter.SHOW_TEXT);
+    const nodes=[]; let t; while((t=walk.nextNode())) nodes.push(t);
+    const full=nodes.map(x=>x.nodeValue).join('');
+    const idx=full.indexOf(needle);
+    if(idx<0){ b.textContent='not found'; return; }
+    let pos=0, started=false, left=needle.length;
+    for(const node of nodes){
+      const len=node.nodeValue.length;
+      if(!started && idx<pos+len){
+        const s=idx-pos, e=Math.min(len,s+left);
+        const range=document.createRange(); range.setStart(node,s); range.setEnd(node,e);
+        const m=document.createElement('mark'); m.className='find flash';
+        try{ range.surroundContents(m); }catch(_){}
+        left-=(e-s); started=true;
+        if(left<=0){ m.scrollIntoView({behavior:'smooth',block:'center'}); break; }
+      } else if(started){
+        const e=Math.min(len,left);
+        const range=document.createRange(); range.setStart(node,0); range.setEnd(node,e);
+        const m=document.createElement('mark'); m.className='find flash';
+        try{ range.surroundContents(m); }catch(_){}
+        left-=e; if(left<=0){ m.scrollIntoView({behavior:'smooth',block:'center'}); break; }
+      }
+      pos+=len;
+    }
+  });
+}
+
+/* ---------- audio player + download link ----------
+   HAS_MP3=false: no recorded audio yet, so the browser reads the transcript
+   aloud (Web Speech API). Put audio/lp1.mp3 … lp4.mp3 in place and set it to true. */
+const HAS_MP3 = false;
+function audioSlot(id){
+  const f = `audio/${id}.mp3`;
+  if(HAS_MP3) return `<div class="player">
+    <audio controls preload="metadata" src="${f}"></audio>
+    <a class="dl" href="${f}" download="IELTS_Topic07_${id}.mp3">⬇ Download mp3</a>
+  </div>`;
+  const ok = 'speechSynthesis' in window;
+  return `<div class="player tts" data-tts="${id}">
+    <button class="btn" type="button" data-tts-play ${ok?'':'disabled'}>▶ Play</button>
+    <button class="btn ghost" type="button" data-tts-stop ${ok?'':'disabled'}>■ Stop</button>
+    <label class="tts-rate">Speed <select data-tts-rate><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.1">1.1×</option></select></label>
+    <span class="tts-st" data-tts-st>${ok?'Ready':'This browser cannot read text aloud — try Chrome, Edge or Safari.'}</span>
+    <p class="ex" style="flex-basis:100%;margin:0">🔊 Chưa có file mp3 cho bài này: trình duyệt sẽ đọc transcript bằng giọng máy (chất lượng giọng tuỳ thiết bị). Hãy nghe một lần như thi thật rồi mới mở transcript.</p>
+  </div>`;
+}
+const TTS = (()=>{
+  if(!('speechSynthesis' in window)) return null;
+  const synth = window.speechSynthesis;
+  let voices=[], run=null;
+  const load=()=>{ voices = synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang)); };
+  load(); if(synth.onvoiceschanged!==undefined) synth.onvoiceschanged=load;
+  const pick=(i)=>{ const gb=voices.filter(v=>/GB/i.test(v.lang)), pool=(gb.length>=2?gb:voices); return pool.length? pool[i%pool.length] : null; };
+  const split=t=>t.match(/[^.!?—]+[.!?—]*\s*/g)||[t];
+  function stop(){ if(run){ run.cancelled=true; run.ui.st.textContent='Stopped'; run.ui.play.textContent='▶ Play'; run=null; } synth.cancel(); }
+  function start(part, ui){
+    stop(); load();
+    const speakers=[...new Set(part.transcript.map(l=>l.s||''))];
+    const queue=[]; part.transcript.forEach((l,li)=>split(l.t).forEach(x=>queue.push({t:x.trim(),v:pick(speakers.indexOf(l.s||'')),li})));
+    const me={cancelled:false, ui, i:0}; run=me; ui.play.textContent='⏸ Pause';
+    const next=()=>{
+      if(me.cancelled) return;
+      if(me.i>=queue.length){ ui.st.textContent='Finished — now submit your answers'; ui.play.textContent='▶ Play again'; run=null; return; }
+      const q=queue[me.i++]; if(!q.t){ next(); return; }
+      const u=new SpeechSynthesisUtterance(q.t);
+      if(q.v){ u.voice=q.v; u.lang=q.v.lang; } else u.lang='en-GB';
+      u.rate=+ui.rate.value;
+      u.onend=()=>setTimeout(next, 250); u.onerror=()=>setTimeout(next, 250);
+      ui.st.textContent=`Line ${q.li+1} / ${part.transcript.length}`;
+      synth.speak(u);
+    };
+    next();
+  }
+  function toggle(part, ui){
+    if(run && run.ui===ui){
+      if(synth.paused){ synth.resume(); ui.play.textContent='⏸ Pause'; ui.st.textContent=ui.st.textContent.replace(' · paused',''); }
+      else { synth.pause(); ui.play.textContent='▶ Resume'; ui.st.textContent+=' · paused'; }
+    } else start(part, ui);
+  }
+  document.addEventListener('click',e=>{
+    const box=e.target.closest('[data-tts]'); if(!box) return;
+    const part=LISTENING.parts.find(p=>p.id===box.dataset.tts);
+    const ui={play:$('[data-tts-play]',box), st:$('[data-tts-st]',box), rate:$('[data-tts-rate]',box)};
+    if(e.target.closest('[data-tts-play]')) toggle(part, ui);
+    else if(e.target.closest('[data-tts-stop]') && run && run.ui.play===ui.play) stop();
+  });
+  addEventListener('pagehide', ()=>synth.cancel());
+  return {stop};
+})();
+/* inside the Claude artifact viewer a plain download link is blocked,
+   so route the same file through the downloads capability when it is there */
+let DL=null;
+if(window.claude && typeof claude.use==='function'){
+  claude.use('downloads').then(d=>{DL=d;}).catch(()=>{});
+}
+document.addEventListener('click', async e=>{
+  const a=e.target.closest('a.dl'); if(!a||!DL) return;
+  e.preventDefault();
+  const label=a.textContent; a.textContent='… preparing';
+  try{
+    const r=await fetch(a.getAttribute('href'));
+    await DL.save({filename:a.getAttribute('download'), data:await r.blob()});
+    a.textContent=label;
+  }catch(_){ a.textContent=label; }
+});
+
+/* ---------- colour legend for model answers ---------- */
+const LEGEND = `<div class="legend" data-legend>
+  <button type="button" data-k="V"><i style="background:#ffeaa0"></i>Vocabulary</button>
+  <button type="button" data-k="G"><i style="background:#d3f3e0"></i>Grammar</button>
+  <button type="button" data-k="T"><i style="background:#d9e6ff"></i>Template / linker</button></div>`;
+function wireLegend(pane){
+  pane.addEventListener('click',e=>{
+    const b=e.target.closest('[data-legend] button'); if(!b)return;
+    const host=b.closest('.blurbox')||b.closest('.box'); b.classList.toggle('off');
+    host.classList.toggle('no'+b.dataset.k, b.classList.contains('off'));
+  });
+}
+</script>
+<script>
+const READING = {
+passages: [
+/* ================= PASSAGE 1 ================= */
+{
+ id:'rp1', title:'A Tax on Sugar',
+ source:'Original passage written for this course. Facts from: Wikipedia, “Sugary drink tax” (sections on Mexico, Berkeley and the United Kingdom, with the studies cited there: <i>BMJ</i> 2016 on Mexico; UC Berkeley studies 2015–2016; University of Cambridge-led study 2024 on the UK levy). The comments in paragraphs A, D, E and G are the course writer’s.',
+ paras:[
+  {l:'A', t:'Governments that want people to eat and drink more healthily have two broad options. They can tell people what is good for them, through labels, campaigns and advice, or they can change the price of the choices people make. For sugary drinks, a growing number of countries have chosen the second option. The case rests on the way such drinks are consumed: sugar in a drink enters the body much faster than sugar in food, and a study published in 2010 associated one or two sugary drinks a day with a 26 per cent higher risk of developing diabetes. Bodies such as the World Health Organization have promoted taxes on these drinks as a way of discouraging an unhealthy diet.'},
+  {l:'B', t:'One of the most closely watched experiments took place in Mexico, a country with one of the highest rates of obesity in the world. In September 2013 the president, Enrique Peña Nieto, proposed a tax of ten per cent on soft drinks. The drinks companies responded with a media campaign, arguing that the tax would do nothing to reduce obesity and would cost jobs in the sugar-cane industry. They did not succeed. In late October 2013 the Mexican Senate approved a tax of one peso per litre on soft drinks, together with a tax of five per cent on junk food.'},
+  {l:'C', t:'The early results were encouraging. A study published in the <i>BMJ</i> in 2016 found that sales of soft drinks fell by six per cent in 2014, the first year of the tax, and that by December sales were twelve per cent lower than in the same month of the two previous years. The fall was largest among households with the fewest resources, whose purchases dropped by nine per cent on average and by seventeen per cent by the end of the year. Meanwhile, purchases of water and of drinks that were not taxed rose by about four per cent.'},
+  {l:'D', t:'A tax can only change behaviour if it changes prices, and that does not happen automatically. In Berkeley, California, 76 per cent of voters approved a tax of one cent per ounce on sugary drinks in November 2014, and it took effect on 1 January 2015 as the first tax of its kind in the United States. Yet researchers found that much of it never reached the customer. One study found that only 22 per cent of the tax on two leading cola brands was passed on in higher prices, the sellers absorbing the rest; another, from the University of California, put the figure for sugary drinks as a whole at 47 per cent.'},
+  {l:'E', t:'The United Kingdom chose a different design. Its Soft Drinks Industry Levy was announced in the 2016 budget but did not come into effect until 6 April 2018, giving manufacturers two years’ notice. Instead of taxing every sugary drink at the same rate, the levy was charged in two bands: drinks containing more than five grams of sugar per hundred millilitres paid 18 pence per litre, and those with more than eight grams paid 24 pence. Pure fruit juices, milk-based drinks and the smallest producers were left out. The levy was expected to raise about £1 billion a year; in 2019–2020 it raised £336 million.'},
+  {l:'F', t:'The design gave companies a strong reason to cut sugar, and many did. Some changed their recipes to fall below the thresholds. When the makers of Irn-Bru, a popular Scottish drink, changed its recipe in 2018, many long-standing customers were disappointed, and cans made before the change were sold online for hundreds of pounds. A study led by the University of Cambridge and published in 2024 found that in the eleven months after the levy began, daily sugar intake from drinks fell by 3.0 grams on average among children and by 5.2 grams among adults. A study published in 2025 estimated that the levy had removed about 6,600 calories a year from the diet of each UK resident, and that 80 per cent of this reduction came from manufacturers changing their recipes.'},
+  {l:'G', t:'Such taxes still have critics. The most serious objection is that they are regressive: people on lower incomes spend a larger share of what they earn on the extra cost. Supporters reply that the same people, being the most sensitive to price, also gain most of the health benefit, and that the money raised can be spent on them. In November 2025 the UK government announced that the levy would be extended to pre-packaged milkshakes, coffees and protein drinks, and that the threshold would be lowered to 4.5 grams per hundred millilitres. Whatever one thinks of the principle, the British experience suggests that the most effective sugar tax may be one that companies work hard to avoid paying.'}
+ ],
+ groups:[
+  {kind:'tfng', from:1, instr:'Questions 1–6 · Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.', items:[
+   {q:'Mexico’s president originally proposed a tax of ten per cent on soft drinks.', a:'TRUE', find:'proposed a tax of ten per cent on soft drinks', why:'Đoạn B: đề xuất ban đầu là thuế 10%.'},
+   {q:'The drinks industry in Mexico supported the proposal.', a:'FALSE', find:'The drinks companies responded with a media campaign, arguing that the tax would do nothing', why:'Các hãng đồ uống chạy chiến dịch phản đối, không ủng hộ.'},
+   {q:'In Mexico, people bought less water after the tax was introduced.', a:'FALSE', find:'purchases of water and of drinks that were not taxed rose by about four per cent', why:'Đoạn C: lượng mua nước TĂNG khoảng 4%.'},
+   {q:'Berkeley was the first place in the United States to introduce this kind of tax.', a:'TRUE', find:'as the first tax of its kind in the United States', why:'Đoạn D: Berkeley là nơi đầu tiên ở Mỹ.'},
+   {q:'Mexico later raised the rate of its soft-drinks tax.', a:'NOT GIVEN', find:'the Mexican Senate approved a tax of one peso per litre', why:'Bài chỉ nói mức thuế được thông qua năm 2013; không nói về việc tăng thuế sau đó.'},
+   {q:'UK manufacturers had about two years to prepare before the levy began.', a:'TRUE', find:'giving manufacturers two years’ notice', why:'Đoạn E: công bố 2016, áp dụng 6/4/2018 — báo trước hai năm.'}
+  ]},
+  {kind:'match', from:7, instr:'Questions 7–10 · Which paragraph contains the following information? Write the correct letter A–G.',
+   options:[{k:'A',label:'Paragraph A'},{k:'B',label:'Paragraph B'},{k:'C',label:'Paragraph C'},{k:'D',label:'Paragraph D'},{k:'E',label:'Paragraph E'},{k:'F',label:'Paragraph F'},{k:'G',label:'Paragraph G'}],
+   items:[
+    {q:'customers reacting badly to a change in a product', a:'F', find:'many long-standing customers were disappointed', why:'Đoạn F: khách hàng lâu năm thất vọng khi Irn-Bru đổi công thức.'},
+    {q:'a tax whose rate depends on how much sugar a drink contains', a:'E', find:'the levy was charged in two bands', why:'Đoạn E: hai mức thuế theo lượng đường trên 100 ml.'},
+    {q:'the claim that a tax costs poorer people relatively more', a:'G', find:'The most serious objection is that they are regressive', why:'Đoạn G: “regressive” — người thu nhập thấp chịu tỷ lệ lớn hơn.'},
+    {q:'evidence that only part of a tax appeared in shop prices', a:'D', find:'only 22 per cent of the tax on two leading cola brands was passed on in higher prices', why:'Đoạn D: chỉ 22% (hoặc 47%) tiền thuế được chuyển vào giá bán.'}
+  ]},
+  {kind:'gap', from:11, instr:'Questions 11–13 · Answer the questions below. Choose NO MORE THAN THREE WORDS AND/OR A NUMBER from the passage for each answer.', items:[
+   {q:'Apart from soft drinks, what did Mexico’s 2013 law also tax?', a:['junk food'], find:'together with a tax of five per cent on junk food', why:'Đoạn B: thuế 5% với đồ ăn vặt (junk food).'},
+   {q:'Along with pure fruit juices and the smallest producers, what was left out of the UK levy?', a:['milk-based drinks','milk based drinks'], find:'Pure fruit juices, milk-based drinks and the smallest producers were left out', why:'Đoạn E: đồ uống làm từ sữa không bị đánh thuế.'},
+   {q:'By how many grams did adults’ daily sugar intake from drinks fall?', a:['5.2','5.2 grams','5.2g'], find:'by 5.2 grams among adults', why:'Đoạn F: trẻ em giảm 3.0 g, người lớn giảm 5.2 g.'}
+  ]}
+ ]
+},
+/* ================= PASSAGE 2 ================= */
+{
+ id:'rp2', title:'Does Exercise Advice Actually Work?',
+ source:'Original passage written for this course. Facts from: WHO, <i>Global Recommendations on Physical Activity for Health</i> and WHO physical-activity figures (as reported in Wikipedia, “Physical activity”); I-M. Lee et al. (2012), <i>The Lancet</i>, as reported in Wikipedia, “Exercise”; Wikipedia, “Pedometer” and “Sedentary lifestyle”. The opinions are the course writer’s, written for YES/NO/NOT GIVEN practice.',
+ paras:[
+  {l:'A', t:'Exercise advice is not hard to find. The World Health Organization recommends that adults aged 18 to 64 do at least 150 minutes of moderate-intensity aerobic activity a week, or 75 minutes of vigorous activity, together with muscle-strengthening exercise on two or more days. The message is clear, it is repeated by health services around the world, and anyone can read it free of charge. Yet according to the WHO, as of 2024 about 31 per cent of adults and 80 per cent of adolescents do not meet the recommended levels. On that evidence, advice on its own is not doing very much.'},
+  {l:'B', t:'This matters because the cost of inactivity is large. One widely cited analysis, published in <i>The Lancet</i> in 2012, estimated that a lack of physical activity causes about six per cent of the burden of coronary heart disease worldwide, seven per cent of type 2 diabetes, and ten per cent of both breast cancer and colon cancer. When advice that could prevent so much illness is ignored by so many people, I think it is fair to ask whether the advice itself is part of the problem.'},
+  {l:'C', t:'Consider the best-known exercise target of all: 10,000 steps a day. Its origin is commercial rather than scientific. In 1963, as Tokyo prepared for the 1964 Olympic Games, Iwao Ohya, the head of one of the city’s largest clinics, told an engineer named Juri Kato about his concern that the Japanese were becoming less active. His solution was for everyone to walk 10,000 steps a day. Kato worked for Yamasa, a company that made clocks and meters, and after two years of development he produced the <i>manpokei</i>, the “ten-thousand-step meter”. It was a great success: a Japan 10,000-Step Walking Association was soon set up, with branches in all 47 of the country’s prefectures.'},
+  {l:'D', t:'The figure has lasted far longer than the device, but it was chosen to sell a product, not because a trial had found it to be the right amount. Ten thousand steps is roughly eight kilometres of walking. Thirty minutes of moderate walking, by contrast, produces only 3,000 to 4,000 steps, and the evidence suggests that most of the health benefit is gained at around 7,000 steps a day. A target that is round and memorable may also be one that many people never reach, and I suspect that, for some of them, missing it every day is a reason to stop trying altogether.'},
+  {l:'E', t:'Step counters are now built into phones, watches and even rings, and they can certainly motivate. They are not perfect, however. Simple devices record movements that are not steps at all, such as bending down to tie a shoe or being bumped up and down in a vehicle on a rough road, although the best ones record fewer of these false steps. In my view, the counters are most useful to people who are already trying to be active; they measure effort more readily than they create it.'},
+  {l:'F', t:'The way advice is worded matters too. The WHO’s global recommendations stated that aerobic activity should be performed in bouts of at least ten minutes. A rule like that makes exercise sound like an appointment that has to be planned, dressed for and fitted into a busy day. I would rather see advice that counts the ordinary movement people already do — walking to the shops, carrying shopping up the stairs — and encourages them to do a little more of it.'},
+  {l:'G', t:'None of this means the advice is wrong. The minutes recommended are supported by evidence, and the benefits of meeting them are real. But people became less active for reasons that advice cannot reach: cars, labour-saving machines at home, and work that is done sitting down. Advice works best, I would argue, when it is realistic about where people start, and when it comes with changes to the places where they live and work.'}
+ ],
+ groups:[
+  {kind:'ynng', from:14, instr:'Questions 14–19 · Do the following statements agree with the claims of the writer? Write YES, NO or NOT GIVEN.', items:[
+   {q:'The WHO’s exercise advice is difficult for ordinary people to obtain.', a:'NO', find:'anyone can read it free of charge', why:'Đoạn A: ai cũng đọc được miễn phí.'},
+   {q:'The 10,000-step target was the result of scientific testing.', a:'NO', find:'Its origin is commercial rather than scientific', why:'Đoạn C–D: con số được chọn để bán sản phẩm, không phải từ thử nghiệm.'},
+   {q:'A target that is too high may make some people give up.', a:'YES', find:'missing it every day is a reason to stop trying altogether', why:'Đoạn D: tác giả cho rằng không đạt mục tiêu mỗi ngày khiến một số người bỏ cuộc.'},
+   {q:'Watches count steps more accurately than phones.', a:'NOT GIVEN', find:'Step counters are now built into phones, watches and even rings', why:'Bài không so sánh độ chính xác giữa đồng hồ và điện thoại.'},
+   {q:'Everyday activities such as walking to the shops should count as useful movement.', a:'YES', find:'I would rather see advice that counts the ordinary movement people already do', why:'Đoạn F: tác giả muốn lời khuyên tính cả vận động thường ngày.'},
+   {q:'The amount of exercise recommended by the WHO is not supported by evidence.', a:'NO', find:'The minutes recommended are supported by evidence', why:'Đoạn G: số phút khuyến nghị CÓ bằng chứng ủng hộ.'}
+  ]},
+  {kind:'match', from:20, instr:'Questions 20–23 · Which paragraph contains the following information? Write the correct letter A–G.',
+   options:[{k:'A',label:'Paragraph A'},{k:'B',label:'Paragraph B'},{k:'C',label:'Paragraph C'},{k:'D',label:'Paragraph D'},{k:'E',label:'Paragraph E'},{k:'F',label:'Paragraph F'},{k:'G',label:'Paragraph G'}],
+   items:[
+    {q:'the distance that a well-known target is equal to', a:'D', find:'Ten thousand steps is roughly eight kilometres of walking', why:'Đoạn D: 10.000 bước ≈ 8 km.'},
+    {q:'illnesses linked to a lack of physical activity', a:'B', find:'causes about six per cent of the burden of coronary heart disease', why:'Đoạn B: bệnh tim, tiểu đường type 2, ung thư vú và ruột kết.'},
+    {q:'an organisation set up to encourage walking', a:'C', find:'a Japan 10,000-Step Walking Association was soon set up', why:'Đoạn C: Hiệp hội đi bộ 10.000 bước của Nhật.'},
+    {q:'movements that are wrongly recorded as steps', a:'E', find:'Simple devices record movements that are not steps at all', why:'Đoạn E: cúi buộc dây giày, xóc trên xe.'}
+  ]},
+  {kind:'gap', from:24, instr:'Questions 24–26 · Complete the summary. Choose ONE WORD ONLY from the passage for each answer.', items:[
+   {q:'In 1963 a doctor in Tokyo told an ______ that people should walk 10,000 steps a day.', a:['engineer'], find:'told an engineer named Juri Kato', why:'Đoạn C: Ohya nói với kỹ sư Juri Kato.'},
+   {q:'The device was made by a company that produced ______ and meters.', a:['clocks'], find:'a company that made clocks and meters', why:'Đoạn C: Yamasa làm đồng hồ và máy đo.'},
+   {q:'It appeared in the period before Tokyo hosted the ______ Games.', a:['Olympic'], find:'as Tokyo prepared for the 1964 Olympic Games', why:'Đoạn C: trước Thế vận hội Tokyo 1964.'}
+  ]}
+ ]
+},
+/* ================= PASSAGE 3 ================= */
+{
+ id:'rp3', title:'Measuring Well-being',
+ source:'Original passage written for this course. Facts from: Wikipedia, “Gross National Happiness”, “World Happiness Report”, “Easterlin paradox” and “Happiness economics” (with the studies cited there: R. Easterlin, 1974; B. Stevenson &amp; J. Wolfers, 2008; D. Kahneman &amp; A. Deaton, <i>PNAS</i>, 2010).',
+ paras:[
+  {l:'A', t:'For most of the twentieth century, the number by which countries judged their progress was gross domestic product, the total value of what an economy produces. GDP was never designed to measure how well people’s lives are going, and one small country decided early on to say so. In 1972 the fourth King of Bhutan, Jigme Singye Wangchuck, declared that “Gross National Happiness” was more important than gross domestic product. The idea became official policy: when Bhutan’s constitution was enacted in 2008, it made the Gross National Happiness Index a goal of government. The index describes happiness in terms of nine domains, including psychological well-being, health, time use and education, and four pillars, among them environmental conservation and good governance.'},
+  {l:'B', t:'What began in the Himalayas soon reached the United Nations. In 2011 the General Assembly passed a resolution urging member countries to measure the happiness and well-being of their people and to use the results to guide public policy. The following year the first World Happiness Report was published, on 1 April 2012, and the UN declared 20 March the International Day of Happiness.'},
+  {l:'C', t:'The World Happiness Report relies mainly on a single question from the Gallup World Poll, known as the Cantril ladder. Respondents are asked to imagine a ladder on which the best possible life for them is a 10 and the worst possible life is a 0, and then to say where their own life stands today. As of March 2026, Finland had been ranked the happiest country in the world for nine years in a row. The report then uses six factors, including GDP per capita, social support, healthy life expectancy and freedom to make life choices, to help explain the differences between countries. The method has limits, however: these variables show correlation rather than causation, and that some possible influences, such as unemployment and inequality, are left out because comparable data are not available for every country.'},
+  {l:'D', t:'Economists had been arguing about happiness data long before the first report appeared. In 1974 Richard Easterlin, then at the University of Pennsylvania and the first economist to study such data, described what became known as the Easterlin paradox. At any one time, he found, richer people tend to be happier than poorer people. Over time, however, as a country’s income continues to grow, its average happiness does not rise with it. One explanation is that people judge their income by comparing it with the average standard of living around them: when everyone becomes richer, nobody feels much better off for long.'},
+  {l:'E', t:'The paradox has been strongly disputed. In a 2008 article the economists Betsey Stevenson and Justin Wolfers argued that Easterlin had failed to find statistically significant relationships between happiness and growth over time, and they presented evidence of a significant positive association between the two. If they are right, economic growth and happiness do tend to go together after all, even if the link is weaker than many politicians would like.'},
+  {l:'F', t:'Part of the disagreement may come from measuring different things under the same name. In 2010 the psychologist Daniel Kahneman and the economist Angus Deaton separated two kinds of well-being. People with higher incomes generally gave their lives a better overall evaluation, with no obvious upper limit. Their day-to-day emotional well-being, on the other hand — how often they felt joy, worry, sadness or anger — rose with income only up to an annual household income of about $75,000, after which it no longer improved.'},
+  {l:'G', t:'None of this makes measuring well-being a waste of time. It does mean that the answer depends heavily on the question. Ask people to evaluate their lives and money matters a great deal; ask them how they felt yesterday and it matters much less. A government that takes well-being seriously therefore needs to decide which of these it is trying to improve — and to accept that a single number, whether it is called GDP or happiness, will always leave something out.'}
+ ],
+ groups:[
+  {kind:'mcq', from:27, instr:'Questions 27–31 · Choose the correct letter, A, B, C or D.', items:[
+   {q:'In 1972 the King of Bhutan stated that Gross National Happiness', opts:['should replace all economic statistics','was more important than GDP','could be measured with a single question','had been adopted by the United Nations'], a:'B',
+    find:'declared that “Gross National Happiness” was more important than gross domestic product', why:'Đoạn A: GNH “more important than GDP”.'},
+   {q:'The 2011 UN resolution encouraged countries to', opts:['copy Bhutan’s constitution','publish an annual happiness ranking','measure their people’s well-being','abandon GDP as a measure'], a:'C',
+    find:'urging member countries to measure the happiness and well-being of their people', why:'Đoạn B: kêu gọi các nước đo lường hạnh phúc của người dân.'},
+   {q:'In the Cantril ladder question, people are asked to', opts:['compare their lives with their neighbours’','rate their own current life from 0 to 10','describe how they felt yesterday','list the factors that make them happy'], a:'B',
+    find:'then to say where their own life stands today', why:'Đoạn C: tự chấm cuộc sống hiện tại từ 0 đến 10.'},
+   {q:'Unemployment and inequality are not among the report’s factors because', opts:['they have no effect on happiness','they are too difficult to define','comparable data do not exist for every country','Gallup does not ask about them'], a:'C',
+    find:'are left out because comparable data are not available for every country', why:'Đoạn C: không có dữ liệu so sánh được cho mọi quốc gia.'},
+   {q:'One explanation of the Easterlin paradox is that people', opts:['compare their income with the general standard of living','spend extra income on unnecessary things','work longer hours as they become richer','are unable to remember past happiness'], a:'A',
+    find:'people judge their income by comparing it with the average standard of living around them', why:'Đoạn D: so sánh với mức sống trung bình xung quanh.'}
+  ]},
+  {kind:'match', from:32, instr:'Questions 32–35 · Match each statement with the correct researcher or researchers. Write the correct letter A, B or C. You may use any letter more than once.',
+   options:[{k:'A',label:'Richard Easterlin'},{k:'B',label:'Betsey Stevenson and Justin Wolfers'},{k:'C',label:'Daniel Kahneman and Angus Deaton'}],
+   items:[
+    {q:'found a positive link between happiness and income over time', a:'B', find:'presented evidence of a significant positive association between the two', why:'Đoạn E: Stevenson &amp; Wolfers.'},
+    {q:'distinguished between daily emotions and overall judgements of life', a:'C', find:'separated two kinds of well-being', why:'Đoạn F: Kahneman &amp; Deaton.'},
+    {q:'was the first economist to study happiness data', a:'A', find:'the first economist to study such data', why:'Đoạn D: Easterlin.'},
+    {q:'identified an income level above which everyday mood stopped improving', a:'C', find:'after which it no longer improved', why:'Đoạn F: ngưỡng khoảng 75.000 USD/năm.'}
+  ]},
+  {kind:'gap', from:36, instr:'Questions 36–40 · Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.', items:[
+   {q:'Bhutan’s constitution, which made the index a goal of government, was enacted in ______.', a:['2008'], find:'when Bhutan’s constitution was enacted in 2008', why:'Đoạn A: hiến pháp ban hành năm 2008 (1972 là năm nhà vua nêu khái niệm).'},
+   {q:'The Gross National Happiness Index uses nine domains and four ______.', a:['pillars'], find:'and four pillars', why:'Đoạn A: 9 lĩnh vực và 4 trụ cột.'},
+   {q:'The UN’s International Day of Happiness takes place on ______.', a:['20 March','March 20','20th March','March 20th'], find:'the UN declared 20 March the International Day of Happiness', why:'Đoạn B: ngày 20/3. (1/4/2012 là ngày ra báo cáo đầu tiên.)'},
+   {q:'As of March 2026, ______ had been ranked the happiest country nine years in a row.', a:['Finland'], find:'Finland had been ranked the happiest country in the world for nine years in a row', why:'Đoạn C: Phần Lan.'},
+   {q:'Emotional well-being stopped rising at a household income of about ______ a year.', a:['$75,000','75,000','75000','$75000'], find:'an annual household income of about $75,000', why:'Đoạn F: khoảng 75.000 USD.'}
+  ]}
+ ]
+}
+]
+};
+</script>
+<script>
+const LISTENING = {
+parts: [
+/* ---------------- PART 1 ---------------- */
+{
+ id:'lp1', title:'Part 1 · Registering at a health centre',
+ blurb:'A new patient registers with a local health centre. Form completion: spelling and numbers must be exact.',
+ transcript:[
+  {s:'Receptionist', t:'Good morning, Parkside Health Centre. How can I help?'},
+  {s:'Ruth', t:'Hello. I’ve just moved to the area and I’d like to register as a patient.'},
+  {s:'Receptionist', t:'Of course. I can take most of your details now, over the phone. Could I have your surname?'},
+  {s:'Ruth', t:'It’s Okafor. O-K-A-F-O-R. And my first name is Ruth.'},
+  {s:'Receptionist', t:'Thank you. And your date of birth?'},
+  {s:'Ruth', t:'The twenty-third of June, nineteen ninety-four.'},
+  {s:'Receptionist', t:'Twenty-third of June, 1994. And your new address?'},
+  {s:'Ruth', t:'It’s 41 Fenwick Road. That’s F-E-N-W-I-C-K.'},
+  {s:'Receptionist', t:'Lovely, that’s inside our area, so there’s no problem. What do you do for a living?'},
+  {s:'Ruth', t:'I’m a librarian. I’ve just started at the university library.'},
+  {s:'Receptionist', t:'And where were you registered before?'},
+  {s:'Ruth', t:'At a practice in Leeds. I lived there for about six years.'},
+  {s:'Receptionist', t:'Fine. We’ll ask them to send your records across, so you don’t have to do anything about that. Now, do you have any allergies?'},
+  {s:'Ruth', t:'Yes, to penicillin. I used to think I was allergic to nuts as well, but I was tested last year and it turned out I’m not.'},
+  {s:'Receptionist', t:'So just penicillin. Do you take any regular medication?'},
+  {s:'Ruth', t:'Only an inhaler for asthma. I use it most days in winter.'},
+  {s:'Receptionist', t:'We also ask new patients about exercise. How active would you say you are?'},
+  {s:'Ruth', t:'Fairly active. I go swimming three times a week, before work. I used to run, but I had to stop because of my knee.'},
+  {s:'Receptionist', t:'Good. Every new patient has a short health check with one of our nurses. It isn’t compulsory, but we do recommend it. I can offer you Monday afternoon or Tuesday morning.'},
+  {s:'Ruth', t:'I’m working on Monday. Tuesday, please.'},
+  {s:'Receptionist', t:'Tuesday morning at nine forty, then. You don’t need to fast beforehand, but you must bring proof of your address — a bank statement or a utility bill, dated within the last three months.'},
+  {s:'Ruth', t:'Not a driving licence?'},
+  {s:'Receptionist', t:'I’m afraid not; it has to be something with your new address on it, and your licence won’t have been changed yet. You don’t have to bring a photo.'},
+  {s:'Ruth', t:'That’s fine. Thank you very much.'}
+ ],
+ groups:[
+  {kind:'gap', from:1, instr:'Questions 1–10 · Complete the registration form. Write ONE WORD AND/OR A NUMBER for each answer.', items:[
+   {q:'Surname: Ruth ______', a:['Okafor'], find:'It’s Okafor. O-K-A-F-O-R.', why:'Họ được đánh vần: O-K-A-F-O-R.'},
+   {q:'Date of birth: 23 June ______', a:['1994'], find:'The twenty-third of June, nineteen ninety-four.', why:'“Nineteen ninety-four” = 1994.'},
+   {q:'Address: 41 ______ Road', a:['Fenwick'], find:'It’s 41 Fenwick Road. That’s F-E-N-W-I-C-K.', why:'Tên đường được đánh vần F-E-N-W-I-C-K.'},
+   {q:'Occupation: ______', a:['librarian'], find:'I’m a librarian.', why:'Cô làm thủ thư ở thư viện trường đại học.'},
+   {q:'Previous practice: in ______', a:['Leeds'], find:'At a practice in Leeds.', why:'Phòng khám cũ ở Leeds.'},
+   {q:'Allergy: ______', a:['penicillin'], find:'Yes, to penicillin.', why:'Dị ứng penicillin; KHÔNG dị ứng hạt (đã xét nghiệm năm ngoái).'},
+   {q:'Regular medication: inhaler for ______', a:['asthma'], find:'Only an inhaler for asthma.', why:'Bình xịt cho bệnh hen suyễn.'},
+   {q:'Exercise: goes ______ three times a week', a:['swimming'], find:'I go swimming three times a week, before work.', why:'Đi bơi; chạy bộ đã phải ngừng vì đau gối.'},
+   {q:'Health check with nurse: ______ morning', a:['Tuesday'], find:'Tuesday, please.', why:'Thứ Hai cô đi làm nên chọn sáng thứ Ba.'},
+   {q:'Must bring: proof of ______', a:['address'], find:'you must bring proof of your address', why:'Phải mang giấy tờ chứng minh địa chỉ (sao kê ngân hàng hoặc hoá đơn).'}
+  ]}
+ ]
+},
+/* ---------------- PART 2 ---------------- */
+{
+ id:'lp2', title:'Part 2 · A tour of a leisure centre',
+ blurb:'A manager shows new members round a leisure centre and explains the rules. Matching and multiple choice.',
+ transcript:[
+  {s:'Manager', t:'Welcome to Westbrook Leisure Centre, everyone. I’m Leon, the duty manager. The original centre opened in 1998, but it was completely rebuilt and reopened eight years ago, in 2018, so everything you’ll see today is fairly new.'},
+  {s:'Manager', t:'We’re standing beside the main pool. It’s twenty-five metres long and it’s open for lane swimming every day, except on Wednesday evenings, when the local swimming club has it to itself. You don’t have to wear a swimming cap, although lots of people do.'},
+  {s:'Manager', t:'Through the glass is the learner pool. It’s shallow and warmer, and it’s used for lessons. Children under eight must be accompanied in the water by an adult — not just watching from the side, but actually in the pool with them.'},
+  {s:'Manager', t:'Upstairs is the gym. Anyone over sixteen can use it, and you don’t need an appointment. You’ll be offered a free programme with one of the instructors, but that’s optional.'},
+  {s:'Manager', t:'At the end of the corridor is the sports hall, for badminton, basketball and so on. You can borrow rackets and balls from the reception desk at no extra charge; you just leave your membership card with us.'},
+  {s:'Manager', t:'Then there’s the climbing wall, which is very popular. Before you climb for the first time, you have to complete a one-hour safety session with a member of staff. After that you can climb whenever it’s open.'},
+  {s:'Manager', t:'And finally the sauna. I’m sorry to say it’s closed at the moment while the heater is replaced. It should reopen in March.'},
+  {s:'Manager', t:'Now, a few practical points. Standard membership is thirty-two pounds a month. If you’re a student or over sixty, it’s twenty-four pounds, and the family membership is forty.'},
+  {s:'Manager', t:'Members can book classes up to a week in advance. A lot of people ask about guests: yes, you’re allowed to bring one guest free of charge once a month. Parking, I’m afraid, isn’t free — the car park belongs to the council.'},
+  {s:'Manager', t:'Something new this year is our Monday morning sessions for people recovering from an illness or an operation. They’re run with the health centre next door, and a doctor or nurse has to refer you.'},
+  {s:'Manager', t:'Last of all, the lockers. You don’t need a coin, and you don’t need to bring a padlock. Each locker has a four-digit code that you choose yourself. Right, let’s go upstairs.'}
+ ],
+ groups:[
+  {kind:'match', from:11, instr:'Questions 11–15 · Which facility does each statement describe? Write the correct letter A–F.',
+   options:[{k:'A',label:'the main pool'},{k:'B',label:'the learner pool'},{k:'C',label:'the gym'},{k:'D',label:'the sports hall'},{k:'E',label:'the climbing wall'},{k:'F',label:'the sauna'}],
+   items:[
+    {q:'Users must complete a safety session before their first visit.', a:'E', find:'you have to complete a one-hour safety session', why:'Tường leo núi: bắt buộc buổi an toàn 1 giờ trước lần leo đầu tiên.'},
+    {q:'Young children must have an adult with them in the water.', a:'B', find:'Children under eight must be accompanied in the water by an adult', why:'Bể tập bơi: trẻ dưới 8 tuổi phải có người lớn xuống nước cùng.'},
+    {q:'It is not available to the public on one evening a week.', a:'A', find:'except on Wednesday evenings', why:'Bể chính: tối thứ Tư dành cho câu lạc bộ bơi.'},
+    {q:'Equipment can be borrowed without paying extra.', a:'D', find:'You can borrow rackets and balls from the reception desk at no extra charge', why:'Nhà thi đấu: mượn vợt và bóng miễn phí.'},
+    {q:'It is currently closed for repairs.', a:'F', find:'it’s closed at the moment while the heater is replaced', why:'Phòng xông hơi: đang thay máy sưởi, mở lại tháng Ba.'}
+  ]},
+  {kind:'mcq', from:16, instr:'Questions 16–20 · Choose the correct letter, A, B or C.', items:[
+   {q:'The present building opened in', opts:['1998','2008','2018'], a:'C',
+    find:'it was completely rebuilt and reopened eight years ago, in 2018', why:'1998 là trung tâm cũ; toà nhà hiện nay mở lại năm 2018.'},
+   {q:'How much is standard monthly membership?', opts:['£24','£32','£40'], a:'B',
+    find:'Standard membership is thirty-two pounds a month.', why:'£24 cho sinh viên/trên 60 tuổi, £40 cho gia đình.'},
+   {q:'Members are allowed to', opts:['park free of charge','book classes a month ahead','bring a guest free once a month'], a:'C',
+    find:'you’re allowed to bring one guest free of charge once a month', why:'Đặt lớp tối đa trước 1 tuần; đỗ xe không miễn phí.'},
+   {q:'To join the new Monday morning sessions, people need', opts:['a referral from a doctor or nurse','to be over sixty','to pay an extra fee'], a:'A',
+    find:'a doctor or nurse has to refer you', why:'Phải được bác sĩ hoặc y tá giới thiệu.'},
+   {q:'To use a locker, members', opts:['need a one-pound coin','choose their own code','must bring a padlock'], a:'B',
+    find:'Each locker has a four-digit code that you choose yourself.', why:'Không cần xu, không cần ổ khoá; tự đặt mã 4 số.'}
+  ]}
+ ]
+},
+/* ---------------- PART 3 ---------------- */
+{
+ id:'lp3', title:'Part 3 · A project on sitting and health',
+ blurb:'Two students discuss the results of a small study with their tutor. Listen for who holds which view, and for what they decide.',
+ transcript:[
+  {s:'Dr Evans', t:'So, Priya, Tom, you’ve finished collecting the data on how long office staff spend sitting. How did it go?'},
+  {s:'Priya', t:'Mostly well. We had twenty volunteers from the university offices, and each of them wore a small activity monitor on their thigh for five working days.'},
+  {s:'Tom', t:'We also asked everyone to estimate their own sitting time on a questionnaire, so we could compare the two.'},
+  {s:'Dr Evans', t:'And what did you find?'},
+  {s:'Priya', t:'The monitors showed an average of just over seven hours a day sitting at work. But on the questionnaire people estimated about five.'},
+  {s:'Dr Evans', t:'That’s a big gap. Why do you think that is?'},
+  {s:'Tom', t:'I think people must count only the time at their desks. They forget meetings, lunch and the time they spend sitting on the bus to work.'},
+  {s:'Priya', t:'There was one odd result, though. One volunteer recorded almost no sitting at all on the Wednesday.'},
+  {s:'Tom', t:'He can’t have been standing for eight hours. The monitor must have come off, or the battery might have run out.'},
+  {s:'Dr Evans', t:'Then you should leave that day out, and say so in your report. Don’t just delete it without explanation.'},
+  {s:'Priya', t:'OK. The other interesting thing is the standing desks. Four of the volunteers have them, but they sat just as much as everyone else.'},
+  {s:'Tom', t:'They probably used them for the first few weeks and then stopped. That’s what happened to my dad’s.'},
+  {s:'Dr Evans', t:'That may be true, but with only four people you can’t draw any conclusion from it. You need to be careful.'},
+  {s:'Priya', t:'For the recommendations section, I’d like to suggest short breaks every half an hour. That seems more realistic than asking people to buy expensive desks.'},
+  {s:'Tom', t:'I agree, but I think managers have to set the example. If the boss never gets up, nobody else will.'},
+  {s:'Dr Evans', t:'Good. And for the presentation, I’d like you to show the difference between the monitor and the questionnaire as a graph. That’s your most interesting finding.'},
+  {s:'Priya', t:'A bar chart, comparing the two for each person?'},
+  {s:'Dr Evans', t:'Exactly. And you don’t have to include all the raw data in the slides; put it in an appendix.'}
+ ],
+ groups:[
+  {kind:'mcq', from:21, instr:'Questions 21–26 · Choose the correct letter, A, B or C.', items:[
+   {q:'How long did each volunteer wear an activity monitor?', opts:['one working day','five working days','two weeks'], a:'B',
+    find:'for five working days', why:'Mỗi người đeo máy 5 ngày làm việc.'},
+   {q:'Compared with the monitors, the questionnaire showed sitting time that was', opts:['higher','lower','about the same'], a:'B',
+    find:'But on the questionnaire people estimated about five.', why:'Máy đo: hơn 7 giờ; bảng hỏi: khoảng 5 giờ → thấp hơn.'},
+   {q:'Tom thinks people’s estimates were wrong because they', opts:['did not understand the question','only counted time at their desks','wanted to look healthier'], a:'B',
+    find:'I think people must count only the time at their desks.', why:'Họ quên họp, ăn trưa và thời gian ngồi xe buýt.'},
+   {q:'What will the students do about the unusual Wednesday result?', opts:['delete it without comment','exclude it and explain why','ask the volunteer to repeat the day'], a:'B',
+    find:'Then you should leave that day out, and say so in your report.', why:'Bỏ ngày đó ra nhưng phải ghi rõ trong báo cáo.'},
+   {q:'What does Dr Evans say about the standing desks?', opts:['The sample is too small for a conclusion.','They clearly do not work.','They should be recommended to everyone.'], a:'A',
+    find:'with only four people you can’t draw any conclusion from it', why:'Chỉ 4 người — không đủ để kết luận.'},
+   {q:'In the presentation, the main finding will be shown as', opts:['a pie chart','a table of raw data','a bar chart'], a:'C',
+    find:'A bar chart, comparing the two for each person?', why:'Biểu đồ cột; dữ liệu thô đưa vào phụ lục.'}
+  ]},
+  {kind:'match', from:27, instr:'Questions 27–30 · Who expresses each view? Write the correct letter A, B or C. You may use any letter more than once.',
+   options:[{k:'A',label:'Priya'},{k:'B',label:'Tom'},{k:'C',label:'Dr Evans'}],
+   items:[
+    {q:'A piece of equipment probably failed.', a:'B', find:'The monitor must have come off, or the battery might have run out.', why:'Tom suy luận máy đo bị tuột hoặc hết pin.'},
+    {q:'Regular short breaks are a more practical suggestion than new furniture.', a:'A', find:'That seems more realistic than asking people to buy expensive desks.', why:'Priya đề xuất nghỉ ngắn mỗi nửa tiếng.'},
+    {q:'People in senior positions need to change their behaviour first.', a:'B', find:'I think managers have to set the example.', why:'Tom: sếp phải làm gương.'},
+    {q:'The gap between two measurements is the most interesting result.', a:'C', find:'That’s your most interesting finding.', why:'Dr Evans nói khác biệt giữa máy đo và bảng hỏi là phát hiện thú vị nhất.'}
+  ]}
+ ]
+},
+/* ---------------- PART 4 ---------------- */
+{
+ id:'lp4', title:'Part 4 · Lecture: how sleep research is done',
+ blurb:'An academic lecture on the history and methods of sleep research. Note completion, one hearing only.',
+ transcript:[
+  {s:'Lecturer', t:'Today we’re looking at how scientists study something that, by definition, the person being studied can’t report on: their own sleep.'},
+  {s:'Lecturer', t:'The man usually described as the father of modern sleep research is Nathaniel Kleitman, who worked at the University of Chicago for most of the twentieth century. In 1939 he published a book called Sleep and Wakefulness, which became the standard work in the field.'},
+  {s:'Lecturer', t:'Funding was not easy to find. One of Kleitman’s early sponsors was the company that made the drink Ovaltine, which hoped to promote it as a remedy for insomnia — so the research had a commercial side from the very beginning.'},
+  {s:'Lecturer', t:'Kleitman was also willing to go to unusual places. He carried out sleep studies underground, in Mammoth Cave in Kentucky, where there is no daylight at all, and also in submarines and above the Arctic Circle.'},
+  {s:'Lecturer', t:'The great breakthrough came from one of his graduate students, Eugene Aserinsky. Aserinsky connected sleeping volunteers to an early recording machine and noticed that several times a night their eyes moved rapidly back and forth beneath the eyelids. Kleitman was cautious. He insisted that the experiment be repeated, this time on his own daughter, Esther.'},
+  {s:'Lecturer', t:'The finding held. In 1953 Kleitman and Aserinsky described rapid eye movement, or REM, sleep, and showed that it was linked with dreaming and with increased activity in the brain.'},
+  {s:'Lecturer', t:'Today the standard method is polysomnography. The word comes partly from the Greek polus, meaning many, because the test records many channels at once. It measures brain activity, eye movements, muscle activity and the rhythm of the heart. After the sleep disorder sleep apnoea was identified in the 1970s, breathing measurements were added as well.'},
+  {s:'Lecturer', t:'Recordings like these show that sleep comes in cycles. In adults one cycle of REM and non-REM sleep lasts about ninety minutes, and REM makes up around a fifth to a quarter of the night.'},
+  {s:'Lecturer', t:'Finally, a famous case that shows how hard it is to draw conclusions. In the winter of 1963 to 1964 a seventeen-year-old student, Randy Gardner, stayed awake for eleven days. One researcher who attended said that near the end Gardner could still beat him at pinball. But the naval officer who monitored his health recorded problems with concentration and memory, and even hallucinations. The two observers, watching the same young man, reached very different conclusions.'}
+ ],
+ groups:[
+  {kind:'gap', from:31, instr:'Questions 31–40 · Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.', items:[
+   {q:'Kleitman’s 1939 book: Sleep and ______', a:['Wakefulness'], find:'a book called Sleep and Wakefulness', why:'Tên sách: Sleep and Wakefulness.'},
+   {q:'An early sponsor hoped its drink would cure ______.', a:['insomnia'], find:'hoped to promote it as a remedy for insomnia', why:'Nhà sản xuất Ovaltine muốn quảng bá thức uống chữa mất ngủ.'},
+   {q:'Kleitman studied sleep in a ______ in Kentucky.', a:['cave'], find:'in Mammoth Cave in Kentucky', why:'Mammoth Cave — hang động, không có ánh sáng ban ngày.'},
+   {q:'Aserinsky noticed rapid movements of sleepers’ ______.', a:['eyes'], find:'their eyes moved rapidly back and forth', why:'Mắt chuyển động nhanh dưới mí.'},
+   {q:'The experiment was repeated on Kleitman’s ______.', a:['daughter'], find:'this time on his own daughter, Esther', why:'Làm lại trên con gái ông, Esther.'},
+   {q:'REM sleep was shown to be linked with ______.', a:['dreaming','dreams'], find:'it was linked with dreaming', why:'REM gắn với giấc mơ và hoạt động não tăng.'},
+   {q:'“Poly” comes from a Greek word meaning ______.', a:['many'], find:'the Greek polus, meaning many', why:'polus = nhiều (nhiều kênh đo).'},
+   {q:'______ measurements were added after the 1970s.', a:['breathing','Breathing'], find:'breathing measurements were added as well', why:'Sau khi phát hiện ngưng thở khi ngủ, thêm đo hô hấp.'},
+   {q:'One sleep cycle in adults lasts about ______ minutes.', a:['90','ninety'], find:'lasts about ninety minutes', why:'Một chu kỳ khoảng 90 phút.'},
+   {q:'Randy Gardner was ______ years old when he stayed awake for eleven days.', a:['17','seventeen'], find:'a seventeen-year-old student, Randy Gardner', why:'17 tuổi; thức 11 ngày.'}
+  ]}
+ ]
+}
+]
+};
+</script>
+<script>
+/* ===================================================================
+   PRE-TEACH — one vocabulary set + one shuffled gap-fill per part.
+   Every word is taken from the text, transcript or model of that part.
+   =================================================================== */
+const PRE = {
+
+/* ---------------- LISTENING ---------------- */
+lp1:{ words:[
+  {w:'register', pos:'v', vn:'đăng ký'},
+  {w:'date of birth', pos:'n', vn:'ngày sinh'},
+  {w:'a practice', pos:'n', vn:'phòng khám (của bác sĩ đa khoa)'},
+  {w:'medical records', pos:'n', vn:'hồ sơ bệnh án'},
+  {w:'allergic to', pos:'adj', vn:'bị dị ứng với'},
+  {w:'medication', pos:'n', vn:'thuốc (đang dùng)'},
+  {w:'an inhaler', pos:'n', vn:'bình xịt hít (cho người hen)'},
+  {w:'proof of address', pos:'n', vn:'giấy tờ chứng minh địa chỉ'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['register','date of birth','practice','records','allergic','medication','inhaler','proof of address'],
+  items:[
+   {t:'She has just moved and wants to ___ as a patient at the health centre.', a:'register'},
+   {t:'Her ___ is the twenty-third of June, 1994.', a:'date of birth'},
+   {t:'Before moving, she was a patient at a ___ in Leeds.', a:'practice'},
+   {t:'The centre will ask Leeds to send her medical ___.', a:'records'},
+   {t:'She is ___ to penicillin but not to nuts.', a:'allergic'},
+   {t:'The only regular ___ she takes is for asthma.', a:'medication'},
+   {t:'She uses an ___ most days in winter.', a:'inhaler'},
+   {t:'She must bring a bank statement or a utility bill as ___.', a:'proof of address'}]}},
+
+lp2:{ words:[
+  {w:'a duty manager', pos:'n', vn:'quản lý ca trực'},
+  {w:'lane swimming', pos:'n', vn:'bơi theo làn'},
+  {w:'accompanied by', pos:'adj', vn:'có ai đi kèm'},
+  {w:'optional', pos:'adj', vn:'không bắt buộc, tuỳ chọn'},
+  {w:'at no extra charge', pos:'phr', vn:'không mất thêm phí'},
+  {w:'a safety session', pos:'n', vn:'buổi hướng dẫn an toàn'},
+  {w:'in advance', pos:'phr', vn:'trước (thời điểm)'},
+  {w:'refer (a patient)', pos:'v', vn:'giới thiệu, chuyển (bệnh nhân) đến'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['duty manager','lane swimming','accompanied','optional','at no extra charge','safety session','in advance','refer'],
+  items:[
+   {t:'Leon is the ___ who shows new members round.', a:'duty manager'},
+   {t:'The main pool is open for ___ every day except Wednesday evenings.', a:'lane swimming'},
+   {t:'Children under eight must be ___ in the water by an adult.', a:'accompanied'},
+   {t:'The free programme with an instructor is ___, not compulsory.', a:'optional'},
+   {t:'Rackets and balls can be borrowed ___ if you leave your card.', a:'at no extra charge'},
+   {t:'First-time climbers must complete a one-hour ___.', a:'safety session'},
+   {t:'Members can book classes up to a week ___.', a:'in advance'},
+   {t:'A doctor or nurse has to ___ you to the Monday sessions.', a:'refer'}]}},
+
+lp3:{ words:[
+  {w:'an activity monitor', pos:'n', vn:'thiết bị đo hoạt động'},
+  {w:'estimate', pos:'v', vn:'ước lượng'},
+  {w:'an average', pos:'n', vn:'mức trung bình'},
+  {w:'odd', pos:'adj', vn:'kỳ lạ, bất thường'},
+  {w:'leave out', pos:'v', vn:'bỏ ra, loại ra'},
+  {w:'draw a conclusion', pos:'v', vn:'rút ra kết luận'},
+  {w:'set the example', pos:'v', vn:'làm gương'},
+  {w:'an appendix', pos:'n', vn:'phụ lục'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['activity monitor','estimated','average','odd','leave out','draw any conclusion','set the example','appendix'],
+  items:[
+   {t:'Each volunteer wore a small ___ on their thigh for five days.', a:'activity monitor'},
+   {t:'On the questionnaire, people ___ that they sat for about five hours.', a:'estimated'},
+   {t:'The monitors showed an ___ of just over seven hours a day.', a:'average'},
+   {t:'One ___ result showed almost no sitting on the Wednesday.', a:'odd'},
+   {t:'The students should ___ that day and explain why in the report.', a:'leave out'},
+   {t:'With only four people, you cannot ___ about standing desks.', a:'draw any conclusion'},
+   {t:'Tom thinks managers have to ___ for their staff.', a:'set the example'},
+   {t:'The raw data should go in an ___, not in the slides.', a:'appendix'}]}},
+
+lp4:{ words:[
+  {w:'a sponsor', pos:'n', vn:'nhà tài trợ'},
+  {w:'a remedy', pos:'n', vn:'phương thuốc, cách chữa'},
+  {w:'insomnia', pos:'n', vn:'chứng mất ngủ'},
+  {w:'a breakthrough', pos:'n', vn:'bước đột phá'},
+  {w:'cautious', pos:'adj', vn:'thận trọng'},
+  {w:'a channel', pos:'n', vn:'kênh (đo, ghi)'},
+  {w:'a cycle', pos:'n', vn:'chu kỳ'},
+  {w:'a hallucination', pos:'n', vn:'ảo giác'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['sponsor','remedy','insomnia','breakthrough','cautious','channels','cycle','hallucinations'],
+  items:[
+   {t:'A company that made a drink was an early ___ of Kleitman’s research.', a:'sponsor'},
+   {t:'The company hoped to sell its drink as a ___ for sleeplessness.', a:'remedy'},
+   {t:'Difficulty in falling or staying asleep is called ___.', a:'insomnia'},
+   {t:'The great ___ came when Aserinsky noticed rapid eye movements.', a:'breakthrough'},
+   {t:'Kleitman was ___ and insisted that the experiment be repeated.', a:'cautious'},
+   {t:'Polysomnography records many ___ of information at once.', a:'channels'},
+   {t:'In adults, one sleep ___ lasts about ninety minutes.', a:'cycle'},
+   {t:'After many days without sleep, Gardner experienced ___.', a:'hallucinations'}]}},
+
+/* ---------------- READING ---------------- */
+rp1:{ words:[
+  {w:'obesity', pos:'n', vn:'béo phì'},
+  {w:'a campaign', pos:'n', vn:'chiến dịch'},
+  {w:'approve', pos:'v', vn:'thông qua, phê duyệt'},
+  {w:'pass on (a cost)', pos:'v', vn:'chuyển (chi phí) sang người khác'},
+  {w:'absorb (a cost)', pos:'v', vn:'tự gánh (chi phí)'},
+  {w:'a threshold', pos:'n', vn:'ngưỡng'},
+  {w:'a recipe', pos:'n', vn:'công thức (món ăn, đồ uống)'},
+  {w:'regressive', pos:'adj', vn:'luỹ thoái (người nghèo chịu tỷ lệ lớn hơn)'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['obesity','campaign','approved','passed on','absorbing','thresholds','recipes','regressive'],
+  items:[
+   {t:'Mexico has one of the highest rates of ___ in the world.', a:'obesity'},
+   {t:'The drinks companies ran a media ___ against the tax.', a:'campaign'},
+   {t:'In October 2013 the Senate ___ a tax of one peso per litre.', a:'approved'},
+   {t:'In Berkeley, only part of the tax was ___ to customers in higher prices.', a:'passed on'},
+   {t:'Sellers ended up ___ the rest of the tax themselves.', a:'absorbing'},
+   {t:'Many companies cut sugar to fall below the levy’s ___.', a:'thresholds'},
+   {t:'Manufacturers changed their ___ so that the drinks contained less sugar.', a:'recipes'},
+   {t:'Critics say the tax is ___ because it costs poorer people relatively more.', a:'regressive'}]}},
+
+rp2:{ words:[
+  {w:'moderate-intensity', pos:'adj', vn:'cường độ vừa phải'},
+  {w:'free of charge', pos:'phr', vn:'miễn phí'},
+  {w:'a burden', pos:'n', vn:'gánh nặng'},
+  {w:'commercial', pos:'adj', vn:'mang tính thương mại'},
+  {w:'memorable', pos:'adj', vn:'dễ nhớ'},
+  {w:'motivate', pos:'v', vn:'tạo động lực'},
+  {w:'a bout', pos:'n', vn:'một đợt, một lượt (hoạt động)'},
+  {w:'labour-saving', pos:'adj', vn:'tiết kiệm sức lao động'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['moderate-intensity','free of charge','burden','commercial','memorable','motivate','bouts','labour-saving'],
+  items:[
+   {t:'The WHO recommends at least 150 minutes a week of ___ aerobic activity.', a:'moderate-intensity'},
+   {t:'Anyone can read the advice ___.', a:'free of charge'},
+   {t:'Inactivity causes part of the ___ of heart disease worldwide.', a:'burden'},
+   {t:'The origin of the 10,000-step target is ___ rather than scientific.', a:'commercial'},
+   {t:'A round number is easy to remember — it is ___.', a:'memorable'},
+   {t:'Step counters can ___ people who are already trying to be active.', a:'motivate'},
+   {t:'The old advice said activity should be done in ___ of at least ten minutes.', a:'bouts'},
+   {t:'At home, ___ machines do work that once kept people moving.', a:'labour-saving'}]}},
+
+rp3:{ words:[
+  {w:'GDP (gross domestic product)', pos:'n', vn:'tổng sản phẩm quốc nội'},
+  {w:'a constitution', pos:'n', vn:'hiến pháp'},
+  {w:'a domain', pos:'n', vn:'lĩnh vực'},
+  {w:'a respondent', pos:'n', vn:'người trả lời khảo sát'},
+  {w:'correlation', pos:'n', vn:'sự tương quan'},
+  {w:'a paradox', pos:'n', vn:'nghịch lý'},
+  {w:'dispute', pos:'v', vn:'phản bác, tranh cãi'},
+  {w:'an evaluation', pos:'n', vn:'sự đánh giá'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['GDP','constitution','domains','respondents','correlation','paradox','disputed','evaluation'],
+  items:[
+   {t:'___ measures the total value of what an economy produces.', a:'GDP'},
+   {t:'Bhutan’s ___ of 2008 made the index a goal of government.', a:'constitution'},
+   {t:'The index describes happiness in nine ___.', a:'domains'},
+   {t:'In the survey, ___ are asked to imagine a ladder from 0 to 10.', a:'respondents'},
+   {t:'The report’s variables show ___, not causation.', a:'correlation'},
+   {t:'Rising income without rising happiness is known as the Easterlin ___.', a:'paradox'},
+   {t:'In 2008 Stevenson and Wolfers ___ Easterlin’s finding.', a:'disputed'},
+   {t:'People with higher incomes gave their lives a better overall ___.', a:'evaluation'}]}},
+
+/* ---------------- SPEAKING ---------------- */
+sp1:{ words:[
+  {w:'switch off', pos:'v', vn:'thư giãn, gác lại công việc'},
+  {w:'compulsory', pos:'adj', vn:'bắt buộc'},
+  {w:'in all weathers', pos:'phr', vn:'dù mưa hay nắng'},
+  {w:'take your mind off', pos:'v', vn:'giúp quên đi (điều gì)'},
+  {w:'cut down', pos:'v', vn:'cắt giảm'},
+  {w:'catch up (on sleep)', pos:'v', vn:'ngủ bù'},
+  {w:'feel obliged to', pos:'v', vn:'cảm thấy có bổn phận phải'},
+  {w:'turn up', pos:'v', vn:'có mặt, xuất hiện'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['switch off','compulsory','in all weathers','takes my mind off','cut down','catch up','feel obliged','turn up'],
+  items:[
+   {t:'Badminton is a good way to ___ after a long day at work.', a:'switch off'},
+   {t:'Sport was ___ at my school; we had no choice.', a:'compulsory'},
+   {t:'We played twice a week, ___ — rain or shine.', a:'in all weathers'},
+   {t:'Walking by the river ___ work.', a:'takes my mind off'},
+   {t:'I take too much sugar in my coffee; I ought to ___.', a:'cut down'},
+   {t:'At weekends I ___ on sleep and stay in bed until ten.', a:'catch up'},
+   {t:'If someone messages you, you ___ to come.', a:'feel obliged'},
+   {t:'Some weeks only three people ___ for the game.', a:'turn up'}]}},
+
+sp2:{ words:[
+  {w:'hopeless at', pos:'adj', vn:'rất dở về'},
+  {w:'do not have to', pos:'modal', vn:'không cần, không bắt buộc'},
+  {w:'be allowed to', pos:'modal', vn:'được phép'},
+  {w:'must have + V3', pos:'modal', vn:'hẳn là đã (suy luận chắc chắn về quá khứ)'},
+  {w:'out of breath', pos:'adj', vn:'hụt hơi'},
+  {w:'force someone to', pos:'v', vn:'buộc ai phải'},
+  {w:'should have + V3', pos:'modal', vn:'lẽ ra đã nên (tiếc nuối)'},
+  {w:'doubles', pos:'n', vn:'đánh đôi (cầu lông, quần vợt)'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['hopeless at','do not have to','are allowed to','must have lost','out of breath','forces me to','should have started','doubles'],
+  items:[
+   {t:'I was ___ badminton at school.', a:'hopeless at'},
+   {t:'You ___ book in advance — nobody needs a reservation.', a:'do not have to'},
+   {t:'We ___ borrow rackets from reception for free.', a:'are allowed to'},
+   {t:'In the first few weeks I ___ every single game.', a:'must have lost'},
+   {t:'I can run for a bus now without getting ___.', a:'out of breath'},
+   {t:'Badminton ___ leave work on time twice a week.', a:'forces me to'},
+   {t:'I enjoy it so much that I ___ years ago.', a:'should have started'},
+   {t:'We usually play ___, two against two.', a:'doubles'}]}},
+
+sp3:{ words:[
+  {w:'take responsibility for', pos:'v', vn:'chịu trách nhiệm về'},
+  {w:'a levy', pos:'n', vn:'khoản thuế/phí'},
+  {w:'hit someone harder', pos:'v', vn:'ảnh hưởng nặng hơn đến ai'},
+  {w:'come down to', pos:'v', vn:'rốt cuộc là do'},
+  {w:'unrealistic', pos:'adj', vn:'phi thực tế'},
+  {w:'build something into', pos:'v', vn:'lồng ghép vào'},
+  {w:'must have walked', pos:'modal', vn:'hẳn là đã đi bộ'},
+  {w:'can’t have been', pos:'modal', vn:'không thể nào đã là'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['take responsibility','levy','hits','comes down to','unrealistic','building it into','must have walked','can’t have been'],
+  items:[
+   {t:'Individuals have to ___ for their own habits.', a:'take responsibility'},
+   {t:'Britain’s ___ on sugary drinks made many companies cut sugar.', a:'levy'},
+   {t:'A tax on food ___ poorer families harder.', a:'hits'},
+   {t:'For most people, the problem ___ time.', a:'comes down to'},
+   {t:'Many people start with ___ targets and give up within a month.', a:'unrealistic'},
+   {t:'Exercise works best when you are ___ the day.', a:'building it into'},
+   {t:'My grandparents ___ several kilometres a day without thinking about it.', a:'must have walked'},
+   {t:'They ___ healthier overall, because medicine was much weaker then.', a:'can’t have been'}]}},
+
+/* ---------------- WRITING ---------------- */
+wt1:{ words:[
+  {w:'compare', pos:'v', vn:'so sánh'},
+  {w:'triple', pos:'v', vn:'tăng gấp ba'},
+  {w:'just ahead of', pos:'phr', vn:'nhỉnh hơn một chút so với'},
+  {w:'account for', pos:'v', vn:'chiếm (tỷ lệ)'},
+  {w:'a quarter', pos:'n', vn:'một phần tư'},
+  {w:'a fall of more than half', pos:'phr', vn:'giảm hơn một nửa'},
+  {w:'hardly change', pos:'v', vn:'hầu như không đổi'},
+  {w:'a share', pos:'n', vn:'tỷ lệ, phần'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['compare','tripled','just ahead of','accounted for','a quarter','a fall of more than half','hardly changed','share'],
+  items:[
+   {t:'The two pie charts ___ the main form of exercise in 2005 and 2025.', a:'compare'},
+   {t:'Gym use ___ from 10% to 30%.', a:'tripled'},
+   {t:'In 2025 the gym was ___ walking, at 30% compared with 28%.', a:'just ahead of'},
+   {t:'Team sports ___ 25% of regular exercisers in 2005.', a:'accounted for'},
+   {t:'In 2005 team sports made up ___ of all regular exercisers.', a:'a quarter'},
+   {t:'Team sports fell from 25% to 10%, ___.', a:'a fall of more than half'},
+   {t:'Walking ___, falling only from 30% to 28%.', a:'hardly changed'},
+   {t:'The ___ of other activities stayed at 5% in both years.', a:'share'}]}},
+
+wt2:{ words:[
+  {w:'public health', pos:'n', vn:'sức khoẻ cộng đồng'},
+  {w:'physical labour', pos:'n', vn:'lao động chân tay'},
+  {w:'a commute', pos:'n', vn:'quãng đường đi làm hằng ngày'},
+  {w:'infrastructure', pos:'n', vn:'cơ sở hạ tầng'},
+  {w:'willpower', pos:'n', vn:'ý chí'},
+  {w:'reverse', pos:'v', vn:'đảo ngược'},
+  {w:'a habit', pos:'n', vn:'thói quen'},
+  {w:'physical education', pos:'n', vn:'môn thể dục'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['public health','physical labour','commute','infrastructure','willpower','reverse','habits','physical education'],
+  items:[
+   {t:'A lack of activity is a serious threat to ___.', a:'public health'},
+   {t:'Many jobs in the past involved ___.', a:'physical labour'},
+   {t:'People with a long ___ have little time left to exercise.', a:'commute'},
+   {t:'Better ___, such as separate cycle lanes, makes activity easier.', a:'infrastructure'},
+   {t:'Relying on ___ alone rarely changes behaviour.', a:'willpower'},
+   {t:'Governments, employers and individuals could ___ this trend.', a:'reverse'},
+   {t:'___ formed in childhood tend to last.', a:'habits'},
+   {t:'Schools must protect time for ___.', a:'physical education'}]}}
+};
+</script>
+<script>
+const SPEAKING = {
+parts:[
+{
+ id:'sp1', title:'Part 1 · Health and exercise',
+ method:['Answer directly in the first half-sentence',
+         'Give one reason, not three',
+         'Add one concrete detail, then stop'],
+ items:[
+  {q:'Do you do any exercise?',
+   fw:[['Direct answer',['yes, I play badminton','not as much as I should','I walk a lot']],
+       ['How often',['twice a week','most evenings','whenever I have time']],
+       ['Concrete detail',['with colleagues after work','at a sports hall near my office']],
+       ['Stop',['three sentences, then stop']]],
+   model:'<span class="ht">Yes, I do</span> — I play badminton twice a week with a few colleagues, at a sports hall near our office. <span class="ht">To be honest,</span> I <span class="hg">should probably do</span> more, <span class="ht">but</span> it is the one thing I never miss, <span class="ht">because</span> it is <span class="hv">a good way to switch off</span> after work.',
+   vocab:[['should probably do more','có lẽ nên tập nhiều hơn'],['the one thing I never miss','việc duy nhất tôi không bao giờ bỏ'],['a good way to switch off','cách hay để thư giãn, tạm quên công việc']]},
+
+  {q:'Did you play sport at school?',
+   fw:[['Answer',['I had to','yes, football mostly','only because it was compulsory']],
+       ['What it was like',['twice a week, in all weathers','the teacher was very strict']],
+       ['Contrast with now',['I did not enjoy it then','now I miss it']],
+       ['Stop',['past + contrast, then stop']]],
+   model:'<span class="ht">I had to</span> — sport <span class="hv">was compulsory</span> at my school, twice a week, <span class="hv">in all weathers</span>. <span class="ht">At the time</span> I did not enjoy it much, <span class="ht">but</span> looking back, I think it <span class="hg">must have been</span> good for me, <span class="ht">because</span> I was much fitter then than I am now.',
+   vocab:[['compulsory','bắt buộc'],['in all weathers','dù mưa hay nắng'],['must have been','hẳn là đã (suy luận về quá khứ)'],['looking back','nhìn lại thì']]},
+
+  {q:'How do you usually relax after work?',
+   fw:[['Answer',['I cook','I go for a walk','honestly, I watch series']],
+       ['Why it works',['it takes my mind off work','it gets me away from a screen']],
+       ['Detail',['about half an hour','by the river near my flat']],
+       ['Stop',['one activity, one reason']]],
+   model:'<span class="ht">Usually</span> I go for a walk — about half an hour along the river near my flat. It <span class="hv">takes my mind off</span> work, <span class="ht">and</span> it gets me away from a screen, which I need after eight hours at a computer. <span class="ht">On bad days, though,</span> I just watch a series.',
+   vocab:[['take my mind off','giúp tôi quên đi'],['get away from a screen','rời xa màn hình'],['on bad days, though','nhưng những hôm mệt thì']]},
+
+  {q:'Do you think you have a healthy diet?',
+   fw:[['Honest answer',['fairly healthy','better than it used to be','not really']],
+       ['What is good',['lots of vegetables','I cook at home']],
+       ['What is not',['too much sugar in my coffee','I skip breakfast']],
+       ['Stop',['one plus, one minus']]],
+   model:'<span class="ht">Fairly healthy, I would say.</span> I cook at home most days and eat a lot of vegetables, <span class="ht">so</span> that part is fine. <span class="ht">The weak point is</span> sugar — I take two spoonfuls in my coffee, and I <span class="hg">really ought to</span> <span class="hv">cut down</span>.',
+   vocab:[['the weak point is','điểm yếu là'],['ought to','nên (lời khuyên)'],['cut down','cắt giảm']]},
+
+  {q:'How many hours do you usually sleep?',
+   fw:[['Give a number',['about seven','not enough — maybe six','eight at weekends']],
+       ['What affects it',['my phone','I have to get up early']],
+       ['Opinion',['I feel it the next day','I am trying to go to bed earlier']],
+       ['Stop',['number + reason']]],
+   model:'<span class="ht">About six and a half hours</span> on weekdays, which is <span class="hg">probably not enough</span>. I <span class="hg">have to</span> get up at six, <span class="ht">but</span> I rarely fall asleep before midnight. <span class="ht">At weekends</span> I <span class="hv">catch up</span> and sleep for nine.',
+   vocab:[['probably not enough','có lẽ là không đủ'],['have to get up','phải dậy'],['catch up (on sleep)','ngủ bù']]},
+
+  {q:'Is it easy to stay healthy where you live?',
+   fw:[['Verdict',['easier than it used to be','not especially','in some ways']],
+       ['What helps',['there is a new park','fresh food is cheap']],
+       ['What does not',['the air is not great','traffic makes cycling dangerous']],
+       ['Stop',['one plus, one minus']]],
+   model:'<span class="ht">In some ways, yes.</span> Fresh food is cheap at the market, and there is a new park where you <span class="hg">are allowed to</span> use the outdoor gym for free. <span class="ht">The downside is</span> the traffic — cycling to work is <span class="hv">too dangerous</span>, so I take the bus.',
+   vocab:[['are allowed to','được phép'],['the downside is','mặt trái là'],['an outdoor gym','khu tập thể dục ngoài trời']]},
+
+  {q:'Do you prefer exercising alone or with other people?',
+   fw:[['Preference',['with others, definitely','alone','it depends']],
+       ['Reason',['I would give up on my own','I can go at my own pace']],
+       ['Example',['my badminton group','running with headphones']],
+       ['Stop',['reason + example']]],
+   model:'<span class="ht">With other people, definitely.</span> If I exercised alone I <span class="hg">would give up</span> within a week, <span class="ht">because</span> nobody would notice. In my badminton group, <span class="ht">if</span> you miss a game, someone sends you a message, so you <span class="hv">feel obliged</span> to turn up.',
+   vocab:[['give up','bỏ cuộc'],['feel obliged to','cảm thấy có bổn phận phải'],['turn up','có mặt, xuất hiện']]},
+
+  {q:'Have you ever been a member of a gym?',
+   fw:[['Answer',['once, for about three months','yes, I still am','never']],
+       ['What happened',['I paid for a year and went five times','it was too far from home']],
+       ['Lesson',['it must be near home','I need a fixed time']],
+       ['Stop',['short story']]],
+   model:'<span class="ht">Once, yes</span> — and it was a mistake. I paid for a whole year and went about five times. <span class="ht">The problem was</span> the location: it was on the other side of the city, so going there <span class="hg">had to be</span> planned like a trip. <span class="ht">If I ever join again,</span> it <span class="hg">will have to be</span> near my home.',
+   vocab:[['it was a mistake','đó là một sai lầm'],['had to be planned','phải được lên kế hoạch'],['will have to be','sẽ phải (bắt buộc trong tương lai)']]}
+ ]
+},
+{
+ id:'sp2', title:'Part 2 · Cue card',
+ method:['1 minute to plan, then speak for 1.5–2 minutes',
+         'Four stages, roughly 15 s · 30 s · 35 s · 40 s',
+         'Use modals naturally: have to, do not have to, are allowed to',
+         'The last stage is a benefit with a reason, not a description'],
+ cue:{t:'Describe an activity that you do to keep healthy.',
+      b:['what the activity is','when and where you do it','who you do it with'],
+      end:'and explain how it helps you stay healthy.',
+      src:'Cue card written for this course in the standard Part 2 format. It is not taken from a specific exam or exam period.'},
+ alt:['Describe a sport you enjoy playing.','Describe a healthy habit you have.','Describe something you do to relax.'],
+ items:[
+  {q:'Full model answer · 176 words',
+   fw:[['1 · Open · 15 s',['badminton','not something I was good at','about two years ago']],
+       ['2 · When, where, who · 30 s',['Tuesday and Thursday evenings','a council sports hall near my office','five or six colleagues','you do not have to book']],
+       ['3 · What happens · 35 s',['we play doubles for an hour','we are allowed to borrow rackets','afterwards we eat together','I must have lost every game at first']],
+       ['4 · How it helps · 40 s',['the obvious benefit is fitness','I sleep better on those nights','it forces me to leave work on time','I should have started years ago']]],
+   model:'<span class="ht">I would like to talk about</span> badminton, which I started playing about two years ago, even though I was <span class="hv">hopeless at</span> it at school. I play on Tuesday and Thursday evenings at a council sports hall near my office, with five or six colleagues. It is very relaxed: you <span class="hg">do not have to</span> book in advance, and we <span class="hg">are allowed to</span> borrow rackets from reception, so nobody needed to buy anything at the start. We usually play doubles for about an hour and then go and eat together. <span class="ht">Funnily enough,</span> it is the only time in the week when we talk about anything except work. <span class="ht">In the first few weeks</span> I <span class="hg">must have lost</span> every single game, <span class="ht">but</span> I have improved a lot since then. <span class="ht">The obvious benefit is</span> fitness — I can run for a bus now without <span class="hv">getting out of breath</span>. <span class="ht">But the bigger benefit, honestly,</span> is that it <span class="hv">forces me to</span> leave work on time twice a week, and I always sleep better on those nights. <span class="ht">If anything,</span> I <span class="hg">should have started</span> years ago.',
+   vocab:[['be hopeless at','rất dở về'],['do not have to book','không cần đặt trước'],['are allowed to borrow','được phép mượn'],['must have lost','hẳn là đã thua (suy luận quá khứ)'],['get out of breath','hụt hơi'],['force someone to','buộc ai phải'],['should have started','lẽ ra đã nên bắt đầu (tiếc nuối)']]}
+ ]
+},
+{
+ id:'sp3', title:'Part 3 · Health, prevention and the state',
+ method:['Talk about people in general, not only about yourself',
+         'State a position, then defend it',
+         'Give the strongest objection yourself',
+         'Close with a condition, not a slogan'],
+ items:[
+  {q:'Whose responsibility is it to keep people healthy — individuals or the government?',
+   fw:[['1 · Position',['both, but not equally','mainly individuals, with help']],
+       ['2 · Individuals',['nobody can exercise for you','choices about food are personal']],
+       ['3 · Government',['it controls the environment','safe streets, clean air, food labels']],
+       ['4 · Conditional close',['personal responsibility only works if the healthy choice is easy']]],
+   model:'<span class="ht">Both, I think, but not in the same way.</span> Individuals <span class="hg">have to</span> take responsibility for their own habits — nobody can exercise for you. <span class="ht">But</span> the government controls the environment people live in: whether streets are safe to walk in, whether the air is clean, whether food labels are honest. <span class="ht">So</span> personal responsibility <span class="hg">only works if</span> <span class="hv">the healthy choice is also the easy one</span>.',
+   vocab:[['take responsibility for','chịu trách nhiệm về'],['have to','phải'],['only works if','chỉ hiệu quả nếu'],['the healthy choice is also the easy one','lựa chọn lành mạnh cũng là lựa chọn dễ dàng']]},
+
+  {q:'Should governments tax unhealthy food and drinks?',
+   fw:[['1 · Position + concede',['for sugary drinks, yes','although it is unpopular']],
+       ['2 · Evidence',['in Britain many companies cut the sugar','they changed the recipe to avoid it']],
+       ['3 · Strongest objection',['it hits poorer families harder','people should be allowed to choose']],
+       ['4 · Conditional close',['fair if the money goes back into health','tax the sugar, not the drink']]],
+   model:'<span class="ht">For sugary drinks, yes, although</span> it is never popular. When Britain introduced its levy, many companies simply <span class="hv">reduced the sugar</span> so that they <span class="hg">did not have to</span> pay it, which <span class="ht">must have</span> helped people who never changed what they bought. <span class="ht">The strongest objection is that</span> it hits poorer families harder. <span class="ht">So I think it is fair only if</span> the money <span class="hg">is spent</span> on their health — on school sport, for instance.',
+   vocab:[['a levy','khoản thuế/phí'],['did not have to pay it','không phải trả nó'],['hit someone harder','ảnh hưởng nặng hơn đến ai'],['is spent on','được chi cho']]},
+
+  {q:'Why do many people find it hard to exercise regularly?',
+   fw:[['1 · Main reason',['time, mostly','long working hours and commutes']],
+       ['2 · Explain',['exercise has to be planned','it competes with rest']],
+       ['3 · Second reason',['targets are unrealistic','people start too hard and give up']],
+       ['4 · What helps',['build it into the day','walk part of the way to work']]],
+   model:'<span class="ht">Mostly it comes down to</span> time. When people work long hours and <span class="hg">have to</span> commute, exercise becomes something that <span class="hg">must be</span> planned, and it competes with rest. <span class="ht">On top of that,</span> many people start with <span class="hv">unrealistic targets</span>, push too hard and give up within a month. <span class="ht">What tends to work better is</span> <span class="hv">building it into the day</span> — walking part of the way to work, for example.',
+   vocab:[['it comes down to','rốt cuộc là do'],['must be planned','phải được lên kế hoạch'],['unrealistic targets','mục tiêu phi thực tế'],['build it into the day','lồng nó vào sinh hoạt hằng ngày']]},
+
+  {q:'Do you think people in the past were healthier than people today?',
+   fw:[['1 · Hedged answer',['in some ways, yes','fitter, but not healthier overall']],
+       ['2 · Evidence of fitness',['they must have walked far more','physical jobs']],
+       ['3 · The other side',['they cannot have lived as long','medicine was far weaker']],
+       ['4 · Conclusion',['fitter in daily life, worse in medical care']]],
+   model:'<span class="ht">In some ways, yes.</span> My grandparents <span class="hg">must have walked</span> several kilometres a day without thinking about it, and most of their jobs were physical, <span class="ht">so</span> they were probably fitter than we are. <span class="ht">But overall</span> they <span class="hg">can’t have been</span> healthier, <span class="ht">because</span> they had far less access to medicine, and people died of illnesses that are easily treated today. <span class="ht">So I would say</span> they were <span class="hv">fitter but not healthier</span>.',
+   vocab:[['must have walked','hẳn là đã đi bộ (chắc chắn về quá khứ)'],['can’t have been','không thể nào đã (phủ định suy luận quá khứ)'],['access to medicine','khả năng tiếp cận thuốc men, y tế'],['fitter but not healthier','khoẻ mạnh hơn về thể lực nhưng không khoẻ hơn về sức khoẻ tổng thể']]}
+ ],
+ extra:['Should companies be required to give staff time to exercise?','Is it better to prevent illness or to treat it?']
+}
+]
+};
+</script>
+<script>
+const WRITING = {
+tasks:[
+{
+ id:'wt1', title:'Writing Task 1',
+ prompt:'The pie charts below show the main form of exercise of adults who exercised regularly in one town in 2005 and 2025.',
+ instr:'Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.',
+ chart:`<svg viewBox="0 0 790 345" role="img" aria-label="Two pie charts of the main form of exercise of regular exercisers in one town, 2005 and 2025" style="width:100%;height:auto;font-family:var(--f-head)">
+  <path d="M215,170 L215.0,65.0 A105,105 0 0 1 314.9,202.4 Z" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>
+  <text x="316.1" y="100.5" text-anchor="start" font-size="13" font-weight="700" fill="var(--fg)">30%</text>
+  <path d="M215,170 L314.9,202.4 A105,105 0 0 1 182.6,269.9 Z" fill="var(--coral)" stroke="var(--surface)" stroke-width="2"/>
+  <text x="271.7" y="285.4" text-anchor="start" font-size="13" font-weight="700" fill="var(--fg)">25%</text>
+  <path d="M215,170 L182.6,269.9 A105,105 0 0 1 110.0,170.0 Z" fill="var(--lilac)" stroke="var(--surface)" stroke-width="2"/>
+  <text x="113.9" y="247.5" text-anchor="end" font-size="13" font-weight="700" fill="var(--fg)">20%</text>
+  <path d="M215,170 L110.0,170.0 A105,105 0 0 1 130.1,108.3 Z" fill="var(--sun)" stroke="var(--surface)" stroke-width="2"/>
+  <text x="96.1" y="135.4" text-anchor="end" font-size="13" font-weight="700" fill="var(--fg)">10%</text>
+  <path d="M215,170 L130.1,108.3 A105,105 0 0 1 182.6,70.1 Z" fill="var(--ok)" stroke="var(--surface)" stroke-width="2"/>
+  <text x="141.5" y="72.9" text-anchor="end" font-size="13" font-weight="700" fill="var(--fg)">10%</text>
+  <path d="M215,170 L182.6,70.1 A105,105 0 0 1 215.0,65.0 Z" fill="var(--muted)" stroke="var(--surface)" stroke-width="2"/>
+  <text x="195.4" y="50.5" text-anchor="middle" font-size="13" font-weight="700" fill="var(--fg)">5%</text>
+  <text x="215" y="31" text-anchor="middle" font-size="15" font-weight="700" fill="var(--fg)">2005</text>
+  <path d="M575,170 L575.0,65.0 A105,105 0 0 1 678.1,189.7 Z" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>
+  <text x="671.3" y="94.3" text-anchor="start" font-size="13" font-weight="700" fill="var(--fg)">28%</text>
+  <path d="M575,170 L678.1,189.7 A105,105 0 0 1 646.9,246.5 Z" fill="var(--coral)" stroke="var(--surface)" stroke-width="2"/>
+  <text x="684.5" y="234.2" text-anchor="start" font-size="13" font-weight="700" fill="var(--fg)">10%</text>
+  <path d="M575,170 L646.9,246.5 A105,105 0 0 1 575.0,275.0 Z" fill="var(--lilac)" stroke="var(--surface)" stroke-width="2"/>
+  <text x="621.0" y="290.2" text-anchor="start" font-size="13" font-weight="700" fill="var(--fg)">12%</text>
+  <path d="M575,170 L575.0,275.0 A105,105 0 0 1 475.1,137.6 Z" fill="var(--sun)" stroke="var(--surface)" stroke-width="2"/>
+  <text x="473.9" y="247.5" text-anchor="end" font-size="13" font-weight="700" fill="var(--fg)">30%</text>
+  <path d="M575,170 L475.1,137.6 A105,105 0 0 1 542.6,70.1 Z" fill="var(--ok)" stroke="var(--surface)" stroke-width="2"/>
+  <text x="486.6" y="85.6" text-anchor="end" font-size="13" font-weight="700" fill="var(--fg)">15%</text>
+  <path d="M575,170 L542.6,70.1 A105,105 0 0 1 575.0,65.0 Z" fill="var(--muted)" stroke="var(--surface)" stroke-width="2"/>
+  <text x="555.4" y="50.5" text-anchor="middle" font-size="13" font-weight="700" fill="var(--fg)">5%</text>
+  <text x="575" y="31" text-anchor="middle" font-size="15" font-weight="700" fill="var(--fg)">2025</text>
+  <rect x="95" y="318" width="14" height="14" rx="3" fill="var(--accent)"/><text x="115" y="330" font-size="13" fill="var(--fg)">Walking</text><rect x="205" y="318" width="14" height="14" rx="3" fill="var(--coral)"/><text x="225" y="330" font-size="13" fill="var(--fg)">Team sports</text><rect x="315" y="318" width="14" height="14" rx="3" fill="var(--lilac)"/><text x="335" y="330" font-size="13" fill="var(--fg)">Swimming</text><rect x="425" y="318" width="14" height="14" rx="3" fill="var(--sun)"/><text x="445" y="330" font-size="13" fill="var(--fg)">Gym</text><rect x="535" y="318" width="14" height="14" rx="3" fill="var(--ok)"/><text x="555" y="330" font-size="13" fill="var(--fg)">Cycling</text><rect x="645" y="318" width="14" height="14" rx="3" fill="var(--muted)"/><text x="665" y="330" font-size="13" fill="var(--fg)">Other</text>
+</svg>`,
+ table:{head:['Main form of exercise','2005 (%)','2025 (%)'],
+        rows:[['Walking','30','28'],['Team sports','25','10'],['Swimming','20','12'],['Gym','10','30'],['Cycling','10','15'],['Other','5','5']],
+        note:'Percentage of regular exercisers. Figures written for classroom use.'},
+ steps:['Underline the unit (percentage of regular exercisers), the two years and the six categories',
+        'Two overview points: what grew most, and what fell; then what stayed the same',
+        'Body 1: the categories that grew; Body 2: those that fell or stayed stable',
+        'Check that every figure in your answer matches the charts exactly'],
+ outline:[
+  {p:'Introduction', s:[
+   {fn:'Paraphrase the prompt', k:['the pie charts compare','the main form of exercise','adults in one town who exercised regularly','in 2005 and 2025']}
+  ]},
+  {p:'Overview · no figures', s:[
+   {fn:'The biggest changes, both directions', k:['overall','became far more popular','lost much of their share']},
+   {fn:'What stayed the same', k:['by contrast','remained one of the two most popular activities']}
+  ]},
+  {p:'Body 1 · the activities that grew', s:[
+   {fn:'The most striking change', k:['the most striking change','only 10%','had tripled to 30%','the most common choice','just ahead of walking']},
+   {fn:'The smaller riser', k:['cycling also grew','from 10% to 15%']}
+  ]},
+  {p:'Body 2 · the activities that fell or stayed stable', s:[
+   {fn:'Topic sentence · opposite direction', k:['moved in the opposite direction','a quarter of exercisers','a fall of more than half']},
+   {fn:'The second faller and the stable categories', k:['swimming also declined','hardly changed','remained at 5% in both years']}
+  ]}
+ ],
+ model:'<p><span class="ht">The pie charts compare</span> the main form of exercise chosen by adults in one town who exercised regularly in 2005 and 2025.</p>'
+  +'<p><span class="ht">Overall,</span> going to the gym <span class="hg">became far more popular</span> over the twenty years, <span class="ht">while</span> team sports and swimming <span class="hv">lost much of their share</span>. Walking, <span class="ht">by contrast,</span> remained one of the two most popular activities in both years.</p>'
+  +'<p><span class="hv">The most striking change</span> was in gym use. In 2005 only 10% of regular exercisers named the gym as their main activity, <span class="ht">but</span> by 2025 this figure <span class="hg">had tripled</span> to 30%, making it <span class="hv">the most common choice</span>, just ahead of walking at 28%. Cycling also grew, from 10% to 15%.</p>'
+  +'<p>Team sports <span class="ht">moved in the opposite direction</span>. They <span class="hv">accounted for</span> a quarter of exercisers in 2005 <span class="ht">but</span> only 10% in 2025, <span class="hv">a fall of more than half</span>. Swimming also declined, from 20% to 12%. Walking <span class="hg">hardly changed</span>, falling only slightly from 30% to 28%, and the share of other activities remained at 5% in both years.</p>',
+ wc:'165 words'
+},
+{
+ id:'wt2', title:'Writing Task 2',
+ prompt:'In many countries, people are less physically active than they were in the past.',
+ instr:'What are the causes of this problem, and what measures could be taken to solve it? Write at least 250 words.',
+ steps:['Underline the problem and both questions: causes AND solutions',
+        'Find two causes and match each one with a solution',
+        'Body 1 explains the causes; Body 2 gives solutions for different groups (government, employers, schools, individuals)',
+        'Use modals of obligation and advice correctly: must, have to, should, ought to, do not have to'],
+ outline:[
+  {p:'Introduction', s:[
+   {fn:'Paraphrase the problem', k:['move far less than previous generations did','a serious threat to public health']},
+   {fn:'Say what the essay will do', k:['explain the main causes','suggest how governments, employers and individuals could reverse it']}
+  ]},
+  {p:'Body 1 · causes', s:[
+   {fn:'Main cause', k:['activity has been removed from daily life']},
+   {fn:'Explain with past and present', k:['had to walk or cycle to work','sitting at a desk','labour-saving machines','in front of a screen']},
+   {fn:'Second cause', k:['another cause is time','cannot fit exercise into their day']}
+  ]},
+  {p:'Body 2 · solutions', s:[
+   {fn:'Link to causes', k:['advice alone is unlikely to be enough']},
+   {fn:'Government', k:['should make walking and cycling safer','separate cycle lanes','without having to plan a workout']},
+   {fn:'Employers and schools', k:['could encourage short breaks','must protect time for physical education','habits formed in childhood']},
+   {fn:'Individuals', k:['do not have to join a gym','ought to look for small ways to move more']}
+  ]},
+  {p:'Conclusion', s:[
+   {fn:'Summarise cause and solution', k:['removed the need to move','build activity back into everyday life','rather than relying on willpower alone']}
+  ]}
+ ],
+ model:'<p>Many people today <span class="hv">move far less</span> than previous generations did, and <span class="hv">a lack of activity</span> has become a serious threat to public health. <span class="ht">In this essay I will explain</span> the main causes of this trend <span class="ht">and suggest</span> how governments, employers and individuals could reverse it.</p>'
+  +'<p><span class="ht">The most important cause is that</span> activity has been removed from daily life. A generation ago, many people <span class="hg">had to walk</span> or cycle to work, and many jobs involved <span class="hv">physical labour</span>. Today, cars and public transport carry most people to work, where a large number of them spend the whole day sitting at a desk. At home, <span class="hv">labour-saving machines</span> do much of the work that once kept people moving, and evenings are often spent in front of a screen. <span class="ht">Another cause is</span> time. People who work long hours and have a long commute may feel that they simply <span class="hg">cannot fit</span> exercise into their day.</p>'
+  +'<p><span class="ht">Because the causes lie mainly in the way people live and work,</span> advice alone <span class="hg">is unlikely to be</span> enough. Governments <span class="hg">should make</span> walking and cycling safer and more convenient, <span class="ht">for example</span> by building separate cycle lanes, so that people can be active without <span class="hg">having to plan</span> a workout. Employers <span class="hg">could encourage</span> short breaks and allow staff to hold some meetings while walking. Schools, <span class="ht">meanwhile,</span> <span class="hg">must protect</span> time for physical education, since <span class="hv">habits formed in childhood</span> tend to last. Individuals also have a part to play: they <span class="hg">do not have to join</span> a gym, but they <span class="hg">ought to look</span> for small ways to move more, such as taking the stairs.</p>'
+  +'<p><span class="ht">In conclusion,</span> people have become less active mainly because modern transport, work and technology have <span class="hv">removed the need to move</span>. The solution is therefore to <span class="hv">build activity back into everyday life</span>, through better infrastructure, healthier workplaces and schools, rather than relying on willpower alone.</p>',
+ wc:'302 words'
+}
+],
+
+templates:[
+ {h:'Task 1 · Introduction', rows:[
+   ['Two pie charts','The pie charts compare ____ in ____ and ____.'],
+   ['Change the noun','The charts illustrate the proportion of ____ who ____ in two different years.'],
+   ['Never paraphrase','Percentages and years stay exactly as they are given.']]},
+ {h:'Task 1 · Overview · no figures here', rows:[
+   ['Biggest changes','Overall, ____ became far more popular, while ____ and ____ lost much of their share.'],
+   ['Stable category','____, by contrast, remained one of the two most popular ____ in both years.']]},
+ {h:'Task 1 · Body · proportions', rows:[
+   ['Multiple','By ____, this figure had tripled / doubled to ____.'],
+   ['Fraction','They accounted for a quarter / a third / half of ____ in ____.'],
+   ['Fall','____ declined from ____ to ____, a fall of more than half.'],
+   ['Ranking','…making it the most common choice, just ahead of ____ at ____.'],
+   ['No change','____ hardly changed, falling only slightly from ____ to ____.']]},
+ {h:'Task 2 · Causes and solutions', rows:[
+   ['Introduction','In this essay I will explain the main causes of ____ and suggest how ____ could ____.'],
+   ['Main cause','The most important cause is that ____.'],
+   ['Second cause','Another cause is ____. People who ____ may feel that ____.'],
+   ['Link causes to solutions','Because the causes lie mainly in ____, ____ alone is unlikely to be enough.'],
+   ['Conclusion','In conclusion, ____ mainly because ____. The solution is therefore to ____.']]},
+ {h:'Modals · obligation, advice and permission', rows:[
+   ['Strong obligation','Schools must ____.  ·  People have to ____.'],
+   ['Advice','Governments should ____.  ·  Individuals ought to ____.'],
+   ['No obligation','They do not have to ____ / need not ____.'],
+   ['Prohibition','Drivers must not ____.  ·  ____ is not allowed to ____.'],
+   ['Past obligation','A generation ago, many people had to ____.']]}
+]
+};
+</script>
+<script>
+const REVIEW = { items:[
+/* ---------- VOCABULARY 1–25 · from this session's pre-teach lists ---------- */
+{g:'V', q:'She has just moved and wants to ______ as a patient at the health centre.', o:['register','regulate','record','refer'], a:0, w:'“Register as a patient” = đăng ký làm bệnh nhân.'},
+{g:'V', q:'She is ______ to penicillin.', o:['allergic','allergy','allergen','alert'], a:0, w:'Sau “be” cần tính từ: allergic to.'},
+{g:'V', q:'She uses an ______ for her asthma.', o:['inhaler','inhibitor','insulator','initiator'], a:0, w:'“Inhaler” = bình xịt hít cho người hen.'},
+{g:'V', q:'Children under eight must be ______ in the water by an adult.', o:['accompanied','accomplished','accommodated','accumulated'], a:0, w:'“Be accompanied by” = có ai đi cùng.'},
+{g:'V', q:'The programme with an instructor is ______ — you can say no.', o:['optional','obligatory','compulsory','essential'], a:0, w:'“Optional” = không bắt buộc; ba từ kia đều mang nghĩa bắt buộc/cần thiết.'},
+{g:'V', q:'A doctor or nurse has to ______ you to the Monday sessions.', o:['refer','prefer','defer','infer'], a:0, w:'“Refer someone to” = giới thiệu/chuyển ai đến.'},
+{g:'V', q:'The activity ______ showed just over seven hours a day of sitting.', o:['monitors','mentors','motors','monuments'], a:0, w:'“Activity monitor” = thiết bị đo hoạt động.'},
+{g:'V', q:'With only four people, you cannot draw a ______ .', o:['conclusion','confusion','contribution','concession'], a:0, w:'“Draw a conclusion” = rút ra kết luận.'},
+{g:'V', q:'Put the raw data in an ______ at the end of the report.', o:['appendix','appetite','appliance','apparatus'], a:0, w:'“Appendix” = phụ lục.'},
+{g:'V', q:'Difficulty in falling or staying asleep is called ______ .', o:['insomnia','amnesia','anaemia','asthma'], a:0, w:'“Insomnia” = mất ngủ. “Amnesia” = mất trí nhớ.'},
+{g:'V', q:'The company hoped to sell its drink as a ______ for sleeplessness.', o:['remedy','remainder','reminder','remark'], a:0, w:'“A remedy for” = phương thuốc chữa.'},
+{g:'V', q:'Polysomnography records many ______ of information at once.', o:['channels','chapters','charges','chances'], a:0, w:'“Channel” = kênh đo/ghi tín hiệu.'},
+{g:'V', q:'Mexico has one of the highest rates of ______ in the world.', o:['obesity','obedience','obscurity','observation'], a:0, w:'“Obesity” = béo phì.'},
+{g:'V', q:'In Berkeley, only part of the tax was ______ to customers.', o:['passed on','passed out','passed by','passed away'], a:0, w:'“Pass on a cost to” = chuyển chi phí sang ai.'},
+{g:'V', q:'Many companies cut sugar to fall below the levy’s ______ .', o:['threshold','thread','throne','thrust'], a:0, w:'“Threshold” = ngưỡng.'},
+{g:'V', q:'Critics call the tax ______ because it costs poorer people relatively more.', o:['regressive','progressive','aggressive','excessive'], a:0, w:'“Regressive” = luỹ thoái, người thu nhập thấp chịu tỷ lệ lớn hơn. “Progressive” nghĩa ngược lại.'},
+{g:'V', q:'The WHO recommends 150 minutes a week of ______-intensity activity.', o:['moderate','modern','moderated','modular'], a:0, w:'“Moderate-intensity” = cường độ vừa phải.'},
+{g:'V', q:'Inactivity causes part of the ______ of heart disease worldwide.', o:['burden','border','burner','bundle'], a:0, w:'“The burden of disease” = gánh nặng bệnh tật.'},
+{g:'V', q:'The old advice said activity should be done in ______ of at least ten minutes.', o:['bouts','bolts','bounds','boots'], a:0, w:'“A bout of activity” = một đợt vận động.'},
+{g:'V', q:'______ machines at home mean people move less than they used to.', o:['Labour-saving','Labour-intensive','Hard-working','Time-wasting'], a:0, w:'“Labour-saving” = tiết kiệm sức lao động.'},
+{g:'V', q:'The happiness index is described in terms of nine ______ .', o:['domains','domes','dominoes','donations'], a:0, w:'“Domain” = lĩnh vực.'},
+{g:'V', q:'In the survey, ______ are asked to rate their lives from 0 to 10.', o:['respondents','correspondents','defendants','descendants'], a:0, w:'“Respondent” = người trả lời khảo sát.'},
+{g:'V', q:'Rising income without rising happiness is known as a ______ .', o:['paradox','paradigm','parameter','paragraph'], a:0, w:'“Paradox” = nghịch lý.'},
+{g:'V', q:'Gym use ______ from 10% to 30% between 2005 and 2025.', o:['tripled','doubled','halved','quartered'], a:0, w:'10% → 30% = gấp ba (tripled).'},
+{g:'V', q:'Relying on ______ alone rarely changes behaviour.', o:['willpower','workforce','horsepower','manpower'], a:0, w:'“Willpower” = ý chí.'},
+/* ---------- GRAMMAR 26–50 · modals of obligation & permission · deduction (present and past) ---------- */
+{g:'G', q:'You ______ bring proof of your address; it is compulsory.', o:['must','mustn’t','needn’t','may not'], a:0, w:'Bắt buộc → MUST.'},
+{g:'G', q:'You ______ bring a photo — it isn’t necessary.', o:['don’t have to','mustn’t','have to','must'], a:0, w:'Không cần thiết → DON’T HAVE TO. “Mustn’t” = bị cấm.'},
+{g:'G', q:'Swimmers ______ wear a cap, although many people do.', o:['don’t need to','mustn’t','are not allowed to','can’t'], a:0, w:'Không bắt buộc nhưng vẫn được làm → DON’T NEED TO. Ba lựa chọn kia nghĩa là bị cấm.'},
+{g:'G', q:'Children under eight ______ swim in the learner pool without an adult.', o:['aren’t allowed to','don’t have to','needn’t','aren’t needed to'], a:0, w:'Bị cấm → AREN’T ALLOWED TO.'},
+{g:'G', q:'Members ______ bring one guest free of charge once a month.', o:['are allowed to','are allowing to','allow to','are allowed'], a:0, w:'Cấu trúc: BE ALLOWED TO + V.'},
+{g:'G', q:'When I was at school, we ______ play sport twice a week.', o:['had to','must','have to','musted'], a:0, w:'“Must” không có dạng quá khứ → dùng HAD TO.'},
+{g:'G', q:'You ______ smoke anywhere in the centre; it is against the rules.', o:['mustn’t','don’t have to','needn’t','haven’t to'], a:0, w:'Cấm → MUSTN’T.'},
+{g:'G', q:'“______ I park here?” — “No, I’m afraid the car park is for staff only.”', o:['Can','Do','Have','Am'], a:0, w:'Xin phép → CAN I …?'},
+{g:'G', q:'You ______ fast before the health check, but you can if you want to.', o:['needn’t','mustn’t','can’t','aren’t allowed to'], a:0, w:'“But you can if you want” → không bắt buộc: NEEDN’T. Ba lựa chọn kia là cấm, mâu thuẫn vế sau.'},
+{g:'G', q:'Before you climb for the first time, you ______ complete a safety session.', o:['have to','don’t have to','are allowed','needn’t'], a:0, w:'Bắt buộc → HAVE TO.'},
+{g:'G', q:'He ______ be exhausted — he has been awake for eleven days.', o:['must','can’t','mustn’t','needn’t'], a:0, w:'Suy luận chắc chắn ở hiện tại → MUST BE.'},
+{g:'G', q:'That ______ be right; nobody stands for eight hours a day at work.', o:['can’t','must','mustn’t','has to'], a:0, w:'Suy luận chắc chắn là KHÔNG đúng → CAN’T BE. (“Mustn’t” không dùng để suy luận.)'},
+{g:'G', q:'The monitor ______ have come off — the data show no movement at all.', o:['must','can’t','mustn’t','needn’t'], a:0, w:'Bằng chứng rõ → suy luận chắc chắn về quá khứ: MUST HAVE + V3.'},
+{g:'G', q:'He ______ have been standing all day — it’s impossible.', o:['can’t','must','should','ought to'], a:0, w:'“It’s impossible” → CAN’T HAVE + V3.'},
+{g:'G', q:'I’m not sure why she’s late. She ______ be stuck in traffic.', o:['might','must','can’t','has to'], a:0, w:'“Not sure” → chỉ là khả năng: MIGHT.'},
+{g:'G', q:'Ruth ______ have moved recently — she is registering as a new patient.', o:['must','can’t','mustn’t','needn’t'], a:0, w:'Suy luận hợp lý từ bằng chứng → MUST HAVE + V3.'},
+{g:'G', q:'I ______ have started exercising years ago — I really regret it.', o:['should','must','can’t','might'], a:0, w:'Tiếc nuối việc không làm trong quá khứ → SHOULD HAVE + V3.'},
+{g:'G', q:'You ______ have bought new rackets — we lend them for free.', o:['needn’t','mustn’t','haven’t to','don’t need'], a:0, w:'Việc đã làm nhưng không cần thiết → NEEDN’T HAVE + V3.'},
+{g:'G', q:'People in the past ______ have walked much more than we do.', o:['must','can’t','mustn’t','needn’t'], a:0, w:'Suy luận chắc chắn về quá khứ → MUST HAVE + V3.'},
+{g:'G', q:'She ______ have forgotten the appointment — she phoned this morning to confirm it.', o:['can’t','must','should','has to'], a:0, w:'Bằng chứng ngược lại → CAN’T HAVE + V3.'},
+{g:'G', q:'Staff ______ to use the gym before work.', o:['are allowed','can','may','must'], a:0, w:'Chỉ “are allowed” đi với “to”; can/may/must + V nguyên mẫu không “to”.'},
+{g:'G', q:'Next year, all schools ______ offer two hours of sport a week.', o:['will have to','will must','must to','have to will'], a:0, w:'Tương lai của “must” → WILL HAVE TO.'},
+{g:'G', q:'You ______ to show your card at the entrance.', o:['need','must','should','can'], a:0, w:'Chỉ “need” đi với “to” trong các lựa chọn này.'},
+{g:'G', q:'I think the government ______ tax sugary drinks.', o:['should','should to','ought','must to'], a:0, w:'SHOULD + V nguyên mẫu; “ought” cần “to”.'},
+{g:'G', q:'They ______ be at home — the lights are off and the car has gone.', o:['can’t','must','should','needn’t'], a:0, w:'Bằng chứng cho thấy không có nhà → CAN’T BE.'}
+]};
+/* ---------- band 6+ criteria (official IELTS band descriptors, updated May 2023) ---------- */
+const CRIT_SRC = 'Trích nguyên văn từ IELTS Writing / Speaking Band Descriptors (bản cập nhật 05/2023, ielts.org). Phần tiếng Việt là giải thích của giáo viên, không phải bản dịch chính thức.';
+const CRIT = {
+ wt1:[
+  {c:'Task Achievement', b6:'Key features which are selected are covered and adequately highlighted. A relevant overview is attempted. Information is appropriately selected and supported using figures/data.',
+   b7:'It presents a clear overview, the data are appropriately categorised, and main trends or differences are identified.',
+   vi:'Phải có đoạn overview (không số liệu) nêu xu hướng chính. Với biểu đồ đường, hãy chọn số liệu ở điểm đầu, đỉnh và điểm cuối thay vì liệt kê mọi năm. Overview sai sự thật (vd. viết “overtook” khi thứ tự không đổi) làm mất điểm nặng.',
+   m:'Overview (không số liệu) nêu đặc điểm chính: phòng gym tăng mạnh nhất, thể thao đồng đội và bơi lội mất nhiều tỷ lệ; đi bộ vẫn thuộc nhóm hai hoạt động phổ biến nhất ở cả hai năm. Với biểu đồ tròn, so sánh tỷ lệ giữa hai năm và nêu thứ hạng (“the most common choice, just ahead of walking”). Mọi con số khớp biểu đồ: gym 10% → 30%, team sports 25% → 10%.'},
+  {c:'Coherence & Cohesion', b6:'Information and ideas are generally arranged coherently and there is a clear overall progression. Cohesive devices are used to some good effect but cohesion within and/or between sentences may be faulty or mechanical due to misuse, overuse or omission.',
+   b7:'Information and ideas are logically organised and there is a clear progression throughout the response. A few lapses may occur. A range of cohesive devices including reference and substitution is used flexibly but with some inaccuracies or some over/under use.',
+   vi:'Chia đoạn rõ ràng, từ nối đúng chỗ, không nhồi. Band 7 cần thêm phép quy chiếu/thay thế (this figure, it, its) thay vì lặp lại danh từ.',
+   m:'4 đoạn: mở bài · overview · các hoạt động tăng (gym, cycling) · các hoạt động giảm hoặc giữ nguyên (team sports, swimming, walking, other). Từ nối: Overall, while, by contrast, but. Quy chiếu: “this figure”, “They accounted for…”, “making it…”.'},
+  {c:'Lexical Resource', b6:'The resource is generally adequate and appropriate for the task. The meaning is generally clear in spite of a rather restricted range or a lack of precision in word choice.',
+   b7:'The resource is sufficient to allow some flexibility and precision. There is some ability to use less common and/or idiomatic items. An awareness of style and collocation is evident, though inappropriacies occur.',
+   vi:'Từ vựng đủ để mô tả xu hướng, nghĩa rõ. Muốn lên 7 cần cụm từ chính xác (collocation) và đổi cách diễn đạt.',
+   m:'Cụm mô tả tỷ lệ chính xác: the most striking change, had tripled to, the most common choice, accounted for a quarter, a fall of more than half, hardly changed, lost much of their share (tô vàng).'},
+  {c:'Grammatical Range & Accuracy', b6:'A mix of simple and complex sentence forms is used but flexibility is limited. Examples of more complex structures are not marked by the same level of accuracy as in simple structures.',
+   b7:'A variety of complex structures is used with some flexibility and accuracy. Grammar and punctuation are generally well controlled, and error-free sentences are frequent.',
+   vi:'Phải có cả câu đơn và câu phức. Band 6 vẫn có lỗi ở câu phức; band 7 phần lớn câu không lỗi. Bài này luyện thêm cách nói tỷ lệ và phân số (a quarter, more than half, tripled) và quá khứ hoàn thành.',
+   m:'Quá khứ hoàn thành (had tripled), mệnh đề quan hệ (adults … who exercised regularly), cụm phân từ (making it the most common choice; falling only slightly…), so sánh (just ahead of walking at 28%), phân số (a quarter, more than half) — tô xanh.'}
+ ],
+ wt2:[
+  {c:'Task Response', b6:'The main parts of the prompt are addressed (though some may be more fully covered than others). A position is presented that is directly relevant to the prompt, although the conclusions drawn may be unclear, unjustified or repetitive. Main ideas are relevant, but some may be insufficiently developed or may lack clarity.',
+   b7:'The main parts of the prompt are appropriately addressed. A clear and developed position is presented. Main ideas are extended and supported but there may be a tendency to over-generalise or there may be a lack of focus and precision in supporting ideas/material.',
+   vi:'Đề dạng “What are the causes … and what measures could be taken…?” có HAI câu hỏi; bỏ sót một câu thì Task Response khó đạt band 6. Giải pháp nên gắn trực tiếp với nguyên nhân đã nêu. Mỗi ý chính cần được giải thích + ví dụ.',
+   m:'Đề hỏi hai câu: nguyên nhân VÀ giải pháp — bài mẫu trả lời đủ cả hai. Đoạn thân 1: nguyên nhân chính (vận động bị loại khỏi sinh hoạt hằng ngày: xe cộ, việc ngồi bàn giấy, máy móc tiết kiệm sức) và nguyên nhân phụ (thiếu thời gian). Đoạn thân 2: giải pháp gắn với nguyên nhân, chia theo từng nhóm (chính phủ, chủ doanh nghiệp, trường học, cá nhân). Kết bài tóm tắt cả nguyên nhân và giải pháp.'},
+  {c:'Coherence & Cohesion', b6:'Information and ideas are generally arranged coherently and there is a clear overall progression. Cohesive devices are used to some good effect but cohesion within and/or between sentences may be faulty or mechanical due to misuse, overuse or omission. Paragraphing may not always be logical and/or the central topic may not always be clear.',
+   b7:'Information and ideas are logically organised and there is a clear progression throughout the response. A range of cohesive devices including reference and substitution is used flexibly but with some inaccuracies or some over/under use. Paragraphing is generally used effectively to support overall coherence, and the sequencing of ideas within a paragraph is generally logical.',
+   vi:'Mỗi đoạn một ý trung tâm, câu chủ đề ở đầu đoạn; từ nối dùng tự nhiên, không máy móc.',
+   m:'Câu chủ đề mở mỗi đoạn: “The most important cause is that…”, “Because the causes lie mainly in the way people live and work…”, “In conclusion,…” (tô xanh dương). Từ nối: Another cause is, for example, meanwhile, since, therefore.'},
+  {c:'Lexical Resource', b6:'The resource is generally adequate and appropriate for the task. The meaning is generally clear in spite of a rather restricted range or a lack of precision in word choice.',
+   b7:'The resource is sufficient to allow some flexibility and precision. There is some ability to use less common and/or idiomatic items. An awareness of style and collocation is evident, though inappropriacies occur.',
+   vi:'Dùng từ đúng chủ đề, đúng văn phong học thuật.',
+   m:'move far less, a lack of activity, physical labour, labour-saving machines, habits formed in childhood, removed the need to move, build activity back into everyday life (tô vàng).'},
+  {c:'Grammatical Range & Accuracy', b6:'A mix of simple and complex sentence forms is used but flexibility is limited. Examples of more complex structures are not marked by the same level of accuracy as in simple structures.',
+   b7:'A variety of complex structures is used with some flexibility and accuracy. Grammar and punctuation are generally well controlled, and error-free sentences are frequent.',
+   vi:'Kết hợp câu đơn với câu phức; ưu tiên câu phức mà bạn viết đúng được.',
+   m:'Động từ khuyết thiếu đúng nghĩa (had to walk — nghĩa vụ trong quá khứ; should make — khuyên; must protect — bắt buộc; do not have to join — không bắt buộc; ought to look — nên), mức độ chắc chắn (is unlikely to be), mệnh đề quan hệ (People who work long hours…, the work that once kept people moving), hiện tại hoàn thành (has become, have removed) — tô xanh.'}
+ ],
+ speaking:[
+  {c:'Fluency & Coherence', b6:'Able to keep going and demonstrates a willingness to produce long turns. Coherence may be lost at times as a result of hesitation, repetition and/or self-correction. Uses a range of spoken discourse markers, connectives and cohesive features though not always appropriately.',
+   b7:'Able to keep going and readily produce long turns without noticeable effort. Some hesitation, repetition and/or self-correction may occur, often mid-sentence and indicate problems with accessing appropriate language. However, these will not affect coherence. Flexible use of spoken discourse markers, connectives and cohesive features.',
+   vi:'Nói dài, không dừng ở một câu. Dùng từ nối khi nói (I’d say, That said, On top of that, So…).'},
+  {c:'Lexical Resource', b6:'Resource sufficient to discuss topics at length. Vocabulary use may be inappropriate but meaning is clear. Generally able to paraphrase successfully.',
+   b7:'Resource flexibly used to discuss a variety of topics. Some ability to use less common and idiomatic items and an awareness of style and collocation is evident though inappropriacies occur. Effective use of paraphrase as required.',
+   vi:'Đủ từ để nói lâu về chủ đề; không lặp lại từ trong câu hỏi mà diễn đạt lại.'},
+  {c:'Grammatical Range & Accuracy', b6:'Produces a mix of short and complex sentence forms and a variety of structures with limited flexibility. Though errors frequently occur in complex structures, these rarely impede communication.',
+   b7:'A range of structures flexibly used. Error-free sentences are frequent. Both simple and complex sentences are used effectively despite some errors. A few basic errors persist.',
+   vi:'Trộn câu ngắn với câu phức: câu điều kiện, mệnh đề quan hệ, bị động, so sánh.'},
+  {c:'Pronunciation', b6:'Uses a range of phonological features, but control is variable. Chunking is generally appropriate, but rhythm may be affected by a lack of stress-timing and/or a rapid speech rate. Some effective use of intonation and stress, but this is not sustained. Can generally be understood throughout without much effort.',
+   b7:'Displays all the positive features of band 6, and some, but not all, of the positive features of band 8.',
+   vi:'Ngắt cụm từ hợp lý, nhấn trọng âm từ khoá, người nghe hiểu mà không phải cố. Hãy đọc to câu mẫu theo từng cụm (chunk).'}
+ ]
+};
+const SPK_WHERE = {
+ sp1:'Part 1: trả lời 2–4 câu — ý chính, lý do, một chi tiết cụ thể. Đây là phần thể hiện “keep going” (Fluency) ngay từ đầu.',
+ sp2:'Part 2: nói đủ 2 phút theo các gợi ý trên thẻ, dùng động từ khuyết thiếu tự nhiên (do not have to book, are allowed to borrow, must have lost, should have started), kết bằng lợi ích có lý do — thể hiện “long turns” và nhiều cấu trúc ngữ pháp.',
+ sp3:'Part 3: 4 bước — quan điểm · giải thích + ví dụ cụ thể · phản biện · kết có điều kiện. Câu mẫu khoảng 70–90 từ: đủ dài để thể hiện “discuss topics at length” (band 6). Lưu ý: điểm Speaking là trung bình của cả 3 phần.'
+};
+function critTable(rows, withModel){
+  return `<div class="tablewrap"><table class="crit"><thead><tr><th style="width:150px">Tiêu chí</th><th>Band 6 · official</th><th>Band 7 · official</th><th style="width:26%">Nghĩa là gì${withModel?' · bài mẫu làm thế nào':''}</th></tr></thead>
+   <tbody>${rows.map(r=>`<tr><td><b>${esc(r.c)}</b></td><td class="q6">“${esc(r.b6)}”</td><td class="q7">“${esc(r.b7)}”</td>
+   <td>${esc(r.vi)}${withModel&&r.m?`<div class="cm"><b>Trong bài mẫu:</b> ${esc(r.m)}</div>`:''}</td></tr>`).join('')}</tbody></table></div>
+   <p class="ex">${CRIT_SRC} Một bài chỉ được chấm band 6 khi đáp ứng <b>đầy đủ</b> các đặc điểm tích cực của band 6 (“A script must fully fit the positive features of the descriptor at a particular level”).</p>`;
+}
+function critBox(key, title, withModel){
+  return `<details class="box critbox"><summary>🎯 ${title}</summary>${critTable(CRIT[key], withModel)}</details>`;
+}
+/* Listening & Academic Reading: ielts.org “IELTS scoring in detail” gives average raw marks out of 40:
+   band 6 ≈ 23/40, band 7 ≈ 30/40 (varies slightly by test version). Scaled to one part/passage. */
+function targetChip(n){
+  const b6=Math.round(n*23/40), b7=Math.round(n*30/40);
+  return `<span class="target" title="Quy đổi theo tỉ lệ từ bảng điểm chính thức của ielts.org: band 6 ≈ 23/40, band 7 ≈ 30/40 (thay đổi nhẹ theo từng đề).">🎯 Band 6 ≈ ${b6}/${n} · Band 7 ≈ ${b7}/${n}</span>`;
+}
+</script>
+<script>
+/* =========================== TABS =========================== */
+const TABS=[
+ {id:'listening',ic:'🎧',label:'Listening',sub:'4 parts · 40 questions'},
+ {id:'reading',  ic:'📖',label:'Reading',  sub:'3 passages · 40 questions'},
+ {id:'writing',  ic:'✍️',label:'Writing',  sub:'Task 1 + Task 2'},
+ {id:'speaking', ic:'🗣',label:'Speaking', sub:'Parts 1 · 2 · 3'},
+ {id:'review',   ic:'🧠',label:'Review',   sub:'50 questions'}
+];
+$('#tabbar').innerHTML = TABS.map((t,i)=>`<button class="tab" role="tab" data-t="${t.id}" aria-selected="${i===0}">
+  <span class="dot">${t.ic}</span><span>${t.label}<br><span style="font-size:12px;opacity:.75;font-weight:500">${t.sub}</span></span></button>`).join('');
+$('#tabbar').addEventListener('click',e=>{
+  const b=e.target.closest('.tab'); if(!b)return;
+  $$('.tab').forEach(x=>x.setAttribute('aria-selected', x===b));
+  TABS.forEach(t=>$('#pane-'+t.id).hidden = t.id!==b.dataset.t);
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+/* ==================== first-level sub-tab shell ==================== */
+function shell(paneId, title, lead, items){
+  const pane=$('#pane-'+paneId);
+  pane.innerHTML = `<div><h2>${title}</h2><p class="lead">${lead}</p></div>
+    <div class="subtabs" id="st-${paneId}">${items.map((s,i)=>`<button type="button" data-s="${i}" aria-pressed="${i===0}">${s.tab}</button>`).join('')}</div>
+    ${items.map((s,i)=>`<div class="stack" data-sp="${i}" ${i?'hidden':''}>${s.html}</div>`).join('')}`;
+  $('#st-'+paneId).addEventListener('click',e=>{
+    const b=e.target.closest('button'); if(!b)return;
+    $$('#st-'+paneId+' button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    $$('[data-sp]',pane).forEach(x=>x.hidden = x.dataset.sp!==b.dataset.s);
+    pane.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  return pane;
+}
+const bullets = a => `<div class="bl">${a.map(x=>`<div>${x}</div>`).join('')}</div>`;
+function framework(fw){
+  return `<div class="fw">${fw.map(r=>`<div class="fwr">
+    <div class="fwm"><b></b>${esc(r[0])}</div>
+    <div class="kw">${r[1].map(k=>`<span>${esc(k)}</span>`).join('')}</div></div>`).join('')}</div>`;
+}
+
+/* =========================== LISTENING =========================== */
+(function(){
+  const subs=[];
+  LISTENING.parts.forEach((p,pi)=>{
+    const {html:qs,n} = renderGroups(p.groups, p.id);
+    const from=p.groups[0].from, to=from+n-1;
+    subs.push({tab:`Part ${pi+1}`, html:`
+      <div class="box">
+        <h3>🎧 ${esc(p.title)}</h3>
+        <p class="lead">${esc(p.blurb)}</p>
+      </div>
+      <div class="audiobar">${audioSlot(p.id)}</div>
+      ${steps(p.id,[
+        {tab:'Vocabulary', html: preteach(PRE[p.id], p.id)},
+        {tab:`Listening test · Q${from}–${to}`, html:`
+          <div class="qpanel" id="pan-${p.id}">
+            <div class="exheader"><h4>Questions ${from}–${to}</h4>${targetChip(n)}<span class="score" data-score></span></div>
+            ${qs}
+            <div class="row"><button class="btn sun" data-submit type="button">✅ Submit &amp; show answers</button>
+              <button class="btn ghost" data-reset-test type="button">Reset</button></div>
+          </div>`},
+        {tab:'🔒 Transcript', html:`
+          <div id="src-${p.id}" class="passage flow">
+            <div data-locked class="locked"><div style="font-size:34px">🔒</div>
+              <b>Transcript locked</b><p>It opens as soon as you submit the ${n} questions in step 2.</p></div>
+            <div data-afterlock hidden>
+              <h3>Transcript · ${esc(p.title)}</h3>
+              <div class="tscript">${p.transcript.map(l=>`<p>${l.s?`<span class="spk">${esc(l.s)}:</span>`:''}${esc(l.t)}</p>`).join('')}</div>
+            </div>
+          </div>`}
+      ])}`});
+  });
+  const pane = shell('listening','🎧 Listening · 4 parts · 40 questions',
+    'Each part runs in three steps: learn the words, sit the test, then open the transcript. The audio player stays at the top of the part.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  LISTENING.parts.forEach(p=> wireTest($('#pan-'+p.id), '#src-'+p.id, `.steps[data-steps="${p.id}"] button[data-k="2"]`) );
+})();
+
+/* =========================== READING =========================== */
+(function(){
+  const subs=[];
+  READING.passages.forEach((p,pi)=>{
+    const {html:qs,n} = renderGroups(p.groups, p.id);
+    const from=p.groups[0].from, to=from+n-1;
+    subs.push({tab:`Passage ${pi+1}`, html:`
+      <div class="box"><h3>📖 ${esc(p.title)}</h3></div>
+      ${steps(p.id,[
+        {tab:'Vocabulary', html: preteach(PRE[p.id], p.id)},
+        {tab:`Reading test · Q${from}–${to}`, html:`
+          <div class="split">
+            <div class="passage" id="src-${p.id}">
+              <h3>${esc(p.title)}</h3>
+              <div class="ptxt">${p.paras.map(x=>`<p><span class="pl">${x.l}</span>${esc(x.t)}</p>`).join('')}</div>
+              <p class="srcnote"><b>Source</b> ${p.source}</p>
+            </div>
+            <div class="qpanel" id="pan-${p.id}">
+              <div class="exheader"><h4>Questions ${from}–${to}</h4>${targetChip(n)}<span class="score" data-score></span></div>
+              ${qs}
+              <div class="row"><button class="btn sun" data-submit type="button">✅ Submit &amp; show answers</button>
+                <button class="btn ghost" data-reset-test type="button">Reset</button></div>
+            </div>
+          </div>`}
+      ])}`});
+  });
+  const pane = shell('reading','📖 Reading · 3 passages · 40 questions',
+    'Two steps per passage: learn the words, then sit the test with the text beside the questions. Submitting shows the answers, the Vietnamese explanation and a 🔎 button that highlights the supporting line.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  READING.passages.forEach(p=> wireTest($('#pan-'+p.id), '#src-'+p.id) );
+})();
+
+/* =========================== WRITING =========================== */
+(function(){
+  const subs=[];
+  WRITING.tasks.forEach(t=>{
+    subs.push({tab:t.title, html:`
+      ${steps(t.id,[
+        {tab:'Vocabulary', html: preteach(PRE[t.id], t.id)},
+        {tab:'Question', html:`
+          <div class="box">
+            <h3>✍️ ${esc(t.title)}</h3>
+            <div class="prompt">${esc(t.prompt)}<b>${esc(t.instr)}</b></div>
+            ${t.chart?`<div class="chartbox">${t.chart}</div>`:''}
+            ${t.table?`<div class="tablewrap"><table class="datatable"><thead><tr>${t.table.head.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead>
+              <tbody>${t.table.rows.map(r=>`<tr>${r.map((c,i)=>`<td${i?' style="text-align:center;font-weight:600"':''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+              <p class="ex" style="text-align:center">${esc(t.table.note)}</p>`:''}
+            <h4>Four steps</h4>
+            ${bullets(t.steps.map(esc))}
+          </div>
+          ${critBox(t.id, 'Tiêu chí chấm band 6+ cho '+t.title+' (bấm để mở)', false)}`},
+        {tab:'Outline', html:`
+          <div class="box blurbox" data-blur>
+            <div class="cover">👁 Outline hidden<br><span style="font-weight:500;color:var(--muted)">Write your own outline first, then open this one</span></div>
+            <h3>Outline · sentence by sentence</h3>
+            <p class="lead">One row per sentence of the model: what that sentence has to do, and the keywords it is built from.</p>
+            <div class="tablewrap"><table><thead><tr><th style="width:150px">Paragraph</th><th style="width:230px">Sentence · its job</th><th style="width:130px">Your keywords</th><th>Keywords in the model</th></tr></thead>
+            <tbody>${t.outline.map(o=>o.s.map((sn,i)=>`<tr>
+              ${i===0?`<td rowspan="${o.s.length}" style="border-right:1px solid var(--line)"><b>${esc(o.p)}</b></td>`:''}
+              <td><span class="snum">${i+1}</span>${esc(sn.fn)}</td><td></td>
+              <td style="color:var(--ok)">${bullets(sn.k.map(k=>`<span style="font-weight:600">${esc(k)}</span>`))}</td></tr>`).join('')).join('')}</tbody></table></div>
+          </div>`},
+        {tab:'Model answer', html:`
+          <div class="box blurbox" data-blur>
+            <div class="cover">📄 Model answer hidden<br><span style="font-weight:500;color:var(--muted)">Open it only after you have finished writing</span></div>
+            <div class="exheader"><h3>Model answer · ${esc(t.wc)}</h3></div>
+            ${LEGEND}
+            <div class="mdl">${t.model}</div>
+          </div>
+          ${critBox(t.id, 'Vì sao bài mẫu đạt band 6+ · đối chiếu từng tiêu chí', true)}`}
+      ])}`});
+  });
+  subs.push({tab:'🧩 Sentence templates', html:`
+    <div class="box"><h3>Frames that work on any prompt</h3>
+      <p class="lead">Learn the frame, change the content in the gaps. Underlined words stay as they are.</p></div>
+    ${WRITING.templates.map(t=>`<div class="box"><h4>${esc(t.h)}</h4>
+      <div class="tablewrap"><table><tbody>${t.rows.map(r=>`<tr><td style="width:200px"><b>${esc(r[0])}</b></td><td class="ex" style="font-style:normal;color:var(--fg)">${r[1]}</td></tr>`).join('')}</tbody></table></div></div>`).join('')}`});
+
+  const pane = shell('writing','✍️ Writing · Task 1 + Task 2',
+    'Four steps per task: words, question, outline, model answer. The outline and the model stay blurred until you open them, and the model is colour-coded by vocabulary, grammar and sentence frame.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  $$('[data-blur]',pane).forEach(b=> $('.cover',b).onclick=()=>b.classList.add('open') );
+  wireLegend(pane);
+})();
+
+/* =========================== SPEAKING =========================== */
+(function(){
+  const qHead = (it,i)=>`<div class="box">
+      <h4>${i!=null?`${i}. `:''}${esc(it.q)}</h4>
+      <div><span class="sub">Framework · choose the words you want</span>${framework(it.fw)}</div>
+    </div>`;
+  const qModel = (it,i)=>`<div class="box">
+      ${i!=null?`<h4>${i}. ${esc(it.q)}</h4>`:''}
+      <div class="blurbox" data-blur><div class="cover">🗣 Say your own answer first, then open the model</div>
+        ${LEGEND}
+        <div class="mdl" style="margin-top:10px">${it.model}</div>
+        <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th style="width:44%">Word / phrase in the model</th><th>Vietnamese meaning</th></tr></thead>
+          <tbody>${it.vocab.map(v=>`<tr><td class="word">${esc(v[0])}</td><td><span class="vn">${esc(v[1])}</span></td></tr>`).join('')}</tbody></table></div>
+      </div></div>`;
+  const both = (it,i)=>`<div class="box">
+      <h4>${i!=null?`${i}. `:''}${esc(it.q)}</h4>
+      <div><span class="sub">Framework · choose the words you want</span>${framework(it.fw)}</div>
+      <div class="blurbox" data-blur><div class="cover">🗣 Say your own answer first, then open the model</div>
+        ${LEGEND}
+        <div class="mdl" style="margin-top:10px">${it.model}</div>
+        <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th style="width:44%">Word / phrase in the model</th><th>Vietnamese meaning</th></tr></thead>
+          <tbody>${it.vocab.map(v=>`<tr><td class="word">${esc(v[0])}</td><td><span class="vn">${esc(v[1])}</span></td></tr>`).join('')}</tbody></table></div>
+      </div></div>`;
+
+  const subs=[];
+  SPEAKING.parts.forEach((p,pi)=>{
+    const how=`<div class="box"><h3>🗣 ${esc(p.title)}</h3>
+      <h4>How to answer</h4>${bullets(p.method.map(esc))}
+      ${SPK_WHERE[p.id]?`<p class="ex" style="margin-top:10px">🎯 ${esc(SPK_WHERE[p.id])}</p>`:''}</div>
+      ${critBox('speaking', 'Tiêu chí chấm Speaking band 6+ (bấm để mở)', false)}`;
+    let st=[{tab:'Vocabulary', html: preteach(PRE[p.id], p.id)}];
+    if(p.cue){
+      st.push({tab:'Cue card', html:`
+        <div class="box" style="background:var(--hero);border:none;color:#fff">
+          <div style="font-family:var(--f-head);font-size:21px;font-weight:700;line-height:1.3">${esc(p.cue.t)}</div>
+          <div style="color:#cfe6e6;font-size:15.5px;line-height:1.7;margin-top:8px">You should say:<br>${p.cue.b.map(x=>'· '+esc(x)).join('<br>')}</div>
+          <div style="color:var(--sun);font-weight:700;margin-top:8px">${esc(p.cue.end)}</div>
+          <div style="font-size:13px;color:#a8c9c9;margin-top:10px">${esc(p.cue.src)}</div></div>
+        ${qHead(p.items[0], null)}
+        <div class="box"><h4>Cue cards from the same group</h4><div class="chips">${p.alt.map(a=>`<span>${esc(a)}</span>`).join('')}</div></div>`});
+      st.push({tab:'Model answer', html: qModel(p.items[0], null)});
+    } else {
+      const half=Math.ceil(p.items.length/2);
+      const g1=p.items.slice(0,half), g2=p.items.slice(half);
+      st.push({tab:`Questions 1–${half}`, html: g1.map((it,i)=>both(it,i+1)).join('')});
+      st.push({tab:`Questions ${half+1}–${p.items.length}`, html:
+        g2.map((it,i)=>both(it,half+i+1)).join('') +
+        (p.extra?`<div class="box"><h4>Two questions to answer on your own</h4><div class="chips">${p.extra.map(a=>`<span>${esc(a)}</span>`).join('')}</div></div>`:'')});
+    }
+    subs.push({tab:`Part ${pi+1}`, html: how + steps(p.id, st)});
+  });
+  const pane = shell('speaking','🗣 Speaking · Part 1 · 2 · 3',
+    'Words first, then the questions in short sets. Each question gives a framework of moves with several wordings to choose from; the model answer is blurred until you have spoken, and colour-coded when you open it.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  $$('[data-blur]',pane).forEach(b=> $('.cover',b).onclick=()=>b.classList.add('open') );
+  wireLegend(pane);
+})();
+
+/* =========================== REVIEW =========================== */
+(function(){
+  const all=REVIEW.items.map((it,i)=>{
+    const ord=shuffle(it.o.map((_,j)=>j));
+    return {...it, n:i+1, o:ord.map(j=>it.o[j]), a:ord.indexOf(it.a)};
+  });
+  const sets=[{tab:'Vocabulary · 1–25', items:all.filter(x=>x.g==='V')},
+              {tab:'Grammar · 26–50',   items:all.filter(x=>x.g==='G')}];
+  const block=(key,items)=>`<div class="side">
+    <div class="sticky">
+      <div class="box">
+        <div class="exheader"><h4>Progress</h4><span class="score" data-sc>0 / ${items.length}</span></div>
+        <div class="bar"><i data-bar></i></div>
+        <div class="row" style="margin-top:10px"><button class="btn ghost" data-reveal type="button">Show all answers</button>
+          <button class="btn ghost" data-reset type="button">Reset</button></div>
+        <div class="rvgrid" data-grid style="margin-top:10px">${items.map(it=>`<button type="button" data-g="${it.n}">${it.n}</button>`).join('')}</div>
+        <p class="lead" style="font-size:13px">Grey = not answered · green = correct · red = wrong. Tap a number to jump to that question.</p>
+      </div>
+    </div>
+    <div class="stack" data-list>${items.map(it=>`<div class="qrow" data-n="${it.n}" data-a="${it.a}">
+      <div class="qh"><span class="qn">${it.n}</span><div class="qbody">
+        <p>${esc(it.q)}</p>
+        <div class="opts" style="margin-top:7px">${it.o.map((o,j)=>`<button class="opt" data-o="${j}" type="button">${String.fromCharCode(65+j)}. ${esc(o)}</button>`).join('')}</div>
+        <div class="fb"><div class="why">${esc(it.w)}</div></div>
+      </div></div></div>`).join('')}</div>
+  </div>`;
+  const pane = shell('review','🧠 Review · 50 questions',
+    'Two sets: vocabulary in questions 1–25, grammar in questions 26–50. Tap an option; a wrong answer shows the explanation at once.',
+    sets.map(s=>({tab:s.tab, html:block(s.tab,s.items)})));
+
+  $$('.side',pane).forEach(root=>{
+    const rows=$$('.qrow',root), cells=$$('[data-grid] button',root);
+    const byN=n=>rows.find(r=>r.dataset.n===String(n));
+    const upd=()=>{ const done=rows.filter(r=>r.classList.contains('marked')).length;
+      const ok=rows.filter(r=>r.classList.contains('ok')).length;
+      $('[data-sc]',root).textContent=`${ok} / ${rows.length} correct · ${done} done`;
+      $('[data-sc]',root).classList.toggle('good', ok===rows.length);
+      $('[data-bar]',root).style.width=(done/rows.length*100)+'%'; };
+    const mark=(r,pick)=>{ if(r.classList.contains('marked'))return;
+      const a=+r.dataset.a, i=rows.indexOf(r);
+      r.classList.add('marked', pick===a?'ok':'no');
+      $$('.opt',r).forEach(o=>{o.disabled=true; if(+o.dataset.o===a)o.classList.add('ok'); else if(+o.dataset.o===pick)o.classList.add('no');});
+      cells[i].classList.add(pick===a?'ok':'no'); upd(); };
+    $('[data-list]',root).addEventListener('click',e=>{ const o=e.target.closest('.opt'); if(!o||o.disabled)return; mark(o.closest('.qrow'),+o.dataset.o); });
+    $('[data-grid]',root).addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b)return;
+      byN(b.dataset.g).scrollIntoView({behavior:'smooth',block:'center'}); });
+    $('[data-reveal]',root).onclick=()=>rows.forEach(r=>mark(r,+r.dataset.a));
+    $('[data-reset]',root).onclick=()=>{ rows.forEach(r=>{r.classList.remove('marked','ok','no');
+        $$('.opt',r).forEach(o=>{o.disabled=false;o.classList.remove('ok','no');});});
+      cells.forEach(c=>c.classList.remove('ok','no')); upd(); };
+    upd();
+  });
+})();
+</script>
+<!-- Road to IELTS: tên học viên, theo dõi tiến độ, Homework -->
+<script src="../../data/lessons.js"></script>
+<script src="../../data/config.js"></script>
+<script src="../../assets/rti-core.js"></script>
+<script src="../../assets/rti-lesson.js" data-root="../../"></script>
+</body>
+</html>
