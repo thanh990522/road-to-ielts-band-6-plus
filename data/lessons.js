@@ -187,19 +187,19 @@ window.LESSONS = [
   "freqVi": "Rất hay gặp",
   "grammar": "Future forms · degrees of certainty · future continuous and future perfect",
   "listening": [
-   "P1 Reporting a faulty device",
-   "P2 A tour of a repair café",
-   "P3 A project on screen time",
+   "P1 Brightline Electronics: reporting a faulty tablet",
+   "P2 Riverside Repair Café: a tour for volunteers",
+   "P3 A project on screen time and sleep",
    "P4 Lecture: how a technology spreads"
   ],
   "reading": [
-   "P1 How the mobile phone reached everyone",
-   "P2 Repair, don’t replace",
-   "P3 Measuring what screens do to us"
+   "P1 How the Mobile Phone Reached Everyone",
+   "P2 Repair, Don’t Replace",
+   "P3 Measuring What Screens Do to Us"
   ],
   "speaking": [
    "Part 1 Technology in your day",
-   "Part 2 Describe a device you could not live without",
+   "Part 2 Describe an electronic device that is important to you",
    "Part 3 Technology and society"
   ],
   "writing": [
@@ -209,9 +209,10 @@ window.LESSONS = [
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
   "homework": { "status": "soon", "path": null },
-  "status": "planned",
-  "path": null,
-  "slug": "topic-06-technology-everyday-devices"
+  "status": "published",
+  "path": "lessons/topic-06-technology-everyday-devices/",
+  "slug": "topic-06-technology-everyday-devices",
+  "publishedAt": "2026-12-17"
  },
  {
   "n": 7,

@@ -1,0 +1,1826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IELTS Topic 6 · Technology &amp; Everyday Devices</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root{
+  --bg:#f3f8f7; --surface:#ffffff; --fg:#17292b; --muted:#557074; --line:#d6e5e3;
+  --accent:#0d7277; --accent-soft:#e0f2f0; --ok:#1d7a4a; --ok-soft:#e5f4ec; --bad:#c2412f; --bad-soft:#fdece8;
+  --warn:#8a5a00; --warn-soft:#fff3d6; --hl:#ffeaa0;
+  --hero:#0a4f54; --hero-2:#0d6b70; --on-hero:#ffffff; --sun:#ffc53d; --coral:#ff7a59; --lilac:#7c6cf0;
+  --t1:#d8f0ed; --t2:#ffe3da; --t3:#fff0c7; --t4:#e7e3ff; --ink:#163235;
+  --f-head:"Lexend","Source Sans 3","Segoe UI",sans-serif;
+  --f-body:"Source Sans 3","Segoe UI",Roboto,Arial,sans-serif;
+  --f-read:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1a1b; --surface:#162425; --fg:#e3eeed; --muted:#93acaf; --line:#27393b;
+  --accent:#5fd0c7; --accent-soft:#173a3a; --ok:#5cc28c; --ok-soft:#173326; --bad:#f08a76; --bad-soft:#3b1f1a;
+  --warn:#f0c060; --warn-soft:#3a2f17; --hl:#5a4a16;
+  --hero:#08393d; --hero-2:#0b4f53; --sun:#ffcf5c; --coral:#ff8a6c; --lilac:#a497ff;
+  --t1:#163d3b; --t2:#40261f; --t3:#3d3418; --t4:#29264a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1a1b; --surface:#162425; --fg:#e3eeed; --muted:#93acaf; --line:#27393b;
+  --accent:#5fd0c7; --accent-soft:#173a3a; --ok:#5cc28c; --ok-soft:#173326; --bad:#f08a76; --bad-soft:#3b1f1a;
+  --warn:#f0c060; --warn-soft:#3a2f17; --hl:#5a4a16;
+  --hero:#08393d; --hero-2:#0b4f53; --sun:#ffcf5c; --coral:#ff8a6c; --lilac:#a497ff;
+  --t1:#163d3b; --t2:#40261f; --t3:#3d3418; --t4:#29264a; color-scheme:dark}
+html,body{height:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.55;margin:0}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+p{margin:0}
+h2,h3,h4{font-family:var(--f-head);font-weight:600;margin:0;text-wrap:balance}
+h2{font-size:24px} h3{font-size:18px} h4{font-size:16px}
+ul{margin:0;padding-left:20px} li+li{margin-top:3px}
+
+/* ---------- banner ---------- */
+.hero{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.09) 1px,transparent 0) 0 0/22px 22px,linear-gradient(120deg,var(--hero),var(--hero-2));color:var(--on-hero);padding:14px 24px}
+.hero-in{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between}
+.hero .t{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.hero .badge{background:var(--sun);color:var(--ink);font-family:var(--f-head);font-weight:700;padding:3px 11px;border-radius:999px;font-size:14px;align-self:center}
+.hero h1{font-family:var(--f-head);font-weight:800;font-size:clamp(26px,3.6vw,38px);line-height:1.05;margin:0}
+.hero h1 .hl{background:linear-gradient(transparent 62%,var(--coral) 62%,var(--coral) 92%,transparent 92%);padding:0 4px}
+.hero .vi-t{font-family:var(--f-head);color:var(--sun);font-weight:600;font-size:17px}
+.hero .meta{font-size:14px;opacity:.9}
+.hero .tools{display:flex;gap:8px;align-items:center}
+.hero .tools button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:5px 13px;font-weight:600;font-size:14px}
+.hero .tools button:hover{background:rgba(255,255,255,.24)}
+
+/* ---------- tabs ---------- */
+nav.tabs{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs-in{display:flex;padding:0 16px}
+.tab{background:none;border:0;border-bottom:3px solid transparent;padding:9px 13px 7px;color:var(--muted);font-weight:600;white-space:nowrap;font-size:15px;display:flex;gap:7px;align-items:center}
+.tab .dot{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:inline-grid;place-items:center;font-size:14px;background:var(--surface)}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab[aria-selected="true"] .dot{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+main{padding:18px 24px 40px}
+section.pane{display:flex;flex-direction:column;gap:16px}
+.lead{color:var(--muted);margin-top:4px}
+
+/* ---------- blocks ---------- */
+.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+.box>*+*{margin-top:12px}
+.tag{align-self:flex-start;display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:3px 9px;border-radius:5px}
+.tag.sun{color:var(--warn);background:var(--warn-soft)}
+.tag.coral{color:#a2402a;background:var(--t2)}
+.row{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.sub{font-family:var(--f-head);font-size:13px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.stack{display:flex;flex-direction:column;gap:16px;min-width:0}
+.side{display:grid;grid-template-columns:minmax(300px,420px) minmax(0,1fr);gap:16px;align-items:start}
+.side>.sticky{position:sticky;top:62px;max-height:calc(100vh - 78px);overflow:auto;display:flex;flex-direction:column;gap:14px}
+.callout.srcline{border-left-color:var(--lilac);background:var(--surface);font-size:13.5px;color:var(--muted)}
+.hero .tools .home{background:var(--sun);color:var(--ink);border-radius:999px;padding:5px 13px;font-weight:700;font-size:14px;text-decoration:none}
+.hero .tools .home:hover{filter:brightness(1.06)}
+.critbox>summary{cursor:pointer;font-family:var(--f-head);font-weight:700;font-size:17px;list-style-position:inside}
+.critbox[open]>summary{margin-bottom:10px}
+table.crit td{vertical-align:top;font-size:14px;line-height:1.55}
+table.crit td.q6{background:#fff8e6} table.crit td.q7{background:#eef7f1}
+table.crit .cm{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);color:var(--ok)}
+.target{font-size:13px;font-weight:700;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.exheader{flex-wrap:wrap;gap:8px}
+.chartbox{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 10px 6px;margin-top:12px}
+.srcnote{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:9px;line-height:1.5}
+.srcnote b{font-family:var(--f-head);color:var(--fg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{border:1px solid var(--line);background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 10px;font-size:14px;font-weight:600}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.mini{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--surface)}
+.mini b{display:block;color:var(--accent)} .mini span{font-size:12px;color:var(--muted)} .mini p{font-size:14px;margin-top:4px}
+
+/* ---------- sub-tabs ---------- */
+.subtabs{display:flex;gap:8px;flex-wrap:wrap}
+.subtabs button{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:6px 16px;font-weight:600;display:inline-flex;gap:8px;align-items:center}
+.subtabs button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.subtabs button .cnt{font-size:12px;opacity:.8}
+/* second level: steps inside one part */
+.steps{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--surface);flex-wrap:wrap;max-width:100%}
+.steps button{border:0;background:transparent;color:var(--muted);border-radius:999px;padding:6px 15px 6px 7px;font-weight:600;font-size:14.5px;display:inline-flex;gap:8px;align-items:center}
+.steps button b{flex:none;width:21px;height:21px;border-radius:50%;background:var(--bg);border:1px solid var(--line);color:var(--muted);display:grid;place-items:center;font-size:12px}
+.steps button:hover{color:var(--fg)}
+.steps button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
+.steps button[aria-pressed="true"] b{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.steps button.done b{background:var(--ok);border-color:var(--ok);color:#fff}
+.audiobar{position:sticky;top:58px;z-index:12}
+.audiobar .player{box-shadow:0 3px 12px rgba(0,0,0,.08)}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+td.num{color:var(--muted);font-variant-numeric:tabular-nums;width:36px}
+.word{font-weight:700}
+.snum{display:inline-grid;place-items:center;width:19px;height:19px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:11.5px;margin-right:7px;vertical-align:1px}
+.ex{font-family:var(--f-read);font-style:italic;color:var(--muted);font-size:14.5px}
+.pos{color:var(--muted);font-size:13px;margin-left:4px;font-style:italic}
+.vn{filter:blur(5px);cursor:pointer;transition:filter .2s;user-select:none}
+.vn.show,.reveal-all .vn{filter:none;user-select:auto}
+
+/* ---------- exercises ---------- */
+.exheader{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between}
+.score{font-family:var(--f-head);font-weight:700;background:var(--sun);color:var(--ink);border-radius:999px;padding:4px 13px;font-size:14px;white-space:nowrap}
+.score.good{background:var(--ok);color:#fff}
+.score.bad{background:var(--bad);color:#fff}
+.btn{border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:999px;padding:6px 16px;font-weight:600;font-size:14.5px}
+.btn.ghost{background:var(--surface);color:var(--accent)}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.btn:disabled{opacity:.5;cursor:default}
+.bank{display:flex;flex-wrap:wrap;gap:8px;padding:11px;border:2px dashed var(--line);border-radius:12px;background:var(--bg)}
+.tok{border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:5px 14px;font-weight:600;font-size:15px;cursor:grab;user-select:none}
+.tok.sel{background:var(--accent);color:#fff}
+.tok.used{opacity:.25;pointer-events:none}
+.gapline{font-size:16px;line-height:2.3}
+.gap{display:inline-flex;align-items:center;justify-content:center;min-width:120px;height:33px;margin:0 3px;border-bottom:2.5px dashed var(--accent);background:var(--accent-soft);border-radius:6px 6px 0 0;font-weight:700;color:var(--accent);cursor:pointer;padding:0 8px;vertical-align:middle}
+.gap.hot{background:var(--warn-soft);border-color:var(--warn)}
+.gap.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok);border-bottom-style:solid}
+.gap.no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);border-bottom-style:solid}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{border:1.5px solid var(--line);background:var(--surface);color:var(--fg);border-radius:8px;padding:6px 13px;font-size:15px;text-align:left}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.opt.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok);font-weight:700}
+.opt.no{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.qrow{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--surface)}
+.qrow+.qrow{margin-top:8px}
+.qrow .qh{display:flex;gap:10px;align-items:flex-start}
+.qn{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:13px}
+.qrow.ok .qn{background:var(--ok);color:#fff} .qrow.no .qn{background:var(--bad);color:#fff}
+.qbody{flex:1;min-width:0}
+.ti{border:1.5px solid var(--line);border-radius:8px;padding:5px 10px;font-size:15px;font-weight:600;color:var(--fg);background:var(--surface);min-width:170px}
+.ti.ok{border-color:var(--ok);background:var(--ok-soft)} .ti.no{border-color:var(--bad);background:var(--bad-soft)}
+.fb{display:none;margin-top:8px;border-top:1px dashed var(--line);padding-top:8px;font-size:14.5px}
+.qrow.marked .fb{display:block}
+.fb .ans{font-weight:700;color:var(--ok)}
+.fb .why{color:var(--muted);margin-top:3px}
+.locate{border:1px solid var(--lilac);color:var(--lilac);background:var(--surface);border-radius:999px;padding:2px 11px;font-size:13px;font-weight:600;margin-top:6px}
+.locate:hover{background:var(--t4)}
+mark.find{background:var(--hl);color:var(--fg);border-radius:3px;padding:0 2px}
+mark.find.flash{animation:fl 1.4s ease-out}
+@keyframes fl{0%{background:var(--coral);color:#fff}100%{background:var(--hl)}}
+
+/* ---------- reading / listening split ---------- */
+.split{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:16px;align-items:start}
+.passage{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px;max-height:calc(100vh - 150px);overflow:auto;position:sticky;top:62px}
+.passage.flow{max-height:none;overflow:visible;position:static}
+.passage h3{font-family:var(--f-head);margin-bottom:4px}
+.passage .ptxt{font-family:var(--f-read);font-size:16.5px;line-height:1.72}
+.passage .ptxt p{margin-top:12px}
+.passage .pl{font-weight:700;font-family:var(--f-head);color:var(--accent);margin-right:6px}
+.qpanel{display:flex;flex-direction:column;gap:12px;min-width:0}
+.rub{font-size:14.5px;background:var(--accent-soft);border-radius:8px;padding:8px 12px;color:var(--accent);font-weight:600}
+.player{display:flex;flex-wrap:wrap;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:11px 13px;background:var(--surface)}
+.player audio{height:38px;flex:1;min-width:240px}
+.dl{border:1px solid var(--accent);color:var(--accent);background:var(--surface);border-radius:999px;padding:5px 14px;font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
+.dl:hover{background:var(--accent-soft)}
+.tscript{font-family:var(--f-read);font-size:16px;line-height:1.7}
+.tscript p{margin-top:10px}
+.tscript .spk{font-family:var(--f-head);font-weight:700;color:var(--accent);margin-right:5px}
+.locked{display:grid;place-items:center;text-align:center;gap:8px;min-height:220px;color:var(--muted);border:2px dashed var(--line);border-radius:12px;padding:24px}
+
+/* ---------- speaking ---------- */
+.mdl{border:1px solid var(--line);border-left:5px solid var(--ok);border-radius:10px;background:var(--ok-soft);padding:13px 15px;font-size:15.5px;line-height:1.75}
+.mdl p+p{margin-top:11px}
+.hv{background:#ffeaa0;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #e0a800}
+.hg{background:#d3f3e0;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #1d7a4a}
+.ht{background:#d9e6ff;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #1d4ed8}
+:root[data-theme="dark"] .hv,@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hv{color:#20150a}}
+.legend{display:flex;flex-wrap:wrap;gap:8px}
+.legend button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 12px;font-size:13.5px;font-weight:600;color:var(--fg);display:inline-flex;gap:7px;align-items:center}
+.legend button i{width:15px;height:15px;border-radius:4px;display:inline-block}
+.legend button.off{opacity:.42;text-decoration:line-through}
+.noV .hv,.noG .hg,.noT .ht{background:transparent;box-shadow:none}
+.kw{display:flex;flex-wrap:wrap;gap:6px}
+.kw span{border:1px dashed var(--accent);color:var(--accent);border-radius:8px;padding:3px 10px;font-size:14px;font-weight:600}
+.fw{display:flex;flex-direction:column;gap:7px;counter-reset:fwc}
+.fwr{display:grid;grid-template-columns:168px minmax(0,1fr);gap:6px 12px;align-items:start;padding:8px 0;border-top:1px dashed var(--line)}
+.fwr:first-child{border-top:0}
+.fwm{font-family:var(--f-head);font-weight:700;font-size:14px;color:var(--accent);display:flex;gap:7px;align-items:baseline}
+.fwm b{counter-increment:fwc;flex:none;width:21px;height:21px;border-radius:50%;background:var(--accent);color:var(--surface);display:grid;place-items:center;font-size:12px}
+.fwm b::before{content:counter(fwc)}
+.fwr .kw span{background:var(--surface)}
+.bl{display:flex;flex-direction:column;gap:5px;font-size:15px}
+.bl>div{display:grid;grid-template-columns:16px minmax(0,1fr);gap:8px}
+.bl>div::before{content:"\25B8";color:var(--accent);font-weight:700}
+
+/* ---------- writing ---------- */
+.blurbox{position:relative}
+.blurbox .cover{position:absolute;inset:0;display:grid;place-items:center;background:color-mix(in srgb,var(--surface) 72%,transparent);backdrop-filter:blur(6px);border-radius:10px;cursor:pointer;font-weight:700;color:var(--accent);text-align:center;padding:14px;z-index:2}
+.blurbox.open .cover{display:none}
+.datatable td{font-variant-numeric:tabular-nums}
+.prompt{background:var(--accent-soft);border-left:6px solid var(--accent);border-radius:10px;padding:13px 16px;font-size:16px;line-height:1.6}
+.prompt b{display:block;margin-top:6px}
+
+/* ---------- review ---------- */
+.rvgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(32px,1fr));gap:5px}
+.rvgrid button{border:1px solid var(--line);background:var(--surface);border-radius:7px;padding:4px 0;font-size:13px;font-weight:700;color:var(--muted)}
+.rvgrid button.done{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.rvgrid button.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok)}
+.rvgrid button.no{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.bar{height:9px;border-radius:999px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+
+@media (max-width:1000px){
+  .split{grid-template-columns:1fr}
+  .passage{position:static;max-height:none}
+  .side{grid-template-columns:1fr}
+  .side>.sticky{position:static;max-height:none}
+  }
+@media print{nav.tabs,.hero .tools{display:none}}
+.player.tts{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.tts-rate{font-size:14px;color:var(--muted);display:flex;gap:6px;align-items:center}
+.tts-st{font-size:14px;font-weight:600;color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="t">
+      <span class="badge">Topic 6</span>
+      <h1>Technology &amp; Everyday <span class="hl">Devices</span></h1>
+      <span class="vi-t">Listening · Reading · Writing · Speaking · Review</span>
+    </div>
+    <div class="tools">
+      <a class="home" href="../../" title="Về thư viện bài dạy">← Thư viện</a>
+      <button id="revealAll" type="button">👁 Show Vietnamese</button>
+      <button id="themeBtn" type="button">🌓 Theme</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs"><div class="tabs-in" id="tabbar" role="tablist"></div></nav>
+
+<main>
+  <section class="pane" id="pane-listening" role="tabpanel"></section>
+  <section class="pane" id="pane-reading" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-writing" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-speaking" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-review" role="tabpanel" hidden></section>
+</main>
+<script>
+/* ===================================================================
+   ENGINE — vocabulary tables, gap-fill drills, skill tests, players
+   Nothing here is topic-specific: it renders whatever is in DATA.
+   =================================================================== */
+const $  = (s,r)=> (r||document).querySelector(s);
+const $$ = (s,r)=> [...(r||document).querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm = s => String(s).toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9'\s%.-]/g,' ').replace(/\s+/g,' ').trim();
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=(Math.random()*(i+1))|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+
+/* ---------- theme + global reveal ---------- */
+$('#themeBtn').onclick = ()=>{
+  const r=document.documentElement;
+  const dark = r.getAttribute('data-theme')==='dark' || (!r.getAttribute('data-theme') && matchMedia('(prefers-color-scheme:dark)').matches);
+  r.setAttribute('data-theme', dark?'light':'dark');
+};
+$('#revealAll').onclick = e=>{
+  document.body.classList.toggle('reveal-all');
+  e.target.textContent = document.body.classList.contains('reveal-all') ? '🙈 Hide Vietnamese' : '👁 Show Vietnamese';
+};
+document.addEventListener('click',e=>{ const v=e.target.closest('.vn'); if(v) v.classList.toggle('show'); });
+
+/* ---------- vocabulary table (word · part of speech · Vietnamese) ---------- */
+function vocabTable(words){
+  return `<div class="box">
+    <div class="exheader"><h3>📚 Pre-teach vocabulary · ${words.length} items</h3>
+      <span class="sub">tap a blurred cell for the Vietnamese</span></div>
+    <div class="tablewrap"><table><thead><tr>
+      <th style="width:34px">#</th><th style="width:46%">Word / phrase</th><th>Vietnamese meaning</th>
+    </tr></thead><tbody>
+    ${words.map((w,i)=>`<tr>
+      <td class="num">${i+1}</td>
+      <td><span class="word">${esc(w.w)}</span>${w.pos?`<span class="pos">${esc(w.pos)}</span>`:''}</td>
+      <td><span class="vn">${esc(w.vn)}</span></td></tr>`).join('')}
+    </tbody></table></div></div>`;
+}
+
+/* ---------- drill: gap fill with a shuffled word bank ---------- */
+function exBank(ex,id){
+  const toks = shuffle(ex.words);
+  const items = shuffle(ex.items.map((it,i)=>({it,i})));
+  return `<div class="box" data-ex="${id}" data-kind="bank">
+    <div class="exheader"><h4>${esc(ex.title)}</h4><span class="score" data-sc>0 / ${items.length}</span></div>
+    <p class="lead">${esc(ex.instr)}</p>
+    <div class="bank">${toks.map(w=>`<span class="tok" draggable="true" data-w="${esc(w)}">${esc(w)}</span>`).join('')}</div>
+    <div class="gapline">${items.map((o,i)=>`<div style="margin-top:6px"><b style="color:var(--accent)">${i+1}.</b> ${esc(o.it.t).replace('___',`<span class="gap" data-ans="${esc(o.it.a)}"></span>`)}</div>`).join('')}</div>
+    <div class="row"><button class="btn" data-check type="button">✓ Check</button><button class="btn ghost" data-reveal type="button">Show answers</button><button class="btn ghost" data-reset type="button">Reset</button></div>
+  </div>`;
+}
+function wireBank(box){
+  const gaps=$$('.gap',box), toks=$$('.tok',box), sc=$('[data-sc]',box);
+  let sel=null;
+  const sync=()=>{ const used=gaps.map(g=>g.dataset.tok).filter(Boolean);
+    toks.forEach(t=>t.classList.toggle('used', used.includes(t.dataset.w))); };
+  const put=(tok,gap)=>{ gap.dataset.tok=tok.dataset.w; gap.textContent=tok.dataset.w; gap.classList.remove('ok','no','hot');
+    toks.forEach(t=>t.classList.remove('sel')); sel=null; gaps.forEach(g=>g.classList.remove('hot')); sync(); };
+  box.addEventListener('click',e=>{
+    const t=e.target.closest('.tok');
+    if(t){ toks.forEach(x=>x!==t&&x.classList.remove('sel')); t.classList.toggle('sel'); sel=t.classList.contains('sel')?t:null;
+      gaps.forEach(g=>g.classList.toggle('hot',!!sel)); return; }
+    const g=e.target.closest('.gap');
+    if(g){ if(sel){put(sel,g);return;} if(g.dataset.tok){delete g.dataset.tok;g.textContent='';g.classList.remove('ok','no');sync();} }
+  });
+  box.addEventListener('dragstart',e=>{const t=e.target.closest('.tok'); if(t)e.dataTransfer.setData('text/plain',t.dataset.w);});
+  gaps.forEach(g=>{ g.addEventListener('dragover',e=>{e.preventDefault();g.classList.add('hot');});
+    g.addEventListener('dragleave',()=>g.classList.remove('hot'));
+    g.addEventListener('drop',e=>{e.preventDefault();const t=toks.find(x=>x.dataset.w===e.dataTransfer.getData('text/plain')); if(t)put(t,g);}); });
+  const score=()=>{ let n=0; gaps.forEach(g=>{ g.classList.remove('ok','no'); if(!g.dataset.tok)return;
+      const ok=norm(g.dataset.tok)===norm(g.dataset.ans); g.classList.add(ok?'ok':'no'); if(ok)n++; });
+    sc.textContent=`${n} / ${gaps.length}`; sc.classList.toggle('good',n===gaps.length);
+    sc.classList.toggle('bad',n<gaps.length&&gaps.some(g=>g.classList.contains('no'))); };
+  $('[data-check]',box).onclick=score;
+  $('[data-reveal]',box).onclick=()=>{ gaps.forEach(g=>{g.dataset.tok=g.dataset.ans;g.textContent=g.dataset.ans;g.classList.remove('no');g.classList.add('ok');}); sync();
+    sc.textContent=`${gaps.length} / ${gaps.length}`; sc.classList.add('good'); };
+  $('[data-reset]',box).onclick=()=>{ gaps.forEach(g=>{delete g.dataset.tok;g.textContent='';g.className='gap';}); sc.textContent=`0 / ${gaps.length}`; sc.className='score'; sync(); };
+}
+/* one pre-teach block = vocabulary table + one shuffled gap-fill drill */
+function preteach(pt, id){ return vocabTable(pt.words) + exBank(pt.drill, id); }
+
+/* ===================================================================
+   SECOND-LEVEL TABS — the steps inside one part
+   =================================================================== */
+function steps(key, items){
+  return `<div class="steps" data-steps="${key}" role="tablist">${items.map((s,i)=>
+      `<button type="button" role="tab" data-k="${i}" aria-pressed="${i===0}"><b>${i+1}</b>${s.tab}</button>`).join('')}
+    </div>
+    ${items.map((s,i)=>`<div class="stack" data-kp="${key}:${i}"${i?' hidden':''}>${s.html}</div>`).join('')}`;
+}
+function openStep(key, idx, scroll){
+  const bar=document.querySelector(`.steps[data-steps="${key}"]`); if(!bar) return;
+  $$('button',bar).forEach(b=>b.setAttribute('aria-pressed', b.dataset.k===String(idx)));
+  $$(`[data-kp^="${key}:"]`).forEach(p=>p.hidden = p.dataset.kp!==`${key}:${idx}`);
+  if(scroll && bar.getBoundingClientRect().top<58) bar.scrollIntoView({behavior:'smooth',block:'center'});
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.steps button'); if(!b)return;
+  openStep(b.closest('.steps').dataset.steps, b.dataset.k, true);
+});
+/* make an element visible whatever tab it is parked on */
+function revealPanel(el){
+  let p=el.closest('[data-kp]');
+  while(p){ const [key,idx]=p.dataset.kp.split(':'); openStep(key, idx, false);
+    p = p.parentElement && p.parentElement.closest('[data-kp]'); }
+  const sp=el.closest('[data-sp]');
+  if(sp && sp.hidden){ const pane=sp.closest('.pane');
+    $$('button',$('.subtabs',pane)).forEach(b=>b.setAttribute('aria-pressed', b.dataset.s===sp.dataset.sp));
+    $$('[data-sp]',pane).forEach(x=>x.hidden = x!==sp); }
+}
+
+/* ===================================================================
+   SKILL TEST RUNNER  (Reading passages / Listening parts)
+   =================================================================== */
+function renderGroups(groups, ctxId){
+  let html='', n=0;
+  groups.forEach(g=>{
+    const from = g.from;
+    html += `<div class="rub">${esc(g.instr)}</div>`;
+    if(g.kind==='match' && g.options){
+      html += `<div class="box" style="padding:12px"><div class="chips">${g.options.map(o=>`<span><b>${esc(o.k)}</b> &nbsp;${esc(o.label)}</span>`).join('')}</div></div>`;
+    }
+    g.items.forEach((it,ii)=>{
+      const qid = `${ctxId}-q${from+ii}`;
+      const find = it.find ? ` data-find="${esc(it.find)}"` : '';
+      let input='';
+      if(g.kind==='mcq') input = `<div class="opts" style="margin-top:7px">${it.opts.map((o,j)=>`<button class="opt" data-o="${String.fromCharCode(65+j)}" type="button">${String.fromCharCode(65+j)}. ${esc(o)}</button>`).join('')}</div>`;
+      else if(g.kind==='tfng'||g.kind==='ynng'){
+        const set = g.kind==='tfng'?['TRUE','FALSE','NOT GIVEN']:['YES','NO','NOT GIVEN'];
+        input = `<div class="opts" style="margin-top:7px">${set.map(o=>`<button class="opt" data-o="${o}" type="button">${o}</button>`).join('')}</div>`;
+      } else if(g.kind==='match'){
+        input = `<div class="opts" style="margin-top:7px">${g.options.map(o=>`<button class="opt" data-o="${esc(o.k)}" type="button">${esc(o.k)}</button>`).join('')}</div>`;
+      } else {
+        input = `<div style="margin-top:7px"><input class="ti" type="text" autocomplete="off" placeholder="type your answer"></div>`;
+      }
+      html += `<div class="qrow" id="${qid}" data-ans="${esc(Array.isArray(it.a)?it.a[0]:it.a)}" data-all="${esc((Array.isArray(it.a)?it.a:[it.a]).join('|'))}" data-kind="${g.kind}"${find}>
+        <div class="qh"><span class="qn">${from+ii}</span><div class="qbody">
+          <p>${it.q?esc(String(it.q).replace(/^\s*\d+[.)]\s*/,'')):''}</p>${input}
+          <div class="fb"><div><span class="ans"></span></div><div class="why">${esc(it.why||'')}</div>
+          ${it.find?`<button class="locate" type="button">🔎 Locate in text</button>`:''}</div>
+        </div></div></div>`;
+      n++;
+    });
+  });
+  return {html, n};
+}
+
+function wireTest(panel, srcSel, lockBtnSel){
+  const rows = $$('.qrow',panel);
+  const src = $(srcSel);
+  rows.forEach(r=>{
+    $$('.opt',r).forEach(o=>o.onclick=()=>{ if(r.classList.contains('marked'))return;
+      $$('.opt',r).forEach(x=>x.classList.remove('pick')); o.classList.add('pick'); });
+  });
+  const markAll = ()=>{
+    let n=0;
+    rows.forEach(r=>{
+      const all = r.dataset.all.split('|').map(norm);
+      let given='';
+      const pick=$('.opt.pick',r); const inp=$('.ti',r);
+      if(pick) given=pick.dataset.o; else if(inp) given=inp.value;
+      const ok = given!=='' && all.includes(norm(given));
+      r.classList.add('marked', ok?'ok':'no'); if(ok)n++;
+      $$('.opt',r).forEach(o=>{ o.disabled=true;
+        if(all.includes(norm(o.dataset.o))) o.classList.add('ok');
+        else if(pick===o) o.classList.add('no'); });
+      if(inp){ inp.disabled=true; inp.classList.add(ok?'ok':'no'); }
+      $('.ans',r).textContent = 'Answer: ' + r.dataset.all.split('|').join('  /  ');
+    });
+    return n;
+  };
+  const sc=$('[data-score]',panel), btn=$('[data-submit]',panel);
+  btn.onclick=()=>{
+    const n=markAll();
+    sc.textContent=`${n} / ${rows.length} correct`;
+    sc.classList.add(n>=Math.ceil(rows.length*0.65)?'good':'bad');
+    btn.disabled=true;
+    const locked=src&&$('[data-locked]',src); if(locked) locked.remove();
+    const after=src&&$('[data-afterlock]',src); if(after) after.hidden=false;
+    if(lockBtnSel){ const lb=$(lockBtnSel); if(lb){ lb.classList.add('done'); lb.lastChild.textContent=' Transcript'; } }
+    panel.scrollIntoView({behavior:'smooth',block:'start'});
+  };
+  const reset=$('[data-reset-test]',panel);
+  if(reset) reset.onclick=()=>{ rows.forEach(r=>{ r.classList.remove('marked','ok','no');
+      $$('.opt',r).forEach(o=>{o.disabled=false;o.classList.remove('ok','no','pick');});
+      const i=$('.ti',r); if(i){i.disabled=false;i.value='';i.classList.remove('ok','no');} });
+    sc.textContent=''; sc.className='score'; btn.disabled=false; };
+  // locate + highlight the supporting line in the passage / transcript
+  panel.addEventListener('click',e=>{
+    const b=e.target.closest('.locate'); if(!b)return;
+    const row=b.closest('.qrow'); const needle=row.dataset.find; if(!needle)return;
+    if(!src)return;
+    if($('[data-locked]',src)){ b.textContent='submit first'; return; }
+    revealPanel(src);
+    $$('mark.find',src).forEach(m=>m.replaceWith(document.createTextNode(m.textContent)));
+    src.normalize();
+    const walk=document.createTreeWalker(src,NodeFilter.SHOW_TEXT);
+    const nodes=[]; let t; while((t=walk.nextNode())) nodes.push(t);
+    const full=nodes.map(x=>x.nodeValue).join('');
+    const idx=full.indexOf(needle);
+    if(idx<0){ b.textContent='not found'; return; }
+    let pos=0, started=false, left=needle.length;
+    for(const node of nodes){
+      const len=node.nodeValue.length;
+      if(!started && idx<pos+len){
+        const s=idx-pos, e=Math.min(len,s+left);
+        const range=document.createRange(); range.setStart(node,s); range.setEnd(node,e);
+        const m=document.createElement('mark'); m.className='find flash';
+        try{ range.surroundContents(m); }catch(_){}
+        left-=(e-s); started=true;
+        if(left<=0){ m.scrollIntoView({behavior:'smooth',block:'center'}); break; }
+      } else if(started){
+        const e=Math.min(len,left);
+        const range=document.createRange(); range.setStart(node,0); range.setEnd(node,e);
+        const m=document.createElement('mark'); m.className='find flash';
+        try{ range.surroundContents(m); }catch(_){}
+        left-=e; if(left<=0){ m.scrollIntoView({behavior:'smooth',block:'center'}); break; }
+      }
+      pos+=len;
+    }
+  });
+}
+
+/* ---------- audio player + download link ----------
+   HAS_MP3=false: no recorded audio yet, so the browser reads the transcript
+   aloud (Web Speech API). Put audio/lp1.mp3 … lp4.mp3 in place and set it to true. */
+const HAS_MP3 = false;
+function audioSlot(id){
+  const f = `audio/${id}.mp3`;
+  if(HAS_MP3) return `<div class="player">
+    <audio controls preload="metadata" src="${f}"></audio>
+    <a class="dl" href="${f}" download="IELTS_Topic06_${id}.mp3">⬇ Download mp3</a>
+  </div>`;
+  const ok = 'speechSynthesis' in window;
+  return `<div class="player tts" data-tts="${id}">
+    <button class="btn" type="button" data-tts-play ${ok?'':'disabled'}>▶ Play</button>
+    <button class="btn ghost" type="button" data-tts-stop ${ok?'':'disabled'}>■ Stop</button>
+    <label class="tts-rate">Speed <select data-tts-rate><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.1">1.1×</option></select></label>
+    <span class="tts-st" data-tts-st>${ok?'Ready':'This browser cannot read text aloud — try Chrome, Edge or Safari.'}</span>
+    <p class="ex" style="flex-basis:100%;margin:0">🔊 Chưa có file mp3 cho bài này: trình duyệt sẽ đọc transcript bằng giọng máy (chất lượng giọng tuỳ thiết bị). Hãy nghe một lần như thi thật rồi mới mở transcript.</p>
+  </div>`;
+}
+const TTS = (()=>{
+  if(!('speechSynthesis' in window)) return null;
+  const synth = window.speechSynthesis;
+  let voices=[], run=null;
+  const load=()=>{ voices = synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang)); };
+  load(); if(synth.onvoiceschanged!==undefined) synth.onvoiceschanged=load;
+  const pick=(i)=>{ const gb=voices.filter(v=>/GB/i.test(v.lang)), pool=(gb.length>=2?gb:voices); return pool.length? pool[i%pool.length] : null; };
+  const split=t=>t.match(/[^.!?—]+[.!?—]*\s*/g)||[t];
+  function stop(){ if(run){ run.cancelled=true; run.ui.st.textContent='Stopped'; run.ui.play.textContent='▶ Play'; run=null; } synth.cancel(); }
+  function start(part, ui){
+    stop(); load();
+    const speakers=[...new Set(part.transcript.map(l=>l.s||''))];
+    const queue=[]; part.transcript.forEach((l,li)=>split(l.t).forEach(x=>queue.push({t:x.trim(),v:pick(speakers.indexOf(l.s||'')),li})));
+    const me={cancelled:false, ui, i:0}; run=me; ui.play.textContent='⏸ Pause';
+    const next=()=>{
+      if(me.cancelled) return;
+      if(me.i>=queue.length){ ui.st.textContent='Finished — now submit your answers'; ui.play.textContent='▶ Play again'; run=null; return; }
+      const q=queue[me.i++]; if(!q.t){ next(); return; }
+      const u=new SpeechSynthesisUtterance(q.t);
+      if(q.v){ u.voice=q.v; u.lang=q.v.lang; } else u.lang='en-GB';
+      u.rate=+ui.rate.value;
+      u.onend=()=>setTimeout(next, 250); u.onerror=()=>setTimeout(next, 250);
+      ui.st.textContent=`Line ${q.li+1} / ${part.transcript.length}`;
+      synth.speak(u);
+    };
+    next();
+  }
+  function toggle(part, ui){
+    if(run && run.ui===ui){
+      if(synth.paused){ synth.resume(); ui.play.textContent='⏸ Pause'; ui.st.textContent=ui.st.textContent.replace(' · paused',''); }
+      else { synth.pause(); ui.play.textContent='▶ Resume'; ui.st.textContent+=' · paused'; }
+    } else start(part, ui);
+  }
+  document.addEventListener('click',e=>{
+    const box=e.target.closest('[data-tts]'); if(!box) return;
+    const part=LISTENING.parts.find(p=>p.id===box.dataset.tts);
+    const ui={play:$('[data-tts-play]',box), st:$('[data-tts-st]',box), rate:$('[data-tts-rate]',box)};
+    if(e.target.closest('[data-tts-play]')) toggle(part, ui);
+    else if(e.target.closest('[data-tts-stop]') && run && run.ui.play===ui.play) stop();
+  });
+  addEventListener('pagehide', ()=>synth.cancel());
+  return {stop};
+})();
+/* inside the Claude artifact viewer a plain download link is blocked,
+   so route the same file through the downloads capability when it is there */
+let DL=null;
+if(window.claude && typeof claude.use==='function'){
+  claude.use('downloads').then(d=>{DL=d;}).catch(()=>{});
+}
+document.addEventListener('click', async e=>{
+  const a=e.target.closest('a.dl'); if(!a||!DL) return;
+  e.preventDefault();
+  const label=a.textContent; a.textContent='… preparing';
+  try{
+    const r=await fetch(a.getAttribute('href'));
+    await DL.save({filename:a.getAttribute('download'), data:await r.blob()});
+    a.textContent=label;
+  }catch(_){ a.textContent=label; }
+});
+
+/* ---------- colour legend for model answers ---------- */
+const LEGEND = `<div class="legend" data-legend>
+  <button type="button" data-k="V"><i style="background:#ffeaa0"></i>Vocabulary</button>
+  <button type="button" data-k="G"><i style="background:#d3f3e0"></i>Grammar</button>
+  <button type="button" data-k="T"><i style="background:#d9e6ff"></i>Template / linker</button></div>`;
+function wireLegend(pane){
+  pane.addEventListener('click',e=>{
+    const b=e.target.closest('[data-legend] button'); if(!b)return;
+    const host=b.closest('.blurbox')||b.closest('.box'); b.classList.toggle('off');
+    host.classList.toggle('no'+b.dataset.k, b.classList.contains('off'));
+  });
+}
+</script>
+<script>
+const READING = {
+passages: [
+/* ================= PASSAGE 1 ================= */
+{
+ id:'rp1', title:'How the Mobile Phone Reached Everyone',
+ source:'Original passage written for this course. Facts from: ITU World Telecommunication/ICT Indicators, via <i>Our World in Data</i> (mobile-cellular and fixed-telephone subscriptions per 100 people, data to 2025); Wikipedia, “History of mobile phones”, “Mobile phone”, “Leapfrogging” and “M-Pesa”; T. Suri &amp; W. Jack (2016), <i>Science</i> 354; M. Bateman et al. (2019), critique of Suri &amp; Jack.',
+ paras:[
+  {l:'A', t:'On 3 April 1973 an engineer named Martin Cooper, who worked for the electronics company Motorola, made a telephone call in New York City from a device he was holding in his hand. The person he chose to ring was Joel Engel, a rival engineer at AT&amp;T, the company that was competing with Motorola to build a portable phone. Cooper’s prototype weighed about two kilograms, allowed roughly thirty minutes of conversation and then needed ten hours to recharge. It was a demonstration rather than a product: Motorola did not begin selling a handheld phone until 1983, a full decade later.'},
+  {l:'B', t:'A handheld phone is useless without a network to carry its calls, and the networks were built in stages that engineers now call generations. The first automatic cellular system was switched on in Tokyo in 1979 by the Japanese operator NTT, and at first it served telephones fitted in cars. These early systems were analogue. The second generation was digital: the first network using the GSM standard opened in Finland in 1991, and digital networks brought text messaging with them. The first text message, generated by a machine, was sent in the United Kingdom in December 1992, and the first one sent from one person to another followed in Finland a year later. Mobile internet came with the third generation, launched commercially in 2001; the fourth followed in South Korea in 2006 and the fifth in 2019.'},
+  {l:'C', t:'The International Telecommunication Union, the United Nations agency for information technology, publishes the most widely used count of how far these networks have spread. In 1990 there were about 0.2 mobile subscriptions for every hundred people in the world. By 2005 the figure was close to 34, and by 2010 it had reached 77. In 2017 it passed 100 for the first time, and by 2025 it stood at around 111. The traditional fixed line followed a very different path. Fixed-line subscriptions peaked at about 19 per hundred people in 2006 and have fallen ever since, to roughly 10 per hundred in 2025 — almost exactly the level of 1990.'},
+  {l:'D', t:'It is tempting to read the figure of 111 as proof that everyone now owns a phone, but that is not what it measures. A subscription is a contract or a prepaid SIM card, not a person. Some people carry two SIM cards, for instance one for work and one for home, while others own no phone at all. A figure above 100 is therefore quite compatible with millions of people having no access, and on its own the statistic says nothing about how many individuals are connected.'},
+  {l:'E', t:'The most striking change happened in countries that had never built a fixed network on any scale. According to the same data, Kenya has had fewer than two fixed lines for every hundred people at every point since 1990. Mobile subscriptions, by contrast, rose from 0.4 per hundred in 2000 to about 30 per hundred in 2007, and to around 126 per hundred by 2024. Economists describe this pattern as leapfrogging: a country skips an older technology and moves straight to a newer one. Kenyans did not exchange their landlines for mobiles; most of them had never had a landline in the first place.'},
+  {l:'F', t:'Once millions of people carried phones, the phones began to do things that had nothing to do with conversation. In October 2005 the Kenyan operator Safaricom, working with Vodafone, began a pilot of a service called M-PESA, which allowed customers without bank accounts to keep money on their phones and send it to other people by text message. The full service was launched in 2007. Its name combines “M” for mobile with <i>pesa</i>, the Swahili word for money. In 2016 two economists, Tavneet Suri and William Jack, published a study in the journal <i>Science</i> estimating that access to M-PESA had lifted 194,000 households — about two per cent of all Kenyan households — out of poverty.'},
+  {l:'G', t:'That conclusion has not gone unchallenged. In 2019 a group of researchers led by Milford Bateman published a detailed critique arguing that the study’s positive findings could not be relied on. Critics have also pointed to the cost of the service to its users: withdrawing 300 Kenyan shillings has been reported to cost 29 shillings, a fee of about ten per cent, and charges of that size fall hardest on the poor. The history of the mobile phone, in other words, is easier to tell as a story of spread than as a story of benefit. That phones reached almost everyone is clear from the data; what they did for the people who received them is still being argued about.'}
+ ],
+ groups:[
+  {kind:'tfng', from:1, instr:'Questions 1–6 · Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.', items:[
+   {q:'The first call from a handheld mobile phone was made to someone working for a competitor.', a:'TRUE', find:'a rival engineer at AT&amp;T, the company that was competing with Motorola', why:'Đoạn A: Cooper gọi cho Joel Engel — kỹ sư của AT&amp;T, công ty đang cạnh tranh với Motorola.'},
+   {q:'Cooper’s prototype could be used for several hours between charges.', a:'FALSE', find:'allowed roughly thirty minutes of conversation and then needed ten hours to recharge', why:'Chỉ nói được khoảng 30 phút; “ten hours” là thời gian SẠC, không phải thời gian dùng.'},
+   {q:'Motorola’s first handheld phone sold in large numbers.', a:'NOT GIVEN', find:'Motorola did not begin selling a handheld phone until 1983', why:'Bài chỉ nói năm bắt đầu bán (1983), không nói bán được nhiều hay ít.'},
+   {q:'The first text message was sent by one person to another.', a:'FALSE', find:'The first text message, generated by a machine', why:'Tin nhắn đầu tiên do MÁY tạo ra (1992); tin nhắn giữa người với người là năm sau, ở Phần Lan.'},
+   {q:'In 2025 the number of fixed-line subscriptions per hundred people was similar to the 1990 level.', a:'TRUE', find:'to roughly 10 per hundred in 2025 — almost exactly the level of 1990', why:'Đoạn C: khoảng 10 trên 100 người năm 2025, gần như bằng năm 1990.'},
+   {q:'Fixed-line subscriptions are expected to continue falling in future.', a:'NOT GIVEN', find:'have fallen ever since', why:'Bài chỉ nói số thuê bao cố định ĐÃ giảm từ 2006; không có dự báo về tương lai.'}
+  ]},
+  {kind:'match', from:7, instr:'Questions 7–10 · Which paragraph contains the following information? Write the correct letter A–G.',
+   options:[{k:'A',label:'Paragraph A'},{k:'B',label:'Paragraph B'},{k:'C',label:'Paragraph C'},{k:'D',label:'Paragraph D'},{k:'E',label:'Paragraph E'},{k:'F',label:'Paragraph F'},{k:'G',label:'Paragraph G'}],
+   items:[
+    {q:'an explanation of why a figure might be misunderstood', a:'D', find:'It is tempting to read the figure of 111 as proof that everyone now owns a phone', why:'Đoạn D giải thích: 1 thuê bao ≠ 1 người, nên con số 111 dễ bị hiểu sai.'},
+    {q:'a term for moving directly to a newer technology', a:'E', find:'Economists describe this pattern as leapfrogging', why:'Đoạn E định nghĩa “leapfrogging”.'},
+    {q:'a reference to doubts about a research finding', a:'G', find:'That conclusion has not gone unchallenged', why:'Đoạn G: nghiên cứu của Suri &amp; Jack bị Bateman và cộng sự phản bác.'},
+    {q:'the origin of a product’s name', a:'F', find:'Its name combines “M” for mobile', why:'Đoạn F: “M” = mobile, “pesa” = tiền trong tiếng Swahili.'}
+  ]},
+  {kind:'gap', from:11, instr:'Questions 11–13 · Answer the questions below. Choose NO MORE THAN THREE WORDS AND/OR A NUMBER from the passage for each answer.', items:[
+   {q:'In which year did world mobile subscriptions first exceed one hundred per hundred people?', a:['2017','in 2017'], find:'In 2017 it passed 100 for the first time', why:'Đoạn C: năm 2017 lần đầu vượt 100.'},
+   {q:'By what means could M-PESA customers send money to other people?', a:['text message','by text message','a text message','text messages'], find:'send it to other people by text message', why:'Đoạn F: gửi tiền “by text message”.'},
+   {q:'How many households did Suri and Jack estimate had been lifted out of poverty?', a:['194,000','194000','194 000'], find:'had lifted 194,000 households', why:'Đoạn F: 194,000 hộ, khoảng 2% số hộ ở Kenya.'}
+  ]}
+ ]
+},
+/* ================= PASSAGE 2 ================= */
+{
+ id:'rp2', title:'Repair, Don’t Replace',
+ source:'Original passage written for this course. Facts from: Wikipedia, “Repair Café”, “Right to repair” and “Electronic waste”; UNITAR / ITU, <i>Global E-waste Monitor 2024</i>; Directive (EU) 2024/1799. The opinions in paragraphs D–G are the course writer’s, written for YES/NO/NOT GIVEN practice.',
+ paras:[
+  {l:'A', t:'On 18 October 2009, people living in the Amsterdam-West district were invited to bring something broken to the Fijnhout Theatre. Volunteers who knew how to mend things would sit down with them and try to fix it together, free of charge. The event was organised by Martine Postma, a Dutch journalist, as a small local sustainability project, and she gave it a name that has since travelled a long way: the Repair Café.'},
+  {l:'B', t:'The idea spread with remarkable speed. In March 2010 a foundation was set up to help groups elsewhere start cafés of their own, and by March 2016 more than a thousand were registered around the world — 327 in the Netherlands, 309 in Germany and smaller numbers in countries from the United Kingdom to India. The movement now keeps records as well as screwdrivers. An open database of repairs, which notes what each item was, what had gone wrong and, where a repair failed, the reason for the failure, held more than 300,000 entries by October 2025.'},
+  {l:'C', t:'The reason the movement matters lies in a single number. In 2022 the world generated about 62 million tonnes of electronic waste, 82 per cent more than in 2010, and only 22.3 per cent of it was formally collected and recycled. The total is projected to reach 82 million tonnes by 2030. According to the United Nations report that published these figures, electronic waste is growing almost five times faster than documented recycling. Recycling, in other words, is not keeping up, and it is unlikely to catch up by itself.'},
+  {l:'D', t:'It is easy to blame consumers for throwing things away, but I think the blame is largely misplaced. Most people would happily repair a phone or a kettle if repair were cheap and simple, and for many products it is neither. Glue and unusual screws make devices hard to open; spare parts and manuals may be unavailable to anyone outside the manufacturer’s own network; and when one company controls the only route to a repair, it can set the price. When a repair costs more than a replacement, choosing the replacement is not careless. It is rational.'},
+  {l:'E', t:'Governments have begun to change those conditions. In 2021 France became the first country to require a repairability score, a rating from one to ten based on a scorecard developed by the repair website iFixit. In June 2024 the European Union adopted a directive on repair, which member states had to write into national law by 31 July 2026; among other things, manufacturers of the products it covers must offer repair within a reasonable time and at a reasonable price. In the United States, New York signed its Digital Fair Repair Act in December 2022, giving consumers and independent repairers the right to obtain manuals, diagrams and original parts.'},
+  {l:'F', t:'Manufacturers often reply that devices are sealed for good reasons, such as making them thinner or more resistant to water. There is some truth in this, but I am not persuaded that it explains everything. A phone can, in principle, be both slim and repairable, and a few manufacturers already sell phones and laptops designed to be opened with ordinary tools. Where a design choice happens to make independent repair harder and official repair more profitable, it is reasonable to ask which of those two effects was intended.'},
+  {l:'G', t:'None of this means that repair cafés will empty the world’s landfill sites. A few thousand volunteers cannot repair their way through 62 million tonnes a year, and laws do not change habits overnight. Their real value, I would argue, is different. The cafés show that repair is possible, and the database shows what most commonly breaks; the laws make repair affordable. Together they make the choice to mend something an ordinary one again, which is more than recycling alone has ever achieved.'}
+ ],
+ groups:[
+  {kind:'ynng', from:14, instr:'Questions 14–19 · Do the following statements agree with the claims of the writer? Write YES, NO or NOT GIVEN.', items:[
+   {q:'Consumers deserve most of the blame for the amount of electronic waste.', a:'NO', find:'I think the blame is largely misplaced', why:'Đoạn D: tác giả cho rằng đổ lỗi cho người tiêu dùng phần lớn là sai.'},
+   {q:'Buying a new product instead of repairing an old one can be a sensible decision.', a:'YES', find:'choosing the replacement is not careless. It is rational.', why:'Đoạn D: khi sửa đắt hơn mua mới thì mua mới là “rational” (hợp lý).'},
+   {q:'Recycling will soon be able to deal with most electronic waste.', a:'NO', find:'it is unlikely to catch up by itself', why:'Đoạn C: tái chế không theo kịp và khó tự bắt kịp.'},
+   {q:'The French repairability score has made products in France cheaper to repair.', a:'NOT GIVEN', find:'In 2021 France became the first country to require a repairability score', why:'Bài chỉ mô tả thang điểm 1–10; không nói giá sửa chữa ở Pháp có giảm hay không.'},
+   {q:'Manufacturers’ explanations for sealed devices are completely false.', a:'NO', find:'There is some truth in this, but I am not persuaded that it explains everything', why:'Tác giả thừa nhận “some truth” — không hề nói là sai hoàn toàn.'},
+   {q:'Repair cafés alone cannot solve the problem of electronic waste.', a:'YES', find:'A few thousand volunteers cannot repair their way through 62 million tonnes a year', why:'Đoạn G: vài nghìn tình nguyện viên không thể xử lý 62 triệu tấn mỗi năm.'}
+  ]},
+  {kind:'match', from:20, instr:'Questions 20–23 · Which paragraph contains the following information? Write the correct letter A–G.',
+   options:[{k:'A',label:'Paragraph A'},{k:'B',label:'Paragraph B'},{k:'C',label:'Paragraph C'},{k:'D',label:'Paragraph D'},{k:'E',label:'Paragraph E'},{k:'F',label:'Paragraph F'},{k:'G',label:'Paragraph G'}],
+   items:[
+    {q:'a comparison between the growth of waste and the growth of recycling', a:'C', find:'electronic waste is growing almost five times faster than documented recycling', why:'Đoạn C: rác điện tử tăng nhanh gấp gần 5 lần tái chế.'},
+    {q:'details of the information recorded about each repair', a:'B', find:'which notes what each item was, what had gone wrong', why:'Đoạn B mô tả cơ sở dữ liệu ghi những gì cho mỗi lần sửa.'},
+    {q:'a deadline by which governments had to act', a:'E', find:'which member states had to write into national law by 31 July 2026', why:'Đoạn E: các nước EU phải đưa chỉ thị vào luật trước 31/7/2026.'},
+    {q:'a reason given by companies for the way their products are designed', a:'F', find:'Manufacturers often reply that devices are sealed for good reasons', why:'Đoạn F: nhà sản xuất nói thiết bị được dán kín để mỏng hơn, chống nước tốt hơn.'}
+  ]},
+  {kind:'gap', from:24, instr:'Questions 24–26 · Complete the summary. Choose ONE WORD ONLY from the passage for each answer.', items:[
+   {q:'The first Repair Café was held in a ______ in Amsterdam in 2009.', a:['theatre','theater'], find:'bring something broken to the Fijnhout Theatre', why:'Đoạn A: Fijnhout Theatre — một nhà hát.'},
+   {q:'Its organiser, Martine Postma, worked as a ______.', a:['journalist'], find:'Martine Postma, a Dutch journalist', why:'Đoạn A: bà là nhà báo người Hà Lan.'},
+   {q:'Repair is difficult when devices are held together with ______ or unusual screws.', a:['glue'], find:'Glue and unusual screws make devices hard to open', why:'Đoạn D: keo dán (glue) và ốc vít lạ khiến khó mở máy.'}
+  ]}
+ ]
+},
+/* ================= PASSAGE 3 ================= */
+{
+ id:'rp3', title:'Measuring What Screens Do to Us',
+ source:'Original passage written for this course. Facts from: Wikipedia, “Digital media use and mental health”, “Screen time”, “Amy Orben” and “The Anxious Generation”; C. Odgers (2024), “The great rewiring: is social media really behind an epidemic of teenage mental illness?”, <i>Nature</i> 628; A. Orben, <i>The Guardian</i>, 26 April 2020.',
+ paras:[
+  {l:'A', t:'Few questions worry parents more than what smartphones are doing to their children, and few have produced research that is harder to interpret. The difficulty is not a lack of studies. There are thousands of them, and many find that young people who spend more time on screens report more anxiety, more depression or more trouble concentrating. What those studies almost never show is which way the arrow points.'},
+  {l:'B', t:'The problem is the familiar gap between association and cause. A teenager who is already unhappy may withdraw from friends and spend more evenings scrolling; a teenager who scrolls every evening may become unhappy as a result. Both stories produce exactly the same correlation. Reviews of the evidence on problematic internet use make the point directly: it remains unclear whether people with depression use the internet excessively because of their condition, or whether excessive use contributes to depression. Associations have been observed many times. Causality has not been established.'},
+  {l:'C', t:'Measurement adds a second difficulty. Much of the research relies on questionnaires in which people estimate their own screen time or rate their own symptoms, and people are not very good at either. Several questionnaires have been developed to identify problematic use, but none has been universally accepted as a gold standard, so two studies that appear to measure the same thing may in fact be measuring different things.'},
+  {l:'D', t:'Into this uncertain territory came a very confident book. In <i>The Anxious Generation</i>, published in 2024, the social psychologist Jonathan Haidt argued that the replacement of a play-based childhood by a phone-based one had damaged the mental health of young people since the late 2000s. He proposed practical rules, among them that parents should agree together not to give children smartphones before a certain age, and he praised a parents’ pledge called “Wait Until 8th” while suggesting it would be better named “Wait Until 9th”. The book became one of the best-selling non-fiction titles in the United States.'},
+  {l:'E', t:'Its critics were not persuaded. Reviewing the book in the journal <i>Nature</i>, the psychologist Candice Odgers argued that most research on social media and mental health had not found a large or consistently negative effect, and that the rise in both might partly reflect reverse causation — distressed young people turning to their phones, rather than phones causing the distress. Haidt replied that he and his co-researcher, Zach Rausch, had gathered many experimental studies, most of which supported his case, and that the timing and international scope of the decline pointed directly at smartphones and social media.'},
+  {l:'F', t:'A further contribution came from researchers who asked not whether screens matter but how much. Amy Orben and Andrew Przybylski, whose work has been cited as showing that the evidence linking smartphones to falling well-being is weak and contested, used very large data sets to compare the statistical association of screen use with that of other everyday activities. In a 2020 newspaper article Orben noted that, statistically speaking, eating a potato every day had a worse association with well-being than screen use did. The point was not that potatoes are dangerous. It was that an effect can be real, measurable and still very small.'},
+  {l:'G', t:'Where does that leave a parent? Probably with less certainty than either side would like. The research does not show that screens are harmless, and it does not show that they are the main cause of young people’s distress. Some reviewers have recommended addressing the problems that may lie underneath heavy use instead of simply enforcing limits on screen time. That is less satisfying than a single rule, but it is closer to what the evidence can currently support.'}
+ ],
+ groups:[
+  {kind:'mcq', from:27, instr:'Questions 27–31 · Choose the correct letter, A, B, C or D.', items:[
+   {q:'According to paragraph A, the main difficulty with research on screens is that', opts:['there are too few studies','studies rarely show the direction of the effect','most studies find no link at all','studies only look at adults'], a:'B',
+    find:'What those studies almost never show is which way the arrow points', why:'Đoạn A: có rất nhiều nghiên cứu, nhưng hầu như không chỉ ra được chiều tác động.'},
+   {q:'The two teenagers in paragraph B are used to show that', opts:['unhappy teenagers use phones less','a correlation can be explained in two opposite ways','scrolling always causes unhappiness','friends matter more than phones'], a:'B',
+    find:'Both stories produce exactly the same correlation', why:'Hai câu chuyện ngược chiều nhau nhưng cho ra cùng một tương quan.'},
+   {q:'What does the writer say about questionnaires on problematic use?', opts:['They are a reliable gold standard.','There is no single accepted version.','They are only used with children.','They measure screen time automatically.'], a:'B',
+    find:'none has been universally accepted as a gold standard', why:'Đoạn C: không có bảng hỏi nào được công nhận chung làm tiêu chuẩn vàng.'},
+   {q:'What did Haidt say about the “Wait Until 8th” pledge?', opts:['It should be abandoned.','It was too strict.','It should be called “Wait Until 9th”.','It had been proved effective.'], a:'C',
+    find:'suggesting it would be better named “Wait Until 9th”', why:'Đoạn D: Haidt khen cam kết này nhưng cho rằng nên đổi tên thành “Wait Until 9th”.'},
+   {q:'The writer’s conclusion in paragraph G is that', opts:['screens are harmless','screens are the main cause of distress','the evidence supports a cautious, less simple response','parents should ban phones completely'], a:'C',
+    find:'it is closer to what the evidence can currently support', why:'Đoạn G: bằng chứng chưa chứng minh vô hại cũng chưa chứng minh là nguyên nhân chính — cần cách tiếp cận thận trọng.'}
+  ]},
+  {kind:'match', from:32, instr:'Questions 32–35 · Match each statement with the correct person or people. Write the correct letter A, B or C. You may use any letter more than once.',
+   options:[{k:'A',label:'Jonathan Haidt'},{k:'B',label:'Candice Odgers'},{k:'C',label:'Amy Orben and Andrew Przybylski'}],
+   items:[
+    {q:'compared screen use with other everyday activities', a:'C', find:'to compare the statistical association of screen use with that of other everyday activities', why:'Đoạn F: Orben và Przybylski so sánh với các hoạt động thường ngày khác.'},
+    {q:'suggested that distress may lead to phone use rather than the reverse', a:'B', find:'distressed young people turning to their phones, rather than phones causing the distress', why:'Đoạn E: Odgers nêu khả năng “reverse causation”.'},
+    {q:'pointed to the timing of a decline as evidence', a:'A', find:'the timing and international scope of the decline pointed directly at smartphones', why:'Đoạn E: Haidt dựa vào thời điểm và phạm vi quốc tế.'},
+    {q:'recommended that families make a shared agreement about smartphones', a:'A', find:'parents should agree together not to give children smartphones before a certain age', why:'Đoạn D: Haidt đề nghị phụ huynh cùng thoả thuận.'}
+  ]},
+  {kind:'gap', from:36, instr:'Questions 36–40 · Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.', items:[
+   {q:'Many studies report an ______ between screen time and symptoms, but not a cause.', a:['association'], find:'Associations have been observed many times', why:'Đoạn B: “association” (mối liên hệ) khác với “cause” (nguyên nhân).'},
+   {q:'Haidt’s book was published in ______.', a:['2024'], find:'published in 2024', why:'Đoạn D: sách xuất bản năm 2024.'},
+   {q:'Haidt believes a ______ childhood has been replaced by a phone-based one.', a:['play-based','play based'], find:'the replacement of a play-based childhood by a phone-based one', why:'Đoạn D: “play-based childhood” → “phone-based”.'},
+   {q:'Odgers’s review appeared in the journal ______.', a:['Nature'], find:'Reviewing the book in the journal <i>Nature</i>', why:'Đoạn E: tạp chí Nature.'},
+   {q:'Orben’s comparison showed that eating a ______ every day had a worse association with well-being.', a:['potato'], find:'eating a potato every day had a worse association with well-being', why:'Đoạn F: ví dụ củ khoai tây — tác động có thật nhưng rất nhỏ.'}
+  ]}
+ ]
+}
+]
+};
+</script>
+<script>
+const LISTENING = {
+parts: [
+/* ---------------- PART 1 ---------------- */
+{
+ id:'lp1', title:'Part 1 · Reporting a faulty tablet',
+ blurb:'A customer phones a support line to arrange a repair. Form completion: spelling and numbers must be exact.',
+ transcript:[
+  {s:'Anna', t:'Good afternoon, Brightline Electronics customer support, Anna speaking. How can I help?'},
+  {s:'Daniel', t:'Hi. I bought a tablet from you a few months ago and it’s developed a fault. I’d like to get it repaired.'},
+  {s:'Anna', t:'I’m sorry to hear that. I’ll open a repair request for you. Could I have your surname first?'},
+  {s:'Daniel', t:'It’s Ferreira. F-E-R-R-E-I-R-A.'},
+  {s:'Anna', t:'Thank you, Mr Ferreira. Which model is it? There’s a number on the back of the device, or you can find it in the settings.'},
+  {s:'Daniel', t:'Just a second. It says the model number is T X four zero.'},
+  {s:'Anna', t:'TX40, lovely. And when did you buy it?'},
+  {s:'Daniel', t:'I think it was February. No, sorry, I’ve got the receipt here. It was the fourteenth of March.'},
+  {s:'Anna', t:'The fourteenth of March. So what seems to be the problem?'},
+  {s:'Daniel', t:'Well, the screen is fine, and it charges normally. The trouble is the battery. It used to last all day, and now it’s completely flat after about two hours.'},
+  {s:'Anna', t:'Did anything happen just before it started? Did you drop it, or get it wet?'},
+  {s:'Daniel', t:'No, nothing like that. It started the day after a software update, the one that came out last month.'},
+  {s:'Anna', t:'That’s useful to know. Have you tried anything yourself?'},
+  {s:'Daniel', t:'I’ve tried restarting it, several times. I haven’t reset it to the factory settings, because I didn’t want to lose my photos.'},
+  {s:'Anna', t:'That’s sensible. The good news is that it’s still covered. Our warranty lasts for two years from the date of purchase, so the repair won’t cost you anything.'},
+  {s:'Daniel', t:'Great. What happens next?'},
+  {s:'Anna', t:'You can either bring it into one of our shops, or we can send a courier to collect it from your home.'},
+  {s:'Daniel', t:'I work from home, so the courier would be easier.'},
+  {s:'Anna', t:'No problem. The courier can come on Tuesday or Thursday this week.'},
+  {s:'Daniel', t:'I’m out all day on Tuesday. Thursday, please.'},
+  {s:'Anna', t:'Thursday it is. Please back up your files before then, because the technicians may need to restore the factory settings. And take the case off — we only need the tablet itself.'},
+  {s:'Daniel', t:'Fine. Is there a reference number?'},
+  {s:'Anna', t:'Yes. Your repair reference is R T five zero eight three.'},
+  {s:'Daniel', t:'R T five zero eight three. Got it.'},
+  {s:'Anna', t:'You’ll get a text message when it’s on its way back to you. It normally takes about five working days.'},
+  {s:'Daniel', t:'Thanks very much for your help.'}
+ ],
+ groups:[
+  {kind:'gap', from:1, instr:'Questions 1–10 · Complete the repair form. Write ONE WORD AND/OR A NUMBER for each answer.', items:[
+   {q:'Customer’s surname: Daniel ______', a:['Ferreira'], find:'It’s Ferreira. F-E-R-R-E-I-R-A.', why:'Tên được đánh vần: F-E-R-R-E-I-R-A (hai chữ R).'},
+   {q:'Model number: ______', a:['TX40','TX 40'], find:'It says the model number is T X four zero.', why:'“T X four zero” = TX40.'},
+   {q:'Date of purchase: ______ March', a:['14','14th','fourteenth'], find:'It was the fourteenth of March.', why:'Ban đầu khách nói February rồi tự sửa: 14 tháng 3.'},
+   {q:'Fault: the ______ goes flat after about two hours', a:['battery'], find:'The trouble is the battery.', why:'Màn hình và việc sạc vẫn bình thường; lỗi nằm ở pin.'},
+   {q:'The fault started after a software ______', a:['update'], find:'It started the day after a software update', why:'Lỗi bắt đầu sau bản cập nhật phần mềm.'},
+   {q:'Customer has already tried ______ the tablet', a:['restarting'], find:'I’ve tried restarting it, several times.', why:'Khách đã thử khởi động lại; KHÔNG khôi phục cài đặt gốc (reset).'},
+   {q:'Warranty period: ______ years', a:['2','two'], find:'Our warranty lasts for two years from the date of purchase', why:'Bảo hành 2 năm, nên sửa miễn phí.'},
+   {q:'Tablet will be collected by ______', a:['courier','a courier'], find:'we can send a courier to collect it from your home', why:'Khách làm việc ở nhà nên chọn courier (người giao nhận).'},
+   {q:'Collection day: ______', a:['Thursday'], find:'Thursday, please.', why:'Thứ Ba khách vắng nhà cả ngày, nên chọn thứ Năm.'},
+   {q:'Repair reference: ______', a:['RT5083','RT 5083'], find:'Your repair reference is R T five zero eight three.', why:'“R T five zero eight three” = RT5083.'}
+  ]}
+ ]
+},
+/* ---------------- PART 2 ---------------- */
+{
+ id:'lp2', title:'Part 2 · A tour of a repair café',
+ blurb:'The coordinator of a community repair café welcomes new volunteers. Matching and multiple choice.',
+ transcript:[
+  {s:'Maggie', t:'Good morning, everyone, and thank you for volunteering. I’m Maggie, and I coordinate the Riverside Repair Café. Before the doors open, let me show you how the room works.'},
+  {s:'Maggie', t:'We’ve been in this church hall since 2017. The café actually started two years before that, in the back room of a pub, but we soon ran out of space.'},
+  {s:'Maggie', t:'Right, the layout. Everyone who comes in goes first to the welcome desk, just inside the door. That’s where visitors fill in a short form describing the fault, and they get a number. Nobody goes to a table without a form.'},
+  {s:'Maggie', t:'To the left is the electrical table. It’s our busiest area by a long way, and visitors often wait there for an hour or more, so do warn people about that. Every electrical item is tested for safety before it goes back to its owner.'},
+  {s:'Maggie', t:'Next to it is the textiles corner — clothes, bags, curtains and so on. We’ve got more sewing volunteers than we need at the moment, so the textiles corner will be moving upstairs to the smaller room from next month.'},
+  {s:'Maggie', t:'The bicycle area is outside in the yard, through the double doors. It only opens if it’s dry, because the floor gets too slippery in the rain.'},
+  {s:'Maggie', t:'By the far wall is the tea counter. People often assume we charge for the tea and cake, but we don’t. And next to it you’ll see the tool shelf. That’s our tool library: visitors can borrow a drill or a ladder and take it home for a week, as long as they bring it back.'},
+  {s:'Maggie', t:'Now, money. The repair itself is always free. If an item needs a new part, though, the visitor buys the part. There is a donation box by the door, but please don’t ask anyone to use it.'},
+  {s:'Maggie', t:'There’s one rule we never break. We do not repair microwave ovens, even if you know how. Some of the parts inside can hold a dangerous electrical charge after they’ve been unplugged.'},
+  {s:'Maggie', t:'You might be wondering what people bring most. Most new volunteers guess phones, but phones are actually quite rare here. Last year the item we saw most often was the lamp, followed by vacuum cleaners and then coffee machines.'},
+  {s:'Maggie', t:'Finally, at the end of every repair, whether it worked or not, please record the result on the tablet at your table: what the item was, what was wrong, and if you couldn’t fix it, why. We don’t take photographs, and you don’t need to ask the visitor for feedback. Those records are shared with a national database, so they really matter.'}
+ ],
+ groups:[
+  {kind:'match', from:11, instr:'Questions 11–15 · Which area of the repair café does each statement describe? Write the correct letter A–F.',
+   options:[{k:'A',label:'the welcome desk'},{k:'B',label:'the electrical table'},{k:'C',label:'the textiles corner'},{k:'D',label:'the bicycle area'},{k:'E',label:'the tea counter'},{k:'F',label:'the tool shelf'}],
+   items:[
+    {q:'Visitors describe the fault in writing here.', a:'A', find:'That’s where visitors fill in a short form describing the fault', why:'Bàn đón khách: điền phiếu mô tả lỗi và nhận số.'},
+    {q:'It is closed in wet weather.', a:'D', find:'It only opens if it’s dry', why:'Khu xe đạp ngoài sân chỉ mở khi trời khô.'},
+    {q:'Visitors usually have the longest wait here.', a:'B', find:'visitors often wait there for an hour or more', why:'Bàn điện là khu đông nhất, thường phải chờ hơn một tiếng.'},
+    {q:'Visitors can take things home from here for a week.', a:'F', find:'visitors can borrow a drill or a ladder and take it home for a week', why:'Kệ dụng cụ = thư viện dụng cụ, mượn về nhà một tuần.'},
+    {q:'It will soon move to a different room.', a:'C', find:'the textiles corner will be moving upstairs to the smaller room from next month', why:'Góc may vá sẽ chuyển lên phòng nhỏ trên lầu từ tháng sau.'}
+  ]},
+  {kind:'mcq', from:16, instr:'Questions 16–20 · Choose the correct letter, A, B or C.', items:[
+   {q:'The repair café moved into the church hall in', opts:['2015','2017','2019'], a:'B',
+    find:'We’ve been in this church hall since 2017.', why:'Bắt đầu năm 2015 ở quán pub, chuyển đến hội trường năm 2017.'},
+   {q:'What do visitors have to pay for?', opts:['the repair','any new parts','tea and cake'], a:'B',
+    find:'If an item needs a new part, though, the visitor buys the part.', why:'Sửa miễn phí, trà bánh miễn phí; chỉ trả tiền linh kiện mới.'},
+   {q:'Volunteers are never allowed to', opts:['repair microwave ovens','lend tools to visitors','work in the yard'], a:'A',
+    find:'We do not repair microwave ovens, even if you know how.', why:'Quy tắc tuyệt đối: không sửa lò vi sóng. Cho mượn dụng cụ và làm việc ngoài sân đều được phép.'},
+   {q:'Which item was brought in most often last year?', opts:['phones','lamps','coffee machines'], a:'B',
+    find:'Last year the item we saw most often was the lamp', why:'Đèn đứng đầu, rồi máy hút bụi, rồi máy pha cà phê; điện thoại khá hiếm.'},
+   {q:'At the end of each repair, volunteers must', opts:['record the result','photograph the item','ask the visitor for feedback'], a:'A',
+    find:'please record the result on the tablet at your table', why:'Phải ghi kết quả; Maggie nói rõ không chụp ảnh và không cần xin nhận xét.'}
+  ]}
+ ]
+},
+/* ---------------- PART 3 ---------------- */
+{
+ id:'lp3', title:'Part 3 · A project on screen time',
+ blurb:'Two students and their tutor plan a study of phone use and sleep. Listen for who holds which view, and for what they finally decide.',
+ transcript:[
+  {s:'Dr Marsh', t:'So, Lena, Kofi, you want to look at screen time and sleep. Where did the idea come from?'},
+  {s:'Kofi', t:'Honestly, it came from us. We compared the screen-time reports on our own phones one evening and were quite shocked. I was averaging over six hours a day.'},
+  {s:'Lena', t:'And we’d both been sleeping badly, so we wondered whether the two were connected.'},
+  {s:'Dr Marsh', t:'Fair enough. Your first plan was a questionnaire asking students how many hours they spend on their phones. What’s the problem with that?'},
+  {s:'Lena', t:'We realised people are just not very good at estimating it. Kofi guessed three hours before he checked, and the real figure was double.'},
+  {s:'Dr Marsh', t:'Exactly. But there’s a bigger weakness. Even with perfect numbers, a survey at one point in time can only show that the two things go together. It can’t show that phones cause poor sleep. Students who sleep badly might simply pick up their phones because they’re awake.'},
+  {s:'Kofi', t:'So what should we do instead?'},
+  {s:'Dr Marsh', t:'Well, every smartphone already records screen time. If participants agree, they can send you a screenshot of that report each week. It’s far more accurate than anyone’s memory.'},
+  {s:'Lena', t:'That’s much better. And for sleep we thought about fitness trackers.'},
+  {s:'Kofi', t:'They’re too expensive, though, and we’d need dozens. A sleep diary is cheaper, but I think people would give up after three or four days.'},
+  {s:'Lena', t:'So what about one short question by text each morning — what time did you fall asleep, and how well did you sleep, out of five?'},
+  {s:'Dr Marsh', t:'That’s realistic. Let’s go with that. How many participants are you aiming for?'},
+  {s:'Lena', t:'I’d like a hundred and twenty, to make the results more convincing.'},
+  {s:'Dr Marsh', t:'For a six-week project, sixty is plenty. Your original thirty would be too few, but a hundred and twenty is more than you can manage.'},
+  {s:'Kofi', t:'Sixty, then. One thing I want to look at is when people use their phones, not just how much. An hour in bed at midnight must matter more than an hour on the bus.'},
+  {s:'Dr Marsh', t:'Good point. Just remember that people may behave differently simply because they know they’re in a study. They might put the phone down earlier than usual for the first week.'},
+  {s:'Lena', t:'Should we share the results with the participants afterwards? I think that’s only fair, since they’re giving us their data.'},
+  {s:'Kofi', t:'I agree, as long as no one can be identified. And in the report I’d like to put the limitations right at the start, not hide them at the end.'},
+  {s:'Dr Marsh', t:'Fine. And whatever you find, please don’t write that phones cause poor sleep. You’ll be able to say how strongly the two are linked, and that’s all.'}
+ ],
+ groups:[
+  {kind:'mcq', from:21, instr:'Questions 21–26 · Choose the correct letter, A, B or C.', items:[
+   {q:'Where did the idea for the project come from?', opts:['a news report','the students’ own experience','their tutor’s suggestion'], a:'B',
+    find:'Honestly, it came from us.', why:'Hai bạn so sánh báo cáo thời gian dùng điện thoại của chính mình.'},
+   {q:'What problem did the students find with asking people about their screen time?', opts:['people deliberately exaggerate','people are poor at estimating it','the questions take too long'], a:'B',
+    find:'We realised people are just not very good at estimating it.', why:'Kofi đoán 3 giờ, thực tế gấp đôi — vấn đề là ước lượng kém, không phải cố ý nói dối.'},
+   {q:'According to Dr Marsh, the main weakness of a one-off survey is that it', opts:['cannot show cause and effect','uses too small a sample','asks too many questions'], a:'A',
+    find:'It can’t show that phones cause poor sleep.', why:'Khảo sát một thời điểm chỉ cho thấy hai thứ đi cùng nhau, không chứng minh nhân–quả.'},
+   {q:'How will screen time be measured?', opts:['with a questionnaire','with the phone’s own records','with a diary'], a:'B',
+    find:'every smartphone already records screen time', why:'Người tham gia gửi ảnh chụp báo cáo screen time mỗi tuần.'},
+   {q:'How will information about sleep be collected?', opts:['with fitness trackers','with a sleep diary','with a text question each morning'], a:'C',
+    find:'So what about one short question by text each morning', why:'Tracker quá đắt, nhật ký dễ bỏ dở → mỗi sáng một câu hỏi qua tin nhắn.'},
+   {q:'How many participants will they recruit?', opts:['30','60','120'], a:'B',
+    find:'Sixty, then.', why:'30 quá ít, 120 quá nhiều để quản lý → chốt 60.'}
+  ]},
+  {kind:'match', from:27, instr:'Questions 27–30 · Who expresses each view? Write the correct letter A, B or C. You may use any letter more than once.',
+   options:[{k:'A',label:'Lena'},{k:'B',label:'Kofi'},{k:'C',label:'Dr Marsh'}],
+   items:[
+    {q:'The time of day when a phone is used is important.', a:'B', find:'One thing I want to look at is when people use their phones, not just how much.', why:'Kofi: một giờ trên giường lúc nửa đêm quan trọng hơn một giờ trên xe buýt.'},
+    {q:'Being studied may change how participants behave.', a:'C', find:'people may behave differently simply because they know they’re in a study', why:'Dr Marsh cảnh báo người tham gia có thể thay đổi hành vi.'},
+    {q:'Participants have a right to see the findings.', a:'A', find:'I think that’s only fair, since they’re giving us their data.', why:'Lena đề xuất chia sẻ kết quả vì họ đã cho dữ liệu.'},
+    {q:'The weaknesses of the study should be stated early in the report.', a:'B', find:'I’d like to put the limitations right at the start', why:'Kofi muốn nêu hạn chế ngay đầu báo cáo.'}
+  ]}
+ ]
+},
+/* ---------------- PART 4 ---------------- */
+{
+ id:'lp4', title:'Part 4 · Lecture: how a technology spreads',
+ blurb:'An academic lecture on the diffusion of innovations. Note completion, one hearing only.',
+ transcript:[
+  {s:'Lecturer', t:'Today I want to look at a question that sounds simple: why do some new technologies spread quickly while others take decades? The most influential answer comes from the American sociologist Everett Rogers, whose book Diffusion of Innovations was first published in 1962.'},
+  {s:'Lecturer', t:'Rogers had a personal reason to be interested. He was born in 1931 on a family farm in Iowa, in the American Midwest. In the 1930s a new hybrid seed corn became available. It produced about twenty-five per cent more grain than the old varieties and coped better with dry weather. Yet his father refused to plant it.'},
+  {s:'Lecturer', t:'What changed his mind was not a sales pitch. It was the drought of 1936. That summer the hybrid corn on a neighbour’s farm stood tall while the crop on the Rogers farm withered. Only after seeing that with his own eyes was his father convinced.'},
+  {s:'Lecturer', t:'The same seed was the subject of the study that really launched this field. In 1943 two sociologists, Bryce Ryan and Neal Gross, published their research on how farmers in two Iowa communities had adopted hybrid corn. Two findings stand out. First, adoption took more than ten years, even though the advantages were large. Second, farmers rarely switched all at once. In their first years most planted only a fraction of their fields with the new seed, to test it for themselves.'},
+  {s:'Lecturer', t:'Rogers took studies like this and organised the people involved into five categories of adopter. The innovators come first, then the early adopters, then the early majority and the late majority, and finally the laggards — the last group to take something up, often many years later.'},
+  {s:'Lecturer', t:'He also identified characteristics of an innovation that affect how quickly it spreads. One is relative advantage: is it better than what it replaces? Another is compatibility: does it fit people’s existing habits and values? A third is complexity: the easier something is to understand, the faster it spreads. A fourth is observability, which simply means: are the benefits visible to other people? And the last is trialability: can you try it before you commit?'},
+  {s:'Lecturer', t:'Notice how well the corn story fits. The advantage was large, but the benefits only became visible to Rogers’s father during a drought, and the farmers in the 1943 study used part of their fields as a trial.'},
+  {s:'Lecturer', t:'If you plot the total number of adopters against time, you usually get a curve shaped like the letter S: a slow start, a steep middle and a flat top as the market fills up. Researchers have found this shape for many household technologies, from refrigerators to the mobile phone.'},
+  {s:'Lecturer', t:'One later idea is worth adding. Business consultants noticed that many high-technology products did well with enthusiasts and then stalled. They called the gap between the early adopters and the early majority a chasm, because the two groups want different things: the first group wants something new, while the second wants something that already works reliably.'},
+  {s:'Lecturer', t:'Next week we’ll apply these ideas to a case study, so please read the chapter on mobile money before then.'}
+ ],
+ groups:[
+  {kind:'gap', from:31, instr:'Questions 31–40 · Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.', items:[
+   {q:'Rogers’s book Diffusion of Innovations was first published in ______.', a:['1962'], find:'was first published in 1962', why:'Sách xuất bản lần đầu năm 1962 (1931 là năm sinh của Rogers).'},
+   {q:'Rogers grew up on a farm in ______.', a:['Iowa'], find:'on a family farm in Iowa', why:'Ông sinh ra ở trang trại của gia đình tại Iowa.'},
+   {q:'Hybrid corn produced about ______ % more grain.', a:['25','twenty-five','twenty five'], find:'It produced about twenty-five per cent more grain', why:'Nhiều hơn khoảng 25%.'},
+   {q:'His father was convinced by a ______ in 1936.', a:['drought'], find:'It was the drought of 1936.', why:'Hạn hán 1936: ngô lai nhà hàng xóm vẫn đứng vững.'},
+   {q:'Ryan and Gross: adoption took more than ______ years.', a:['ten','10'], find:'adoption took more than ten years', why:'Hơn 10 năm dù lợi ích rất lớn.'},
+   {q:'At first, most farmers planted only a ______ of their fields with the new seed.', a:['fraction'], find:'most planted only a fraction of their fields', why:'Chỉ trồng một phần nhỏ (fraction) để tự thử.'},
+   {q:'The final group of adopters are called ______.', a:['laggards','the laggards'], find:'and finally the laggards', why:'Thứ tự: innovators → early adopters → early majority → late majority → laggards.'},
+   {q:'Observability: are the benefits ______ to other people?', a:['visible'], find:'are the benefits visible to other people?', why:'Observability = lợi ích có nhìn thấy được không.'},
+   {q:'Total adoption over time forms a curve shaped like the letter ______.', a:['S'], find:'a curve shaped like the letter S', why:'Đường cong chữ S: chậm, dốc, rồi phẳng.'},
+   {q:'The gap between early adopters and the early majority is called a ______.', a:['chasm','the chasm'], find:'They called the gap between the early adopters and the early majority a chasm', why:'“Chasm” = vực sâu, khoảng trống giữa hai nhóm.'}
+  ]}
+ ]
+}
+]
+};
+</script>
+<script>
+/* ===================================================================
+   PRE-TEACH — one vocabulary set + one shuffled gap-fill per part.
+   Every word is taken from the text, transcript or model of that part.
+   =================================================================== */
+const PRE = {
+
+/* ---------------- LISTENING ---------------- */
+lp1:{ words:[
+  {w:'develop a fault', pos:'v', vn:'bị trục trặc, phát sinh lỗi'},
+  {w:'a surname', pos:'n', vn:'họ (tên gia đình)'},
+  {w:'a model number', pos:'n', vn:'số hiệu mẫu máy'},
+  {w:'flat (battery)', pos:'adj', vn:'hết pin'},
+  {w:'a software update', pos:'n', vn:'bản cập nhật phần mềm'},
+  {w:'factory settings', pos:'n', vn:'cài đặt gốc của nhà sản xuất'},
+  {w:'a warranty', pos:'n', vn:'bảo hành'},
+  {w:'a courier', pos:'n', vn:'người/dịch vụ giao nhận hàng'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['developed a fault','surname','model number','flat','software update','factory settings','warranty','courier'],
+  items:[
+   {t:'The tablet worked well for months, but then it ___.', a:'developed a fault'},
+   {t:'Please spell your ___ — your family name.', a:'surname'},
+   {t:'The ___ is printed on the back of the device: TX40.', a:'model number'},
+   {t:'After only two hours the battery is completely ___.', a:'flat'},
+   {t:'The problem started the day after a ___ was installed.', a:'software update'},
+   {t:'He did not restore the ___ because he did not want to lose his photos.', a:'factory settings'},
+   {t:'The repair is free because the tablet is still under ___.', a:'warranty'},
+   {t:'A ___ will collect the tablet from his home on Thursday.', a:'courier'}]}},
+
+lp2:{ words:[
+  {w:'a volunteer', pos:'n', vn:'tình nguyện viên'},
+  {w:'coordinate', pos:'v', vn:'điều phối'},
+  {w:'a layout', pos:'n', vn:'cách bố trí, sơ đồ'},
+  {w:'slippery', pos:'adj', vn:'trơn trượt'},
+  {w:'borrow', pos:'v', vn:'mượn'},
+  {w:'a donation box', pos:'n', vn:'hộp quyên góp'},
+  {w:'unplugged', pos:'adj', vn:'đã rút phích cắm'},
+  {w:'record', pos:'v', vn:'ghi lại'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['volunteers','coordinates','layout','slippery','borrow','donation box','unplugged','record'],
+  items:[
+   {t:'Thank you all for giving your time as ___.', a:'volunteers'},
+   {t:'Maggie ___ the repair café and organises the helpers.', a:'coordinates'},
+   {t:'Before the doors open, let me explain the ___ of the room.', a:'layout'},
+   {t:'The yard floor gets too ___ when it rains.', a:'slippery'},
+   {t:'Visitors can ___ a drill and return it a week later.', a:'borrow'},
+   {t:'There is a ___ by the door, but nobody should be asked to use it.', a:'donation box'},
+   {t:'Some parts can hold a dangerous charge even after the oven has been ___.', a:'unplugged'},
+   {t:'Please ___ the result of every repair on the tablet at your table.', a:'record'}]}},
+
+lp3:{ words:[
+  {w:'estimate', pos:'v', vn:'ước lượng'},
+  {w:'a participant', pos:'n', vn:'người tham gia (nghiên cứu)'},
+  {w:'a screenshot', pos:'n', vn:'ảnh chụp màn hình'},
+  {w:'realistic', pos:'adj', vn:'thực tế, khả thi'},
+  {w:'convincing', pos:'adj', vn:'thuyết phục'},
+  {w:'identify', pos:'v', vn:'nhận diện (ra là ai)'},
+  {w:'a limitation', pos:'n', vn:'hạn chế (của nghiên cứu)'},
+  {w:'linked', pos:'adj', vn:'có liên hệ với nhau'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['estimate','participants','screenshot','realistic','convincing','identified','limitations','linked'],
+  items:[
+   {t:'Most people cannot ___ their screen time accurately from memory.', a:'estimate'},
+   {t:'The study will have sixty ___.', a:'participants'},
+   {t:'Each week people send a ___ of their phone’s screen-time report.', a:'screenshot'},
+   {t:'One short question each morning is a ___ plan for a six-week project.', a:'realistic'},
+   {t:'Lena wanted 120 people to make the results more ___.', a:'convincing'},
+   {t:'Results can be shared as long as no one can be ___.', a:'identified'},
+   {t:'Kofi wants to put the study’s ___ at the start of the report.', a:'limitations'},
+   {t:'They can say how strongly screen time and sleep are ___, but not that one causes the other.', a:'linked'}]}},
+
+lp4:{ words:[
+  {w:'influential', pos:'adj', vn:'có ảnh hưởng lớn'},
+  {w:'adopt', pos:'v', vn:'chấp nhận và bắt đầu dùng (cái mới)'},
+  {w:'convinced', pos:'adj', vn:'bị thuyết phục, tin chắc'},
+  {w:'a category', pos:'n', vn:'nhóm, hạng mục'},
+  {w:'compatibility', pos:'n', vn:'sự tương thích, phù hợp'},
+  {w:'a trial', pos:'n', vn:'sự thử nghiệm'},
+  {w:'plot', pos:'v', vn:'vẽ (đồ thị), biểu diễn trên đồ thị'},
+  {w:'an enthusiast', pos:'n', vn:'người đam mê, người hâm mộ'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['influential','adopted','convinced','categories','compatibility','trial','plot','enthusiasts'],
+  items:[
+   {t:'Rogers’s book is one of the most ___ works on how technologies spread.', a:'influential'},
+   {t:'Farmers in two Iowa communities slowly ___ the new seed.', a:'adopted'},
+   {t:'His father was only ___ after seeing the neighbour’s crop in the drought.', a:'convinced'},
+   {t:'Rogers divided adopters into five ___.', a:'categories'},
+   {t:'The idea of ___ asks whether an innovation fits people’s existing habits.', a:'compatibility'},
+   {t:'Farmers used part of their fields as a ___ before switching completely.', a:'trial'},
+   {t:'If you ___ the number of adopters against time, you get an S-shaped curve.', a:'plot'},
+   {t:'Many high-tech products sell well to ___ and then stall.', a:'enthusiasts'}]}},
+
+/* ---------------- READING ---------------- */
+rp1:{ words:[
+  {w:'a prototype', pos:'n', vn:'nguyên mẫu, bản thử đầu tiên'},
+  {w:'recharge', pos:'v', vn:'sạc lại'},
+  {w:'a generation', pos:'n', vn:'thế hệ (công nghệ)'},
+  {w:'analogue', pos:'adj', vn:'tương tự (không phải kỹ thuật số)'},
+  {w:'a subscription', pos:'n', vn:'thuê bao'},
+  {w:'compatible with', pos:'adj', vn:'phù hợp với, không mâu thuẫn với'},
+  {w:'leapfrogging', pos:'n', vn:'đi tắt đón đầu, nhảy cóc công nghệ'},
+  {w:'a critique', pos:'n', vn:'bài phê bình, phản biện'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['prototype','recharge','generation','analogue','subscription','compatible','leapfrogging','critique'],
+  items:[
+   {t:'Cooper’s 1973 phone was a ___, not a product for sale.', a:'prototype'},
+   {t:'After thirty minutes of talking, the phone needed ten hours to ___.', a:'recharge'},
+   {t:'Engineers describe each stage of network technology as a ___.', a:'generation'},
+   {t:'Early cellular systems were ___; the second generation was digital.', a:'analogue'},
+   {t:'A ___ is a contract or a prepaid SIM card, not a person.', a:'subscription'},
+   {t:'A figure above 100 is ___ with many people having no phone at all.', a:'compatible'},
+   {t:'Skipping the landline and moving straight to mobiles is called ___.', a:'leapfrogging'},
+   {t:'In 2019 researchers published a detailed ___ of the M-PESA study.', a:'critique'}]}},
+
+rp2:{ words:[
+  {w:'sustainability', pos:'n', vn:'tính bền vững'},
+  {w:'a foundation', pos:'n', vn:'quỹ, tổ chức'},
+  {w:'generate', pos:'v', vn:'tạo ra, thải ra'},
+  {w:'formally', pos:'adv', vn:'một cách chính thức'},
+  {w:'projected', pos:'adj', vn:'được dự báo'},
+  {w:'misplaced', pos:'adj', vn:'đặt sai chỗ, không đúng'},
+  {w:'rational', pos:'adj', vn:'hợp lý, có lý trí'},
+  {w:'obtain', pos:'v', vn:'có được, lấy được'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['sustainability','foundation','generated','formally','projected','misplaced','rational','obtain'],
+  items:[
+   {t:'Martine Postma started the café as a local ___ project.', a:'sustainability'},
+   {t:'A ___ was set up in 2010 to help groups elsewhere start cafés.', a:'foundation'},
+   {t:'In 2022 the world ___ about 62 million tonnes of electronic waste.', a:'generated'},
+   {t:'Only 22.3 per cent of that waste was ___ collected and recycled.', a:'formally'},
+   {t:'The total is ___ to reach 82 million tonnes by 2030.', a:'projected'},
+   {t:'The writer thinks that blaming consumers is largely ___.', a:'misplaced'},
+   {t:'When a repair costs more than a new device, buying the new one is ___.', a:'rational'},
+   {t:'The New York law lets independent repairers ___ manuals and original parts.', a:'obtain'}]}},
+
+rp3:{ words:[
+  {w:'interpret', pos:'v', vn:'diễn giải, hiểu'},
+  {w:'an association', pos:'n', vn:'mối liên hệ, tương quan'},
+  {w:'causality', pos:'n', vn:'quan hệ nhân quả'},
+  {w:'a questionnaire', pos:'n', vn:'bảng câu hỏi'},
+  {w:'a gold standard', pos:'n', vn:'tiêu chuẩn vàng, thước đo chuẩn'},
+  {w:'reverse causation', pos:'n', vn:'nhân quả đảo ngược'},
+  {w:'contested', pos:'adj', vn:'còn tranh cãi'},
+  {w:'enforce', pos:'v', vn:'áp đặt, thi hành'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['interpret','association','causality','questionnaire','gold standard','reverse causation','contested','enforcing'],
+  items:[
+   {t:'The research on screens is plentiful but hard to ___.', a:'interpret'},
+   {t:'An ___ between screen time and anxiety does not prove that one causes the other.', a:'association'},
+   {t:'___ means that one thing actually produces the other.', a:'causality'},
+   {t:'Many studies ask people to fill in a ___ about their own habits.', a:'questionnaire'},
+   {t:'No single questionnaire is accepted as a ___ for measuring problematic use.', a:'gold standard'},
+   {t:'Distress leading to phone use, rather than the opposite, would be an example of ___.', a:'reverse causation'},
+   {t:'The evidence linking smartphones to falling well-being is weak and ___.', a:'contested'},
+   {t:'Some reviewers prefer tackling underlying problems to simply ___ screen-time limits.', a:'enforcing'}]}},
+
+/* ---------------- SPEAKING ---------------- */
+sp1:{ words:[
+  {w:'without a doubt', pos:'phr', vn:'chắc chắn, không nghi ngờ gì'},
+  {w:'lose track of time', pos:'phr', vn:'quên mất thời gian'},
+  {w:'crack (a screen)', pos:'v', vn:'làm nứt (màn hình)'},
+  {w:'that said', pos:'phr', vn:'dù vậy thì'},
+  {w:'experiment', pos:'v', vn:'thử nghiệm, mò mẫm'},
+  {w:'get stuck', pos:'v', vn:'bị kẹt, bí'},
+  {w:'eat into', pos:'v', vn:'lấn sang, ăn mòn (thời gian)'},
+  {w:'keep in touch', pos:'v', vn:'giữ liên lạc'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['without a doubt','lose track of time','cracked','That said','experiment','get stuck','eats into','keep in touch'],
+  items:[
+   {t:'My phone is, ___, the device I use most.', a:'without a doubt'},
+   {t:'Late at night I ___ and scroll for hours.', a:'lose track of time'},
+   {t:'I dropped my phone last year and ___ the screen.', a:'cracked'},
+   {t:'I prefer paper for novels. ___, a screen is fine for the news.', a:'That said'},
+   {t:'I never read the manual — I just ___ until something works.', a:'experiment'},
+   {t:'If I ___, I watch a short video to find the answer.', a:'get stuck'},
+   {t:'Social media ___ my evenings without my noticing.', a:'eats into'},
+   {t:'It is how my friends and I ___ during the week.', a:'keep in touch'}]}},
+
+sp2:{ words:[
+  {w:'nothing special to look at', pos:'phr', vn:'trông chẳng có gì đặc biệt'},
+  {w:'second-hand', pos:'adj', vn:'đồ cũ, đã qua sử dụng'},
+  {w:'save (money)', pos:'v', vn:'để dành tiền'},
+  {w:'hold its charge', pos:'phr', vn:'giữ pin'},
+  {w:'fit (a part)', pos:'v', vn:'lắp (linh kiện)'},
+  {w:'remind someone of', pos:'v', vn:'gợi cho ai nhớ đến'},
+  {w:'last', pos:'v', vn:'dùng bền, kéo dài'},
+  {w:'fall apart', pos:'v', vn:'hỏng tan tành, rã ra'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['nothing special to look at','second-hand','had saved','holding its charge','fitted','reminds','will have lasted','falls apart'],
+  items:[
+   {t:'It is an old, heavy laptop that is ___.', a:'nothing special to look at'},
+   {t:'It was ___ — a colleague sold it to me before moving abroad.', a:'second-hand'},
+   {t:'I ___ for three months before I could afford it.', a:'had saved'},
+   {t:'Last year the battery stopped ___.', a:'holding its charge'},
+   {t:'The repair shop ___ a new battery in an afternoon.', a:'fitted'},
+   {t:'The laptop ___ me of starting my first job.', a:'reminds'},
+   {t:'By the end of this year it ___ six years.', a:'will have lasted'},
+   {t:'I will probably keep using it until it ___.', a:'falls apart'}]}},
+
+sp3:{ words:[
+  {w:'instant', pos:'adj', vn:'tức thì'},
+  {w:'misread', pos:'v', vn:'hiểu sai, đọc sai'},
+  {w:'crowd out', pos:'v', vn:'chèn ép, lấn át'},
+  {w:'to be fair', pos:'phr', vn:'công bằng mà nói'},
+  {w:'come down to', pos:'v', vn:'rốt cuộc là do'},
+  {w:'glued in', pos:'adj', vn:'bị dán keo cố định'},
+  {w:'may well', pos:'modal', vn:'rất có thể'},
+  {w:'on the surface', pos:'phr', vn:'bề ngoài'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['instant','misread','crowd out','To be fair','comes down to','glued in','may well','on the surface'],
+  items:[
+   {t:'Messaging has made communication ___ and constant.', a:'instant'},
+   {t:'In a text it is easy to ___ someone’s tone.', a:'misread'},
+   {t:'Too much screen time can ___ sleep and play.', a:'crowd out'},
+   {t:'___, the research is not as clear as the headlines suggest.', a:'To be fair'},
+   {t:'Mostly, the decision to replace a device ___ cost.', a:'comes down to'},
+   {t:'When the battery is ___, a repair is much harder.', a:'glued in'},
+   {t:'Repair laws ___ change the picture, though it will take years.', a:'may well'},
+   {t:'Daily life will probably change less than expected, at least ___.', a:'on the surface'}]}},
+
+/* ---------------- WRITING ---------------- */
+wt1:{ words:[
+  {w:'a percentage', pos:'n', vn:'tỷ lệ phần trăm'},
+  {w:'at five-year intervals', pos:'phr', vn:'cứ mỗi 5 năm một mốc'},
+  {w:'by far', pos:'adv', vn:'hơn hẳn, vượt xa'},
+  {w:'decline steadily', pos:'v', vn:'giảm đều đặn'},
+  {w:'a peak', pos:'n', vn:'đỉnh, mức cao nhất'},
+  {w:'overtake', pos:'v', vn:'vượt qua'},
+  {w:'well under half', pos:'phr', vn:'thấp hơn nhiều so với một nửa'},
+  {w:'stand at', pos:'v', vn:'ở mức (số liệu)'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['percentage','at five-year intervals','by far','declined steadily','a peak','had overtaken','well under half','stood at'],
+  items:[
+   {t:'The graph shows the ___ of households that owned each device.', a:'percentage'},
+   {t:'Figures are given ___ between 2004 and 2024.', a:'at five-year intervals'},
+   {t:'In 2004 the landline was ___ the most common device.', a:'by far'},
+   {t:'Landline ownership ___, to 70% in 2014 and 38% in 2024.', a:'declined steadily'},
+   {t:'Desktop ownership reached ___ of 60% in 2009.', a:'a peak'},
+   {t:'By 2019 the tablet ___ the landline, at 55% compared with 52%.', a:'had overtaken'},
+   {t:'At 38%, the 2024 landline figure was ___ its original level.', a:'well under half'},
+   {t:'In 2024 tablet ownership ___ 60%.', a:'stood at'}]}},
+
+wt2:{ words:[
+  {w:'throw away', pos:'v', vn:'vứt bỏ'},
+  {w:'regulation', pos:'n', vn:'sự điều tiết bằng luật'},
+  {w:'a trade-off', pos:'n', vn:'sự đánh đổi'},
+  {w:'genuine', pos:'adj', vn:'thật sự, đích thực'},
+  {w:'spare parts', pos:'n', vn:'linh kiện thay thế'},
+  {w:'unlikely to', pos:'adj', vn:'khó có khả năng'},
+  {w:'an exception', pos:'n', vn:'ngoại lệ'},
+  {w:'repairable', pos:'adj', vn:'có thể sửa được'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['thrown away','regulation','trade-offs','genuine','spare parts','unlikely','exceptions','repairable'],
+  items:[
+   {t:'Many devices are ___ as soon as a single part fails.', a:'thrown away'},
+   {t:'Some people oppose ___ and prefer to leave the matter to the market.', a:'regulation'},
+   {t:'A thinner phone may be harder to open, so designers have to make ___.', a:'trade-offs'},
+   {t:'Some sealed designs have ___ benefits, such as resistance to water.', a:'genuine'},
+   {t:'When one company controls the ___ and manuals, repairs become expensive.', a:'spare parts'},
+   {t:'The market is ___ to solve the problem on its own.', a:'unlikely'},
+   {t:'The law should allow ___ where a design really benefits the user.', a:'exceptions'},
+   {t:'Buyers rarely know how ___ a device is until it breaks.', a:'repairable'}]}}
+};
+</script>
+<script>
+const SPEAKING = {
+parts:[
+{
+ id:'sp1', title:'Part 1 · Technology in your day',
+ method:['Answer directly in the first half-sentence',
+         'Give one reason, not three',
+         'Add one concrete detail, then stop'],
+ items:[
+  {q:'What piece of technology do you use most every day?',
+   fw:[['Direct answer',['my phone, without a doubt','my laptop, for work','honestly, the rice cooker']],
+       ['One reason',['it does the job of five other things','I study on it','it is the first thing I pick up']],
+       ['Concrete detail',['I check the weather before I get dressed','about six hours a day, according to the phone itself']],
+       ['Stop',['three sentences, then stop']]],
+   model:'My phone, <span class="ht">without a doubt</span>. <span class="ht">The main reason is that</span> it does the job of about five other things — it is my alarm clock, my map, my wallet and my music. <span class="ht">To be honest,</span> it is <span class="hv">the first thing I pick up</span> in the morning, <span class="hg">before I have even got</span> out of bed.',
+   vocab:[['without a doubt','chắc chắn, không nghi ngờ gì'],['the first thing I pick up','thứ đầu tiên tôi cầm lên'],['does the job of','làm được việc của'],['before I have even got out of bed','trước cả khi ra khỏi giường']]},
+
+  {q:'Do you think you spend too much time on your phone?',
+   fw:[['Honest answer',['probably, yes','more than I would like','not really, compared with my friends']],
+       ['Evidence',['my screen-time report says','I lose track of time','mostly at night']],
+       ['What you will do',['I am going to switch off notifications','I have started leaving it in another room']],
+       ['Stop',['answer + evidence + plan, then stop']]],
+   model:'<span class="ht">Probably, yes.</span> My <span class="hv">screen-time report</span> says about five hours a day, and most of that is late at night when I <span class="hv">lose track of time</span>. <span class="ht">So</span> I <span class="hg">am going to</span> try leaving the phone in the kitchen when I go to bed — <span class="ht">we will see</span> how long that lasts.',
+   vocab:[['a screen-time report','báo cáo thời gian dùng màn hình'],['lose track of time','quên mất thời gian'],['am going to','sẽ (dự định đã có từ trước)'],['we will see how long that lasts','để xem được bao lâu']]},
+
+  {q:'Have you ever had a device repaired?',
+   fw:[['Yes/no + what',['I have — a cracked screen','once, my laptop','never, I just replace things']],
+       ['Where and how much',['a small shop near my house','it cost about a third of a new one']],
+       ['Result',['it still works perfectly','it broke again a month later']],
+       ['Stop',['one story, short']]],
+   model:'<span class="ht">I have, yes</span> — I dropped my phone last year and <span class="hv">cracked the screen</span>. <span class="ht">Instead of</span> buying a new one, I took it to a small shop near my house, and the repair cost about <span class="hg">a third of</span> the price of a new phone. <span class="ht">Amazingly,</span> it still works perfectly.',
+   vocab:[['crack the screen','làm nứt màn hình'],['instead of buying','thay vì mua'],['a third of the price','một phần ba giá'],['it still works perfectly','vẫn chạy hoàn hảo']]},
+
+  {q:'Do you prefer reading on paper or on a screen?',
+   fw:[['Preference',['paper, for anything long','a screen, for convenience','it depends on what I am reading']],
+       ['Reason',['I remember more','my eyes get tired','I can carry hundreds of books']],
+       ['Concession',['for news, a screen is fine','I do read on my phone on the bus']],
+       ['Stop',['one reason, one concession']]],
+   model:'<span class="ht">It depends on</span> what I am reading. For anything long, like a novel or a textbook, I prefer paper, <span class="ht">because</span> I find I <span class="hg">remember far more</span> of it and my eyes do not get tired. <span class="ht">That said,</span> for news and short articles a screen is <span class="hv">perfectly fine</span>.',
+   vocab:[['it depends on','còn tuỳ vào'],['remember far more','nhớ được nhiều hơn hẳn'],['that said','dù vậy thì'],['perfectly fine','hoàn toàn ổn']]},
+
+  {q:'Are you good at learning to use new devices?',
+   fw:[['Self-assessment',['fairly good','better than my parents','not especially']],
+       ['How you learn',['I just experiment','I watch a short video','I never read the manual']],
+       ['Example',['I set up my parents’ new TV','it took me a week to get used to it']],
+       ['Stop',['assessment + method + example']]],
+   model:'<span class="ht">Fairly good, I would say.</span> I <span class="hg">never read</span> the manual — I just <span class="hv">experiment</span> until something works, and if I get stuck I watch a short video. <span class="ht">In fact,</span> I am usually the one who <span class="hv">sets up</span> new devices for my parents.',
+   vocab:[['experiment','thử nghiệm, mò mẫm'],['get stuck','bị kẹt, bí'],['set up a device','cài đặt thiết bị'],['the one who','người mà (thường làm việc gì)']]},
+
+  {q:'Do you use a computer for work or study?',
+   fw:[['Answer',['every day','for almost everything','less than you might think']],
+       ['What for',['writing reports','online classes','spreadsheets']],
+       ['Comparison',['I could not do my job without it','I still take notes by hand']],
+       ['Stop',['two sentences of detail']]],
+   model:'<span class="ht">Every day</span>, for almost everything. I write reports on it, join online meetings and keep all my files there, <span class="ht">so</span> I honestly <span class="hg">could not do</span> my job without it. <span class="ht">The one exception is</span> notes — I still <span class="hv">take notes by hand</span> in meetings.',
+   vocab:[['for almost everything','cho hầu như mọi việc'],['could not do my job without it','không thể làm việc nếu thiếu nó'],['the one exception is','ngoại lệ duy nhất là'],['take notes by hand','ghi chép bằng tay']]},
+
+  {q:'Do you think you will buy any new technology soon?',
+   fw:[['Plan or prediction',['I am buying a laptop next month','I will probably need a new phone','not if I can help it']],
+       ['Why',['mine is getting slow','the battery no longer lasts']],
+       ['Certainty',['I will definitely keep the old one as a spare','I may well wait for the sales']],
+       ['Stop',['use one future form you are sure of']]],
+   model:'<span class="ht">Yes, actually</span> — I <span class="hg">am buying</span> a new laptop next month; I have already ordered it. My old one <span class="hv">is getting slow</span> and the battery no longer lasts a whole morning. <span class="ht">I will probably</span> give the old one to my younger brother, <span class="ht">so</span> it <span class="hg">will not be</span> wasted.',
+   vocab:[['I am buying (arranged plan)','tôi sẽ mua (đã sắp xếp)'],['is getting slow','đang chậm dần'],['no longer lasts','không còn dùng được lâu nữa'],['will not be wasted','sẽ không bị phí']]},
+
+  {q:'Is there any technology you would like to stop using?',
+   fw:[['Answer',['social media, some days','email notifications','not really']],
+       ['Why',['it eats into my evenings','it makes me compare myself']],
+       ['Realistic limit',['I cannot give it up completely','I need it for work']],
+       ['Stop',['honest, short, then stop']]],
+   model:'<span class="ht">Some days,</span> social media. It <span class="hv">eats into</span> my evenings without my noticing, and I rarely feel better afterwards. <span class="ht">Realistically, though,</span> I <span class="hg">cannot give it up</span> completely, <span class="ht">because</span> that is how my friends <span class="hv">keep in touch</span>.',
+   vocab:[['eat into','lấn sang, ăn mòn (thời gian)'],['without my noticing','mà tôi không nhận ra'],['give it up','từ bỏ'],['keep in touch','giữ liên lạc']]}
+ ]
+},
+{
+ id:'sp2', title:'Part 2 · Cue card',
+ method:['1 minute to plan, then speak for 1.5–2 minutes',
+         'Four stages, roughly 15 s · 30 s · 35 s · 40 s',
+         'Mix time frames: past (getting it), present (using it), future (what will happen to it)',
+         'The last stage is a feeling with a reason, not a description'],
+ cue:{t:'Describe an electronic device that is important to you.',
+      b:['what the device is','when and how you got it','what you use it for'],
+      end:'and explain why it is important to you.',
+      src:'Cue card written for this course in the standard Part 2 format. It is not taken from a specific exam or exam period.'},
+ alt:['Describe a piece of technology you find difficult to use.','Describe something you bought that you use every day.','Describe a useful object in your home.'],
+ items:[
+  {q:'Full model answer · 180 words',
+   fw:[['1 · Open · 15 s',['an old laptop','not my phone, surprisingly','nothing special to look at']],
+       ['2 · When and how · 30 s',['about five years ago','my first job','saved for three months','second-hand from a colleague']],
+       ['3 · What for · 35 s',['studying for IELTS','video calls with my family','the battery was replaced last year','a repair shop near my office']],
+       ['4 · Why important · 40 s',['it was the first thing I paid for myself','it has been with me through two jobs','by the end of this year it will have lasted six years','I will be using it until it falls apart']]],
+   model:'<span class="ht">I would like to talk about</span> my laptop. <span class="ht">Surprisingly,</span> it is not my phone — it is an old, fairly heavy laptop that is <span class="hv">nothing special to look at</span>. I bought it about five years ago, when I got my first job. It was <span class="hv">second-hand</span>, from a colleague who was moving abroad, and I <span class="hg">had saved</span> for three months to afford it. These days I use it for almost everything: I write reports on it, I <span class="hg">am using</span> it to study for IELTS at the moment, and every Sunday I make a video call to my family. Last year the battery stopped holding its charge, and <span class="ht">instead of</span> replacing the whole machine, I took it to a small repair shop near my office. They <span class="hv">fitted a new battery</span> in an afternoon. <span class="ht">The reason it matters to me is that</span> it was the first expensive thing I ever paid for myself, so it reminds me of starting work. By the end of this year it <span class="hg">will have lasted</span> six years, and <span class="ht">honestly,</span> I <span class="hg">will probably be using</span> it until it <span class="hv">falls apart</span>.',
+   vocab:[['nothing special to look at','trông chẳng có gì đặc biệt'],['second-hand','đồ cũ, đã qua sử dụng'],['had saved','đã để dành (quá khứ hoàn thành)'],['stop holding its charge','không còn giữ pin'],['fit a new battery','lắp pin mới'],['will have lasted','sẽ đã dùng được (tương lai hoàn thành)'],['will probably be using','có lẽ vẫn sẽ đang dùng (tương lai tiếp diễn)'],['fall apart','hỏng tan tành, rã ra']]}
+ ]
+},
+{
+ id:'sp3', title:'Part 3 · Technology and society',
+ method:['Talk about people in general, not only about yourself',
+         'State a position, then defend it',
+         'Give the strongest objection yourself',
+         'Close with a condition or a hedged prediction, not a slogan'],
+ items:[
+  {q:'How has technology changed the way people communicate?',
+   fw:[['1 · Main change',['it is instant and constant','we rarely phone, we message']],
+       ['2 · Explain it',['messages can wait to be answered','groups replace one-to-one conversations']],
+       ['3 · The cost',['fewer long conversations','it is easy to misread tone']],
+       ['4 · Qualify it',['for families far apart it has been a gift','it depends on how people use it']]],
+   model:'<span class="ht">The biggest change is that</span> communication has become instant and constant. People <span class="hg">rarely phone</span> each other now; they message, and a message can wait hours to be answered. <span class="ht">The downside is that</span> long conversations <span class="hg">have become</span> less common, and it is easy to <span class="hv">misread someone’s tone</span> in a text. <span class="ht">On the other hand,</span> for families who live far apart, video calls have been <span class="hv">a gift</span>, so I would not say the change is simply good or bad.',
+   vocab:[['instant and constant','tức thì và liên tục'],['misread someone’s tone','hiểu sai giọng điệu của ai đó'],['the downside is that','mặt trái là'],['a gift','một món quà, điều quý giá']]},
+
+  {q:'Should children be allowed to have smartphones?',
+   fw:[['1 · Position + concede',['eventually, yes','but not as young as most do now']],
+       ['2 · Reason for caution',['very young children cannot manage it','it can crowd out sleep and play']],
+       ['3 · Strongest objection',['the research is not as clear as headlines say','a phone can keep a child safe']],
+       ['4 · Conditional close',['a basic phone first','it works best if parents agree together']]],
+   model:'<span class="ht">Eventually, yes, but</span> probably not as young as many get them now. A smartphone <span class="hv">can crowd out</span> sleep and play, and young children find it hard to put down. <span class="ht">To be fair,</span> the research is <span class="hg">not as clear as</span> the headlines suggest — studies mostly show a link, not a cause. <span class="ht">So I would say</span> a basic phone first, and a smartphone later, and it <span class="hg">is likely to work</span> best if parents in the same class <span class="hv">agree together</span>.',
+   vocab:[['crowd out','chèn ép, lấn át'],['to be fair','công bằng mà nói'],['not as clear as','không rõ ràng như'],['is likely to work best','nhiều khả năng hiệu quả nhất']]},
+
+  {q:'Why do people replace their devices so often?',
+   fw:[['1 · Main cause',['repair is often more expensive than replacing','new models are marketed constantly']],
+       ['2 · Explain it',['parts are hard to get','batteries are glued in']],
+       ['3 · The other side',['some people simply want the latest model','older phones stop getting updates']],
+       ['4 · Prediction',['repair laws may well change this','it will take years, not months']]],
+   model:'<span class="ht">Partly it is</span> marketing, but <span class="ht">mostly</span> it comes down to cost. When parts are hard to get and the battery is glued in, a repair can <span class="hg">cost more than</span> a new device, so replacing it is the sensible choice. <span class="ht">Some people</span> simply want the latest model, of course. <span class="ht">But</span> repair laws in Europe <span class="hg">may well change</span> the picture — <span class="ht">though</span> I suspect it <span class="hg">will take</span> years rather than months.',
+   vocab:[['it comes down to','rốt cuộc là do'],['glued in','bị dán keo cố định'],['the latest model','mẫu mới nhất'],['may well change','rất có thể sẽ thay đổi']]},
+
+  {q:'How do you think technology will change daily life in the next twenty years?',
+   fw:[['1 · Hedged prediction',['less than people expect','mostly in small, invisible ways']],
+       ['2 · Example',['most of us will be working with AI assistants','cars will be doing more of the driving']],
+       ['3 · What will not change',['people will still want to meet face to face','the basic routines will be the same']],
+       ['4 · Condition',['it depends on cost','if the energy is available']]],
+   model:'<span class="ht">Probably less than people expect,</span> at least on the surface. <span class="ht">I imagine</span> most of us <span class="hg">will be working</span> with some kind of AI assistant, and by then <span class="hg">we will have stopped</span> thinking of it as new, the way nobody thinks about the internet now. <span class="ht">What will not change, I suspect,</span> is that people <span class="hg">will still want</span> to meet face to face. <span class="ht">And</span> how fast any of this happens <span class="hv">depends largely on</span> cost.',
+   vocab:[['on the surface','bề ngoài'],['will be working (future continuous)','sẽ đang làm việc'],['will have stopped (future perfect)','sẽ đã thôi (không còn)'],['depends largely on','phụ thuộc phần lớn vào']]}
+ ],
+ extra:['Do older people benefit from new technology as much as young people?','Should schools teach children how to repair things?']
+}
+]
+};
+</script>
+<script>
+const WRITING = {
+tasks:[
+{
+ id:'wt1', title:'Writing Task 1',
+ prompt:'The line graph below shows the percentage of households in one country that owned three types of device between 2004 and 2024.',
+ instr:'Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.',
+ chart:`<svg viewBox="0 0 790 330" role="img" aria-label="Line graph of household ownership of landline telephones, desktop computers and tablets, 2004 to 2024" style="width:100%;height:auto;font-family:var(--f-head)">
+  <g stroke="var(--line)" stroke-width="1">
+    <line x1="70" y1="270" x2="600" y2="270"/><line x1="70" y1="220" x2="600" y2="220"/>
+    <line x1="70" y1="170" x2="600" y2="170"/><line x1="70" y1="120" x2="600" y2="120"/>
+    <line x1="70" y1="70" x2="600" y2="70"/>
+  </g>
+  <g fill="var(--muted)" font-size="12" text-anchor="end">
+    <text x="60" y="274">0</text><text x="60" y="224">25</text><text x="60" y="174">50</text>
+    <text x="60" y="124">75</text><text x="60" y="74">100</text>
+  </g>
+  <g fill="var(--muted)" font-size="12" text-anchor="middle">
+    <text x="70" y="290">2004</text><text x="200" y="290">2009</text><text x="330" y="290">2014</text><text x="460" y="290">2019</text><text x="590" y="290">2024</text>
+  </g>
+  <text x="16" y="170" fill="var(--muted)" font-size="12" text-anchor="middle" transform="rotate(-90 18 170)">% of households</text>
+  <polyline fill="none" stroke="var(--accent)" stroke-width="2.5" points="70,86 200,100 330,130 460,166 590,194"/>
+  <polyline fill="none" stroke="var(--sun)" stroke-width="2.5" points="70,160 200,150 330,174 460,200 590,216"/>
+  <polyline fill="none" stroke="var(--ok)" stroke-width="2.5" points="70,270 200,262 330,194 460,160 590,150"/>
+  <g fill="var(--accent)"><circle cx="70" cy="86" r="4"/><circle cx="200" cy="100" r="4"/><circle cx="330" cy="130" r="4"/><circle cx="460" cy="166" r="4"/><circle cx="590" cy="194" r="4"/></g>
+  <g fill="var(--sun)"><circle cx="70" cy="160" r="4"/><circle cx="200" cy="150" r="4"/><circle cx="330" cy="174" r="4"/><circle cx="460" cy="200" r="4"/><circle cx="590" cy="216" r="4"/></g>
+  <g fill="var(--ok)"><circle cx="70" cy="270" r="4"/><circle cx="200" cy="262" r="4"/><circle cx="330" cy="194" r="4"/><circle cx="460" cy="160" r="4"/><circle cx="590" cy="150" r="4"/></g>
+  <g font-size="13" font-weight="700">
+    <text x="602" y="154" fill="var(--ok)">Tablet</text>
+    <text x="602" y="196" fill="var(--accent)">Landline phone</text>
+    <text x="602" y="222" fill="var(--sun)">Desktop computer</text>
+  </g>
+</svg>`,
+ table:{head:['Device','2004','2009','2014','2019','2024'],
+        rows:[['Landline phone','92','85','70','52','38'],['Desktop computer','55','60','48','35','27'],['Tablet','0','4','38','55','60']],
+        note:'Percentage of households owning each device. Figures written for classroom use.'},
+ steps:['Underline the unit (% of households), the three devices and both end years',
+        'Two overview points: which lines fell, which rose, and the change of order',
+        'Group the two falling lines together; give the rising one its own paragraph',
+        'Four paragraphs, then two minutes checking tenses and prepositions (to, by, from … to)'],
+ outline:[
+  {p:'Introduction', s:[
+   {fn:'Paraphrase the prompt', k:['the line graph shows','the percentage of households','owned a landline telephone, a desktop computer and a tablet','at five-year intervals between 2004 and 2024']}
+  ]},
+  {p:'Overview · no figures', s:[
+   {fn:'The general trend, both directions', k:['overall','became less common','went from almost nothing','the most widely owned of the three']},
+   {fn:'Second main feature · the new order', k:['the least common device at the start','had become the most common by the end']}
+  ]},
+  {p:'Body 1 · the two that fell', s:[
+   {fn:'The biggest device at the start', k:['by far the most common device','owned by 92% of households','declined steadily','well under half its original level']},
+   {fn:'The second faller · a peak first', k:['rose slightly','a peak of 60% in 2009','fell continuously','the lowest of the three figures in 2024']}
+  ]},
+  {p:'Body 2 · the device that rose', s:[
+   {fn:'Topic sentence · opposite direction', k:['followed the opposite pattern']},
+   {fn:'The figures and the overtaking point', k:['only 4% of households','rose sharply to 38%','had overtaken the landline','growth then slowed','stood at 60%']}
+  ]}
+ ],
+ model:'<p><span class="ht">The line graph shows</span> the percentage of households in one country that owned a landline telephone, a desktop computer and a tablet <span class="hv">at five-year intervals</span> between 2004 and 2024.</p>'
+  +'<p><span class="ht">Overall,</span> landlines and desktop computers <span class="hg">became less common</span> over the period, <span class="ht">whereas</span> tablets <span class="hv">went from almost nothing</span> to the most widely owned of the three devices. The tablet, which was the least common device at the start, <span class="hg">had become</span> the most common by the end.</p>'
+  +'<p>The landline was <span class="hv">by far the most common device</span> in 2004, owned by 92% of households. Its share then <span class="hv">declined steadily</span>, to 70% in 2014 and just 38% in 2024, <span class="hv">well under half its original level</span>. Desktop computers <span class="hg">rose slightly</span> from 55% to <span class="hv">a peak of 60%</span> in 2009, <span class="ht">but</span> then <span class="hg">fell continuously</span> to 27%, the lowest of the three figures in 2024.</p>'
+  +'<p>The tablet <span class="ht">followed the opposite pattern</span>. Only 4% of households owned one in 2009, <span class="ht">but</span> ownership <span class="hv">rose sharply</span> to 38% in 2014, and by 2019 the tablet <span class="hg">had overtaken</span> the landline, at 55% compared with 52%. Growth then slowed, and in 2024 the figure <span class="hv">stood at</span> 60%.</p>',
+ wc:'184 words'
+},
+{
+ id:'wt2', title:'Writing Task 2',
+ prompt:'Some people believe that governments should require manufacturers to make electronic products that are easy to repair. Others think that this should be left to consumers and companies to decide.',
+ instr:'Discuss both these views and give your own opinion. Write at least 250 words.',
+ steps:['Underline both views and the words “give your own opinion”',
+        'Decide your opinion before you plan — it goes in the introduction and the conclusion',
+        'Body 1 presents the view you disagree with fairly; Body 2 presents the view you support and says why it is stronger',
+        'Each body: main idea, then explanation, then a concrete example'],
+ outline:[
+  {p:'Introduction', s:[
+   {fn:'Background + paraphrase both views', k:['thrown away as soon as a single part fails','force manufacturers to design products that can be repaired','best left to the market']},
+   {fn:'Your opinion', k:['in my view','regulation is justified','needs to be designed carefully']}
+  ]},
+  {p:'Body 1 · the market view, presented fairly', s:[
+   {fn:'Topic sentence', k:['those who oppose regulation make two reasonable points']},
+   {fn:'Point 1 · consumer choice', k:['consumers already have a choice','companies will respond without being told']},
+   {fn:'Point 2 · real benefits of sealed design', k:['genuine benefits','thinner and more resistant to water','could lead to products that people do not actually want']}
+  ]},
+  {p:'Body 2 · the regulation view, and why it is stronger', s:[
+   {fn:'Topic sentence · your side', k:['I find the arguments for regulation more convincing']},
+   {fn:'Why the market fails', k:['not a real one','rarely know how repairable a device is until it breaks','controls spare parts and manuals','the rational decision']},
+   {fn:'Example · laws that already exist', k:['laws can change this','a repairability score on certain products since 2021','at a reasonable price']}
+  ]},
+  {p:'Conclusion', s:[
+   {fn:'Weigh both sides', k:['although the market can reward repairable design','is unlikely to do so on its own']},
+   {fn:'Restate your opinion', k:['governments should require products to be repairable','allowing exceptions']},
+   {fn:'A prediction', k:['within a decade','will have become as normal as repairing a bicycle']}
+  ]}
+ ],
+ model:'<p>Many electronic devices are now <span class="hv">thrown away</span> as soon as a single part fails, and there is disagreement about who should solve this problem. <span class="ht">Some argue that</span> the law should force manufacturers to design products that <span class="hg">can be repaired</span>, <span class="ht">while others believe</span> the matter is <span class="hv">best left to the market</span>. <span class="ht">In my view,</span> regulation is justified, although it needs to be designed carefully.</p>'
+  +'<p><span class="ht">Those who oppose regulation make two reasonable points.</span> <span class="ht">First,</span> consumers already have a choice: anyone who values repairability can buy a product that is easy to open, and if enough people do so, companies <span class="hg">will respond</span> without being told. <span class="ht">Second,</span> some design decisions that make repair harder have <span class="hv">genuine benefits</span>. A sealed phone is often thinner and more resistant to water, and a law that ignored such <span class="hv">trade-offs</span> <span class="hg">could lead to</span> products that people do not actually want to buy.</p>'
+  +'<p><span class="ht">However, I find the arguments for regulation more convincing.</span> The choice that the market offers is often not a real one, <span class="ht">because</span> buyers rarely know how repairable a device is until it breaks. When a single company controls <span class="hv">spare parts</span> and manuals, a repair can easily cost more than a replacement, <span class="ht">so</span> throwing the item away becomes <span class="hv">the rational decision</span>. Laws can change this. France, <span class="ht">for instance,</span> <span class="hg">has required</span> a repairability score on certain products since 2021, so that shoppers can compare devices before they buy, and in 2024 the European Union adopted rules requiring repairs of certain products to be offered at a reasonable price.</p>'
+  +'<p><span class="ht">In conclusion,</span> although the market can reward repairable design, it <span class="hg">is unlikely to</span> do so on its own while consumers lack information and manufacturers control parts. I therefore believe governments should require products to be repairable, while allowing exceptions where a design <span class="hv">genuinely benefits</span> the user. If such rules are applied widely, I expect that, within a decade, repairing a phone <span class="hg">will have become</span> as normal as repairing a bicycle.</p>',
+ wc:'319 words'
+}
+],
+
+templates:[
+ {h:'Task 1 · Introduction', rows:[
+   ['Line graph','The line graph shows the percentage of ____ that ____ at five-year intervals between ____ and ____.'],
+   ['Change the verb','The graph <u>illustrates how</u> ownership of ____ changed over a period of ____ years.'],
+   ['Never paraphrase','Figures, units and years stay exactly as they are given.']]},
+ {h:'Task 1 · Overview · no figures here', rows:[
+   ['Split the lines','Overall, ____ and ____ became less common over the period, whereas ____ ____.'],
+   ['Change of order','____, which was the least common ____ at the start, had become the most common by the end.']]},
+ {h:'Task 1 · Body · movement', rows:[
+   ['A steady fall','Its share declined steadily, to ____ in ____ and just ____ in ____.'],
+   ['A peak, then a fall','____ rose slightly to a peak of ____ in ____, but then fell continuously to ____.'],
+   ['A sharp rise','Ownership rose sharply to ____ in ____.'],
+   ['Overtaking','By ____, ____ had overtaken ____, at ____ compared with ____.'],
+   ['Flattening out','Growth then slowed, and in ____ the figure stood at ____.'],
+   ['A fraction','____, well under half its original level.']]},
+ {h:'Task 2 · Discuss both views and give your opinion', rows:[
+   ['Introduction','Some argue that ____, while others believe ____. In my view, ____.'],
+   ['Body 1 · the other side, fairly','Those who ____ make two reasonable points. First, ____. Second, ____.'],
+   ['Body 2 · your side','However, I find the arguments for ____ more convincing. ____ is often not ____, because ____.'],
+   ['An example','____, for instance, has required ____ since ____, so that ____.'],
+   ['Conclusion','In conclusion, although ____, it is unlikely to ____. I therefore believe ____.']]},
+ {h:'Future and certainty · both tasks', rows:[
+   ['Strong prediction','____ will almost certainly ____.  ·  ____ is bound to ____.'],
+   ['Probable','____ is likely to ____.  ·  ____ will probably ____.'],
+   ['Possible','____ may well ____.  ·  ____ could ____.'],
+   ['Unlikely','____ is unlikely to ____.  ·  ____ probably won’t ____.'],
+   ['Completed by a future time','By ____, ____ will have ____.  (future perfect)'],
+   ['In progress at a future time','In ten years, most people will be ____ing ____.  (future continuous)']]}
+]
+};
+</script>
+<script>
+const REVIEW = { items:[
+/* ---------- VOCABULARY 1–25 · from this session's pre-teach lists ---------- */
+{g:'V', q:'The tablet worked for months and then ______ a fault.', o:['developed','made','did','took'], a:0, w:'Cụm cố định: “develop a fault” = bắt đầu bị trục trặc.'},
+{g:'V', q:'The repair is free because the device is still under ______ .', o:['warranty','receipt','refund','guarantor'], a:0, w:'“Under warranty” = còn trong thời hạn bảo hành.'},
+{g:'V', q:'After two hours the battery is completely ______ .', o:['flat','plain','level','low-key'], a:0, w:'Pin “flat” = hết pin. “Plain / level” không dùng cho pin.'},
+{g:'V', q:'A ______ will collect the tablet from the customer’s home.', o:['courier','cashier','commuter','customer'], a:0, w:'“Courier” = người/dịch vụ giao nhận hàng.'},
+{g:'V', q:'Maggie ______ the repair café and organises the helpers.', o:['coordinates','cooperates','corresponds','compensates'], a:0, w:'“Coordinate something” = điều phối. “Cooperate” không có tân ngữ trực tiếp.'},
+{g:'V', q:'The yard is closed in the rain because the floor gets ______ .', o:['slippery','stubborn','spacious','spotless'], a:0, w:'“Slippery” = trơn trượt.'},
+{g:'V', q:'Visitors can ______ a drill and bring it back a week later.', o:['borrow','lend','owe','rent out'], a:0, w:'Người khách MƯỢN (borrow). “Lend” là cho mượn — hành động của café, không phải của khách.'},
+{g:'V', q:'Most people cannot ______ their screen time accurately from memory.', o:['estimate','esteem','establish','estrange'], a:0, w:'“Estimate” = ước lượng.'},
+{g:'V', q:'The results can be shared as long as nobody can be ______ .', o:['identified','identical','identity','idealised'], a:0, w:'Bị động “be identified” = bị nhận ra là ai.'},
+{g:'V', q:'Kofi wants to state the study’s ______ at the start of the report.', o:['limitations','imitations','invitations','installations'], a:0, w:'“Limitations” = những hạn chế của nghiên cứu.'},
+{g:'V', q:'Rogers’s father was finally ______ by what he saw during the drought.', o:['convinced','convicted','conveyed','convened'], a:0, w:'“Be convinced” = bị thuyết phục. “Convicted” = bị kết án.'},
+{g:'V', q:'______ asks whether an innovation fits people’s existing habits and values.', o:['Compatibility','Complexity','Trialability','Observability'], a:0, w:'Theo bài giảng: compatibility = phù hợp với thói quen; complexity = độ dễ hiểu; trialability = thử trước; observability = lợi ích nhìn thấy được.'},
+{g:'V', q:'Farmers planted part of their fields as a ______ before switching completely.', o:['trial','trail','trait','trade'], a:0, w:'“Trial” = thử nghiệm. “Trail” = đường mòn (dễ nhầm chính tả).'},
+{g:'V', q:'Cooper’s 1973 phone was a ______ , not a product for sale.', o:['prototype','protocol','protein','proton'], a:0, w:'“Prototype” = nguyên mẫu.'},
+{g:'V', q:'A ______ is a contract or a prepaid SIM card, not a person.', o:['subscription','subscriber','prescription','description'], a:0, w:'“Subscription” = thuê bao (hợp đồng); “subscriber” là NGƯỜI thuê bao — câu nói rõ “not a person”.'},
+{g:'V', q:'Skipping the landline and going straight to mobiles is called ______ .', o:['leapfrogging','backtracking','downsizing','overtaking'], a:0, w:'“Leapfrogging” = nhảy cóc qua một công nghệ cũ.'},
+{g:'V', q:'In 2022 the world ______ about 62 million tonnes of electronic waste.', o:['generated','generalised','germinated','gravitated'], a:0, w:'“Generate waste” = thải ra rác.'},
+{g:'V', q:'E-waste is ______ to reach 82 million tonnes by 2030.', o:['projected','protected','projecting','prospected'], a:0, w:'“Be projected to” = được dự báo sẽ.'},
+{g:'V', q:'When a repair costs more than a new device, buying the new one is ______ .', o:['rational','rationed','national','ratified'], a:0, w:'“Rational” = hợp lý.'},
+{g:'V', q:'An ______ between screen time and anxiety does not prove that one causes the other.', o:['association','assumption','assessment','assortment'], a:0, w:'“An association between A and B” = mối liên hệ/tương quan.'},
+{g:'V', q:'No questionnaire is accepted as a ______ for measuring problematic use.', o:['gold standard','gold medal','gold mine','gold rush'], a:0, w:'“Gold standard” = thước đo chuẩn được công nhận.'},
+{g:'V', q:'Distress leading to phone use, instead of the opposite, is ______ causation.', o:['reverse','reserve','revise','revere'], a:0, w:'“Reverse causation” = nhân quả đảo chiều.'},
+{g:'V', q:'Too much screen time can ______ sleep and outdoor play.', o:['crowd out','crowd in','drop out','stand out'], a:0, w:'“Crowd out” = lấn át, chiếm chỗ.'},
+{g:'V', q:'In 2004 the landline was ______ the most common device.', o:['by far','so far','as far as','farther'], a:0, w:'“By far + the most …” nhấn mạnh so sánh nhất.'},
+{g:'V', q:'Many devices are ______ as soon as a single part fails.', o:['thrown away','thrown up','thrown in','thrown off'], a:0, w:'“Throw away” = vứt bỏ.'},
+/* ---------- GRAMMAR 26–50 · future forms · degrees of certainty · future continuous & perfect ---------- */
+{g:'G', q:'Look at those black clouds! It ______ rain.', o:['is going to','is going','will be','is raining to'], a:0, w:'Dự đoán có bằng chứng ngay trước mắt → BE GOING TO + V.'},
+{g:'G', q:'I have already ordered it: I ______ a new laptop next month.', o:['am getting','get','will have got','am got'], a:0, w:'Kế hoạch đã sắp xếp xong → hiện tại tiếp diễn mang nghĩa tương lai.'},
+{g:'G', q:'“The phone’s ringing.” — “Don’t worry, I ______ it.”', o:['’ll answer','answer','have answered','am answered'], a:0, w:'Quyết định ngay lúc nói → WILL.'},
+{g:'G', q:'The train ______ at 10.15 tomorrow — it says so on the timetable.', o:['leaves','leave','left','has left'], a:0, w:'Lịch trình cố định (timetable) → hiện tại đơn mang nghĩa tương lai; chủ ngữ số ít → leaves.'},
+{g:'G', q:'This time tomorrow I ______ on a plane to Hanoi.', o:['will be sitting','will have sat','sit','sat'], a:0, w:'Hành động đang diễn ra tại một thời điểm trong tương lai → tương lai tiếp diễn.'},
+{g:'G', q:'By the end of this year, my laptop ______ for six years.', o:['will have lasted','will last','is lasting','lasts'], a:0, w:'“By + mốc tương lai” + khoảng thời gian (for six years) → tương lai hoàn thành.'},
+{g:'G', q:'By the time you arrive, we ______ dinner, so eat before you come.', o:['will have finished','are finishing','finish','finished'], a:0, w:'Việc hoàn tất TRƯỚC một thời điểm tương lai → will have + V3.'},
+{g:'G', q:'Tablets are ______ to become even more common.', o:['likely','probably','certainly','possibly'], a:0, w:'BE LIKELY TO + V. Các trạng từ probably/certainly/possibly không đi với “to”.'},
+{g:'G', q:'It ______ rain later, so take an umbrella just in case.', o:['may well','is likely','is sure','will likely to'], a:0, w:'MAY WELL + V (rất có thể). “Is likely” cần “to”; “will likely to” sai cấu trúc.'},
+{g:'G', q:'Repairs ______ become cheaper, but nobody is certain yet.', o:['could','must','are bound to','have to'], a:0, w:'“Nobody is certain” → chỉ là khả năng: COULD. “Must / are bound to” = chắc chắn, mâu thuẫn với vế sau.'},
+{g:'G', q:'The new rules ______ change habits overnight; it will take years.', o:['are unlikely to','are likely to','are bound to','will definitely'], a:0, w:'Vế sau “it will take years” → khó có khả năng thay đổi ngay: ARE UNLIKELY TO.'},
+{g:'G', q:'Don’t call at nine — we ______ dinner then.', o:['will be having','will have had','have','had'], a:0, w:'Lúc 9 giờ việc ăn tối đang diễn ra → tương lai tiếp diễn. “Will have had” = đã ăn xong, thì gọi lại không sao.'},
+{g:'G', q:'I promise I ______ you the money back tomorrow.', o:['will pay','am paying','pay','have paid'], a:0, w:'Lời hứa → WILL.'},
+{g:'G', q:'______ you be using the laptop this evening? If not, can I borrow it?', o:['Will','Are','Do','Have'], a:0, w:'Hỏi lịch trình một cách lịch sự → WILL + S + BE + V-ing (tương lai tiếp diễn).'},
+{g:'G', q:'In twenty years, most people ______ with AI assistants every day.', o:['will be working','will have work','are work','working'], a:0, w:'Một hoạt động đang diễn ra thường xuyên trong khoảng thời gian tương lai → will be + V-ing.'},
+{g:'G', q:'By then, we ______ thinking of AI as something new.', o:['will have stopped','will stop to','have stopped','stop'], a:0, w:'“By then” → tương lai hoàn thành. “Stop + V-ing” = thôi làm gì; “stop to” sai ở đây.'},
+{g:'G', q:'Her phone is completely broken, so she ______ need a new one.', o:['will definitely','definitely will to','will definite','is definitely'], a:0, w:'Vị trí trạng từ: WILL + DEFINITELY + V.'},
+{g:'G', q:'I think the price of tablets ______ fall next year.', o:['will','is going','is falling','falls'], a:0, w:'“I think” + dự đoán → WILL + V. “Is going” thiếu “to”.'},
+{g:'G', q:'When the repair ______ finished, we will send you a text.', o:['is','will be','will have been','would be'], a:0, w:'Sau WHEN trong mệnh đề thời gian chỉ tương lai → dùng hiện tại đơn, không dùng will.'},
+{g:'G', q:'I won’t buy a new laptop until the old one ______ .', o:['breaks','will break','is going to break','broke'], a:0, w:'Sau UNTIL (mệnh đề thời gian) → hiện tại đơn.'},
+{g:'G', q:'The technicians ______ the tablet by Friday, so you will have it back next week.', o:['will have repaired','are repaired','repair','repaired'], a:0, w:'“By Friday” → hoàn tất trước mốc tương lai: will have + V3.'},
+{g:'G', q:'There is no chance of rain today: it ______ rain.', o:['definitely won’t','won’t definitely','definitely will','will not definitely'], a:0, w:'Câu phủ định: DEFINITELY đứng TRƯỚC won’t. “Won’t definitely” = chưa chắc sẽ (không chắc chắn) → mâu thuẫn “no chance”.'},
+{g:'G', q:'People ______ still want to meet face to face in the future.', o:['will probably','probably will to','will probable','are probably to'], a:0, w:'WILL + PROBABLY + V.'},
+{g:'G', q:'Next June my parents ______ married for thirty years.', o:['will have been','will be being','are','have been'], a:0, w:'Đến một mốc tương lai, trạng thái kéo dài được 30 năm → tương lai hoàn thành.'},
+{g:'G', q:'The film starts at eight, so we ______ leave by half past seven.', o:['will have to','will must','must to','are having'], a:0, w:'Tương lai của “must” → WILL HAVE TO. “Will must / must to” sai.'}
+]};
+/* ---------- band 6+ criteria (official IELTS band descriptors, updated May 2023) ---------- */
+const CRIT_SRC = 'Trích nguyên văn từ IELTS Writing / Speaking Band Descriptors (bản cập nhật 05/2023, ielts.org). Phần tiếng Việt là giải thích của giáo viên, không phải bản dịch chính thức.';
+const CRIT = {
+ wt1:[
+  {c:'Task Achievement', b6:'Key features which are selected are covered and adequately highlighted. A relevant overview is attempted. Information is appropriately selected and supported using figures/data.',
+   b7:'It presents a clear overview, the data are appropriately categorised, and main trends or differences are identified.',
+   vi:'Phải có đoạn overview (không số liệu) nêu xu hướng chính. Với biểu đồ đường, hãy chọn số liệu ở điểm đầu, đỉnh và điểm cuối thay vì liệt kê mọi năm. Overview sai sự thật (vd. viết “overtook” khi thứ tự không đổi) làm mất điểm nặng.',
+   m:'Overview (không số liệu) nêu 2 đặc điểm: điện thoại bàn và máy tính để bàn giảm, còn máy tính bảng tăng từ gần như bằng 0; và máy tính bảng từ thiết bị ít phổ biến nhất trở thành phổ biến nhất. “Had overtaken” đúng với số liệu: 2014 tablet 38% < landline 70%, nhưng 2019 tablet 55% > landline 52%. Số liệu chỉ lấy điểm đầu, đỉnh (desktop 60% năm 2009), mốc vượt và điểm cuối.'},
+  {c:'Coherence & Cohesion', b6:'Information and ideas are generally arranged coherently and there is a clear overall progression. Cohesive devices are used to some good effect but cohesion within and/or between sentences may be faulty or mechanical due to misuse, overuse or omission.',
+   b7:'Information and ideas are logically organised and there is a clear progression throughout the response. A few lapses may occur. A range of cohesive devices including reference and substitution is used flexibly but with some inaccuracies or some over/under use.',
+   vi:'Chia đoạn rõ ràng, từ nối đúng chỗ, không nhồi. Band 7 cần thêm phép quy chiếu/thay thế (this figure, it, its) thay vì lặp lại danh từ.',
+   m:'4 đoạn: mở bài · overview · hai thiết bị giảm (landline, desktop) · thiết bị tăng (tablet). Từ nối: Overall, whereas, but, then. Quy chiếu thay vì lặp tên: “Its share”, “owned one”, “the figure”.'},
+  {c:'Lexical Resource', b6:'The resource is generally adequate and appropriate for the task. The meaning is generally clear in spite of a rather restricted range or a lack of precision in word choice.',
+   b7:'The resource is sufficient to allow some flexibility and precision. There is some ability to use less common and/or idiomatic items. An awareness of style and collocation is evident, though inappropriacies occur.',
+   vi:'Từ vựng đủ để mô tả xu hướng, nghĩa rõ. Muốn lên 7 cần cụm từ chính xác (collocation) và đổi cách diễn đạt.',
+   m:'Cụm mô tả xu hướng chính xác: by far the most common device, declined steadily, a peak of 60%, well under half its original level, rose sharply, stood at, went from almost nothing (tô vàng).'},
+  {c:'Grammatical Range & Accuracy', b6:'A mix of simple and complex sentence forms is used but flexibility is limited. Examples of more complex structures are not marked by the same level of accuracy as in simple structures.',
+   b7:'A variety of complex structures is used with some flexibility and accuracy. Grammar and punctuation are generally well controlled, and error-free sentences are frequent.',
+   vi:'Phải có cả câu đơn và câu phức. Band 6 vẫn có lỗi ở câu phức; band 7 phần lớn câu không lỗi. Bài này luyện thêm quá khứ hoàn thành (had overtaken) và giới từ đi với số liệu (to, from … to, at).',
+   m:'Quá khứ hoàn thành (had become, had overtaken), mệnh đề quan hệ không xác định (The tablet, which was the least common device…), cụm phân từ (owned by 92% of households), so sánh (at 55% compared with 52%), giới từ số liệu đúng: to 70%, from 55% to…, at 60% — tô xanh.'}
+ ],
+ wt2:[
+  {c:'Task Response', b6:'The main parts of the prompt are addressed (though some may be more fully covered than others). A position is presented that is directly relevant to the prompt, although the conclusions drawn may be unclear, unjustified or repetitive. Main ideas are relevant, but some may be insufficiently developed or may lack clarity.',
+   b7:'The main parts of the prompt are appropriately addressed. A clear and developed position is presented. Main ideas are extended and supported but there may be a tendency to over-generalise or there may be a lack of focus and precision in supporting ideas/material.',
+   vi:'Đề “Discuss both views and give your own opinion” cần đủ 3 phần: trình bày quan điểm thứ nhất, quan điểm thứ hai, và ý kiến riêng rõ ràng (nêu ở mở bài, nhắc lại ở kết bài). Thiếu ý kiến riêng thì Task Response khó đạt band 6. Mỗi ý chính cần được giải thích + ví dụ.',
+   m:'Đoạn thân 1 trình bày công bằng quan điểm “để thị trường quyết định” (2 lý do: người mua đã có lựa chọn; thiết kế kín có lợi ích thật). Đoạn thân 2 trình bày quan điểm cần luật và giải thích vì sao mạnh hơn (người mua thiếu thông tin, nhà sản xuất nắm linh kiện). Ý kiến riêng nêu ở mở bài (“regulation is justified”) và nhắc lại ở kết bài. Ví dụ có thật: Pháp áp dụng điểm khả năng sửa chữa từ 2021; EU thông qua quy định về sửa chữa năm 2024.'},
+  {c:'Coherence & Cohesion', b6:'Information and ideas are generally arranged coherently and there is a clear overall progression. Cohesive devices are used to some good effect but cohesion within and/or between sentences may be faulty or mechanical due to misuse, overuse or omission. Paragraphing may not always be logical and/or the central topic may not always be clear.',
+   b7:'Information and ideas are logically organised and there is a clear progression throughout the response. A range of cohesive devices including reference and substitution is used flexibly but with some inaccuracies or some over/under use. Paragraphing is generally used effectively to support overall coherence, and the sequencing of ideas within a paragraph is generally logical.',
+   vi:'Mỗi đoạn một ý trung tâm, câu chủ đề ở đầu đoạn; từ nối dùng tự nhiên, không máy móc.',
+   m:'Câu chủ đề mở mỗi đoạn: “Those who oppose regulation make two reasonable points.”, “However, I find the arguments for regulation more convincing.”, “In conclusion,…” (tô xanh dương). Liệt kê First / Second; từ nối because, so, for instance.'},
+  {c:'Lexical Resource', b6:'The resource is generally adequate and appropriate for the task. The meaning is generally clear in spite of a rather restricted range or a lack of precision in word choice.',
+   b7:'The resource is sufficient to allow some flexibility and precision. There is some ability to use less common and/or idiomatic items. An awareness of style and collocation is evident, though inappropriacies occur.',
+   vi:'Dùng từ đúng chủ đề, đúng văn phong học thuật.',
+   m:'thrown away, best left to the market, genuine benefits, trade-offs, spare parts, the rational decision, genuinely benefits (tô vàng).'},
+  {c:'Grammatical Range & Accuracy', b6:'A mix of simple and complex sentence forms is used but flexibility is limited. Examples of more complex structures are not marked by the same level of accuracy as in simple structures.',
+   b7:'A variety of complex structures is used with some flexibility and accuracy. Grammar and punctuation are generally well controlled, and error-free sentences are frequent.',
+   vi:'Kết hợp câu đơn với câu phức; ưu tiên câu phức mà bạn viết đúng được.',
+   m:'Bị động (can be repaired, are applied), mệnh đề quan hệ (anyone who values repairability…, The choice that the market offers…), câu điều kiện (if enough people do so, companies will respond), mức độ chắc chắn (is unlikely to), hiện tại hoàn thành (has required … since 2021), tương lai hoàn thành (will have become) — tô xanh.'}
+ ],
+ speaking:[
+  {c:'Fluency & Coherence', b6:'Able to keep going and demonstrates a willingness to produce long turns. Coherence may be lost at times as a result of hesitation, repetition and/or self-correction. Uses a range of spoken discourse markers, connectives and cohesive features though not always appropriately.',
+   b7:'Able to keep going and readily produce long turns without noticeable effort. Some hesitation, repetition and/or self-correction may occur, often mid-sentence and indicate problems with accessing appropriate language. However, these will not affect coherence. Flexible use of spoken discourse markers, connectives and cohesive features.',
+   vi:'Nói dài, không dừng ở một câu. Dùng từ nối khi nói (I’d say, That said, On top of that, So…).'},
+  {c:'Lexical Resource', b6:'Resource sufficient to discuss topics at length. Vocabulary use may be inappropriate but meaning is clear. Generally able to paraphrase successfully.',
+   b7:'Resource flexibly used to discuss a variety of topics. Some ability to use less common and idiomatic items and an awareness of style and collocation is evident though inappropriacies occur. Effective use of paraphrase as required.',
+   vi:'Đủ từ để nói lâu về chủ đề; không lặp lại từ trong câu hỏi mà diễn đạt lại.'},
+  {c:'Grammatical Range & Accuracy', b6:'Produces a mix of short and complex sentence forms and a variety of structures with limited flexibility. Though errors frequently occur in complex structures, these rarely impede communication.',
+   b7:'A range of structures flexibly used. Error-free sentences are frequent. Both simple and complex sentences are used effectively despite some errors. A few basic errors persist.',
+   vi:'Trộn câu ngắn với câu phức: câu điều kiện, mệnh đề quan hệ, bị động, so sánh.'},
+  {c:'Pronunciation', b6:'Uses a range of phonological features, but control is variable. Chunking is generally appropriate, but rhythm may be affected by a lack of stress-timing and/or a rapid speech rate. Some effective use of intonation and stress, but this is not sustained. Can generally be understood throughout without much effort.',
+   b7:'Displays all the positive features of band 6, and some, but not all, of the positive features of band 8.',
+   vi:'Ngắt cụm từ hợp lý, nhấn trọng âm từ khoá, người nghe hiểu mà không phải cố. Hãy đọc to câu mẫu theo từng cụm (chunk).'}
+ ]
+};
+const SPK_WHERE = {
+ sp1:'Part 1: trả lời 2–4 câu — ý chính, lý do, một chi tiết cụ thể. Đây là phần thể hiện “keep going” (Fluency) ngay từ đầu.',
+ sp2:'Part 2: nói đủ 2 phút theo các gợi ý trên thẻ, phối hợp quá khứ (lúc có được), hiện tại (cách dùng) và tương lai (will have lasted, will be using), kết bằng cảm nhận — thể hiện “long turns” và nhiều cấu trúc ngữ pháp.',
+ sp3:'Part 3: 4 bước — quan điểm · giải thích + ví dụ cụ thể · phản biện · kết có điều kiện. Câu mẫu khoảng 70–90 từ: đủ dài để thể hiện “discuss topics at length” (band 6). Lưu ý: điểm Speaking là trung bình của cả 3 phần.'
+};
+function critTable(rows, withModel){
+  return `<div class="tablewrap"><table class="crit"><thead><tr><th style="width:150px">Tiêu chí</th><th>Band 6 · official</th><th>Band 7 · official</th><th style="width:26%">Nghĩa là gì${withModel?' · bài mẫu làm thế nào':''}</th></tr></thead>
+   <tbody>${rows.map(r=>`<tr><td><b>${esc(r.c)}</b></td><td class="q6">“${esc(r.b6)}”</td><td class="q7">“${esc(r.b7)}”</td>
+   <td>${esc(r.vi)}${withModel&&r.m?`<div class="cm"><b>Trong bài mẫu:</b> ${esc(r.m)}</div>`:''}</td></tr>`).join('')}</tbody></table></div>
+   <p class="ex">${CRIT_SRC} Một bài chỉ được chấm band 6 khi đáp ứng <b>đầy đủ</b> các đặc điểm tích cực của band 6 (“A script must fully fit the positive features of the descriptor at a particular level”).</p>`;
+}
+function critBox(key, title, withModel){
+  return `<details class="box critbox"><summary>🎯 ${title}</summary>${critTable(CRIT[key], withModel)}</details>`;
+}
+/* Listening & Academic Reading: ielts.org “IELTS scoring in detail” gives average raw marks out of 40:
+   band 6 ≈ 23/40, band 7 ≈ 30/40 (varies slightly by test version). Scaled to one part/passage. */
+function targetChip(n){
+  const b6=Math.round(n*23/40), b7=Math.round(n*30/40);
+  return `<span class="target" title="Quy đổi theo tỉ lệ từ bảng điểm chính thức của ielts.org: band 6 ≈ 23/40, band 7 ≈ 30/40 (thay đổi nhẹ theo từng đề).">🎯 Band 6 ≈ ${b6}/${n} · Band 7 ≈ ${b7}/${n}</span>`;
+}
+</script>
+<script>
+/* =========================== TABS =========================== */
+const TABS=[
+ {id:'listening',ic:'🎧',label:'Listening',sub:'4 parts · 40 questions'},
+ {id:'reading',  ic:'📖',label:'Reading',  sub:'3 passages · 40 questions'},
+ {id:'writing',  ic:'✍️',label:'Writing',  sub:'Task 1 + Task 2'},
+ {id:'speaking', ic:'🗣',label:'Speaking', sub:'Parts 1 · 2 · 3'},
+ {id:'review',   ic:'🧠',label:'Review',   sub:'50 questions'}
+];
+$('#tabbar').innerHTML = TABS.map((t,i)=>`<button class="tab" role="tab" data-t="${t.id}" aria-selected="${i===0}">
+  <span class="dot">${t.ic}</span><span>${t.label}<br><span style="font-size:12px;opacity:.75;font-weight:500">${t.sub}</span></span></button>`).join('');
+$('#tabbar').addEventListener('click',e=>{
+  const b=e.target.closest('.tab'); if(!b)return;
+  $$('.tab').forEach(x=>x.setAttribute('aria-selected', x===b));
+  TABS.forEach(t=>$('#pane-'+t.id).hidden = t.id!==b.dataset.t);
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+/* ==================== first-level sub-tab shell ==================== */
+function shell(paneId, title, lead, items){
+  const pane=$('#pane-'+paneId);
+  pane.innerHTML = `<div><h2>${title}</h2><p class="lead">${lead}</p></div>
+    <div class="subtabs" id="st-${paneId}">${items.map((s,i)=>`<button type="button" data-s="${i}" aria-pressed="${i===0}">${s.tab}</button>`).join('')}</div>
+    ${items.map((s,i)=>`<div class="stack" data-sp="${i}" ${i?'hidden':''}>${s.html}</div>`).join('')}`;
+  $('#st-'+paneId).addEventListener('click',e=>{
+    const b=e.target.closest('button'); if(!b)return;
+    $$('#st-'+paneId+' button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    $$('[data-sp]',pane).forEach(x=>x.hidden = x.dataset.sp!==b.dataset.s);
+    pane.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  return pane;
+}
+const bullets = a => `<div class="bl">${a.map(x=>`<div>${x}</div>`).join('')}</div>`;
+function framework(fw){
+  return `<div class="fw">${fw.map(r=>`<div class="fwr">
+    <div class="fwm"><b></b>${esc(r[0])}</div>
+    <div class="kw">${r[1].map(k=>`<span>${esc(k)}</span>`).join('')}</div></div>`).join('')}</div>`;
+}
+
+/* =========================== LISTENING =========================== */
+(function(){
+  const subs=[];
+  LISTENING.parts.forEach((p,pi)=>{
+    const {html:qs,n} = renderGroups(p.groups, p.id);
+    const from=p.groups[0].from, to=from+n-1;
+    subs.push({tab:`Part ${pi+1}`, html:`
+      <div class="box">
+        <h3>🎧 ${esc(p.title)}</h3>
+        <p class="lead">${esc(p.blurb)}</p>
+      </div>
+      <div class="audiobar">${audioSlot(p.id)}</div>
+      ${steps(p.id,[
+        {tab:'Vocabulary', html: preteach(PRE[p.id], p.id)},
+        {tab:`Listening test · Q${from}–${to}`, html:`
+          <div class="qpanel" id="pan-${p.id}">
+            <div class="exheader"><h4>Questions ${from}–${to}</h4>${targetChip(n)}<span class="score" data-score></span></div>
+            ${qs}
+            <div class="row"><button class="btn sun" data-submit type="button">✅ Submit &amp; show answers</button>
+              <button class="btn ghost" data-reset-test type="button">Reset</button></div>
+          </div>`},
+        {tab:'🔒 Transcript', html:`
+          <div id="src-${p.id}" class="passage flow">
+            <div data-locked class="locked"><div style="font-size:34px">🔒</div>
+              <b>Transcript locked</b><p>It opens as soon as you submit the ${n} questions in step 2.</p></div>
+            <div data-afterlock hidden>
+              <h3>Transcript · ${esc(p.title)}</h3>
+              <div class="tscript">${p.transcript.map(l=>`<p>${l.s?`<span class="spk">${esc(l.s)}:</span>`:''}${esc(l.t)}</p>`).join('')}</div>
+            </div>
+          </div>`}
+      ])}`});
+  });
+  const pane = shell('listening','🎧 Listening · 4 parts · 40 questions',
+    'Each part runs in three steps: learn the words, sit the test, then open the transcript. The audio player stays at the top of the part.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  LISTENING.parts.forEach(p=> wireTest($('#pan-'+p.id), '#src-'+p.id, `.steps[data-steps="${p.id}"] button[data-k="2"]`) );
+})();
+
+/* =========================== READING =========================== */
+(function(){
+  const subs=[];
+  READING.passages.forEach((p,pi)=>{
+    const {html:qs,n} = renderGroups(p.groups, p.id);
+    const from=p.groups[0].from, to=from+n-1;
+    subs.push({tab:`Passage ${pi+1}`, html:`
+      <div class="box"><h3>📖 ${esc(p.title)}</h3></div>
+      ${steps(p.id,[
+        {tab:'Vocabulary', html: preteach(PRE[p.id], p.id)},
+        {tab:`Reading test · Q${from}–${to}`, html:`
+          <div class="split">
+            <div class="passage" id="src-${p.id}">
+              <h3>${esc(p.title)}</h3>
+              <div class="ptxt">${p.paras.map(x=>`<p><span class="pl">${x.l}</span>${esc(x.t)}</p>`).join('')}</div>
+              <p class="srcnote"><b>Source</b> ${p.source}</p>
+            </div>
+            <div class="qpanel" id="pan-${p.id}">
+              <div class="exheader"><h4>Questions ${from}–${to}</h4>${targetChip(n)}<span class="score" data-score></span></div>
+              ${qs}
+              <div class="row"><button class="btn sun" data-submit type="button">✅ Submit &amp; show answers</button>
+                <button class="btn ghost" data-reset-test type="button">Reset</button></div>
+            </div>
+          </div>`}
+      ])}`});
+  });
+  const pane = shell('reading','📖 Reading · 3 passages · 40 questions',
+    'Two steps per passage: learn the words, then sit the test with the text beside the questions. Submitting shows the answers, the Vietnamese explanation and a 🔎 button that highlights the supporting line.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  READING.passages.forEach(p=> wireTest($('#pan-'+p.id), '#src-'+p.id) );
+})();
+
+/* =========================== WRITING =========================== */
+(function(){
+  const subs=[];
+  WRITING.tasks.forEach(t=>{
+    subs.push({tab:t.title, html:`
+      ${steps(t.id,[
+        {tab:'Vocabulary', html: preteach(PRE[t.id], t.id)},
+        {tab:'Question', html:`
+          <div class="box">
+            <h3>✍️ ${esc(t.title)}</h3>
+            <div class="prompt">${esc(t.prompt)}<b>${esc(t.instr)}</b></div>
+            ${t.chart?`<div class="chartbox">${t.chart}</div>`:''}
+            ${t.table?`<div class="tablewrap"><table class="datatable"><thead><tr>${t.table.head.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead>
+              <tbody>${t.table.rows.map(r=>`<tr>${r.map((c,i)=>`<td${i?' style="text-align:center;font-weight:600"':''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+              <p class="ex" style="text-align:center">${esc(t.table.note)}</p>`:''}
+            <h4>Four steps</h4>
+            ${bullets(t.steps.map(esc))}
+          </div>
+          ${critBox(t.id, 'Tiêu chí chấm band 6+ cho '+t.title+' (bấm để mở)', false)}`},
+        {tab:'Outline', html:`
+          <div class="box blurbox" data-blur>
+            <div class="cover">👁 Outline hidden<br><span style="font-weight:500;color:var(--muted)">Write your own outline first, then open this one</span></div>
+            <h3>Outline · sentence by sentence</h3>
+            <p class="lead">One row per sentence of the model: what that sentence has to do, and the keywords it is built from.</p>
+            <div class="tablewrap"><table><thead><tr><th style="width:150px">Paragraph</th><th style="width:230px">Sentence · its job</th><th style="width:130px">Your keywords</th><th>Keywords in the model</th></tr></thead>
+            <tbody>${t.outline.map(o=>o.s.map((sn,i)=>`<tr>
+              ${i===0?`<td rowspan="${o.s.length}" style="border-right:1px solid var(--line)"><b>${esc(o.p)}</b></td>`:''}
+              <td><span class="snum">${i+1}</span>${esc(sn.fn)}</td><td></td>
+              <td style="color:var(--ok)">${bullets(sn.k.map(k=>`<span style="font-weight:600">${esc(k)}</span>`))}</td></tr>`).join('')).join('')}</tbody></table></div>
+          </div>`},
+        {tab:'Model answer', html:`
+          <div class="box blurbox" data-blur>
+            <div class="cover">📄 Model answer hidden<br><span style="font-weight:500;color:var(--muted)">Open it only after you have finished writing</span></div>
+            <div class="exheader"><h3>Model answer · ${esc(t.wc)}</h3></div>
+            ${LEGEND}
+            <div class="mdl">${t.model}</div>
+          </div>
+          ${critBox(t.id, 'Vì sao bài mẫu đạt band 6+ · đối chiếu từng tiêu chí', true)}`}
+      ])}`});
+  });
+  subs.push({tab:'🧩 Sentence templates', html:`
+    <div class="box"><h3>Frames that work on any prompt</h3>
+      <p class="lead">Learn the frame, change the content in the gaps. Underlined words stay as they are.</p></div>
+    ${WRITING.templates.map(t=>`<div class="box"><h4>${esc(t.h)}</h4>
+      <div class="tablewrap"><table><tbody>${t.rows.map(r=>`<tr><td style="width:200px"><b>${esc(r[0])}</b></td><td class="ex" style="font-style:normal;color:var(--fg)">${r[1]}</td></tr>`).join('')}</tbody></table></div></div>`).join('')}`});
+
+  const pane = shell('writing','✍️ Writing · Task 1 + Task 2',
+    'Four steps per task: words, question, outline, model answer. The outline and the model stay blurred until you open them, and the model is colour-coded by vocabulary, grammar and sentence frame.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  $$('[data-blur]',pane).forEach(b=> $('.cover',b).onclick=()=>b.classList.add('open') );
+  wireLegend(pane);
+})();
+
+/* =========================== SPEAKING =========================== */
+(function(){
+  const qHead = (it,i)=>`<div class="box">
+      <h4>${i!=null?`${i}. `:''}${esc(it.q)}</h4>
+      <div><span class="sub">Framework · choose the words you want</span>${framework(it.fw)}</div>
+    </div>`;
+  const qModel = (it,i)=>`<div class="box">
+      ${i!=null?`<h4>${i}. ${esc(it.q)}</h4>`:''}
+      <div class="blurbox" data-blur><div class="cover">🗣 Say your own answer first, then open the model</div>
+        ${LEGEND}
+        <div class="mdl" style="margin-top:10px">${it.model}</div>
+        <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th style="width:44%">Word / phrase in the model</th><th>Vietnamese meaning</th></tr></thead>
+          <tbody>${it.vocab.map(v=>`<tr><td class="word">${esc(v[0])}</td><td><span class="vn">${esc(v[1])}</span></td></tr>`).join('')}</tbody></table></div>
+      </div></div>`;
+  const both = (it,i)=>`<div class="box">
+      <h4>${i!=null?`${i}. `:''}${esc(it.q)}</h4>
+      <div><span class="sub">Framework · choose the words you want</span>${framework(it.fw)}</div>
+      <div class="blurbox" data-blur><div class="cover">🗣 Say your own answer first, then open the model</div>
+        ${LEGEND}
+        <div class="mdl" style="margin-top:10px">${it.model}</div>
+        <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th style="width:44%">Word / phrase in the model</th><th>Vietnamese meaning</th></tr></thead>
+          <tbody>${it.vocab.map(v=>`<tr><td class="word">${esc(v[0])}</td><td><span class="vn">${esc(v[1])}</span></td></tr>`).join('')}</tbody></table></div>
+      </div></div>`;
+
+  const subs=[];
+  SPEAKING.parts.forEach((p,pi)=>{
+    const how=`<div class="box"><h3>🗣 ${esc(p.title)}</h3>
+      <h4>How to answer</h4>${bullets(p.method.map(esc))}
+      ${SPK_WHERE[p.id]?`<p class="ex" style="margin-top:10px">🎯 ${esc(SPK_WHERE[p.id])}</p>`:''}</div>
+      ${critBox('speaking', 'Tiêu chí chấm Speaking band 6+ (bấm để mở)', false)}`;
+    let st=[{tab:'Vocabulary', html: preteach(PRE[p.id], p.id)}];
+    if(p.cue){
+      st.push({tab:'Cue card', html:`
+        <div class="box" style="background:var(--hero);border:none;color:#fff">
+          <div style="font-family:var(--f-head);font-size:21px;font-weight:700;line-height:1.3">${esc(p.cue.t)}</div>
+          <div style="color:#cfe6e6;font-size:15.5px;line-height:1.7;margin-top:8px">You should say:<br>${p.cue.b.map(x=>'· '+esc(x)).join('<br>')}</div>
+          <div style="color:var(--sun);font-weight:700;margin-top:8px">${esc(p.cue.end)}</div>
+          <div style="font-size:13px;color:#a8c9c9;margin-top:10px">${esc(p.cue.src)}</div></div>
+        ${qHead(p.items[0], null)}
+        <div class="box"><h4>Cue cards from the same group</h4><div class="chips">${p.alt.map(a=>`<span>${esc(a)}</span>`).join('')}</div></div>`});
+      st.push({tab:'Model answer', html: qModel(p.items[0], null)});
+    } else {
+      const half=Math.ceil(p.items.length/2);
+      const g1=p.items.slice(0,half), g2=p.items.slice(half);
+      st.push({tab:`Questions 1–${half}`, html: g1.map((it,i)=>both(it,i+1)).join('')});
+      st.push({tab:`Questions ${half+1}–${p.items.length}`, html:
+        g2.map((it,i)=>both(it,half+i+1)).join('') +
+        (p.extra?`<div class="box"><h4>Two questions to answer on your own</h4><div class="chips">${p.extra.map(a=>`<span>${esc(a)}</span>`).join('')}</div></div>`:'')});
+    }
+    subs.push({tab:`Part ${pi+1}`, html: how + steps(p.id, st)});
+  });
+  const pane = shell('speaking','🗣 Speaking · Part 1 · 2 · 3',
+    'Words first, then the questions in short sets. Each question gives a framework of moves with several wordings to choose from; the model answer is blurred until you have spoken, and colour-coded when you open it.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  $$('[data-blur]',pane).forEach(b=> $('.cover',b).onclick=()=>b.classList.add('open') );
+  wireLegend(pane);
+})();
+
+/* =========================== REVIEW =========================== */
+(function(){
+  const all=REVIEW.items.map((it,i)=>{
+    const ord=shuffle(it.o.map((_,j)=>j));
+    return {...it, n:i+1, o:ord.map(j=>it.o[j]), a:ord.indexOf(it.a)};
+  });
+  const sets=[{tab:'Vocabulary · 1–25', items:all.filter(x=>x.g==='V')},
+              {tab:'Grammar · 26–50',   items:all.filter(x=>x.g==='G')}];
+  const block=(key,items)=>`<div class="side">
+    <div class="sticky">
+      <div class="box">
+        <div class="exheader"><h4>Progress</h4><span class="score" data-sc>0 / ${items.length}</span></div>
+        <div class="bar"><i data-bar></i></div>
+        <div class="row" style="margin-top:10px"><button class="btn ghost" data-reveal type="button">Show all answers</button>
+          <button class="btn ghost" data-reset type="button">Reset</button></div>
+        <div class="rvgrid" data-grid style="margin-top:10px">${items.map(it=>`<button type="button" data-g="${it.n}">${it.n}</button>`).join('')}</div>
+        <p class="lead" style="font-size:13px">Grey = not answered · green = correct · red = wrong. Tap a number to jump to that question.</p>
+      </div>
+    </div>
+    <div class="stack" data-list>${items.map(it=>`<div class="qrow" data-n="${it.n}" data-a="${it.a}">
+      <div class="qh"><span class="qn">${it.n}</span><div class="qbody">
+        <p>${esc(it.q)}</p>
+        <div class="opts" style="margin-top:7px">${it.o.map((o,j)=>`<button class="opt" data-o="${j}" type="button">${String.fromCharCode(65+j)}. ${esc(o)}</button>`).join('')}</div>
+        <div class="fb"><div class="why">${esc(it.w)}</div></div>
+      </div></div></div>`).join('')}</div>
+  </div>`;
+  const pane = shell('review','🧠 Review · 50 questions',
+    'Two sets: vocabulary in questions 1–25, grammar in questions 26–50. Tap an option; a wrong answer shows the explanation at once.',
+    sets.map(s=>({tab:s.tab, html:block(s.tab,s.items)})));
+
+  $$('.side',pane).forEach(root=>{
+    const rows=$$('.qrow',root), cells=$$('[data-grid] button',root);
+    const byN=n=>rows.find(r=>r.dataset.n===String(n));
+    const upd=()=>{ const done=rows.filter(r=>r.classList.contains('marked')).length;
+      const ok=rows.filter(r=>r.classList.contains('ok')).length;
+      $('[data-sc]',root).textContent=`${ok} / ${rows.length} correct · ${done} done`;
+      $('[data-sc]',root).classList.toggle('good', ok===rows.length);
+      $('[data-bar]',root).style.width=(done/rows.length*100)+'%'; };
+    const mark=(r,pick)=>{ if(r.classList.contains('marked'))return;
+      const a=+r.dataset.a, i=rows.indexOf(r);
+      r.classList.add('marked', pick===a?'ok':'no');
+      $$('.opt',r).forEach(o=>{o.disabled=true; if(+o.dataset.o===a)o.classList.add('ok'); else if(+o.dataset.o===pick)o.classList.add('no');});
+      cells[i].classList.add(pick===a?'ok':'no'); upd(); };
+    $('[data-list]',root).addEventListener('click',e=>{ const o=e.target.closest('.opt'); if(!o||o.disabled)return; mark(o.closest('.qrow'),+o.dataset.o); });
+    $('[data-grid]',root).addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b)return;
+      byN(b.dataset.g).scrollIntoView({behavior:'smooth',block:'center'}); });
+    $('[data-reveal]',root).onclick=()=>rows.forEach(r=>mark(r,+r.dataset.a));
+    $('[data-reset]',root).onclick=()=>{ rows.forEach(r=>{r.classList.remove('marked','ok','no');
+        $$('.opt',r).forEach(o=>{o.disabled=false;o.classList.remove('ok','no');});});
+      cells.forEach(c=>c.classList.remove('ok','no')); upd(); };
+    upd();
+  });
+})();
+</script>
+<!-- Road to IELTS: tên học viên, theo dõi tiến độ, Homework -->
+<script src="../../data/lessons.js"></script>
+<script src="../../data/config.js"></script>
+<script src="../../assets/rti-core.js"></script>
+<script src="../../assets/rti-lesson.js" data-root="../../"></script>
+</body>
+</html>
