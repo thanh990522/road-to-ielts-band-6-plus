@@ -257,19 +257,19 @@ window.LESSONS = [
   "freqVi": "Rất hay gặp",
   "grammar": "The passive across tenses · passive reporting · nominalisation",
   "listening": [
-   "P1 Returning an item",
-   "P2 A guide to a covered market",
+   "P1 Hartley’s customer service: returning a faulty item",
+   "P2 Hallgate Market: a guide to a covered market",
    "P3 A project on impulse buying",
    "P4 Lecture: how the supermarket was designed"
   ],
   "reading": [
-   "P1 The rise of the second-hand market",
-   "P2 Do discounts really save you money?",
-   "P3 Measuring what households spend"
+   "P1 The Rise of the Second-hand Market",
+   "P2 Do Discounts Really Save You Money?",
+   "P3 Measuring What Households Spend"
   ],
   "speaking": [
    "Part 1 Shopping and money",
-   "Part 2 Describe something you bought and regretted",
+   "Part 2 Describe something you bought and later regretted buying",
    "Part 3 Consumers, prices and advertising"
   ],
   "writing": [
@@ -279,8 +279,9 @@ window.LESSONS = [
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
   "homework": { "status": "soon", "path": null },
-  "status": "planned",
-  "path": null,
+  "status": "published",
+  "path": "lessons/topic-08-shopping-money-consumer-habits/",
+  "publishedAt": "2026-12-18",
   "slug": "topic-08-shopping-money-consumer-habits"
  },
  {
