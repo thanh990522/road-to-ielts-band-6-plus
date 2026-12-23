@@ -292,8 +292,8 @@ window.LESSONS = [
   "freqVi": "Hay gặp",
   "grammar": "Relative clauses, defining and non-defining · reduced relatives",
   "listening": [
-   "P1 Enrolling on an evening course",
-   "P2 An open day at a college",
+   "P1 Riverside Adult Education Centre: enrolling on an evening course",
+   "P2 An open day at Ashworth College",
    "P3 A project on online learning",
    "P4 Lecture: how examinations began"
   ],
@@ -304,18 +304,19 @@ window.LESSONS = [
   ],
   "speaking": [
    "Part 1 Studying",
-   "Part 2 Describe a subject you would like to study",
+   "Part 2 Describe a subject you would like to study in the future",
    "Part 3 Education, access and technology"
   ],
   "writing": [
-   "Task 1 · table",
-   "Task 2 · problem and solution"
+   "Task 1 · table: adults completing an online course, by age",
+   "Task 2 · problem and solution: unfinished online courses"
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
   "homework": { "status": "soon", "path": null },
-  "status": "planned",
-  "path": null,
+  "status": "published",
+  "path": "lessons/topic-09-education-systems-learning-online/",
+  "publishedAt": "2026-12-23",
   "slug": "topic-09-education-systems-learning-online"
  },
  {
