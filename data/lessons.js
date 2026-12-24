@@ -327,13 +327,13 @@ window.LESSONS = [
   "freqVi": "Hay gặp",
   "grammar": "Gerunds and infinitives · verbs that change meaning · the infinitive of purpose",
   "listening": [
-   "P1 Signing up for a recycling scheme",
-   "P2 A visit to a recycling plant",
+   "P1 Westbridge District Council: signing up for garden waste collection",
+   "P2 A tour of the Hollin Vale recycling centre",
    "P3 A project on household waste",
    "P4 Lecture: why recycling rates stopped rising"
   ],
   "reading": [
-   "P1 A local environmental scheme",
+   "P1 A local environmental scheme: the Stockholm congestion charge",
    "P2 Do individual choices matter?",
    "P3 Measuring a carbon footprint"
   ],
@@ -343,14 +343,15 @@ window.LESSONS = [
    "Part 3 Environment, cost and responsibility"
   ],
   "writing": [
-   "Task 1 · process diagram",
-   "Task 2 · opinion"
+   "Task 1 · process diagram: food waste to electricity and fertiliser",
+   "Task 2 · opinion: can individuals improve the environment?"
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
   "homework": { "status": "soon", "path": null },
-  "status": "planned",
-  "path": null,
+  "status": "published",
+  "path": "lessons/topic-10-the-environment-daily-choices/",
+  "publishedAt": "2026-12-24",
   "slug": "topic-10-the-environment-daily-choices"
  },
  {
