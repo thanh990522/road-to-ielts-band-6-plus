@@ -362,13 +362,13 @@ window.LESSONS = [
   "freqVi": "Hay gặp",
   "grammar": "Conditionals 0, 1 and 2 · unless and provided that · adverbs of degree for hedging",
   "listening": [
-   "P1 Subscribing to a local paper",
-   "P2 A tour of a newsroom",
+   "P1 The Elmsworth Gazette: subscribing to a local paper",
+   "P2 A tour of the Elmsworth Gazette newsroom",
    "P3 A project on where students get news",
    "P4 Lecture: how a false story spreads"
   ],
   "reading": [
-   "P1 How a story spread",
+   "P1 How a story spread: the Martian “panic” of 1938",
    "P2 Is the news worse than it used to be?",
    "P3 Measuring trust in the media"
   ],
@@ -378,14 +378,15 @@ window.LESSONS = [
    "Part 3 Media, trust and regulation"
   ],
   "writing": [
-   "Task 1 · bar chart",
-   "Task 2 · opinion"
+   "Task 1 · bar chart: daily hours spent on digital media, by device",
+   "Task 2 · opinion: should social media companies remove false information?"
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
   "homework": { "status": "soon", "path": null },
-  "status": "planned",
-  "path": null,
+  "status": "published",
+  "path": "lessons/topic-11-media-news-reliability/",
+  "publishedAt": "2026-12-25",
   "slug": "topic-11-media-news-reliability"
  },
  {

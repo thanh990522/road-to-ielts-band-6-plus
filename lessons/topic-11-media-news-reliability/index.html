@@ -1,0 +1,1875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IELTS Topic 11 · Media, News &amp; Reliability</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root{
+  --bg:#f3f8f7; --surface:#ffffff; --fg:#17292b; --muted:#557074; --line:#d6e5e3;
+  --accent:#0d7277; --accent-soft:#e0f2f0; --ok:#1d7a4a; --ok-soft:#e5f4ec; --bad:#c2412f; --bad-soft:#fdece8;
+  --warn:#8a5a00; --warn-soft:#fff3d6; --hl:#ffeaa0;
+  --hero:#0a4f54; --hero-2:#0d6b70; --on-hero:#ffffff; --sun:#ffc53d; --coral:#ff7a59; --lilac:#7c6cf0;
+  --t1:#d8f0ed; --t2:#ffe3da; --t3:#fff0c7; --t4:#e7e3ff; --ink:#163235;
+  --f-head:"Lexend","Source Sans 3","Segoe UI",sans-serif;
+  --f-body:"Source Sans 3","Segoe UI",Roboto,Arial,sans-serif;
+  --f-read:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1a1b; --surface:#162425; --fg:#e3eeed; --muted:#93acaf; --line:#27393b;
+  --accent:#5fd0c7; --accent-soft:#173a3a; --ok:#5cc28c; --ok-soft:#173326; --bad:#f08a76; --bad-soft:#3b1f1a;
+  --warn:#f0c060; --warn-soft:#3a2f17; --hl:#5a4a16;
+  --hero:#08393d; --hero-2:#0b4f53; --sun:#ffcf5c; --coral:#ff8a6c; --lilac:#a497ff;
+  --t1:#163d3b; --t2:#40261f; --t3:#3d3418; --t4:#29264a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1a1b; --surface:#162425; --fg:#e3eeed; --muted:#93acaf; --line:#27393b;
+  --accent:#5fd0c7; --accent-soft:#173a3a; --ok:#5cc28c; --ok-soft:#173326; --bad:#f08a76; --bad-soft:#3b1f1a;
+  --warn:#f0c060; --warn-soft:#3a2f17; --hl:#5a4a16;
+  --hero:#08393d; --hero-2:#0b4f53; --sun:#ffcf5c; --coral:#ff8a6c; --lilac:#a497ff;
+  --t1:#163d3b; --t2:#40261f; --t3:#3d3418; --t4:#29264a; color-scheme:dark}
+html,body{height:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.55;margin:0}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+p{margin:0}
+h2,h3,h4{font-family:var(--f-head);font-weight:600;margin:0;text-wrap:balance}
+h2{font-size:24px} h3{font-size:18px} h4{font-size:16px}
+ul{margin:0;padding-left:20px} li+li{margin-top:3px}
+
+/* ---------- banner ---------- */
+.hero{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.09) 1px,transparent 0) 0 0/22px 22px,linear-gradient(120deg,var(--hero),var(--hero-2));color:var(--on-hero);padding:14px 24px}
+.hero-in{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between}
+.hero .t{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.hero .badge{background:var(--sun);color:var(--ink);font-family:var(--f-head);font-weight:700;padding:3px 11px;border-radius:999px;font-size:14px;align-self:center}
+.hero h1{font-family:var(--f-head);font-weight:800;font-size:clamp(26px,3.6vw,38px);line-height:1.05;margin:0}
+.hero h1 .hl{background:linear-gradient(transparent 62%,var(--coral) 62%,var(--coral) 92%,transparent 92%);padding:0 4px}
+.hero .vi-t{font-family:var(--f-head);color:var(--sun);font-weight:600;font-size:17px}
+.hero .meta{font-size:14px;opacity:.9}
+.hero .tools{display:flex;gap:8px;align-items:center}
+.hero .tools button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:5px 13px;font-weight:600;font-size:14px}
+.hero .tools button:hover{background:rgba(255,255,255,.24)}
+
+/* ---------- tabs ---------- */
+nav.tabs{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs-in{display:flex;padding:0 16px}
+.tab{background:none;border:0;border-bottom:3px solid transparent;padding:9px 13px 7px;color:var(--muted);font-weight:600;white-space:nowrap;font-size:15px;display:flex;gap:7px;align-items:center}
+.tab .dot{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:inline-grid;place-items:center;font-size:14px;background:var(--surface)}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab[aria-selected="true"] .dot{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+main{padding:18px 24px 40px}
+section.pane{display:flex;flex-direction:column;gap:16px}
+.lead{color:var(--muted);margin-top:4px}
+
+/* ---------- blocks ---------- */
+.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+.box>*+*{margin-top:12px}
+.tag{align-self:flex-start;display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:3px 9px;border-radius:5px}
+.tag.sun{color:var(--warn);background:var(--warn-soft)}
+.tag.coral{color:#a2402a;background:var(--t2)}
+.row{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.sub{font-family:var(--f-head);font-size:13px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.stack{display:flex;flex-direction:column;gap:16px;min-width:0}
+.side{display:grid;grid-template-columns:minmax(300px,420px) minmax(0,1fr);gap:16px;align-items:start}
+.side>.sticky{position:sticky;top:62px;max-height:calc(100vh - 78px);overflow:auto;display:flex;flex-direction:column;gap:14px}
+.callout.srcline{border-left-color:var(--lilac);background:var(--surface);font-size:13.5px;color:var(--muted)}
+.hero .tools .home{background:var(--sun);color:var(--ink);border-radius:999px;padding:5px 13px;font-weight:700;font-size:14px;text-decoration:none}
+.hero .tools .home:hover{filter:brightness(1.06)}
+.critbox>summary{cursor:pointer;font-family:var(--f-head);font-weight:700;font-size:17px;list-style-position:inside}
+.critbox[open]>summary{margin-bottom:10px}
+table.crit td{vertical-align:top;font-size:14px;line-height:1.55}
+table.crit td.q6{background:#fff8e6} table.crit td.q7{background:#eef7f1}
+table.crit .cm{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);color:var(--ok)}
+.target{font-size:13px;font-weight:700;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.exheader{flex-wrap:wrap;gap:8px}
+.chartbox{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 10px 6px;margin-top:12px}
+.srcnote{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:9px;line-height:1.5}
+.srcnote b{font-family:var(--f-head);color:var(--fg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{border:1px solid var(--line);background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 10px;font-size:14px;font-weight:600}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.mini{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--surface)}
+.mini b{display:block;color:var(--accent)} .mini span{font-size:12px;color:var(--muted)} .mini p{font-size:14px;margin-top:4px}
+
+/* ---------- sub-tabs ---------- */
+.subtabs{display:flex;gap:8px;flex-wrap:wrap}
+.subtabs button{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:6px 16px;font-weight:600;display:inline-flex;gap:8px;align-items:center}
+.subtabs button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.subtabs button .cnt{font-size:12px;opacity:.8}
+/* second level: steps inside one part */
+.steps{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--surface);flex-wrap:wrap;max-width:100%}
+.steps button{border:0;background:transparent;color:var(--muted);border-radius:999px;padding:6px 15px 6px 7px;font-weight:600;font-size:14.5px;display:inline-flex;gap:8px;align-items:center}
+.steps button b{flex:none;width:21px;height:21px;border-radius:50%;background:var(--bg);border:1px solid var(--line);color:var(--muted);display:grid;place-items:center;font-size:12px}
+.steps button:hover{color:var(--fg)}
+.steps button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
+.steps button[aria-pressed="true"] b{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.steps button.done b{background:var(--ok);border-color:var(--ok);color:#fff}
+.audiobar{position:sticky;top:58px;z-index:12}
+.audiobar .player{box-shadow:0 3px 12px rgba(0,0,0,.08)}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+td.num{color:var(--muted);font-variant-numeric:tabular-nums;width:36px}
+.word{font-weight:700}
+.snum{display:inline-grid;place-items:center;width:19px;height:19px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:11.5px;margin-right:7px;vertical-align:1px}
+.ex{font-family:var(--f-read);font-style:italic;color:var(--muted);font-size:14.5px}
+.pos{color:var(--muted);font-size:13px;margin-left:4px;font-style:italic}
+.vn{filter:blur(5px);cursor:pointer;transition:filter .2s;user-select:none}
+.vn.show,.reveal-all .vn{filter:none;user-select:auto}
+
+/* ---------- exercises ---------- */
+.exheader{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between}
+.score{font-family:var(--f-head);font-weight:700;background:var(--sun);color:var(--ink);border-radius:999px;padding:4px 13px;font-size:14px;white-space:nowrap}
+.score.good{background:var(--ok);color:#fff}
+.score.bad{background:var(--bad);color:#fff}
+.btn{border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:999px;padding:6px 16px;font-weight:600;font-size:14.5px}
+.btn.ghost{background:var(--surface);color:var(--accent)}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.btn:disabled{opacity:.5;cursor:default}
+.bank{display:flex;flex-wrap:wrap;gap:8px;padding:11px;border:2px dashed var(--line);border-radius:12px;background:var(--bg)}
+.tok{border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:5px 14px;font-weight:600;font-size:15px;cursor:grab;user-select:none}
+.tok.sel{background:var(--accent);color:#fff}
+.tok.used{opacity:.25;pointer-events:none}
+.gapline{font-size:16px;line-height:2.3}
+.gap{display:inline-flex;align-items:center;justify-content:center;min-width:120px;height:33px;margin:0 3px;border-bottom:2.5px dashed var(--accent);background:var(--accent-soft);border-radius:6px 6px 0 0;font-weight:700;color:var(--accent);cursor:pointer;padding:0 8px;vertical-align:middle}
+.gap.hot{background:var(--warn-soft);border-color:var(--warn)}
+.gap.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok);border-bottom-style:solid}
+.gap.no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);border-bottom-style:solid}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{border:1.5px solid var(--line);background:var(--surface);color:var(--fg);border-radius:8px;padding:6px 13px;font-size:15px;text-align:left}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.opt.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok);font-weight:700}
+.opt.no{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.qrow{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--surface)}
+.qrow+.qrow{margin-top:8px}
+.qrow .qh{display:flex;gap:10px;align-items:flex-start}
+.qn{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:13px}
+.qrow.ok .qn{background:var(--ok);color:#fff} .qrow.no .qn{background:var(--bad);color:#fff}
+.qbody{flex:1;min-width:0}
+.ti{border:1.5px solid var(--line);border-radius:8px;padding:5px 10px;font-size:15px;font-weight:600;color:var(--fg);background:var(--surface);min-width:170px}
+.ti.ok{border-color:var(--ok);background:var(--ok-soft)} .ti.no{border-color:var(--bad);background:var(--bad-soft)}
+.fb{display:none;margin-top:8px;border-top:1px dashed var(--line);padding-top:8px;font-size:14.5px}
+.qrow.marked .fb{display:block}
+.fb .ans{font-weight:700;color:var(--ok)}
+.fb .why{color:var(--muted);margin-top:3px}
+.locate{border:1px solid var(--lilac);color:var(--lilac);background:var(--surface);border-radius:999px;padding:2px 11px;font-size:13px;font-weight:600;margin-top:6px}
+.locate:hover{background:var(--t4)}
+mark.find{background:var(--hl);color:var(--fg);border-radius:3px;padding:0 2px}
+mark.find.flash{animation:fl 1.4s ease-out}
+@keyframes fl{0%{background:var(--coral);color:#fff}100%{background:var(--hl)}}
+
+/* ---------- reading / listening split ---------- */
+.split{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:16px;align-items:start}
+.passage{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px;max-height:calc(100vh - 150px);overflow:auto;position:sticky;top:62px}
+.passage.flow{max-height:none;overflow:visible;position:static}
+.passage h3{font-family:var(--f-head);margin-bottom:4px}
+.passage .ptxt{font-family:var(--f-read);font-size:16.5px;line-height:1.72}
+.passage .ptxt p{margin-top:12px}
+.passage .pl{font-weight:700;font-family:var(--f-head);color:var(--accent);margin-right:6px}
+.qpanel{display:flex;flex-direction:column;gap:12px;min-width:0}
+.rub{font-size:14.5px;background:var(--accent-soft);border-radius:8px;padding:8px 12px;color:var(--accent);font-weight:600}
+.player{display:flex;flex-wrap:wrap;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:11px 13px;background:var(--surface)}
+.player audio{height:38px;flex:1;min-width:240px}
+.dl{border:1px solid var(--accent);color:var(--accent);background:var(--surface);border-radius:999px;padding:5px 14px;font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
+.dl:hover{background:var(--accent-soft)}
+.tscript{font-family:var(--f-read);font-size:16px;line-height:1.7}
+.tscript p{margin-top:10px}
+.tscript .spk{font-family:var(--f-head);font-weight:700;color:var(--accent);margin-right:5px}
+.locked{display:grid;place-items:center;text-align:center;gap:8px;min-height:220px;color:var(--muted);border:2px dashed var(--line);border-radius:12px;padding:24px}
+
+/* ---------- speaking ---------- */
+.mdl{border:1px solid var(--line);border-left:5px solid var(--ok);border-radius:10px;background:var(--ok-soft);padding:13px 15px;font-size:15.5px;line-height:1.75}
+.mdl p+p{margin-top:11px}
+.hv{background:#ffeaa0;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #e0a800}
+.hg{background:#d3f3e0;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #1d7a4a}
+.ht{background:#d9e6ff;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #1d4ed8}
+:root[data-theme="dark"] .hv,@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hv{color:#20150a}}
+.legend{display:flex;flex-wrap:wrap;gap:8px}
+.legend button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 12px;font-size:13.5px;font-weight:600;color:var(--fg);display:inline-flex;gap:7px;align-items:center}
+.legend button i{width:15px;height:15px;border-radius:4px;display:inline-block}
+.legend button.off{opacity:.42;text-decoration:line-through}
+.noV .hv,.noG .hg,.noT .ht{background:transparent;box-shadow:none}
+.kw{display:flex;flex-wrap:wrap;gap:6px}
+.kw span{border:1px dashed var(--accent);color:var(--accent);border-radius:8px;padding:3px 10px;font-size:14px;font-weight:600}
+.fw{display:flex;flex-direction:column;gap:7px;counter-reset:fwc}
+.fwr{display:grid;grid-template-columns:168px minmax(0,1fr);gap:6px 12px;align-items:start;padding:8px 0;border-top:1px dashed var(--line)}
+.fwr:first-child{border-top:0}
+.fwm{font-family:var(--f-head);font-weight:700;font-size:14px;color:var(--accent);display:flex;gap:7px;align-items:baseline}
+.fwm b{counter-increment:fwc;flex:none;width:21px;height:21px;border-radius:50%;background:var(--accent);color:var(--surface);display:grid;place-items:center;font-size:12px}
+.fwm b::before{content:counter(fwc)}
+.fwr .kw span{background:var(--surface)}
+.bl{display:flex;flex-direction:column;gap:5px;font-size:15px}
+.bl>div{display:grid;grid-template-columns:16px minmax(0,1fr);gap:8px}
+.bl>div::before{content:"\25B8";color:var(--accent);font-weight:700}
+
+/* ---------- writing ---------- */
+.blurbox{position:relative}
+.blurbox .cover{position:absolute;inset:0;display:grid;place-items:center;background:color-mix(in srgb,var(--surface) 72%,transparent);backdrop-filter:blur(6px);border-radius:10px;cursor:pointer;font-weight:700;color:var(--accent);text-align:center;padding:14px;z-index:2}
+.blurbox.open .cover{display:none}
+.datatable td{font-variant-numeric:tabular-nums}
+.prompt{background:var(--accent-soft);border-left:6px solid var(--accent);border-radius:10px;padding:13px 16px;font-size:16px;line-height:1.6}
+.prompt b{display:block;margin-top:6px}
+
+/* ---------- review ---------- */
+.rvgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(32px,1fr));gap:5px}
+.rvgrid button{border:1px solid var(--line);background:var(--surface);border-radius:7px;padding:4px 0;font-size:13px;font-weight:700;color:var(--muted)}
+.rvgrid button.done{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.rvgrid button.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok)}
+.rvgrid button.no{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.bar{height:9px;border-radius:999px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+
+@media (max-width:1000px){
+  .split{grid-template-columns:1fr}
+  .passage{position:static;max-height:none}
+  .side{grid-template-columns:1fr}
+  .side>.sticky{position:static;max-height:none}
+  }
+@media print{nav.tabs,.hero .tools{display:none}}
+.player.tts{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.tts-rate{font-size:14px;color:var(--muted);display:flex;gap:6px;align-items:center}
+.tts-st{font-size:14px;font-weight:600;color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="t">
+      <span class="badge">Topic 11</span>
+      <h1>Media, News &amp; <span class="hl">Reliability</span></h1>
+      <span class="vi-t">Listening · Reading · Writing · Speaking · Review</span>
+    </div>
+    <div class="tools">
+      <a class="home" href="../../" title="Về thư viện bài dạy">← Thư viện</a>
+      <button id="revealAll" type="button">👁 Show Vietnamese</button>
+      <button id="themeBtn" type="button">🌓 Theme</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs"><div class="tabs-in" id="tabbar" role="tablist"></div></nav>
+
+<main>
+  <section class="pane" id="pane-listening" role="tabpanel"></section>
+  <section class="pane" id="pane-reading" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-writing" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-speaking" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-review" role="tabpanel" hidden></section>
+</main>
+<script>
+/* ===================================================================
+   ENGINE — vocabulary tables, gap-fill drills, skill tests, players
+   Nothing here is topic-specific: it renders whatever is in DATA.
+   =================================================================== */
+const $  = (s,r)=> (r||document).querySelector(s);
+const $$ = (s,r)=> [...(r||document).querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm = s => String(s).toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9'\s%.-]/g,' ').replace(/\s+/g,' ').trim();
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=(Math.random()*(i+1))|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+
+/* ---------- theme + global reveal ---------- */
+$('#themeBtn').onclick = ()=>{
+  const r=document.documentElement;
+  const dark = r.getAttribute('data-theme')==='dark' || (!r.getAttribute('data-theme') && matchMedia('(prefers-color-scheme:dark)').matches);
+  r.setAttribute('data-theme', dark?'light':'dark');
+};
+$('#revealAll').onclick = e=>{
+  document.body.classList.toggle('reveal-all');
+  e.target.textContent = document.body.classList.contains('reveal-all') ? '🙈 Hide Vietnamese' : '👁 Show Vietnamese';
+};
+document.addEventListener('click',e=>{ const v=e.target.closest('.vn'); if(v) v.classList.toggle('show'); });
+
+/* ---------- vocabulary table (word · part of speech · Vietnamese) ---------- */
+function vocabTable(words){
+  return `<div class="box">
+    <div class="exheader"><h3>📚 Pre-teach vocabulary · ${words.length} items</h3>
+      <span class="sub">tap a blurred cell for the Vietnamese</span></div>
+    <div class="tablewrap"><table><thead><tr>
+      <th style="width:34px">#</th><th style="width:46%">Word / phrase</th><th>Vietnamese meaning</th>
+    </tr></thead><tbody>
+    ${words.map((w,i)=>`<tr>
+      <td class="num">${i+1}</td>
+      <td><span class="word">${esc(w.w)}</span>${w.pos?`<span class="pos">${esc(w.pos)}</span>`:''}</td>
+      <td><span class="vn">${esc(w.vn)}</span></td></tr>`).join('')}
+    </tbody></table></div></div>`;
+}
+
+/* ---------- drill: gap fill with a shuffled word bank ---------- */
+function exBank(ex,id){
+  const toks = shuffle(ex.words);
+  const items = shuffle(ex.items.map((it,i)=>({it,i})));
+  return `<div class="box" data-ex="${id}" data-kind="bank">
+    <div class="exheader"><h4>${esc(ex.title)}</h4><span class="score" data-sc>0 / ${items.length}</span></div>
+    <p class="lead">${esc(ex.instr)}</p>
+    <div class="bank">${toks.map(w=>`<span class="tok" draggable="true" data-w="${esc(w)}">${esc(w)}</span>`).join('')}</div>
+    <div class="gapline">${items.map((o,i)=>`<div style="margin-top:6px"><b style="color:var(--accent)">${i+1}.</b> ${esc(o.it.t).replace('___',`<span class="gap" data-ans="${esc(o.it.a)}"></span>`)}</div>`).join('')}</div>
+    <div class="row"><button class="btn" data-check type="button">✓ Check</button><button class="btn ghost" data-reveal type="button">Show answers</button><button class="btn ghost" data-reset type="button">Reset</button></div>
+  </div>`;
+}
+function wireBank(box){
+  const gaps=$$('.gap',box), toks=$$('.tok',box), sc=$('[data-sc]',box);
+  let sel=null;
+  const sync=()=>{ const used=gaps.map(g=>g.dataset.tok).filter(Boolean);
+    toks.forEach(t=>t.classList.toggle('used', used.includes(t.dataset.w))); };
+  const put=(tok,gap)=>{ gap.dataset.tok=tok.dataset.w; gap.textContent=tok.dataset.w; gap.classList.remove('ok','no','hot');
+    toks.forEach(t=>t.classList.remove('sel')); sel=null; gaps.forEach(g=>g.classList.remove('hot')); sync(); };
+  box.addEventListener('click',e=>{
+    const t=e.target.closest('.tok');
+    if(t){ toks.forEach(x=>x!==t&&x.classList.remove('sel')); t.classList.toggle('sel'); sel=t.classList.contains('sel')?t:null;
+      gaps.forEach(g=>g.classList.toggle('hot',!!sel)); return; }
+    const g=e.target.closest('.gap');
+    if(g){ if(sel){put(sel,g);return;} if(g.dataset.tok){delete g.dataset.tok;g.textContent='';g.classList.remove('ok','no');sync();} }
+  });
+  box.addEventListener('dragstart',e=>{const t=e.target.closest('.tok'); if(t)e.dataTransfer.setData('text/plain',t.dataset.w);});
+  gaps.forEach(g=>{ g.addEventListener('dragover',e=>{e.preventDefault();g.classList.add('hot');});
+    g.addEventListener('dragleave',()=>g.classList.remove('hot'));
+    g.addEventListener('drop',e=>{e.preventDefault();const t=toks.find(x=>x.dataset.w===e.dataTransfer.getData('text/plain')); if(t)put(t,g);}); });
+  const score=()=>{ let n=0; gaps.forEach(g=>{ g.classList.remove('ok','no'); if(!g.dataset.tok)return;
+      const ok=norm(g.dataset.tok)===norm(g.dataset.ans); g.classList.add(ok?'ok':'no'); if(ok)n++; });
+    sc.textContent=`${n} / ${gaps.length}`; sc.classList.toggle('good',n===gaps.length);
+    sc.classList.toggle('bad',n<gaps.length&&gaps.some(g=>g.classList.contains('no'))); };
+  $('[data-check]',box).onclick=score;
+  $('[data-reveal]',box).onclick=()=>{ gaps.forEach(g=>{g.dataset.tok=g.dataset.ans;g.textContent=g.dataset.ans;g.classList.remove('no');g.classList.add('ok');}); sync();
+    sc.textContent=`${gaps.length} / ${gaps.length}`; sc.classList.add('good'); };
+  $('[data-reset]',box).onclick=()=>{ gaps.forEach(g=>{delete g.dataset.tok;g.textContent='';g.className='gap';}); sc.textContent=`0 / ${gaps.length}`; sc.className='score'; sync(); };
+}
+/* one pre-teach block = vocabulary table + one shuffled gap-fill drill */
+function preteach(pt, id){ return vocabTable(pt.words) + exBank(pt.drill, id); }
+
+/* ===================================================================
+   SECOND-LEVEL TABS — the steps inside one part
+   =================================================================== */
+function steps(key, items){
+  return `<div class="steps" data-steps="${key}" role="tablist">${items.map((s,i)=>
+      `<button type="button" role="tab" data-k="${i}" aria-pressed="${i===0}"><b>${i+1}</b>${s.tab}</button>`).join('')}
+    </div>
+    ${items.map((s,i)=>`<div class="stack" data-kp="${key}:${i}"${i?' hidden':''}>${s.html}</div>`).join('')}`;
+}
+function openStep(key, idx, scroll){
+  const bar=document.querySelector(`.steps[data-steps="${key}"]`); if(!bar) return;
+  $$('button',bar).forEach(b=>b.setAttribute('aria-pressed', b.dataset.k===String(idx)));
+  $$(`[data-kp^="${key}:"]`).forEach(p=>p.hidden = p.dataset.kp!==`${key}:${idx}`);
+  if(scroll && bar.getBoundingClientRect().top<58) bar.scrollIntoView({behavior:'smooth',block:'center'});
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.steps button'); if(!b)return;
+  openStep(b.closest('.steps').dataset.steps, b.dataset.k, true);
+});
+/* make an element visible whatever tab it is parked on */
+function revealPanel(el){
+  let p=el.closest('[data-kp]');
+  while(p){ const [key,idx]=p.dataset.kp.split(':'); openStep(key, idx, false);
+    p = p.parentElement && p.parentElement.closest('[data-kp]'); }
+  const sp=el.closest('[data-sp]');
+  if(sp && sp.hidden){ const pane=sp.closest('.pane');
+    $$('button',$('.subtabs',pane)).forEach(b=>b.setAttribute('aria-pressed', b.dataset.s===sp.dataset.sp));
+    $$('[data-sp]',pane).forEach(x=>x.hidden = x!==sp); }
+}
+
+/* ===================================================================
+   SKILL TEST RUNNER  (Reading passages / Listening parts)
+   =================================================================== */
+function renderGroups(groups, ctxId){
+  let html='', n=0;
+  groups.forEach(g=>{
+    const from = g.from;
+    html += `<div class="rub">${esc(g.instr)}</div>`;
+    if(g.kind==='match' && g.options){
+      html += `<div class="box" style="padding:12px"><div class="chips">${g.options.map(o=>`<span><b>${esc(o.k)}</b> &nbsp;${esc(o.label)}</span>`).join('')}</div></div>`;
+    }
+    g.items.forEach((it,ii)=>{
+      const qid = `${ctxId}-q${from+ii}`;
+      const find = it.find ? ` data-find="${esc(it.find)}"` : '';
+      let input='';
+      if(g.kind==='mcq') input = `<div class="opts" style="margin-top:7px">${it.opts.map((o,j)=>`<button class="opt" data-o="${String.fromCharCode(65+j)}" type="button">${String.fromCharCode(65+j)}. ${esc(o)}</button>`).join('')}</div>`;
+      else if(g.kind==='tfng'||g.kind==='ynng'){
+        const set = g.kind==='tfng'?['TRUE','FALSE','NOT GIVEN']:['YES','NO','NOT GIVEN'];
+        input = `<div class="opts" style="margin-top:7px">${set.map(o=>`<button class="opt" data-o="${o}" type="button">${o}</button>`).join('')}</div>`;
+      } else if(g.kind==='match'){
+        input = `<div class="opts" style="margin-top:7px">${g.options.map(o=>`<button class="opt" data-o="${esc(o.k)}" type="button">${esc(o.k)}</button>`).join('')}</div>`;
+      } else {
+        input = `<div style="margin-top:7px"><input class="ti" type="text" autocomplete="off" placeholder="type your answer"></div>`;
+      }
+      html += `<div class="qrow" id="${qid}" data-ans="${esc(Array.isArray(it.a)?it.a[0]:it.a)}" data-all="${esc((Array.isArray(it.a)?it.a:[it.a]).join('|'))}" data-kind="${g.kind}"${find}>
+        <div class="qh"><span class="qn">${from+ii}</span><div class="qbody">
+          <p>${it.q?esc(String(it.q).replace(/^\s*\d+[.)]\s*/,'')):''}</p>${input}
+          <div class="fb"><div><span class="ans"></span></div><div class="why">${esc(it.why||'')}</div>
+          ${it.find?`<button class="locate" type="button">🔎 Locate in text</button>`:''}</div>
+        </div></div></div>`;
+      n++;
+    });
+  });
+  return {html, n};
+}
+
+function wireTest(panel, srcSel, lockBtnSel){
+  const rows = $$('.qrow',panel);
+  const src = $(srcSel);
+  rows.forEach(r=>{
+    $$('.opt',r).forEach(o=>o.onclick=()=>{ if(r.classList.contains('marked'))return;
+      $$('.opt',r).forEach(x=>x.classList.remove('pick')); o.classList.add('pick'); });
+  });
+  const markAll = ()=>{
+    let n=0;
+    rows.forEach(r=>{
+      const all = r.dataset.all.split('|').map(norm);
+      let given='';
+      const pick=$('.opt.pick',r); const inp=$('.ti',r);
+      if(pick) given=pick.dataset.o; else if(inp) given=inp.value;
+      const ok = given!=='' && all.includes(norm(given));
+      r.classList.add('marked', ok?'ok':'no'); if(ok)n++;
+      $$('.opt',r).forEach(o=>{ o.disabled=true;
+        if(all.includes(norm(o.dataset.o))) o.classList.add('ok');
+        else if(pick===o) o.classList.add('no'); });
+      if(inp){ inp.disabled=true; inp.classList.add(ok?'ok':'no'); }
+      $('.ans',r).textContent = 'Answer: ' + r.dataset.all.split('|').join('  /  ');
+    });
+    return n;
+  };
+  const sc=$('[data-score]',panel), btn=$('[data-submit]',panel);
+  btn.onclick=()=>{
+    const n=markAll();
+    sc.textContent=`${n} / ${rows.length} correct`;
+    sc.classList.add(n>=Math.ceil(rows.length*0.65)?'good':'bad');
+    btn.disabled=true;
+    const locked=src&&$('[data-locked]',src); if(locked) locked.remove();
+    const after=src&&$('[data-afterlock]',src); if(after) after.hidden=false;
+    if(lockBtnSel){ const lb=$(lockBtnSel); if(lb){ lb.classList.add('done'); lb.lastChild.textContent=' Transcript'; } }
+    panel.scrollIntoView({behavior:'smooth',block:'start'});
+  };
+  const reset=$('[data-reset-test]',panel);
+  if(reset) reset.onclick=()=>{ rows.forEach(r=>{ r.classList.remove('marked','ok','no');
+      $$('.opt',r).forEach(o=>{o.disabled=false;o.classList.remove('ok','no','pick');});
+      const i=$('.ti',r); if(i){i.disabled=false;i.value='';i.classList.remove('ok','no');} });
+    sc.textContent=''; sc.className='score'; btn.disabled=false; };
+  // locate + highlight the supporting line in the passage / transcript
+  panel.addEventListener('click',e=>{
+    const b=e.target.closest('.locate'); if(!b)return;
+    const row=b.closest('.qrow'); const needle=row.dataset.find; if(!needle)return;
+    if(!src)return;
+    if($('[data-locked]',src)){ b.textContent='submit first'; return; }
+    revealPanel(src);
+    $$('mark.find',src).forEach(m=>m.replaceWith(document.createTextNode(m.textContent)));
+    src.normalize();
+    const walk=document.createTreeWalker(src,NodeFilter.SHOW_TEXT);
+    const nodes=[]; let t; while((t=walk.nextNode())) nodes.push(t);
+    const full=nodes.map(x=>x.nodeValue).join('');
+    const idx=full.indexOf(needle);
+    if(idx<0){ b.textContent='not found'; return; }
+    let pos=0, started=false, left=needle.length;
+    for(const node of nodes){
+      const len=node.nodeValue.length;
+      if(!started && idx<pos+len){
+        const s=idx-pos, e=Math.min(len,s+left);
+        const range=document.createRange(); range.setStart(node,s); range.setEnd(node,e);
+        const m=document.createElement('mark'); m.className='find flash';
+        try{ range.surroundContents(m); }catch(_){}
+        left-=(e-s); started=true;
+        if(left<=0){ m.scrollIntoView({behavior:'smooth',block:'center'}); break; }
+      } else if(started){
+        const e=Math.min(len,left);
+        const range=document.createRange(); range.setStart(node,0); range.setEnd(node,e);
+        const m=document.createElement('mark'); m.className='find flash';
+        try{ range.surroundContents(m); }catch(_){}
+        left-=e; if(left<=0){ m.scrollIntoView({behavior:'smooth',block:'center'}); break; }
+      }
+      pos+=len;
+    }
+  });
+}
+
+/* ---------- audio player + download link ----------
+   HAS_MP3=false: no recorded audio yet, so the browser reads the transcript
+   aloud (Web Speech API). Put audio/lp1.mp3 … lp4.mp3 in place and set it to true. */
+const HAS_MP3 = false;
+function audioSlot(id){
+  const f = `audio/${id}.mp3`;
+  if(HAS_MP3) return `<div class="player">
+    <audio controls preload="metadata" src="${f}"></audio>
+    <a class="dl" href="${f}" download="IELTS_Topic11_${id}.mp3">⬇ Download mp3</a>
+  </div>`;
+  const ok = 'speechSynthesis' in window;
+  return `<div class="player tts" data-tts="${id}">
+    <button class="btn" type="button" data-tts-play ${ok?'':'disabled'}>▶ Play</button>
+    <button class="btn ghost" type="button" data-tts-stop ${ok?'':'disabled'}>■ Stop</button>
+    <label class="tts-rate">Speed <select data-tts-rate><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.1">1.1×</option></select></label>
+    <span class="tts-st" data-tts-st>${ok?'Ready':'This browser cannot read text aloud — try Chrome, Edge or Safari.'}</span>
+    <p class="ex" style="flex-basis:100%;margin:0">🔊 Chưa có file mp3 cho bài này: trình duyệt sẽ đọc transcript bằng giọng máy (chất lượng giọng tuỳ thiết bị). Hãy nghe một lần như thi thật rồi mới mở transcript.</p>
+  </div>`;
+}
+const TTS = (()=>{
+  if(!('speechSynthesis' in window)) return null;
+  const synth = window.speechSynthesis;
+  let voices=[], run=null;
+  const load=()=>{ voices = synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang)); };
+  load(); if(synth.onvoiceschanged!==undefined) synth.onvoiceschanged=load;
+  const pick=(i)=>{ const gb=voices.filter(v=>/GB/i.test(v.lang)), pool=(gb.length>=2?gb:voices); return pool.length? pool[i%pool.length] : null; };
+  const split=t=>t.match(/[^.!?—]+[.!?—]*\s*/g)||[t];
+  function stop(){ if(run){ run.cancelled=true; run.ui.st.textContent='Stopped'; run.ui.play.textContent='▶ Play'; run=null; } synth.cancel(); }
+  function start(part, ui){
+    stop(); load();
+    const speakers=[...new Set(part.transcript.map(l=>l.s||''))];
+    const queue=[]; part.transcript.forEach((l,li)=>split(l.t).forEach(x=>queue.push({t:x.trim(),v:pick(speakers.indexOf(l.s||'')),li})));
+    const me={cancelled:false, ui, i:0}; run=me; ui.play.textContent='⏸ Pause';
+    const next=()=>{
+      if(me.cancelled) return;
+      if(me.i>=queue.length){ ui.st.textContent='Finished — now submit your answers'; ui.play.textContent='▶ Play again'; run=null; return; }
+      const q=queue[me.i++]; if(!q.t){ next(); return; }
+      const u=new SpeechSynthesisUtterance(q.t);
+      if(q.v){ u.voice=q.v; u.lang=q.v.lang; } else u.lang='en-GB';
+      u.rate=+ui.rate.value;
+      u.onend=()=>setTimeout(next, 250); u.onerror=()=>setTimeout(next, 250);
+      ui.st.textContent=`Line ${q.li+1} / ${part.transcript.length}`;
+      synth.speak(u);
+    };
+    next();
+  }
+  function toggle(part, ui){
+    if(run && run.ui===ui){
+      if(synth.paused){ synth.resume(); ui.play.textContent='⏸ Pause'; ui.st.textContent=ui.st.textContent.replace(' · paused',''); }
+      else { synth.pause(); ui.play.textContent='▶ Resume'; ui.st.textContent+=' · paused'; }
+    } else start(part, ui);
+  }
+  document.addEventListener('click',e=>{
+    const box=e.target.closest('[data-tts]'); if(!box) return;
+    const part=LISTENING.parts.find(p=>p.id===box.dataset.tts);
+    const ui={play:$('[data-tts-play]',box), st:$('[data-tts-st]',box), rate:$('[data-tts-rate]',box)};
+    if(e.target.closest('[data-tts-play]')) toggle(part, ui);
+    else if(e.target.closest('[data-tts-stop]') && run && run.ui.play===ui.play) stop();
+  });
+  addEventListener('pagehide', ()=>synth.cancel());
+  return {stop};
+})();
+/* inside the Claude artifact viewer a plain download link is blocked,
+   so route the same file through the downloads capability when it is there */
+let DL=null;
+if(window.claude && typeof claude.use==='function'){
+  claude.use('downloads').then(d=>{DL=d;}).catch(()=>{});
+}
+document.addEventListener('click', async e=>{
+  const a=e.target.closest('a.dl'); if(!a||!DL) return;
+  e.preventDefault();
+  const label=a.textContent; a.textContent='… preparing';
+  try{
+    const r=await fetch(a.getAttribute('href'));
+    await DL.save({filename:a.getAttribute('download'), data:await r.blob()});
+    a.textContent=label;
+  }catch(_){ a.textContent=label; }
+});
+
+/* ---------- colour legend for model answers ---------- */
+const LEGEND = `<div class="legend" data-legend>
+  <button type="button" data-k="V"><i style="background:#ffeaa0"></i>Vocabulary</button>
+  <button type="button" data-k="G"><i style="background:#d3f3e0"></i>Grammar</button>
+  <button type="button" data-k="T"><i style="background:#d9e6ff"></i>Template / linker</button></div>`;
+function wireLegend(pane){
+  pane.addEventListener('click',e=>{
+    const b=e.target.closest('[data-legend] button'); if(!b)return;
+    const host=b.closest('.blurbox')||b.closest('.box'); b.classList.toggle('off');
+    host.classList.toggle('no'+b.dataset.k, b.classList.contains('off'));
+  });
+}
+</script>
+<script>
+const READING = {
+passages: [
+/* ================= PASSAGE 1 ================= */
+{
+ id:'rp1', title:'How a Story Spread: The Martian “Panic” of 1938',
+ source:'Original passage written for this course. Facts from: Wikipedia, “The War of the Worlds (1938 radio drama)” (production; announcements; public reaction: causes, extent, newspaper coverage and response, research; legacy; notable re-airings and adaptations). The comments in paragraphs A, C and G are the course writer’s.',
+ paras:[
+  {l:'A', t:'On the evening of 30 October 1938, the night before Halloween, the CBS radio network broadcast a play based on H. G. Wells’s novel The War of the Worlds. By the next morning, newspapers across the United States were reporting that the programme had caused a nationwide panic. The story of that night has been retold ever since as proof of the media’s power over a frightened public. Historians who have examined the evidence, however, have reached a surprising conclusion: the panic was far smaller than was reported, and the way in which the story of it spread is itself a lesson in how news works.'},
+  {l:'B', t:'The programme was an episode of The Mercury Theatre on the Air, directed and narrated by the 23-year-old Orson Welles. The writer Howard Koch moved the story from nineteenth-century England to the present-day United States, and in his version the first Martian spacecraft landed in Grovers Mill, a small village in New Jersey. For roughly two-thirds of the hour, the play imitated an ordinary evening of dance music that was repeatedly interrupted by news bulletins, each more alarming than the last. Because the series had few commercial interruptions, the first break came about thirty minutes after the start, by which time fictional reporters had described the fall of New York City. CBS’s lawyers had actually thought the script too believable, and they insisted on around 28 changes, replacing the names of real institutions with invented ones.'},
+  {l:'C', t:'Listeners were told that the programme was fiction at four points: at the beginning, before and after the middle break, and at the end. That day, The New York Times had even listed the play among the leading events of the week. Nevertheless, some people who heard only part of the broadcast mistook it for real news, and thousands telephoned CBS, newspapers or the police to ask whether it was true. Some media organisations and police forces in New Jersey received up to 40 per cent more calls than normal during the broadcast. Interestingly, a study by the Radio Project later found that fewer than a third of the frightened listeners had believed the invaders were from Mars; most thought they were hearing about a German attack or a natural disaster. After a month in which radio had brought the threat of war in Europe into American homes every night, this is perhaps less surprising than it sounds.'},
+  {l:'D', t:'The way the story reached the public mattered as much as the broadcast itself. It was late on a Sunday night, and few reporters were working in newsrooms. As a result, most newspapers relied on stories from the Associated Press, a news agency that had gathered short anecdotes from its offices around the country. Put together, these anecdotes gave the impression that panic had been widespread, and many newspapers led with the agency’s story the next day. Within three weeks, newspapers had published at least 12,500 articles about the broadcast and its effects, although the story dropped off the front pages after a few days.'},
+  {l:'E', t:'Newspapers also had a reason to make the most of the story. During the Great Depression, radio had taken a share of the advertising money on which the press depended, and many publishers saw the new medium as a threat. The broadcast gave them a chance to argue that radio could not be trusted with the news. Editor & Publisher, the newspaper industry’s trade journal, warned of the danger of “incomplete, misunderstood news” from a medium that had yet to prove it was competent to report it. A senator even proposed a bill that would have required every programme to be reviewed by the Federal Communications Commission (FCC) before it was broadcast, although the bill was never introduced. In the end, the FCC decided not to punish Welles or CBS.'},
+  {l:'F', t:'The best evidence suggests that relatively few people were listening at all. That night, the C. E. Hooper company, the main radio ratings service of the time, telephoned 5,000 households: only 2 per cent said they were listening to the play, and nobody said they were listening to a news broadcast. Some CBS stations had even replaced the programme with local shows. Of the nearly 2,000 letters sent to Welles and the FCC afterwards, about 27 per cent came from frightened listeners or from people who had witnessed panic. A famous 1940 study by the Princeton researcher Hadley Cantril estimated that six million people had heard the broadcast and that 1.2 million had been frightened or disturbed, but later historians found serious weaknesses in it. Its audience estimate was more than twice as high as any other made at the time; some people were interviewed only after the newspaper coverage, which may have shaped their memories; and listeners who had described themselves as “excited” or “disturbed” were counted as panicked. A hospital in Newark admitted nobody for shock during the broadcast, and hospitals in New York City reported no extra admissions that night.'},
+  {l:'G', t:'Why, then, has the legend survived? Partly because it suited almost everyone: Welles later made the story part of his personal myth, and CBS found it useful as evidence of its own influence. Imitations of the broadcast were not always harmless, however. In February 1949, a Spanish-language version broadcast by Radio Quito in Ecuador reportedly caused panic, which turned into a riot when listeners learned that it was fiction. Hundreds of people attacked the radio station and the newspaper that owned it, and at least seven people died; the station stayed off the air until 1951. The media historians Jefferson Pooley and Michael Socolow have argued that the legend of 1938 persists because it so perfectly captures our unease about the media’s power over our lives. The irony is that the most famous example of the public being fooled by the media is, at least in part, a story that the media got wrong.'}
+ ],
+ groups:[
+  {kind:'tfng', from:1, instr:'Questions 1–6 · Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.', items:[
+   {q:'The radio play kept the time and place of H. G. Wells’s original story.', a:'FALSE', find:'moved the story from nineteenth-century England to the present-day United States', why:'Đoạn B: Howard Koch chuyển câu chuyện từ nước Anh thế kỷ 19 sang nước Mỹ thời hiện đại.'},
+   {q:'CBS’s lawyers believed that the script sounded too real.', a:'TRUE', find:'CBS’s lawyers had actually thought the script too believable', why:'Đoạn B: luật sư của CBS cho rằng kịch bản quá giống thật và yêu cầu khoảng 28 chỗ sửa.'},
+   {q:'Listeners were told only at the start that the programme was fiction.', a:'FALSE', find:'Listeners were told that the programme was fiction at four points', why:'Đoạn C: thính giả được báo là hư cấu ở bốn thời điểm (đầu, trước và sau giờ nghỉ giữa, cuối), không chỉ lúc đầu.'},
+   {q:'Some police in New Jersey received more telephone calls than usual during the broadcast.', a:'TRUE', find:'received up to 40 per cent more calls than normal during the broadcast', why:'Đoạn C: một số cơ quan báo chí và cảnh sát ở New Jersey nhận nhiều hơn tới 40% cuộc gọi so với bình thường.'},
+   {q:'Most of the frightened listeners thought the invaders had come from Mars.', a:'FALSE', find:'fewer than a third of the frightened listeners had believed the invaders were from Mars', why:'Đoạn C: chưa đến một phần ba nghĩ là người sao Hoả; đa số tưởng là Đức tấn công hoặc thiên tai.'},
+   {q:'The people who made the Quito broadcast were later sent to prison.', a:'NOT GIVEN', find:'a Spanish-language version broadcast by Radio Quito in Ecuador reportedly caused panic', why:'Đoạn G kể về bạo loạn và số người chết, nhưng không nói gì về việc những người làm chương trình bị bỏ tù.'}
+  ]},
+  {kind:'match', from:7, instr:'Questions 7–10 · Which paragraph contains the following information? Write the correct letter A–G.',
+   options:[{k:'A',label:'Paragraph A'},{k:'B',label:'Paragraph B'},{k:'C',label:'Paragraph C'},{k:'D',label:'Paragraph D'},{k:'E',label:'Paragraph E'},{k:'F',label:'Paragraph F'},{k:'G',label:'Paragraph G'}],
+   items:[
+    {q:'a reason why newspapers wanted to show that radio was unreliable', a:'E', find:'radio had taken a share of the advertising money on which the press depended', why:'Đoạn E: radio đã lấy bớt tiền quảng cáo của báo in, nên báo chí muốn chứng minh radio không đáng tin.'},
+    {q:'a description of the format that made the play sound like real news', a:'B', find:'the play imitated an ordinary evening of dance music that was repeatedly interrupted by news bulletins', why:'Đoạn B: vở kịch giả làm một buổi phát nhạc bình thường liên tục bị các bản tin chen ngang.'},
+    {q:'the claim that a famous study counted different reactions as if they were the same', a:'F', find:'listeners who had described themselves as “excited” or “disturbed” were counted as panicked', why:'Đoạn F: nghiên cứu của Cantril tính cả người “excited” hay “disturbed” là hoảng loạn.'},
+    {q:'an example of an imitation that had deadly results', a:'G', find:'at least seven people died', why:'Đoạn G: bản phát thanh ở Quito năm 1949 dẫn tới bạo loạn, ít nhất bảy người chết.'}
+  ]},
+  {kind:'gap', from:11, instr:'Questions 11–13 · Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.', items:[
+   {q:'Which news agency supplied most of the newspaper stories about the reaction to the broadcast?', a:['Associated Press'], find:'most newspapers relied on stories from the Associated Press', why:'Đoạn D: hầu hết các báo dựa vào tin của hãng Associated Press. (“the Associated Press” là ba từ, vượt giới hạn.)'},
+   {q:'What percentage of the households telephoned by the Hooper company said they were listening to the play?', a:['2','2%','2 per cent','2 percent','two per cent','two percent','two'], find:'only 2 per cent said they were listening to the play', why:'Đoạn F: 5.000 hộ được gọi, chỉ 2% nói đang nghe vở kịch.'},
+   {q:'In what year did Radio Quito start broadcasting again?', a:['1951'], find:'the station stayed off the air until 1951', why:'Đoạn G: đài ngừng phát sóng cho đến năm 1951.'}
+  ]}
+ ]
+},
+/* ================= PASSAGE 2 ================= */
+{
+ id:'rp2', title:'Is the News Worse Than It Used to Be?',
+ source:'Original passage written for this course as an opinion essay; the views are the course writer’s. Facts from: Wikipedia, “Yellow journalism” (origins; Spanish–American War; legacy), “24-hour news cycle” (history; critical assessment; psychological and societal effects), “News values” (history; proximity and negativity), “Negativity bias” (attention), “Clickbait” (history) and “Fact-checking” (history; post hoc fact-checking; pre-publication fact-checking).',
+ paras:[
+  {l:'A', t:'Ask people whether the news has got worse, and many will say yes. Headlines seem louder, stories seem more negative, and the line between fact and opinion seems harder to see. It is tempting to believe that there was once a golden age of calm, careful journalism from which we have since fallen. In my view, this belief is largely mistaken — although not entirely.'},
+  {l:'B', t:'Consider New York in the 1890s. Joseph Pulitzer’s New York World and William Randolph Hearst’s New York Journal fought a circulation war with scare headlines, unverified claims and endless stories about crime and scandal. The style became known as “yellow journalism”, after a popular comic strip, the Yellow Kid, which appeared first in one paper and later in the other. According to a famous anecdote, Hearst told an artist who had reported that all was quiet in Cuba, “You furnish the pictures and I’ll furnish the war.” Hearst denied it, and no evidence of the telegrams has ever been found, which makes the anecdote itself a fine example of a story too good to check. The historian Michael Robertson has also pointed out that reporters and readers in the 1890s were much less concerned than we are with separating fact-based reporting from opinion and literature. Sensational news, in other words, is nothing new.'},
+  {l:'C', t:'Nor are complaints about the speed of news new. During the American Civil War, the writer Oliver Wendell Holmes Sr described a “nervous restlessness” among people who followed the war news so closely that they could not think, write or attend to their ordinary business. Round-the-clock television news channels arrived in the 1980s, and critics later worried once again that the pressure to be first would push out careful checking. The former journalists Bill Kovach and Tom Rosenstiel argued that the press had moved towards “sensationalism, entertainment, and opinion”, and they warned of a “journalism of assertion”, in which getting a claim into public discussion quickly matters more than finding out whether it is true.'},
+  {l:'D', t:'As for negativity, it seems to be built into the news itself. In a well-known study published in 1965, Johan Galtung and Mari Holmboe Ruge examined international news in four Norwegian newspapers and proposed twelve “news factors” that make an event likely to be reported; negativity was one of them. Psychologists, for their part, describe a “negativity bias”: negative information generally has a stronger pull on our attention than positive information. One review pointed to a simple real-world example: bad news sells more papers. If the news is gloomy, then, audiences must accept some of the responsibility. Interestingly, when the study was updated in 2001 using the British press, the researchers found that good news had also become an important news value, alongside a rise in stories about celebrities.'},
+  {l:'E', t:'So what, if anything, has really changed? I would argue that the main difference is not that journalists have become less honest but that the competition for attention never stops. Online, every headline competes with countless others, and its success can be measured instantly in clicks. This has encouraged “clickbait”: headlines that exploit a “curiosity gap” by giving readers just enough information to make them curious, but not enough to satisfy that curiosity unless they click. By 2014 the problem had become so widespread that the satirical newspaper The Onion launched a website mocking it, and in August that year Facebook announced technical measures to reduce clickbait on its network.'},
+  {l:'F', t:'At the same time, some things have clearly improved. In 1912, the New York World itself — once a leader of yellow journalism — set up a Bureau of Accuracy and Fair Play. Magazines began to employ professional fact-checkers, probably from the early 1920s, when Time magazine was created, and some still invest heavily in checking: the German magazine Der Spiegel had a fact-checking department of 70 people in 2017. Independent fact-checking organisations appeared in the United States in the early 2000s and spread to many other countries in the following decade. Today, a reader who doubts a claim can often find the original document in minutes, something no reader in the 1890s could have done.'},
+  {l:'G', t:'Is the news worse than it used to be, then? The honest answer is that “the news” is too large and varied for a single verdict. The worst of today’s journalism is probably no worse than the yellow press of the 1890s, while the best is more accurate, and far easier to check, than anything earlier generations had. What has changed is the sheer amount of news competing for our attention, and the speed with which the worst of it reaches us. Rather than asking whether “the media” can be trusted, readers would do better to ask which sources have earned their trust, and to judge each one on its record.'}
+ ],
+ groups:[
+  {kind:'ynng', from:14, instr:'Questions 14–19 · Do the following statements agree with the claims of the writer? Write YES, NO or NOT GIVEN.', items:[
+   {q:'Many people wrongly believe that journalism used to be calmer and more careful.', a:'YES', find:'In my view, this belief is largely mistaken', why:'Đoạn A: tác giả cho rằng niềm tin vào một “thời hoàng kim” của báo chí điềm tĩnh, cẩn thận phần lớn là sai.'},
+   {q:'There is good evidence that Hearst sent the famous message about the war.', a:'NO', find:'Hearst denied it, and no evidence of the telegrams has ever been found', why:'Đoạn B: Hearst phủ nhận và chưa ai tìm thấy bằng chứng về các bức điện; tác giả gọi đó là “a story too good to check”.'},
+   {q:'Complaints about the speed of news began with television.', a:'NO', find:'Nor are complaints about the speed of news new.', why:'Đoạn C: từ thời Nội chiến Mỹ, Holmes đã mô tả sự bồn chồn vì tin chiến sự — trước truyền hình rất lâu.'},
+   {q:'Audiences share responsibility for the negative tone of the news.', a:'YES', find:'audiences must accept some of the responsibility', why:'Đoạn D: tin tức u ám thì khán giả cũng phải chịu một phần trách nhiệm (vì tin xấu bán chạy hơn).'},
+   {q:'Journalists today are less honest than journalists in the past.', a:'NO', find:'the main difference is not that journalists have become less honest', why:'Đoạn E: tác giả nói khác biệt chính KHÔNG phải nhà báo kém trung thực hơn, mà là cuộc cạnh tranh giành sự chú ý không bao giờ dừng.'},
+   {q:'Facebook’s measures succeeded in reducing the amount of clickbait.', a:'NOT GIVEN', find:'in August that year Facebook announced technical measures to reduce clickbait on its network', why:'Đoạn E chỉ nói Facebook công bố biện pháp, không nói biện pháp đó có hiệu quả hay không.'}
+  ]},
+  {kind:'match', from:20, instr:'Questions 20–23 · Which paragraph contains the following information? Write the correct letter A–G.',
+   options:[{k:'A',label:'Paragraph A'},{k:'B',label:'Paragraph B'},{k:'C',label:'Paragraph C'},{k:'D',label:'Paragraph D'},{k:'E',label:'Paragraph E'},{k:'F',label:'Paragraph F'},{k:'G',label:'Paragraph G'}],
+   items:[
+    {q:'an example of a newspaper that changed its approach to accuracy', a:'F', find:'once a leader of yellow journalism — set up a Bureau of Accuracy and Fair Play', why:'Đoạn F: năm 1912, chính tờ New York World (từng là báo “vàng”) lập văn phòng về độ chính xác.'},
+    {q:'a reference to the effect of war news on people’s ability to concentrate', a:'C', find:'they could not think, write or attend to their ordinary business', why:'Đoạn C: Holmes mô tả người ta theo dõi tin chiến sự đến mức không thể suy nghĩ, viết hay làm việc thường ngày.'},
+    {q:'a description of a technique used to attract readers online', a:'E', find:'headlines that exploit a “curiosity gap”', why:'Đoạn E: tiêu đề “câu click” khai thác khoảng trống tò mò.'},
+    {q:'a study whose findings were checked again decades later', a:'D', find:'when the study was updated in 2001', why:'Đoạn D: nghiên cứu năm 1965 được cập nhật năm 2001.'}
+  ]},
+  {kind:'gap', from:24, instr:'Questions 24–26 · Complete the summary. Choose ONE WORD ONLY from the passage for each answer.', items:[
+   {q:'In the 1890s, two New York newspapers competed with scare headlines and stories about crime and ______.', a:['scandal'], find:'endless stories about crime and scandal', why:'Đoạn B: crime and scandal.'},
+   {q:'The name “yellow journalism” came from a comic ______ called the Yellow Kid.', a:['strip'], find:'after a popular comic strip, the Yellow Kid', why:'Đoạn B: comic strip = truyện tranh nhiều khung đăng báo.'},
+   {q:'Later, standards improved: in 1912 the World set up a bureau to promote accuracy, and magazines such as Time began to employ professional ______.', a:['fact-checkers'], find:'Magazines began to employ professional fact-checkers', why:'Đoạn F: professional fact-checkers (người kiểm chứng thông tin).'}
+  ]}
+ ]
+},
+/* ================= PASSAGE 3 ================= */
+{
+ id:'rp3', title:'Measuring Trust in the Media',
+ source:'Original passage written for this course. Facts from: Wikipedia, “Edelman (firm)” (Trust Barometer), “Media bias in the United States” (history; polling figures), “Hostile media effect” (studies; source factors; moderators: reach; possible remedies) and “Sleeper effect”. The comments in paragraphs C, F and H are the course writer’s.',
+ paras:[
+  {l:'A', t:'Few statistics about journalism are quoted as often as figures on public trust. Every year, polling organisations report what share of people trust the news, and the results are widely treated as a measure of the health of the media. The Edelman Trust Barometer, for example, has been published every year since 2000 and measures trust in four institutions: business, government, the media and non-governmental organisations. Its 2024 edition surveyed around 32,000 people in 28 countries. Yet the more closely researchers examine such figures, the less straightforward they appear.'},
+  {l:'B', t:'One difficulty is that surveys have rarely asked the same question in the same way. In 1956, the American National Election Study found that 66 per cent of Americans thought newspapers were fair. A 1964 poll by the Roper Organization asked a similar question about television network news, and 71 per cent judged it fair. In 1972, a poll found that 72 per cent of Americans trusted Walter Cronkite, the presenter of the CBS Evening News. These figures are often placed side by side as evidence of a lost age of trust, but they measure different things: the fairness of a whole medium on the one hand, and confidence in a single, popular individual on the other.'},
+  {l:'C', t:'More recent figures reveal a second problem. In 2018, a Gallup poll found that 62 per cent of Americans believed the media was biased one way or the other. In 2023, Gallup reported that 70 per cent of Democrats, 27 per cent of independents and just 14 per cent of Republicans had a great deal or a fair amount of confidence in the media, and by 2025 trust among Republicans had fallen to 8 per cent. When answers divide so sharply along party lines, a question about trust in the media is probably, in part, a question about political identity. A falling figure may therefore reflect a more divided society as much as any decline in the quality of journalism.'},
+  {l:'D', t:'Psychologists have found that strong opinions can affect not only what people think of the news but what they believe they have seen. In the early 1980s, Robert Vallone, Lee Ross and Mark Lepper showed pro-Israeli and pro-Palestinian students at Stanford University the same television news clips about the Sabra and Shatila massacre in Lebanon. Each group judged the coverage to be biased against its own side, each reported more negative references to its side than positive ones, and each predicted that the coverage would turn neutral viewers against it. Within both groups, students who knew more about the crisis saw more bias, not less. The researchers called this the “hostile media phenomenon”, although it is now usually known as the hostile media effect.'},
+  {l:'E', t:'The effect had a well-known forerunner. In 1954, Albert Hastorf and Hadley Cantril showed students from Princeton and Dartmouth a film of a controversial football game between the two universities. When they were asked to count the rule violations committed by each team, students from both universities “saw” many more committed by the opposing side. Hastorf and Cantril concluded that a game is not simply a thing “out there” which people merely observe; in an important sense, it is not the same thing for different people.'},
+  {l:'F', t:'Later research suggests that the apparent source of a message matters as much as its content. Albert Gunther and Kathleen Schmitt gave people with strong views on genetically modified (GM) foods identical information presented in two different ways. When it appeared to be a newspaper story, readers on both sides saw it as biased against them; when the same text was presented as a student essay, the effect disappeared, and readers tended to judge the arguments as favourable to their own side. Gunther and his colleagues have suggested that the key factor is reach: the effect appears when people think about how a message that reaches a mass audience might influence others, and a student essay reaches very few people. One implication is that the very size of a news organisation’s audience may make it seem less fair.'},
+  {l:'G', t:'Time adds a further complication. During the Second World War, the psychologist Carl Hovland and his colleagues measured the opinions of American soldiers either five days or nine weeks after they had watched an army propaganda film. Surprisingly, the film appeared to have had more influence after nine weeks than after five days. In later experiments, messages from trustworthy sources were at first more persuasive than the same messages from untrustworthy ones, but Hovland and his colleagues suggested that people may gradually forget where a message came from while still remembering what it said, a pattern known as the “sleeper effect”. If this is right, a low opinion of a source may protect people only for a while. However, the sleeper effect has proved notoriously difficult to reproduce, and some researchers doubt that it exists at all.'},
+  {l:'H', t:'None of this means that surveys of trust are worthless, but it does suggest that they should be read with care. A single figure for “trust in the media” combines judgements about many different sources, shaped by political loyalties and by assumptions about whom those sources reach. More useful questions may be narrower: which sources people trust, for what kind of information, and whether that trust is matched by each source’s record.'}
+ ],
+ groups:[
+  {kind:'mcq', from:27, instr:'Questions 27–31 · Choose the correct letter, A, B, C or D.', items:[
+   {q:'According to paragraph A, the Edelman Trust Barometer', opts:['is published every two years','measures trust in more than one kind of institution','was first published in 2024','surveys people in a single country'], a:'B',
+    find:'measures trust in four institutions: business, government, the media and non-governmental organisations', why:'Đoạn A: đo niềm tin vào bốn loại thể chế (doanh nghiệp, chính phủ, truyền thông, tổ chức phi chính phủ); xuất bản hằng năm từ 2000; năm 2024 khảo sát 28 nước.'},
+   {q:'What is the writer’s main point about the surveys in paragraph B?', opts:['They prove that trust was once much higher.','Walter Cronkite was trusted more than any newspaper.','Television news was always trusted more than newspapers.','They cannot easily be compared because they measure different things.'], a:'D',
+    find:'but they measure different things', why:'Đoạn B: các khảo sát hỏi những điều khác nhau (độ công bằng của cả một loại phương tiện so với niềm tin vào một cá nhân), nên khó đặt cạnh nhau để kết luận.'},
+   {q:'What does the writer suggest about the Gallup figures for 2023?', opts:['They may partly reflect people’s political identity.','They show that journalism has become less accurate.','They are more reliable than the earlier surveys.','They show that independents trust the media most.'], a:'A',
+    find:'a question about trust in the media is probably, in part, a question about political identity', why:'Đoạn C: câu trả lời chia rẽ mạnh theo đảng phái, nên phần nào phản ánh bản sắc chính trị. Người ủng hộ Đảng Dân chủ (70%) tin nhiều nhất, không phải người độc lập (27%).'},
+   {q:'In the Stanford study, students who knew more about the crisis', opts:['were more likely to change their opinions','saw less bias in the coverage','saw more bias in the coverage','refused to judge the coverage'], a:'C',
+    find:'students who knew more about the crisis saw more bias, not less', why:'Đoạn D: ai hiểu biết nhiều hơn lại thấy nhiều thiên vị hơn.'},
+   {q:'Why does the writer mention the sleeper effect?', opts:['to argue that propaganda films are no longer effective','to show that people’s opinion of a source may matter less as time passes','to prove that trustworthy sources are always more persuasive','to explain why soldiers distrusted the army'], a:'B',
+    find:'a low opinion of a source may protect people only for a while', why:'Đoạn G: theo thời gian người ta có thể quên nguồn tin nhưng vẫn nhớ nội dung, nên việc đánh giá thấp một nguồn chỉ “bảo vệ” họ trong một thời gian.'}
+  ]},
+  {kind:'match', from:32, instr:'Questions 32–35 · Match each statement with the correct researcher(s) or organisation, A–E.',
+   options:[{k:'A',label:'Albert Hastorf and Hadley Cantril'},{k:'B',label:'Robert Vallone, Lee Ross and Mark Lepper'},{k:'C',label:'Albert Gunther and Kathleen Schmitt'},{k:'D',label:'Carl Hovland'},{k:'E',label:'Gallup'}],
+   items:[
+    {q:'found that the same information was judged differently depending on whether it looked like a newspaper story', a:'C', find:'When it appeared to be a newspaper story, readers on both sides saw it as biased against them', why:'Đoạn F: Gunther và Schmitt — cùng nội dung về thực phẩm biến đổi gen, trình bày như bài báo thì bị coi là thiên vị, như bài luận sinh viên thì không.'},
+    {q:'found that students counted more rule violations by the team they did not support', a:'A', find:'students from both universities “saw” many more committed by the opposing side', why:'Đoạn E: Hastorf và Cantril (1954) — sinh viên hai trường “thấy” đội đối phương phạm lỗi nhiều hơn.'},
+    {q:'proposed that people may remember a message but forget its source', a:'D', find:'people may gradually forget where a message came from while still remembering what it said', why:'Đoạn G: Hovland và đồng nghiệp — “sleeper effect”.'},
+    {q:'used a name for an effect that is no longer the most common one', a:'B', find:'The researchers called this the “hostile media phenomenon”', why:'Đoạn D: Vallone, Ross và Lepper gọi là “hostile media phenomenon”; nay thường gọi là “hostile media effect”. (Gallup — E — là nơi công bố số liệu niềm tin, không đặt tên hiệu ứng.)'}
+  ]},
+  {kind:'gap', from:36, instr:'Questions 36–40 · Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.', items:[
+   {q:'In 1956, ______ per cent of Americans thought newspapers were fair.', a:['66'], find:'66 per cent of Americans thought newspapers were fair', why:'Đoạn B: 66% (khảo sát American National Election Study).'},
+   {q:'In 1972, most Americans said they trusted ______, who presented the CBS Evening News.', a:['Walter Cronkite','Cronkite'], find:'72 per cent of Americans trusted Walter Cronkite', why:'Đoạn B: Walter Cronkite, người dẫn chương trình CBS Evening News.'},
+   {q:'The 1954 study used a film of a controversial ______ game between Princeton and Dartmouth.', a:['football'], find:'a film of a controversial football game between the two universities', why:'Đoạn E: một trận bóng bầu dục (football) gây tranh cãi.'},
+   {q:'The hostile media effect disappeared when the GM foods text was presented as a student ______.', a:['essay'], find:'when the same text was presented as a student essay, the effect disappeared', why:'Đoạn F: student essay.'},
+   {q:'Hovland measured soldiers’ opinions either five days or ______ weeks after they had watched the film.', a:['nine','9'], find:'either five days or nine weeks after they had watched an army propaganda film', why:'Đoạn G: năm ngày hoặc chín tuần sau khi xem phim.'}
+  ]}
+ ]
+}
+]
+};
+</script>
+<script>
+const LISTENING = {
+parts: [
+/* ---------------- PART 1 ---------------- */
+{
+ id:'lp1', title:'Part 1 · Subscribing to a local paper',
+ blurb:'A woman phones a local newspaper to arrange home delivery. Form completion: spelling and numbers must be exact.',
+ transcript:[
+  {s:'Adviser', t:'Good morning, Elmsworth Gazette subscriptions. This is Sam speaking. How can I help?'},
+  {s:'Rachel', t:'Hello. I saw your offer for new subscribers, and I’d like to sign up for home delivery, please.'},
+  {s:'Adviser', t:'Lovely, I can set that up for you now. Could I take your name first?'},
+  {s:'Rachel', t:'Yes, it’s Rachel Ostrowski.'},
+  {s:'Adviser', t:'Could you spell your surname for me?'},
+  {s:'Rachel', t:'Of course. It’s O-S-T-R-O-W-S-K-I.'},
+  {s:'Adviser', t:'O-S-T-R-O-W-S-K-I. Thank you. And what’s the address for delivery?'},
+  {s:'Rachel', t:'It’s 42 Fairholme Road. Fairholme is F-A-I-R-H-O-L-M-E.'},
+  {s:'Adviser', t:'F-A-I-R-H-O-L-M-E. And the postcode?'},
+  {s:'Rachel', t:'It’s EL5 8DW.'},
+  {s:'Adviser', t:'Was that D for dog?'},
+  {s:'Rachel', t:'Yes, D for dog and W for water. EL5 8DW.'},
+  {s:'Adviser', t:'Great. Now, which package were you interested in? We have three. Digital only is five pounds a month: you get the website and the app, but no paper. The seven-day package is a printed paper every day plus digital access, and that’s twenty-two pounds a month. And the weekend package gives you the Saturday paper delivered to your door, with digital access during the week.'},
+  {s:'Rachel', t:'I was thinking about the seven-day one, but that’s more than I want to spend, and to be honest I don’t have time to read a paper every morning. I’ll go for the weekend package.'},
+  {s:'Adviser', t:'The weekend package. That’s normally twelve pounds a month, but with the new subscriber offer you pay half price for the first three months, so six pounds.'},
+  {s:'Rachel', t:'So it’s six pounds a month for three months, and then twelve after that.'},
+  {s:'Adviser', t:'That’s right, and you can cancel at any time.'},
+  {s:'Rachel', t:'Good. What time is the paper delivered on Saturdays?'},
+  {s:'Adviser', t:'Our delivery staff aim to have every paper delivered before seven o’clock.'},
+  {s:'Rachel', t:'Is there any chance it could come before half past six? I go swimming early on Saturdays.'},
+  {s:'Adviser', t:'I’m afraid we can’t promise that, because the routes are fixed. But it will always be there before seven.'},
+  {s:'Rachel', t:'That’s fine. I’ll read it when I get back.'},
+  {s:'Adviser', t:'Is there anywhere particular you’d like it to be left?'},
+  {s:'Rachel', t:'Please don’t put it through the letterbox. We have a dog who thinks the paper is a toy. Could it be left in the porch? The door’s never locked.'},
+  {s:'Adviser', t:'In the porch. I’ll add that to the delivery note. Now, the Saturday paper comes with a free magazine, and you can choose either the travel magazine or the gardening one.'},
+  {s:'Rachel', t:'Hmm. I usually read about travel online, so I’ll have the gardening magazine, please.'},
+  {s:'Adviser', t:'Gardening. And when would you like the deliveries to start? This Saturday is the seventh.'},
+  {s:'Rachel', t:'I’m away this weekend, so could we start on Saturday the fourteenth?'},
+  {s:'Adviser', t:'Saturday the fourteenth of May. No problem. You’ll get your login details for the app by email in the meantime.'},
+  {s:'Rachel', t:'Thanks.'},
+  {s:'Adviser', t:'One last question, just for our records: how did you hear about the offer? Was it our radio advert?'},
+  {s:'Rachel', t:'No, I haven’t heard that. A friend mentioned the Gazette a while ago, but actually I saw the offer on a poster in the library.'},
+  {s:'Adviser', t:'A poster in the library. That’s really useful to know. Is there anything else I can help you with?'},
+  {s:'Rachel', t:'No, that’s everything. Thank you very much.'}
+ ],
+ groups:[
+  {kind:'gap', from:1, instr:'Questions 1–10 · Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.', items:[
+   {q:'Name: Rachel ______', a:['Ostrowski'], find:'It’s O-S-T-R-O-W-S-K-I.', why:'Họ được đánh vần O-S-T-R-O-W-S-K-I.'},
+   {q:'Address: 42 ______ Road', a:['Fairholme'], find:'Fairholme is F-A-I-R-H-O-L-M-E.', why:'Tên đường được đánh vần F-A-I-R-H-O-L-M-E.'},
+   {q:'Postcode: ______', a:['EL5 8DW','EL58DW'], find:'Yes, D for dog and W for water. EL5 8DW.', why:'Mã bưu chính EL5 8DW (nhân viên hỏi lại chữ D để xác nhận).'},
+   {q:'Package: ______ (Saturday paper delivered + digital access)', a:['weekend'], find:'I’ll go for the weekend package.', why:'Chị định chọn gói seven-day nhưng thấy đắt và không có thời gian đọc mỗi sáng, nên chọn gói weekend.'},
+   {q:'Price: £6 a month for the first three months, then £______ a month', a:['12','twelve'], find:'So it’s six pounds a month for three months, and then twelve after that.', why:'Giá thường £12; ba tháng đầu nửa giá (£6). £22 là giá gói seven-day.'},
+   {q:'Delivery on Saturdays: before ______ a.m.', a:['7','seven'], find:'But it will always be there before seven.', why:'Chị muốn trước 6:30 nhưng toà báo không hứa được; luôn giao trước 7 giờ.'},
+   {q:'Leave the paper in the ______ (not through the letterbox)', a:['porch'], find:'Could it be left in the porch?', why:'Không nhét qua khe thư vì con chó coi tờ báo là đồ chơi; để ở hiên nhà (porch).'},
+   {q:'Free magazine: ______', a:['gardening'], find:'so I’ll have the gardening magazine, please', why:'Chị đọc về du lịch trên mạng nên chọn tạp chí làm vườn.'},
+   {q:'First delivery: Saturday ______ May', a:['14','14th','fourteenth'], find:'could we start on Saturday the fourteenth?', why:'Thứ Bảy ngày 7 chị đi vắng, nên bắt đầu từ thứ Bảy ngày 14.'},
+   {q:'Heard about the offer from: a ______ in the library', a:['poster'], find:'I saw the offer on a poster in the library', why:'Không phải quảng cáo radio; bạn bè có nhắc đến tờ báo, nhưng chị thấy ưu đãi trên một tấm áp phích ở thư viện.'}
+  ]}
+ ]
+},
+/* ---------------- PART 2 ---------------- */
+{
+ id:'lp2', title:'Part 2 · A tour of a newsroom',
+ blurb:'A deputy editor shows a group of visitors around the newsroom of a local paper. Matching, then multiple choice.',
+ transcript:[
+  {s:'Helen', t:'Good morning, everyone, and welcome to the Elmsworth Gazette. My name’s Helen Marsh, and I’m the deputy editor. Over the next half hour I’ll show you around the newsroom and explain how a story gets from an idea to your screen or your doorstep.'},
+  {s:'Helen', t:'Let’s start here, by the big table in the middle of the room. This is where the news editor sits, and she has the final say on which stories go on the front page and at the top of our website. Reporters bring her their ideas, but it’s her job to decide what matters most to our readers on any given day.'},
+  {s:'Helen', t:'Behind her are the sub-editors. Once a reporter has finished a story, the subs check the spelling and grammar, check any facts that can be checked quickly, and cut the story to fit the space. They also write the headlines. Reporters often think they could write better headlines themselves, but that job stays with the subs.'},
+  {s:'Helen', t:'Over by the window is the picture desk. They choose the photographs we use, and they make sure we have permission to publish them. Next to them sits Tom, our data reporter. When the council publishes its spending figures, for example, Tom is the one who goes through the spreadsheets and turns the numbers into charts that readers can understand.'},
+  {s:'Helen', t:'In the corner is the audience team. They look after our social media accounts, and they also reply to readers’ comments and questions on the website. If you’ve ever sent us a message on a Sunday evening and got an answer, that was probably them.'},
+  {s:'Helen', t:'One thing visitors don’t always expect is that we pay an outside lawyer to read certain stories before they’re published. If a story accuses someone of doing something wrong, the lawyer checks that it couldn’t get us into legal trouble.'},
+  {s:'Helen', t:'Now, a few words about how our day works. Our main news meeting used to be at half past eight, but since we started publishing online first, it’s been at quarter past nine. That gives us time to see what happened overnight before we plan the day. There’s also a shorter meeting at four in the afternoon to plan the next morning’s website.'},
+  {s:'Helen', t:'People often ask how we decide whether a claim can be trusted. We do use anonymous sources occasionally, but only when the editor agrees, and wherever possible we check important facts with a second person. But the one rule that never changes is this: if a story criticises someone, we contact that person before we publish and give them a fair chance to respond.'},
+  {s:'Helen', t:'Of course, we still make mistakes. When that happens in the printed paper, a correction appears on page two the following week. Online, we don’t delete the original article, because that would be hiding the problem. Instead, we correct it and add a note at the bottom explaining what was changed and when.'},
+  {s:'Helen', t:'You might notice that our website doesn’t have a “most read” list any more. We removed it last year. We found it was encouraging some of us to write more dramatic headlines just to climb the list, and the stories that did best were not always the most important ones.'},
+  {s:'Helen', t:'Finally, local news depends on local people. If you hear about something happening in your street or your school, please get in touch and tell us about it. We can’t promise to cover every story, but someone on the news desk reads every tip we receive. Right, let’s go upstairs and see where the pages are designed.'}
+ ],
+ groups:[
+  {kind:'match', from:11, instr:'Questions 11–15 · Who is responsible for each job? Write the correct letter A–G.',
+   options:[{k:'A',label:'the news editor'},{k:'B',label:'the sub-editors'},{k:'C',label:'the picture desk'},{k:'D',label:'the data reporter'},{k:'E',label:'the audience team'},{k:'F',label:'an outside lawyer'},{k:'G',label:'the reporters'}],
+   items:[
+    {q:'deciding which stories go on the front page', a:'A', find:'she has the final say on which stories go on the front page', why:'Biên tập viên tin tức (news editor) quyết định tin nào lên trang nhất. Phóng viên chỉ đề xuất ý tưởng.'},
+    {q:'writing the headlines', a:'B', find:'They also write the headlines.', why:'Biên tập viên câu chữ (sub-editors) viết tiêu đề. Phóng viên (G) chỉ “nghĩ” mình viết hay hơn.'},
+    {q:'turning council spending figures into charts', a:'D', find:'turns the numbers into charts that readers can understand', why:'Phóng viên dữ liệu Tom biến bảng tính chi tiêu của hội đồng thành biểu đồ.'},
+    {q:'replying to readers’ comments on the website', a:'E', find:'they also reply to readers’ comments and questions on the website', why:'Nhóm phụ trách độc giả (audience team) trả lời bình luận và câu hỏi.'},
+    {q:'checking whether a story could cause legal problems', a:'F', find:'the lawyer checks that it couldn’t get us into legal trouble', why:'Toà báo thuê luật sư bên ngoài đọc trước những bài cáo buộc ai đó làm sai. (Picture desk — C — kiểm tra quyền đăng ảnh, không phải rủi ro pháp lý của bài viết.)'}
+  ]},
+  {kind:'mcq', from:16, instr:'Questions 16–20 · Choose the correct letter, A, B or C.', items:[
+   {q:'When is the main news meeting held now?', opts:['8.30 a.m.','9.15 a.m.','4.00 p.m.'], a:'B',
+    find:'it’s been at quarter past nine', why:'Trước đây 8:30, nay 9:15 (quarter past nine). 4 giờ chiều là cuộc họp ngắn cho website sáng hôm sau.'},
+   {q:'Which rule does Helen say never changes?', opts:['Anonymous sources are never used.','People who are criticised must be given a chance to reply.','Every fact must be confirmed by two people.'], a:'B',
+    find:'if a story criticises someone, we contact that person before we publish and give them a fair chance to respond', why:'Quy tắc không bao giờ đổi: liên hệ người bị phê phán trước khi đăng. Nguồn ẩn danh vẫn dùng đôi khi; kiểm tra với người thứ hai chỉ “khi có thể”.'},
+   {q:'What happens when a mistake is found in an online article?', opts:['It is corrected, and a note explains the change.','It is deleted from the website.','A correction is printed on page two.'], a:'A',
+    find:'we correct it and add a note at the bottom explaining what was changed and when', why:'Bài trên mạng không bị xoá mà được sửa kèm ghi chú. “Page two” là cách đính chính trên báo in.'},
+   {q:'Why did the Gazette remove the “most read” list from its website?', opts:['It was too expensive to run.','Readers said it was inaccurate.','It encouraged staff to write more dramatic headlines.'], a:'C',
+    find:'it was encouraging some of us to write more dramatic headlines just to climb the list', why:'Danh sách “đọc nhiều nhất” khiến nhân viên viết tiêu đề giật gân hơn để leo hạng.'},
+   {q:'What does Helen ask the visitors to do?', opts:['tell the paper about local stories','write letters to the editor','subscribe to the paper'], a:'A',
+    find:'please get in touch and tell us about it', why:'Chị mời khách báo cho toà soạn biết những chuyện xảy ra ở địa phương (tip = tin báo, gợi ý đề tài).'}
+  ]}
+ ]
+},
+/* ---------------- PART 3 ---------------- */
+{
+ id:'lp3', title:'Part 3 · A project on where students get news',
+ blurb:'Two students discuss their survey and their presentation with their tutor. Multiple choice, then matching.',
+ transcript:[
+  {s:'Dr Haines', t:'Come in, Leila, Marcus. So, how’s the news project going? Did you get enough people to complete your survey?'},
+  {s:'Leila', t:'Reasonably well. We were hoping for two hundred responses. About a hundred and fifty students started it, but some gave up halfway, so in the end we had a hundred and twenty complete responses.'},
+  {s:'Dr Haines', t:'A hundred and twenty is perfectly respectable for a project of this size. Did you change anything after the pilot?'},
+  {s:'Marcus', t:'Yes, the main question. At first we asked, “Where do you get your news?”, but almost everyone just wrote “online” or “on my phone”, which didn’t tell us anything useful.'},
+  {s:'Leila', t:'So we changed it to a list of specific sources, and we asked how often they’d used each one in the past week.'},
+  {s:'Dr Haines', t:'Good, that was the right decision. So what did you find?'},
+  {s:'Leila', t:'Video platforms and social media came out on top, which we expected. More than half used them for news on most days. Very few people watched television news, but we’d predicted that too, and hardly anyone paid for a news subscription.'},
+  {s:'Marcus', t:'What I didn’t expect was how many people said they mainly followed the accounts of professional news organisations on those platforms. So they’re still reading proper journalism. They’re just finding it in a different place.'},
+  {s:'Dr Haines', t:'That’s an interesting point, and worth making clearly in your presentation. Now, you mentioned in your plan that you wanted to compare your results with a national survey.'},
+  {s:'Marcus', t:'Yes. We found one by Common Sense Media from 2020. They surveyed teenagers in the United States, aged thirteen to eighteen. The most common way they got news was from personalities, influencers and celebrities they followed on social media or YouTube: thirty-nine per cent did that often.'},
+  {s:'Leila', t:'But the interesting part is trust. Only fifteen per cent trusted information from those people a lot. The source they trusted most was local newspapers and TV, at twenty-eight per cent, even though only thirteen per cent used them often.'},
+  {s:'Dr Haines', t:'What about traditional newspapers?'},
+  {s:'Leila', t:'Twenty-two per cent trusted them a lot, and TV news networks were just behind, at twenty-one.'},
+  {s:'Dr Haines', t:'It’s a useful study, but be careful how you use it. Those were younger people, and in a different country, so you can’t put their numbers next to yours and say that students here are more or less trusting.'},
+  {s:'Marcus', t:'So we should present it as background rather than as a direct comparison?'},
+  {s:'Dr Haines', t:'Exactly. Use it to raise questions, not to answer them. And it does suggest something you haven’t measured yet.'},
+  {s:'Leila', t:'Trust. We asked how often people used each source, but not whether they believed it.'},
+  {s:'Marcus', t:'We’re doing follow-up interviews with ten students next week, so we could add a question about trust there.'},
+  {s:'Dr Haines', t:'I think that would strengthen the project a lot. Now, the presentation. You’ve got ten minutes, and from your plan I think you’re trying to fit in too much. Let’s go through it.'},
+  {s:'Leila', t:'We start with a short history of student newspapers at the university.'},
+  {s:'Dr Haines', t:'It’s nice, but does it help to answer your research question?'},
+  {s:'Marcus', t:'Not really. I enjoyed researching it, but OK, we’ll take it out completely.'},
+  {s:'Dr Haines', t:'Then the national survey.'},
+  {s:'Leila', t:'We’ve got three slides on that at the moment.'},
+  {s:'Dr Haines', t:'Given what we’ve just said about comparisons, one slide would be enough.'},
+  {s:'Leila', t:'Fine. We’ll cut it down to one.'},
+  {s:'Dr Haines', t:'What about your results? At the moment they’re in a long table.'},
+  {s:'Marcus', t:'We could show them as a bar chart instead. It would be much easier to read from the back of the room.'},
+  {s:'Dr Haines', t:'Yes, do that. And the quiz?'},
+  {s:'Leila', t:'At the end we show three headlines, and the audience guesses which one is false.'},
+  {s:'Dr Haines', t:'You could even move the quiz to the beginning, to get people’s attention.'},
+  {s:'Leila', t:'I think it works better as an ending, actually. It brings everything together.'},
+  {s:'Dr Haines', t:'Fair enough. But why not get everyone to vote with their phones? It would wake people up.'},
+  {s:'Marcus', t:'Good idea. We’ll make the audience take part instead of just watching.'}
+ ],
+ groups:[
+  {kind:'mcq', from:21, instr:'Questions 21–26 · Choose the correct letter, A, B or C.', items:[
+   {q:'Why did the students change the main question in their survey?', opts:['Too few students answered it.','The answers were too general to be useful.','Their tutor asked them to change it.'], a:'B',
+    find:'almost everyone just wrote “online” or “on my phone”, which didn’t tell us anything useful', why:'Câu hỏi ban đầu cho ra câu trả lời quá chung chung (“online”), nên họ đổi sang danh sách nguồn cụ thể.'},
+   {q:'How many students completed the survey?', opts:['150','200','120'], a:'C',
+    find:'in the end we had a hundred and twenty complete responses', why:'Mong 200, khoảng 150 bắt đầu làm, 120 hoàn thành.'},
+   {q:'What surprised Marcus most about the results?', opts:['how few students watched television news','how many students followed professional news organisations on social media','how few students paid for news'], a:'B',
+    find:'What I didn’t expect was how many people said they mainly followed the accounts of professional news organisations', why:'“What I didn’t expect” = điều bất ngờ. Ít xem TV là điều họ đã dự đoán; ít người trả phí chỉ được nhắc qua.'},
+   {q:'In the national survey, which source were teenagers most likely to trust “a lot”?', opts:['traditional newspapers','TV news networks','local newspapers and TV'], a:'C',
+    find:'The source they trusted most was local newspapers and TV, at twenty-eight per cent', why:'Báo và truyền hình địa phương 28%; báo truyền thống 22%; kênh tin TV 21%.'},
+   {q:'Why does Dr Haines say the students should be careful with the national survey?', opts:['It involved younger people in another country.','It was carried out too long ago.','It did not ask about social media.'], a:'A',
+    find:'Those were younger people, and in a different country', why:'Nhóm được khảo sát trẻ hơn và ở nước khác, nên không so sánh trực tiếp được.'},
+   {q:'What will the students add to their follow-up interviews?', opts:['a question about trust','a question about cost','a question about time spent online'], a:'A',
+    find:'we could add a question about trust there', why:'Họ mới hỏi tần suất dùng, chưa hỏi mức độ tin tưởng, nên sẽ thêm câu hỏi về niềm tin.'}
+  ]},
+  {kind:'match', from:27, instr:'Questions 27–30 · What do the students decide to do with each part of their presentation? Write the correct letter A–E.',
+   options:[{k:'A',label:'leave it out'},{k:'B',label:'make it shorter'},{k:'C',label:'turn it into a chart'},{k:'D',label:'move it to the beginning'},{k:'E',label:'get the audience to take part'}],
+   items:[
+    {q:'the history of student newspapers', a:'A', find:'we’ll take it out completely', why:'Phần lịch sử không giúp trả lời câu hỏi nghiên cứu, nên bỏ hẳn.'},
+    {q:'the national survey', a:'B', find:'We’ll cut it down to one.', why:'Từ ba slide rút xuống một.'},
+    {q:'the survey results', a:'C', find:'We could show them as a bar chart instead.', why:'Đổi bảng dài thành biểu đồ cột cho dễ đọc.'},
+    {q:'the quiz', a:'E', find:'We’ll make the audience take part instead of just watching.', why:'Cho khán giả bình chọn bằng điện thoại. Gợi ý chuyển quiz lên đầu (D) bị Leila từ chối.'}
+  ]}
+ ]
+},
+/* ---------------- PART 4 ---------------- */
+{
+ id:'lp4', title:'Part 4 · Lecture: how a false story spreads',
+ blurb:'A lecture on why false stories spread and what can be done about them. Note completion: one word and/or a number.',
+ transcript:[
+  {s:'Lecturer', t:'Good morning. Today’s lecture is about how false stories spread, and why they are so hard to stop. I’ll begin with a historical example, then look at what psychologists have learned about belief, and finally turn to research on social media and on ways of fighting back.'},
+  {s:'Lecturer', t:'In August 1835, a New York newspaper called The Sun published a series of six articles describing the discovery of life on the Moon. Readers were told about bison, unicorns and winged, bat-like creatures that built temples, all supposedly seen through an enormous new telescope in South Africa. The articles claimed to be reprinted from a newspaper in Edinburgh, and the discoveries were credited to the well-respected astronomer Sir John Herschel. That’s H-E-R-S-C-H-E-L. Notice the techniques: a respectable-sounding source and a famous name.'},
+  {s:'Lecturer', t:'The story was not exposed as a hoax for several weeks. According to legend, it made The Sun a hugely successful paper, although the rise in sales has certainly been exaggerated in popular accounts, which reminds us that even stories about hoaxes can grow in the telling. Herschel himself was amused at first, but he later became annoyed at having to answer questions from people who believed it.'},
+  {s:'Lecturer', t:'So why do people believe such stories? One important factor is simple repetition. In 1977, researchers at Villanova University and Temple University gave the same group of college students lists of sixty plausible statements on three occasions, two weeks apart. Some of the statements were true and some were false, and twenty of them appeared on every list. The students rated how confident they were that each statement was true, on a scale from one to seven.'},
+  {s:'Lecturer', t:'Their confidence in the repeated statements rose each time, while their ratings of the new statements stayed the same. This is now called the illusory truth effect: hearing something again makes it feel familiar, and familiarity feels like truth. Later studies found the effect even among people who already knew the correct answer, and even when people had been warned that repetition says nothing about whether a statement is true.'},
+  {s:'Lecturer', t:'Social media has made repetition easier than ever. In 2018, Soroush Vosoughi, Deb Roy and Sinan Aral published a study of Twitter data: around 126,000 posts, spread by about three million people more than 4.5 million times. They found that false information spread significantly faster, further and more widely than accurate information. False news about politics travelled fastest of all: it reached more than 20,000 people three times faster than all other types of false news.'},
+  {s:'Lecturer', t:'Interestingly, automated accounts, or bots, spread true and false news at the same rate, so the difference seems to come from human behaviour. People are attracted to information that is surprising and new, and false stories are often both. A small number of users also do a large share of the spreading: one analysis found that 80 per cent of fake news sources on Twitter were shared by just 0.1 per cent of users, sometimes called “super-sharers”.'},
+  {s:'Lecturer', t:'So what can be done? The traditional answer is fact-checking and correction, and labels can help. In one study, a “disputed” tag on a false headline reduced the share of people who thought the headline was accurate from 29 per cent to 19 per cent, and a “rated false” tag reduced it to 16 per cent. You may have heard that corrections can backfire and make people believe a myth even more strongly. In fact, a review published in 2020 concluded that this backfire effect is very rare. The bigger problems are that corrections work less well when there is a long delay between the false claim and the correction, and that even a claim that has been corrected may still influence people’s thinking.'},
+  {s:'Lecturer', t:'That is why researchers have become interested in prebunking, which means warning people before they meet false information. The idea comes from inoculation theory, developed by the psychologist William McGuire in 1961. Just as a vaccine exposes the body to a weakened form of a virus, prebunking exposes people to a weakened version of a misleading claim, together with an explanation of why it is misleading.'},
+  {s:'Lecturer', t:'In 2018, a Dutch media platform, working with scientists at the University of Cambridge, released a free online game called Bad News, in which players act as a fake news tycoon and earn badges for using common tricks, such as appealing to people’s emotions. And in 2022, a study that showed five short prebunking videos to more than 29,000 participants found that viewers became better at recognising manipulation, although the average improvement was only about 5 per cent. Other research suggests that the effect fades after several weeks unless people receive “booster” sessions.'},
+  {s:'Lecturer', t:'To sum up: false stories borrow authority, they gain power through repetition, and they spread fastest when they are new and surprising. Correcting them matters, but preparing people in advance may matter just as much. Next week, we’ll look at how news organisations decide what to publish.'}
+ ],
+ groups:[
+  {kind:'gap', from:31, instr:'Questions 31–40 · Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.', items:[
+   {q:'1835, The Sun (New York): ______ articles about life on the Moon', a:['six','6'], find:'published a series of six articles describing the discovery of life on the Moon', why:'Loạt sáu bài báo.'},
+   {q:'Articles claimed to be reprinted from a newspaper in ______', a:['Edinburgh'], find:'The articles claimed to be reprinted from a newspaper in Edinburgh', why:'Mượn uy tín của một tờ báo ở Edinburgh. (South Africa là nơi đặt kính thiên văn trong câu chuyện.)'},
+   {q:'Discoveries credited to the astronomer Sir John ______', a:['Herschel'], find:'That’s H-E-R-S-C-H-E-L.', why:'Tên được đánh vần H-E-R-S-C-H-E-L.'},
+   {q:'1977 study: students rated ______ statements on three occasions', a:['sixty','60'], find:'lists of sixty plausible statements on three occasions', why:'Mỗi danh sách 60 câu; 20 câu lặp lại ở cả ba lần — đừng nhầm.'},
+   {q:'Confidence rated on a scale from one to ______', a:['seven','7'], find:'on a scale from one to seven', why:'Thang điểm 1–7.'},
+   {q:'2018 Twitter study: about 126,000 posts, spread more than ______ million times', a:['4.5'], find:'spread by about three million people more than 4.5 million times', why:'4,5 triệu lượt chia sẻ; ba triệu là số người.'},
+   {q:'False news about politics reached more than 20,000 people ______ times faster than other types of false news', a:['three','3'], find:'it reached more than 20,000 people three times faster than all other types of false news', why:'Nhanh gấp ba lần.'},
+   {q:'______ spread true and false news at the same rate, so humans cause the difference', a:['bots'], find:'automated accounts, or bots, spread true and false news at the same rate', why:'Bots (tài khoản tự động) lan truyền tin thật và giả như nhau.'},
+   {q:'“Disputed” tag: share believing a false headline fell from 29% to ______%', a:['19'], find:'from 29 per cent to 19 per cent', why:'Từ 29% xuống 19%; 16% là với nhãn “rated false”.'},
+   {q:'Prebunking: people see a ______ version of a misleading claim, plus an explanation', a:['weakened'], find:'prebunking exposes people to a weakened version of a misleading claim', why:'Giống vắc-xin dùng dạng virus đã làm yếu: weakened version.'}
+  ]}
+ ]
+}
+]
+};
+</script>
+<script>
+/* ===================================================================
+   PRE-TEACH — one vocabulary set + one shuffled gap-fill per part.
+   Every word is taken from the text, transcript or model of that part.
+   =================================================================== */
+const PRE = {
+
+/* ---------------- LISTENING ---------------- */
+lp1:{ words:[
+  {w:'subscribe to', pos:'v', vn:'đăng ký mua / đọc dài hạn'},
+  {w:'home delivery', pos:'n', vn:'giao tận nhà'},
+  {w:'a package', pos:'n', vn:'gói (dịch vụ)'},
+  {w:'half price', pos:'phr', vn:'nửa giá'},
+  {w:'cancel', pos:'v', vn:'huỷ'},
+  {w:'a letterbox', pos:'n', vn:'khe nhận thư ở cửa nhà'},
+  {w:'a porch', pos:'n', vn:'hiên nhỏ có mái che trước cửa'},
+  {w:'digital access', pos:'n', vn:'quyền truy cập bản điện tử'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['subscribe','home delivery','package','half price','cancel','letterbox','porch','digital access'],
+  items:[
+   {t:'Rachel saw an offer for new readers and decided to ___ to the Gazette.', a:'subscribe'},
+   {t:'She wants ___ of the Saturday paper, so she will not have to go to a shop.', a:'home delivery'},
+   {t:'She chooses the weekend ___, not the seven-day one.', a:'package'},
+   {t:'New subscribers pay ___ for the first three months.', a:'half price'},
+   {t:'If she changes her mind, she can ___ at any time without paying extra.', a:'cancel'},
+   {t:'Please don’t push the paper through the ___, because the dog will chew it.', a:'letterbox'},
+   {t:'The paper should be left in the ___, a small covered area outside her front door.', a:'porch'},
+   {t:'The weekend package includes ___ to the website and the app during the week.', a:'digital access'}]}},
+
+lp2:{ words:[
+  {w:'a deputy editor', pos:'n', vn:'phó tổng biên tập'},
+  {w:'the front page', pos:'n', vn:'trang nhất'},
+  {w:'a sub-editor', pos:'n', vn:'biên tập viên (sửa bài, cắt bài, đặt tít)'},
+  {w:'a headline', pos:'n', vn:'tít báo, tiêu đề'},
+  {w:'permission', pos:'n', vn:'sự cho phép'},
+  {w:'spending figures', pos:'n', vn:'số liệu chi tiêu'},
+  {w:'a correction', pos:'n', vn:'lời đính chính'},
+  {w:'a tip', pos:'n', vn:'tin báo, gợi ý đề tài (từ người dân gửi đến)'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['deputy editor','front page','sub-editors','headlines','permission','spending figures','correction','tip'],
+  items:[
+   {t:'Helen Marsh, the ___, shows the visitors around the newsroom.', a:'deputy editor'},
+   {t:'The news editor decides which stories go on the ___.', a:'front page'},
+   {t:'The ___ check spelling and grammar and cut stories to fit the space.', a:'sub-editors'},
+   {t:'Reporters often think they could write better ___ themselves.', a:'headlines'},
+   {t:'The picture desk makes sure the paper has ___ to publish each photograph.', a:'permission'},
+   {t:'Tom turns the council’s ___ into charts that readers can understand.', a:'spending figures'},
+   {t:'When a printed story contains a mistake, a ___ appears on page two the following week.', a:'correction'},
+   {t:'If you hear about something happening in your street, please send the newsroom a ___.', a:'tip'}]}},
+
+lp3:{ words:[
+  {w:'a pilot', pos:'n', vn:'đợt thử nghiệm trước (khảo sát thử)'},
+  {w:'a response', pos:'n', vn:'câu trả lời, phiếu trả lời (khảo sát)'},
+  {w:'a source', pos:'n', vn:'nguồn (tin)'},
+  {w:'an influencer', pos:'n', vn:'người có ảnh hưởng trên mạng'},
+  {w:'a comparison', pos:'n', vn:'sự so sánh'},
+  {w:'background', pos:'n', vn:'thông tin nền, bối cảnh'},
+  {w:'a follow-up interview', pos:'n', vn:'cuộc phỏng vấn tiếp theo (bổ sung)'},
+  {w:'a slide', pos:'n', vn:'trang trình chiếu'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['pilot','responses','sources','influencers','comparison','background','follow-up interviews','slide'],
+  items:[
+   {t:'After the ___, the students changed their main question.', a:'pilot'},
+   {t:'In the end, they had 120 complete ___.', a:'responses'},
+   {t:'They replaced the open question with a list of specific ___, such as video platforms and newspapers.', a:'sources'},
+   {t:'In the national survey, 39 per cent of teenagers often got news from ___ and celebrities.', a:'influencers'},
+   {t:'Dr Haines says the national survey is not suitable for a direct ___.', a:'comparison'},
+   {t:'They should present the national survey as ___ rather than as evidence for their own results.', a:'background'},
+   {t:'They will add a question about trust to their ___ next week.', a:'follow-up interviews'},
+   {t:'They will cut the part about the national survey down to one ___.', a:'slide'}]}},
+
+lp4:{ words:[
+  {w:'a hoax', pos:'n', vn:'trò lừa bịp, chuyện bịa đặt'},
+  {w:'attribute (to)', pos:'v', vn:'gán (cho ai), cho là của ai'},
+  {w:'plausible', pos:'adj', vn:'nghe có vẻ hợp lý, đáng tin'},
+  {w:'repetition', pos:'n', vn:'sự lặp lại'},
+  {w:'familiarity', pos:'n', vn:'cảm giác quen thuộc'},
+  {w:'a bot', pos:'n', vn:'tài khoản tự động (do máy điều khiển)'},
+  {w:'a label', pos:'n', vn:'nhãn (cảnh báo)'},
+  {w:'a vaccine', pos:'n', vn:'vắc-xin'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['hoax','attributed','plausible','repetition','familiarity','bots','label','vaccine'],
+  items:[
+   {t:'The Moon story in The Sun was a ___, but readers did not realise it for weeks.', a:'hoax'},
+   {t:'The discoveries were falsely ___ to the astronomer Sir John Herschel.', a:'attributed'},
+   {t:'In 1977, students rated lists of sixty ___ statements, some true and some false.', a:'plausible'},
+   {t:'In that study, the ___ of twenty statements on every list made students more confident that they were true.', a:'repetition'},
+   {t:'Hearing a statement again gives it a sense of ___, which people often mistake for truth.', a:'familiarity'},
+   {t:'Automated accounts, or ___, spread true and false news at the same rate.', a:'bots'},
+   {t:'A “disputed” ___ on a false headline reduced the number of people who believed it.', a:'label'},
+   {t:'Prebunking works like a ___: it exposes people to a weakened version of a misleading claim.', a:'vaccine'}]}},
+
+/* ---------------- READING ---------------- */
+rp1:{ words:[
+  {w:'a broadcast', pos:'n', vn:'chương trình phát sóng'},
+  {w:'a bulletin', pos:'n', vn:'bản tin ngắn'},
+  {w:'narrate', pos:'v', vn:'dẫn chuyện, kể chuyện'},
+  {w:'widespread', pos:'adj', vn:'lan rộng, phổ biến'},
+  {w:'a news agency', pos:'n', vn:'hãng thông tấn'},
+  {w:'an anecdote', pos:'n', vn:'giai thoại, mẩu chuyện kể'},
+  {w:'exaggerate', pos:'v', vn:'phóng đại, thổi phồng'},
+  {w:'a legend', pos:'n', vn:'huyền thoại, chuyện được truyền tụng'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['broadcast','bulletins','narrated','widespread','news agency','anecdotes','exaggerated','legend'],
+  items:[
+   {t:'The 1938 ___ of The War of the Worlds was a radio play, not real news.', a:'broadcast'},
+   {t:'The play imitated dance music that was interrupted by alarming news ___.', a:'bulletins'},
+   {t:'The programme was directed and ___ by the 23-year-old Orson Welles.', a:'narrated'},
+   {t:'Put together, the agency’s short reports made the panic seem ___, as if it had happened all over the country.', a:'widespread'},
+   {t:'Most papers relied on stories from the Associated Press, a ___.', a:'news agency'},
+   {t:'The agency gathered short ___ from its offices around the country.', a:'anecdotes'},
+   {t:'Historians believe that the size of the panic was greatly ___.', a:'exaggerated'},
+   {t:'The ___ of the Martian panic has survived for more than eighty years.', a:'legend'}]}},
+
+rp2:{ words:[
+  {w:'sensational', pos:'adj', vn:'giật gân'},
+  {w:'a circulation war', pos:'n', vn:'cuộc chiến giành lượng phát hành (số bản báo bán ra)'},
+  {w:'unverified', pos:'adj', vn:'chưa được kiểm chứng'},
+  {w:'round-the-clock', pos:'adj', vn:'suốt ngày đêm, 24/24'},
+  {w:'negativity', pos:'n', vn:'tính tiêu cực'},
+  {w:'clickbait', pos:'n', vn:'tiêu đề “câu click”'},
+  {w:'a curiosity gap', pos:'n', vn:'khoảng trống tò mò'},
+  {w:'a fact-checker', pos:'n', vn:'người kiểm chứng thông tin'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['sensational','circulation war','unverified','round-the-clock','negativity','clickbait','curiosity gap','fact-checkers'],
+  items:[
+   {t:'Scare headlines and endless stories about crime made the yellow press very ___.', a:'sensational'},
+   {t:'Pulitzer and Hearst fought a ___ in the 1890s, each trying to sell more copies than the other.', a:'circulation war'},
+   {t:'A claim that nobody has checked yet is an ___ claim.', a:'unverified'},
+   {t:'When ___ television news arrived in the 1980s, critics worried about the pressure to be first.', a:'round-the-clock'},
+   {t:'Galtung and Ruge found that ___ makes an event more likely to be reported.', a:'negativity'},
+   {t:'Headlines designed mainly to make people click are known as ___.', a:'clickbait'},
+   {t:'Such headlines exploit a ___ by giving readers just enough information to make them curious.', a:'curiosity gap'},
+   {t:'Magazines such as Time began to employ professional ___, probably from the early 1920s.', a:'fact-checkers'}]}},
+
+rp3:{ words:[
+  {w:'a statistic', pos:'n', vn:'số liệu thống kê'},
+  {w:'an institution', pos:'n', vn:'thể chế, tổ chức lớn'},
+  {w:'a poll', pos:'n', vn:'cuộc thăm dò ý kiến'},
+  {w:'confidence (in)', pos:'n', vn:'sự tin tưởng (vào)'},
+  {w:'biased', pos:'adj', vn:'thiên vị'},
+  {w:'a forerunner', pos:'n', vn:'tiền thân, cái đi trước'},
+  {w:'persuasive', pos:'adj', vn:'có sức thuyết phục'},
+  {w:'reproduce', pos:'v', vn:'làm lại (thí nghiệm) và thu được cùng kết quả'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['statistics','institutions','poll','confidence','biased','forerunner','persuasive','reproduce'],
+  items:[
+   {t:'Few ___ about journalism are quoted as often as figures on public trust.', a:'statistics'},
+   {t:'The Edelman survey measures trust in four ___: business, government, the media and NGOs.', a:'institutions'},
+   {t:'A 1964 ___ by the Roper Organization asked whether television network news was fair.', a:'poll'},
+   {t:'In 2023, only 14 per cent of Republicans had a great deal or a fair amount of ___ in the media.', a:'confidence'},
+   {t:'Each group of students judged the same news clips to be ___ against its own side.', a:'biased'},
+   {t:'Hastorf and Cantril’s football study was a ___ of the hostile media effect.', a:'forerunner'},
+   {t:'At first, messages from trustworthy sources were more ___ than the same messages from untrustworthy ones.', a:'persuasive'},
+   {t:'The sleeper effect has proved notoriously difficult to ___.', a:'reproduce'}]}},
+
+/* ---------------- SPEAKING ---------------- */
+sp1:{ words:[
+  {w:'a notification', pos:'n', vn:'thông báo (trên điện thoại)'},
+  {w:'a subscription', pos:'n', vn:'gói đăng ký dài hạn'},
+  {w:'distant', pos:'adj', vn:'xa, xa vời'},
+  {w:'a habit', pos:'n', vn:'thói quen'},
+  {w:'recognise', pos:'v', vn:'nhận ra, biết đến'},
+  {w:'occasionally', pos:'adv', vn:'thỉnh thoảng'},
+  {w:'live', pos:'adv', vn:'trực tiếp (xem / phát)'},
+  {w:'a deadline', pos:'n', vn:'hạn chót'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['notification','subscription','distant','habit','recognise','occasionally','live','deadlines'],
+  items:[
+   {t:'If something important happens, I usually get a ___ on my phone within minutes.', a:'notification'},
+   {t:'I have never paid for a ___ to a newspaper.', a:'subscription'},
+   {t:'A lot of international stories feel rather ___ from my daily life.', a:'distant'},
+   {t:'Watching the news with my family gave me the ___ of following the news.', a:'habit'},
+   {t:'Unless a story comes from a source I ___, I check it on a news website.', a:'recognise'},
+   {t:'I ___ send something funny to my family group, but not very often.', a:'occasionally'},
+   {t:'When there is a big event, such as an election, I like watching it ___.', a:'live'},
+   {t:'Journalists often have to work long hours and meet tight ___.', a:'deadlines'}]}},
+
+sp2:{ words:[
+  {w:'trapped', pos:'adj', vn:'bị mắc kẹt'},
+  {w:'flood', pos:'v', vn:'làm ngập'},
+  {w:'a rescue', pos:'n', vn:'cuộc giải cứu'},
+  {w:'a diver', pos:'n', vn:'thợ lặn'},
+  {w:'incredible', pos:'adj', vn:'phi thường, khó tin'},
+  {w:'alive', pos:'adj', vn:'còn sống'},
+  {w:'an air tank', pos:'n', vn:'bình khí (cho thợ lặn)'},
+  {w:'hope for', pos:'v', vn:'hy vọng (điều gì)'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['trapped','flooded','rescue','divers','incredible','alive','air tanks','hoping for'],
+  items:[
+   {t:'Twelve boys and their coach were ___ in a cave in northern Thailand.', a:'trapped'},
+   {t:'Shortly after they went in, heavy rain ___ the cave.', a:'flooded'},
+   {t:'As many as ten thousand people took part in the ___.', a:'rescue'},
+   {t:'Two British ___ found the group on a narrow rock shelf.', a:'divers'},
+   {t:'The reaction around the world was ___.', a:'incredible'},
+   {t:'All thirteen were brought out ___ between the eighth and the tenth of July.', a:'alive'},
+   {t:'A former Thai Navy SEAL died while returning from delivering ___.', a:'air tanks'},
+   {t:'It was rare to see the whole world ___ the same thing.', a:'hoping for'}]}},
+
+sp3:{ words:[
+  {w:'independent', pos:'adj', vn:'độc lập'},
+  {w:'hold someone to account', pos:'phr', vn:'buộc ai chịu trách nhiệm'},
+  {w:'defamation', pos:'n', vn:'tội phỉ báng, bôi nhọ danh dự'},
+  {w:'niche', pos:'adj', vn:'“ngách”, dành cho một nhóm nhỏ'},
+  {w:'an advertiser', pos:'n', vn:'nhà quảng cáo'},
+  {w:'an outlet', pos:'n', vn:'cơ quan báo chí, kênh tin tức'},
+  {w:'suspicion', pos:'n', vn:'sự nghi ngờ'},
+  {w:'reliable', pos:'adj', vn:'đáng tin cậy'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['independent','hold them to account','defamation','niche','advertisers','outlets','suspicion','reliable'],
+  items:[
+   {t:'Rules about the news should be decided by courts that are ___ of the government.', a:'independent'},
+   {t:'Journalists should question politicians and ___ when they break their promises.', a:'hold them to account'},
+   {t:'The law already forbids ___, that is, damaging someone’s reputation with false statements.', a:'defamation'},
+   {t:'Printed newspapers may become a ___ product, read only by a small group of people.', a:'niche'},
+   {t:'If fewer people buy papers, ___ will spend their money elsewhere.', a:'advertisers'},
+   {t:'Check whether other reliable ___ are reporting the same story.', a:'outlets'},
+   {t:'Because some outlets really are biased, a degree of ___ is healthy.', a:'suspicion'},
+   {t:'Stories from sources with a good record of accuracy are usually more ___ than posts from unknown websites.', a:'reliable'}]}},
+
+/* ---------------- WRITING ---------------- */
+wt1:{ words:[
+  {w:'overtake', pos:'v', vn:'vượt qua (overtook = quá khứ)'},
+  {w:'account for', pos:'v', vn:'chiếm (một lượng / tỉ lệ)'},
+  {w:'remain relatively stable', pos:'phr', vn:'giữ tương đối ổn định'},
+  {w:'sharply', pos:'adv', vn:'mạnh, đột ngột'},
+  {w:'slightly', pos:'adv', vn:'nhẹ, một chút'},
+  {w:'compared with', pos:'phr', vn:'so với'},
+  {w:'more than double', pos:'v', vn:'tăng hơn gấp đôi'},
+  {w:'broken down by', pos:'phr', vn:'chia theo, phân theo'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['overtook','accounted for','remained relatively stable','sharply','slightly','compared with','more than doubled','broken down by'],
+  items:[
+   {t:'Mobile devices ___ computers to become the most used type of device.', a:'overtook'},
+   {t:'Other connected devices ___ the least time in every year.', a:'accounted for'},
+   {t:'Computer use ___, at between 2.0 and 2.3 hours a day.', a:'remained relatively stable'},
+   {t:'Between 2008 and 2013, mobile use rose ___ from 0.3 to 2.3 hours a day.', a:'sharply'},
+   {t:'Between 2008 and 2013, computer use rose ___ from 2.2 to 2.3 hours a day.', a:'slightly'},
+   {t:'In 2008, adults spent 0.3 hours a day on mobile devices, ___ 2.2 hours on computers.', a:'compared with'},
+   {t:'The total time spent on digital media ___, from 2.7 to 6.3 hours a day.', a:'more than doubled'},
+   {t:'The chart shows the hours spent on digital media, ___ type of device.', a:'broken down by'}]}},
+
+wt2:{ words:[
+  {w:'a platform', pos:'n', vn:'nền tảng (mạng xã hội)'},
+  {w:'neutral', pos:'adj', vn:'trung lập'},
+  {w:'reward', pos:'v', vn:'thưởng, khuyến khích'},
+  {w:'scale', pos:'n', vn:'quy mô'},
+  {w:'unchecked', pos:'adj', vn:'không bị kiểm soát, không bị ngăn chặn'},
+  {w:'a fine', pos:'n', vn:'tiền phạt'},
+  {w:'legitimate', pos:'adj', vn:'hợp pháp, chính đáng'},
+  {w:'appeal (against)', pos:'v', vn:'khiếu nại, kháng nghị (một quyết định)'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['platforms','neutral','rewards','scale','unchecked','fines','legitimate','appeal'],
+  items:[
+   {t:'Social media ___ decide which posts people see.', a:'platforms'},
+   {t:'Platforms are not ___, because their own systems choose what to show.', a:'neutral'},
+   {t:'A system that ___ surprising content helps false stories to spread.', a:'rewards'},
+   {t:'Only the platforms can act at the necessary speed and ___.', a:'scale'},
+   {t:'Unless companies act, false stories will continue to spread ___.', a:'unchecked'},
+   {t:'Under the German law, platforms can face ___ of up to 50 million euros.', a:'fines'},
+   {t:'A post that breaks no law is ___, so it should not be removed.', a:'legitimate'},
+   {t:'Anyone whose post is removed should be able to ___ against the decision.', a:'appeal'}]}}
+};
+</script>
+<script>
+const SPEAKING = {
+parts:[
+{
+ id:'sp1', title:'Part 1 · News and media',
+ method:['Answer directly in the first half-sentence',
+         'Give one reason or one example, not three',
+         'Use one conditional or one hedging adverb naturally (if something happens, I…; fairly, rather), then stop'],
+ items:[
+  {q:'How do you usually get the news?',
+   fw:[['Direct answer',['mostly on my phone','on TV','from friends']],
+       ['Detail',['a few news websites','a notification within minutes']],
+       ['Contrast',['rarely watch the news on television','already read about it']],
+       ['Stop',['main source + one contrast']]],
+   model:'<span class="ht">Mostly on my phone.</span> I follow a few news websites, and <span class="hg">if something important happens</span>, I usually <span class="hv">get a notification</span> within minutes. I rarely watch the news on television, <span class="ht">because</span> <span class="hv">by the evening</span> I have normally read about it already.',
+   vocab:[['if something important happens','nếu có chuyện gì quan trọng xảy ra (câu điều kiện loại 0: thói quen, sự thật chung)'],['get a notification','nhận được thông báo'],['by the evening','đến buổi tối thì (đã…)']]},
+
+  {q:'Do you read newspapers?',
+   fw:[['Direct answer',['not printed ones','yes, every weekend']],
+       ['Detail',['articles online','only if they are free']],
+       ['Imagined change',['if a paper were cheaper, I might subscribe']],
+       ['Stop',['habit + one imagined change']]],
+   model:'<span class="ht">Not printed ones, to be honest.</span> I sometimes read articles online, <span class="ht">but</span> <span class="hg">only if they are free</span>, because I have never <span class="hv">paid for a subscription</span>. <span class="hg">If a paper were cheaper, I might subscribe</span>, but I would probably still read it on my phone.',
+   vocab:[['only if they are free','chỉ khi chúng miễn phí'],['paid for a subscription','trả tiền đăng ký đọc dài hạn'],['If a paper were cheaper, I might subscribe','nếu báo rẻ hơn thì tôi có thể sẽ đăng ký (câu điều kiện loại 2: tình huống giả định)']]},
+
+  {q:'Are you more interested in local or international news?',
+   fw:[['Direct answer',['international news, mostly','local news, these days']],
+       ['Why local matters',['if the council plans to close a library','it affects my life directly']],
+       ['Contrast',['international stories feel rather distant']],
+       ['Stop',['preference + one reason']]],
+   model:'<span class="ht">International news, mostly,</span> although local news <span class="hv">is becoming more important to me</span>. <span class="hg">If the council plans to close a library or change a bus route, it affects</span> my life directly, <span class="ht">whereas</span> a lot of international stories <span class="hg">feel rather distant</span>.',
+   vocab:[['is becoming more important to me','ngày càng quan trọng hơn với tôi'],['affects my life directly','ảnh hưởng trực tiếp đến cuộc sống của tôi'],['feel rather distant','có vẻ khá xa vời (rather: trạng từ chỉ mức độ)']]},
+
+  {q:'Did your family watch the news together when you were a child?',
+   fw:[['Direct answer',['yes, every evening','not really']],
+       ['Memory',['the seven o’clock news','if we talked during it, he told us to be quiet']],
+       ['Feeling then and now',['fairly boring at the time','the habit of following the news']],
+       ['Stop',['memory + effect on me now']]],
+   model:'<span class="ht">Yes, every evening.</span> My father always turned on the seven o’clock news, and <span class="hg">if we talked during it, he told us to be quiet</span>. I found it <span class="hg">fairly boring</span> at the time, <span class="ht">but</span> I think it gave me <span class="hv">the habit of following the news</span>.',
+   vocab:[['if we talked during it, he told us to be quiet','nếu chúng tôi nói chuyện thì bố bảo im lặng (điều kiện loại 0 ở quá khứ: thói quen)'],['fairly boring','khá chán (fairly: trạng từ chỉ mức độ)'],['the habit of following the news','thói quen theo dõi tin tức']]},
+
+  {q:'Do you trust the news you see on social media?',
+   fw:[['Direct answer',['not completely','it depends on the source']],
+       ['Why',['reliable news organisations','shared without any checking']],
+       ['What I do',['unless a story comes from a source I recognise','look for it on a news website']],
+       ['Stop',['answer + one habit']]],
+   model:'<span class="ht">Not completely.</span> Some of it comes from <span class="hv">reliable news organisations</span>, but a lot of posts are <span class="hv">shared without any checking</span>. <span class="hg">Unless a story comes from a source I recognise</span>, I usually look for it on a news website before I believe it.',
+   vocab:[['reliable news organisations','các cơ quan báo chí đáng tin cậy'],['shared without any checking','được chia sẻ mà không hề kiểm tra'],['Unless a story comes from a source I recognise','trừ khi tin đến từ nguồn tôi biết (unless = if … not)']]},
+
+  {q:'Do you often share news stories with other people?',
+   fw:[['Direct answer',['not very often','all the time']],
+       ['My rule',['only if I have read the whole article','not just the headline']],
+       ['Imagined result',['if everyone did that','far fewer false stories would spread']],
+       ['Stop',['rule + one exception']]],
+   model:'<span class="ht">Not very often.</span> I <span class="hg">only share a story if I have read the whole article</span>, not just the headline. <span class="hg">If everyone did that</span>, I think <span class="hg">far fewer false stories would spread</span>. Occasionally I send something funny to my family group, <span class="ht">but that’s about it</span>.',
+   vocab:[['only share a story if I have read the whole article','chỉ chia sẻ khi đã đọc hết bài'],['If everyone did that','nếu ai cũng làm vậy (điều kiện loại 2: giả định)'],['far fewer false stories would spread','sẽ có ít tin giả lan truyền hơn nhiều']]},
+
+  {q:'Do you prefer to watch the news or read it?',
+   fw:[['Direct answer',['reading it','watching it']],
+       ['Reason',['it is quicker','two minutes, whereas a video often takes five']],
+       ['Exception',['if there is a big event','watching it live']],
+       ['Stop',['preference + exception']]],
+   model:'<span class="ht">I prefer reading it,</span> <span class="hv">mainly because it is quicker</span>. I can read an article in two minutes, <span class="ht">whereas</span> a video often takes five. <span class="ht">That said,</span> <span class="hg">if there is a big event</span>, such as an election, I like <span class="hv">watching it live</span>, because it feels more exciting.',
+   vocab:[['mainly because it is quicker','chủ yếu vì nhanh hơn'],['That said,','dù vậy'],['watching it live','xem trực tiếp']]},
+
+  {q:'Would you like to work as a journalist?',
+   fw:[['Direct answer',['probably not','I would love to']],
+       ['Imagined job',['if I were a journalist','very long hours','tight deadlines']],
+       ['Feeling',['I doubt I could cope with that']],
+       ['Stop',['answer + one reason']]],
+   model:'<span class="ht">Probably not,</span> although I find the job <span class="hg">rather interesting</span>. <span class="hg">If I were a journalist, I would have to</span> work very long hours and <span class="hv">meet tight deadlines</span>, and I doubt I could cope with that. I <span class="hv">would much rather read the news than write it</span>.',
+   vocab:[['If I were a journalist, I would have to','nếu tôi là nhà báo thì tôi sẽ phải (điều kiện loại 2)'],['meet tight deadlines','kịp những hạn chót gấp gáp'],['would much rather read the news than write it','thích đọc tin hơn nhiều so với viết tin']]}
+ ]
+},
+{
+ id:'sp2', title:'Part 2 · Cue card',
+ method:['1 minute to plan, then speak for 1.5–2 minutes',
+         'Four stages, roughly 15 s · 30 s · 35 s · 40 s',
+         'Use conditionals and hedging naturally: if I were…, I would…; fairly sure, rather rare',
+         'The last stage is a feeling with a reason, not just “it was interesting”'],
+ cue:{t:'Describe a news story you remember.',
+      b:['what the story was about','when and how you heard about it','how people reacted to it'],
+      end:'and explain why you still remember it.',
+      src:'Cue card written for this course in the standard Part 2 format. It is not taken from a specific exam or exam period.'},
+ alt:['Describe a time you found out that a story you had heard was not true.','Describe a website or app that you use to get information.','Describe a journalist or presenter whose work you like.'],
+ items:[
+  {q:'Full model answer · 206 words',
+   fw:[['1 · Open · 15 s',['the rescue of a boys’ football team','a flooded cave in northern Thailand','2018']],
+       ['2 · When and how · 30 s',['heard about it on the radio','followed it online almost every day']],
+       ['3 · How people reacted · 35 s',['for more than a week, nobody knew','two British divers found the whole group','the reaction around the world']],
+       ['4 · Why I remember it · 40 s',['the whole world hoping for the same thing','if I were in a situation like that, I would…']]],
+   model:'<span class="ht">The news story I would like to talk about is</span> the rescue of a boys’ football team from a flooded cave in northern Thailand in 2018. Twelve boys aged eleven to sixteen and their young assistant coach went into the Tham Luang cave after football practice, and <span class="hv">heavy rain flooded the cave</span>, trapping them deep inside. <span class="ht">I first heard about it</span> on the radio, and then <span class="hv">followed it online</span> almost every day. For more than a week, nobody knew whether they were alive, and <span class="hg">I remember being fairly sure</span> that they had died. <span class="ht">Then</span> two British divers found the whole group alive on a narrow rock shelf, and <span class="hv">the reaction around the world</span> was incredible. As many as ten thousand people took part in the rescue, including more than a hundred divers. Sadly, a former Thai Navy SEAL, Saman Kunan, died while returning from delivering air tanks, <span class="hv">which shows how dangerous it was</span>. Between the eighth and the tenth of July, all thirteen were brought out alive. <span class="ht">I still remember it because</span> it was <span class="hg">rather rare</span> to see the whole world hoping for the same thing. <span class="hg">If I were in a situation like that, I would want</span> people like those divers to be looking for me.',
+   vocab:[['The news story I would like to talk about is','Câu chuyện thời sự tôi muốn kể là… (câu mở bài Part 2)'],['heavy rain flooded the cave','mưa lớn làm ngập hang'],['followed it online','theo dõi trên mạng'],['I remember being fairly sure','tôi nhớ mình đã khá chắc chắn rằng (fairly: mức độ)'],['the reaction around the world','phản ứng trên khắp thế giới'],['which shows how dangerous it was','điều đó cho thấy việc ấy nguy hiểm đến mức nào'],['rather rare','khá hiếm (rather: mức độ)'],['If I were in a situation like that, I would want','nếu tôi ở trong tình huống như vậy, tôi sẽ muốn… (điều kiện loại 2)']]}
+ ]
+},
+{
+ id:'sp3', title:'Part 3 · Media, trust and regulation',
+ method:['Talk about people in general, not only about yourself',
+         'State a position, then defend it',
+         'Give the strongest objection yourself',
+         'Close with a condition, not a slogan'],
+ items:[
+  {q:'Why do some people not trust the news?',
+   fw:[['1 · Position',['partly mistakes','mainly politics']],
+       ['2 · Reason',['if a report criticises a politician they support','they assume it is biased']],
+       ['3 · Strongest objection',['some outlets really are biased','a degree of suspicion is healthy']],
+       ['4 · Conditional close',['provided that people judge each source on its record']]],
+   model:'<span class="ht">Partly because</span> news organisations <span class="hv">do make mistakes</span>, <span class="ht">but mainly, I think, because of politics.</span> Many people now see the media as being on one side, so <span class="hg">if a report criticises a politician they support, they assume it is biased</span>. <span class="ht">The strongest argument on the other side is that</span> some outlets really are biased, so <span class="hv">a degree of suspicion</span> is healthy. <span class="ht">So I would say that</span> distrust is reasonable <span class="hg">provided that people judge each source on its record</span> rather than rejecting all news.',
+   vocab:[['do make mistakes','quả thực có mắc lỗi (do dùng để nhấn mạnh)'],['if a report criticises a politician they support, they assume it is biased','nếu bài báo chỉ trích chính trị gia họ ủng hộ thì họ cho là thiên vị (điều kiện loại 0)'],['a degree of suspicion','một mức độ nghi ngờ nhất định'],['provided that people judge each source on its record','miễn là người ta đánh giá từng nguồn dựa trên những gì nguồn đó đã làm']]},
+
+  {q:'Should governments control what news organisations publish?',
+   fw:[['1 · Position',['generally, no']],
+       ['2 · Reason',['if governments controlled the news','hide their own mistakes','hold them to account']],
+       ['3 · Strongest objection',['false or hateful content can cause real harm']],
+       ['4 · Conditional close',['as long as they are decided by independent courts']]],
+   model:'<span class="ht">Generally, no, in my view.</span> <span class="hg">If governments controlled the news, the people in power could simply hide</span> their own mistakes, and the press is supposed to <span class="hv">hold them to account</span>. <span class="ht">The strongest argument for some control is that</span> false or hateful content can <span class="hv">cause real harm</span>, and the law already forbids things like defamation. <span class="ht">So I would accept</span> limited rules, <span class="hg">as long as they are decided by independent courts</span> rather than by politicians.',
+   vocab:[['If governments controlled the news, the people in power could simply hide','nếu chính phủ kiểm soát tin tức thì người nắm quyền có thể dễ dàng che giấu (điều kiện loại 2)'],['hold them to account','buộc họ chịu trách nhiệm'],['cause real harm','gây tác hại thực sự'],['as long as they are decided by independent courts','miễn là do các toà án độc lập quyết định']]},
+
+  {q:'Do you think printed newspapers will disappear?',
+   fw:[['1 · Position',['not completely','rather a niche product']],
+       ['2 · Reason',['if fewer people buy papers','advertisers will spend their money elsewhere']],
+       ['3 · Strongest objection',['some readers still enjoy holding a paper']],
+       ['4 · Conditional close',['provided that they offer something the internet cannot']]],
+   model:'<span class="ht">Not completely,</span> but they will probably become <span class="hg">rather a niche product</span>. Many young people get their news on their phones, and <span class="hg">if fewer people buy papers, advertisers will spend</span> their money elsewhere. <span class="ht">The strongest argument against this is that</span> some readers, especially older ones, still <span class="hv">enjoy holding a paper</span> and reading it slowly. <span class="ht">So</span> printed papers will survive <span class="hg">provided that they offer something the internet cannot</span>, such as long, carefully written articles at the weekend.',
+   vocab:[['rather a niche product','một sản phẩm khá “ngách” (rather a + danh từ: trạng từ chỉ mức độ)'],['if fewer people buy papers, advertisers will spend','nếu ít người mua báo hơn thì nhà quảng cáo sẽ chi tiền (điều kiện loại 1)'],['enjoy holding a paper','thích cầm tờ báo trên tay'],['provided that they offer something the internet cannot','miễn là chúng mang lại điều mà internet không làm được']]},
+
+  {q:'How can people tell whether a news story is reliable?',
+   fw:[['1 · Position',['no perfect method','a few habits help considerably']],
+       ['2 · Reason',['check who published the story','if a claim appears only on one unknown website']],
+       ['3 · Strongest objection',['most people do not have time to check everything']],
+       ['4 · Conditional close',['stories that make you angry','unless you stop and think']]],
+   model:'<span class="ht">There is no perfect method, but</span> a few habits <span class="hg">help considerably</span>. <span class="ht">First,</span> check who published the story and whether <span class="hv">other reliable outlets</span> are reporting it. <span class="hg">If a claim appears only on one unknown website, it is usually best to wait</span>. <span class="ht">The strongest objection is that</span> most people simply do not have time to check everything. <span class="ht">So I think the key is</span> to be especially careful with stories that make you angry, because <span class="hg">unless you stop and think</span>, those are the ones you will share.',
+   vocab:[['help considerably','giúp ích đáng kể (considerably: trạng từ chỉ mức độ)'],['other reliable outlets','các cơ quan báo chí đáng tin cậy khác'],['If a claim appears only on one unknown website, it is usually best to wait','nếu thông tin chỉ xuất hiện trên một trang lạ thì tốt nhất nên chờ (điều kiện loại 0)'],['unless you stop and think','trừ khi bạn dừng lại và suy nghĩ']]}
+ ],
+ extra:['Should social media companies be fined for spreading false news?','Is it the job of schools to teach media literacy?']
+}
+]
+};
+</script>
+<script>
+const WRITING = {
+tasks:[
+{
+ id:'wt1', title:'Writing Task 1',
+ prompt:'The bar chart below shows the average number of hours per day that adult users in the United States spent on digital media, by type of device, in 2008, 2013 and 2018.',
+ instr:'Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.',
+ chart:`<div style="overflow-x:auto;-webkit-overflow-scrolling:touch"><svg viewBox="0 0 720 425" role="img" aria-label="Grouped bar chart of the average number of hours per day that adult users in the United States spent on digital media, by device. 2008: mobile 0.3, desktop or laptop 2.2, other connected devices 0.2. 2013: mobile 2.3, desktop or laptop 2.3, other connected devices 0.3. 2018: mobile 3.6, desktop or laptop 2.0, other connected devices 0.7." style="display:block;width:100%;max-width:720px;min-width:560px;margin:0 auto;height:auto;font-family:var(--f-head)">
+  <style>.b11m{fill:#f06a3f}.b11d{fill:#008f86}.b11o{fill:#6a4ce2}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .b11m{fill:#ec6a3c}:root:not([data-theme="light"]) .b11d{fill:#00a596}:root:not([data-theme="light"]) .b11o{fill:#9180f0}}:root[data-theme="dark"] .b11m{fill:#ec6a3c}:root[data-theme="dark"] .b11d{fill:#00a596}:root[data-theme="dark"] .b11o{fill:#9180f0}</style>
+  <text x="385" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="var(--fg)">Daily hours spent on digital media per adult user, United States</text>
+  <text x="385" y="46" text-anchor="middle" font-size="12" fill="var(--muted)">Average hours per day, by type of device · adults aged 18+, at home and at work</text>
+  <rect x="87.0" y="66" width="12" height="12" rx="3" class="b11m"/><text x="105.0" y="77" font-size="13" fill="var(--fg)">Mobile (smartphones and tablets)</text>
+  <rect x="351.8" y="66" width="12" height="12" rx="3" class="b11d"/><text x="369.8" y="77" font-size="13" fill="var(--fg)">Desktop / laptop</text>
+  <rect x="506.2" y="66" width="12" height="12" rx="3" class="b11o"/><text x="524.2" y="77" font-size="13" fill="var(--fg)">Other connected devices</text>
+  <text x="60" y="354.0" text-anchor="end" font-size="12" fill="var(--muted)">0</text>
+  <line x1="70" y1="290.0" x2="700" y2="290.0" stroke="var(--line)" stroke-width="1"/>
+  <text x="60" y="294.0" text-anchor="end" font-size="12" fill="var(--muted)">1</text>
+  <line x1="70" y1="230.0" x2="700" y2="230.0" stroke="var(--line)" stroke-width="1"/>
+  <text x="60" y="234.0" text-anchor="end" font-size="12" fill="var(--muted)">2</text>
+  <line x1="70" y1="170.0" x2="700" y2="170.0" stroke="var(--line)" stroke-width="1"/>
+  <text x="60" y="174.0" text-anchor="end" font-size="12" fill="var(--muted)">3</text>
+  <line x1="70" y1="110.0" x2="700" y2="110.0" stroke="var(--line)" stroke-width="1"/>
+  <text x="60" y="114.0" text-anchor="end" font-size="12" fill="var(--muted)">4</text>
+  <text x="24" y="230" text-anchor="middle" font-size="12" fill="var(--muted)" transform="rotate(-90 24 230)">Hours per day</text>
+  <path class="b11m" d="M137.0,350 V336.0 Q137.0,332.0 141.0,332.0 H157.0 Q161.0,332.0 161.0,336.0 V350 Z"/>
+  <text x="149.0" y="326.0" text-anchor="middle" font-size="12" font-weight="600" fill="var(--fg)">0.3</text>
+  <path class="b11d" d="M163.0,350 V222.0 Q163.0,218.0 167.0,218.0 H183.0 Q187.0,218.0 187.0,222.0 V350 Z"/>
+  <text x="175.0" y="212.0" text-anchor="middle" font-size="12" font-weight="600" fill="var(--fg)">2.2</text>
+  <path class="b11o" d="M189.0,350 V342.0 Q189.0,338.0 193.0,338.0 H209.0 Q213.0,338.0 213.0,342.0 V350 Z"/>
+  <text x="201.0" y="332.0" text-anchor="middle" font-size="12" font-weight="600" fill="var(--fg)">0.2</text>
+  <text x="175.0" y="372" text-anchor="middle" font-size="13" fill="var(--fg)">2008</text>
+  <path class="b11m" d="M347.0,350 V216.0 Q347.0,212.0 351.0,212.0 H367.0 Q371.0,212.0 371.0,216.0 V350 Z"/>
+  <text x="359.0" y="206.0" text-anchor="middle" font-size="12" font-weight="600" fill="var(--fg)">2.3</text>
+  <path class="b11d" d="M373.0,350 V216.0 Q373.0,212.0 377.0,212.0 H393.0 Q397.0,212.0 397.0,216.0 V350 Z"/>
+  <text x="385.0" y="206.0" text-anchor="middle" font-size="12" font-weight="600" fill="var(--fg)">2.3</text>
+  <path class="b11o" d="M399.0,350 V336.0 Q399.0,332.0 403.0,332.0 H419.0 Q423.0,332.0 423.0,336.0 V350 Z"/>
+  <text x="411.0" y="326.0" text-anchor="middle" font-size="12" font-weight="600" fill="var(--fg)">0.3</text>
+  <text x="385.0" y="372" text-anchor="middle" font-size="13" fill="var(--fg)">2013</text>
+  <path class="b11m" d="M557.0,350 V138.0 Q557.0,134.0 561.0,134.0 H577.0 Q581.0,134.0 581.0,138.0 V350 Z"/>
+  <text x="569.0" y="128.0" text-anchor="middle" font-size="12" font-weight="600" fill="var(--fg)">3.6</text>
+  <path class="b11d" d="M583.0,350 V234.0 Q583.0,230.0 587.0,230.0 H603.0 Q607.0,230.0 607.0,234.0 V350 Z"/>
+  <text x="595.0" y="224.0" text-anchor="middle" font-size="12" font-weight="600" fill="var(--fg)">2.0</text>
+  <path class="b11o" d="M609.0,350 V312.0 Q609.0,308.0 613.0,308.0 H629.0 Q633.0,308.0 633.0,312.0 V350 Z"/>
+  <text x="621.0" y="302.0" text-anchor="middle" font-size="12" font-weight="600" fill="var(--fg)">0.7</text>
+  <text x="595.0" y="372" text-anchor="middle" font-size="13" fill="var(--fg)">2018</text>
+  <line x1="70" y1="350" x2="700" y2="350" stroke="var(--muted)" stroke-width="1"/>
+  <rect x="136.0" y="110" width="26" height="240" fill="none" pointer-events="all"><title>2008 · Mobile (smartphones and tablets): 0.3 hours a day</title></rect>
+  <rect x="162.0" y="110" width="26" height="240" fill="none" pointer-events="all"><title>2008 · Desktop / laptop: 2.2 hours a day</title></rect>
+  <rect x="188.0" y="110" width="26" height="240" fill="none" pointer-events="all"><title>2008 · Other connected devices: 0.2 hours a day</title></rect>
+  <rect x="346.0" y="110" width="26" height="240" fill="none" pointer-events="all"><title>2013 · Mobile (smartphones and tablets): 2.3 hours a day</title></rect>
+  <rect x="372.0" y="110" width="26" height="240" fill="none" pointer-events="all"><title>2013 · Desktop / laptop: 2.3 hours a day</title></rect>
+  <rect x="398.0" y="110" width="26" height="240" fill="none" pointer-events="all"><title>2013 · Other connected devices: 0.3 hours a day</title></rect>
+  <rect x="556.0" y="110" width="26" height="240" fill="none" pointer-events="all"><title>2018 · Mobile (smartphones and tablets): 3.6 hours a day</title></rect>
+  <rect x="582.0" y="110" width="26" height="240" fill="none" pointer-events="all"><title>2018 · Desktop / laptop: 2.0 hours a day</title></rect>
+  <rect x="608.0" y="110" width="26" height="240" fill="none" pointer-events="all"><title>2018 · Other connected devices: 0.7 hours a day</title></rect>
+  <text x="385" y="396" text-anchor="middle" font-size="11" fill="var(--muted)">Source: BOND, Internet Trends 2019, processed by Our World in Data. Mobile = smartphones and tablets;</text>
+  <text x="385" y="411" text-anchor="middle" font-size="11" fill="var(--muted)">other connected devices include game consoles. Figures are hours per day, rounded to one decimal place.</text>
+</svg></div>`,
+ steps:['Read the title, the axis and the legend: the unit is hours per day, and there are three types of device and three years',
+        'Find the main features for the overview: the total rose, mobile devices overtook computers, and other devices stayed the smallest in every year',
+        'Group the details: mobile devices and computers together in Body 1 (mobile catches up in 2013 and overtakes computers by 2018), other devices and the totals in Body 2',
+        'Control the size of each change with an adverb of degree: rose sharply, rose slightly, remained relatively stable, a fairly small amount'],
+ outline:[
+  {p:'Introduction', s:[
+   {fn:'Paraphrase the prompt', k:['the bar chart compares','how many hours a day','broken down by type of device']}
+  ]},
+  {p:'Overview · no details', s:[
+   {fn:'Main trend', k:['rose considerably','grew dramatically and overtook the use of computers']},
+   {fn:'Other features', k:['which remained relatively stable','accounted for the least time in every year']}
+  ]},
+  {p:'Body 1 · mobile devices and computers', s:[
+   {fn:'2008 starting point', k:['only 0.3 hours a day','compared with 2.2 hours']},
+   {fn:'Mobile growth', k:['rose sharply to 2.3 hours','twelve times the 2008 figure']},
+   {fn:'Computers', k:['rose slightly to 2.3 hours','before falling slightly to 2.0 hours']}
+  ]},
+  {p:'Body 2 · other devices and the total', s:[
+   {fn:'Other devices', k:['a fairly small amount of time','more than three times the 2008 level']},
+   {fn:'Total', k:['more than doubled','from 2.7 to 6.3 hours a day']}
+  ]}
+ ],
+ model:'<p><span class="ht">The bar chart compares</span> how many hours a day adult users in the United States spent on digital media in 2008, 2013 and 2018, <span class="ht">broken down by</span> type of device.</p>'
+  +'<p><span class="ht">Overall,</span> the time spent on digital media <span class="hg">rose considerably</span>, <span class="ht">mainly because</span> mobile use <span class="hg">grew dramatically</span> and <span class="hv">overtook</span> the use of computers, <span class="ht">which</span> <span class="hg">remained relatively stable</span>. Other connected devices <span class="hv">accounted for</span> the least time in every year.</p>'
+  +'<p>In 2008, adults spent only 0.3 hours a day on smartphones and tablets, <span class="ht">compared with</span> 2.2 hours on desktop and laptop computers. Over the next five years, mobile use <span class="hg">rose sharply</span> to 2.3 hours, exactly the same as computer use. By 2018, it had reached 3.6 hours, <span class="hv">twelve times the 2008 figure</span> and more than half of the total. Computer use, <span class="ht">meanwhile,</span> <span class="hg">rose slightly</span> to 2.3 hours in 2013 <span class="ht">before</span> <span class="hg">falling slightly</span> to 2.0 hours.</p>'
+  +'<p>Other connected devices, <span class="ht">such as</span> games consoles, accounted for <span class="hg">a fairly small</span> amount of time. The figure <span class="hg">changed very little</span> at first, rising from 0.2 to 0.3 hours, <span class="ht">but</span> it then increased to 0.7 hours in 2018, <span class="hv">more than three times the 2008 level</span>. <span class="ht">As a result,</span> the total time spent on digital media <span class="hv">more than doubled</span>, from 2.7 to 6.3 hours a day.</p>',
+ wc:'205 words'
+},
+{
+ id:'wt2', title:'Writing Task 2',
+ prompt:'Some people think that social media companies should be responsible for removing false information from their platforms.',
+ instr:'To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.',
+ steps:['Decide your position before you write: here, largely agree, but only under two conditions (clear rules and a right to appeal)',
+        'State the conditions in the introduction with provided that, and repeat them in the conclusion with as long as',
+        'Body 1: why platforms are responsible (their own systems spread content); Body 2: why only they can act fast enough, and why labels also help; Body 3: the risk of removing too much, with a real example',
+        'Use conditionals precisely: zero for general truths (when a post attracts attention, it is shown …), first for real possibilities (unless companies use …, false stories will …), second for imagined situations (if firms faced …, they would …)'],
+ outline:[
+  {p:'Introduction', s:[
+   {fn:'Paraphrase the statement', k:['easier than ever for false stories to reach millions of people','should be responsible for removing such content']},
+   {fn:'Position with conditions', k:['I largely agree','provided that the rules are clear']}
+  ]},
+  {p:'Body 1 · platforms are not neutral', s:[
+   {fn:'Main point', k:['platforms are not neutral','when a post attracts attention']},
+   {fn:'Example', k:['a large study of Twitter published in 2018']},
+   {fn:'Link back to the position', k:['it should take some responsibility']}
+  ]},
+  {p:'Body 2 · speed and scale', s:[
+   {fn:'Main point', k:['at the necessary speed and scale']},
+   {fn:'Example', k:['from 29 to 19 per cent']},
+   {fn:'Consequence', k:['unless companies use tools like these']}
+  ]},
+  {p:'Body 3 · the risk of removing too much', s:[
+   {fn:'Concession', k:['this responsibility carries a real risk','they would probably remove anything controversial']},
+   {fn:'Example', k:['network enforcement act','within 24 hours']},
+   {fn:'Solution', k:['define false information narrowly','should be able to appeal']}
+  ]},
+  {p:'Conclusion', s:[
+   {fn:'Restate the position', k:['in conclusion','as long as the rules are precise']}
+  ]}
+ ],
+ model:'<p>Social media has made it easier than ever for false stories to reach millions of people, and some argue that the companies running these platforms should be responsible for removing such content. I <span class="hg">largely</span> agree, <span class="hg">provided that</span> the rules are clear and users can challenge decisions they believe are wrong.</p>'
+  +'<p><span class="ht">The main reason is that</span> platforms are not neutral. Their systems decide which posts people see, and <span class="hg">when a post attracts attention, it is shown</span> to even more users. False stories attract attention <span class="ht">precisely because</span> they are surprising. A large study of Twitter published in 2018, <span class="ht">for example,</span> found that false information <span class="hv">spread significantly faster</span> and further than accurate information. <span class="hg">If a company designs</span> a system that rewards such content, it <span class="hg">should take</span> some responsibility for the results.</p>'
+  +'<p><span class="ht">Moreover,</span> only the platforms themselves can act at the necessary speed and scale. Neither governments nor independent <span class="hv">fact-checkers</span> can examine millions of posts a day. Labels also help: in one study, marking a false headline as “disputed” cut the share of readers who considered it accurate from 29 to 19 per cent. <span class="hg">Unless companies use</span> tools like these, false stories <span class="hg">will continue</span> to spread unchecked.</p>'
+  +'<p><span class="ht">However,</span> this responsibility carries a real risk. <span class="hg">If firms faced</span> heavy fines for every harmful post they missed, they <span class="hg">would probably remove</span> anything controversial simply to be safe. Germany’s 2017 Network Enforcement Act, which targets fake news and hate speech, requires large platforms to remove clearly illegal content within 24 hours or face fines of up to 50 million euros. Critics warn that such short deadlines could lead companies to delete <span class="hv">legitimate</span> posts <span class="hv">as a precaution</span>. <span class="ht">For this reason,</span> the rules should define false information narrowly, and anyone whose post is removed should be able to appeal.</p>'
+  +'<p><span class="ht">In conclusion,</span> I <span class="hg">largely</span> agree that social media companies should be responsible for removing, or at least labelling, false information. <span class="hg">As long as</span> the rules are precise and decisions can be challenged, this responsibility <span class="hg">will do considerably</span> more good than harm.</p>',
+ wc:'331 words'
+}
+],
+
+templates:[
+ {h:'Task 1 · Bar chart · introduction and overview', rows:[
+   ['Introduction','The bar chart compares how many ____ ____ spent on ____ in ____, ____ and ____, broken down by ____.'],
+   ['Overview: main trend','Overall, ____ rose considerably over the period, mainly because of ____.'],
+   ['Overview: change of rank','____ overtook ____ as the most ____, while ____ accounted for the least ____ in every year.'],
+   ['No numbers in the overview','Save the figures for the body paragraphs: the overview names only the biggest changes and the rankings.']]},
+ {h:'Task 1 · Bar chart · the size of each change', rows:[
+   ['Big change','rose sharply · increased considerably · fell dramatically to ____'],
+   ['Small change','rose slightly · fell slightly · changed very little'],
+   ['No real change','remained relatively stable · stayed fairly constant at ____'],
+   ['Multiples','twelve times the 2008 figure · more than three times the ____ level · more than doubled'],
+   ['Comparing','compared with ____ · exactly the same as ____ · more than half of all the ____']]},
+ {h:'Task 2 · Opinion (agree, with conditions)', rows:[
+   ['Position','I largely agree with this view, provided that ____ and ____.'],
+   ['Reason + example','The main reason is that ____. For example, ____.'],
+   ['Concession','However, this ____ carries a real risk. If ____ faced ____, they would probably ____.'],
+   ['Conclusion','In conclusion, I largely agree that ____. As long as ____, this will do considerably more good than harm.']]},
+ {h:'Conditionals, unless and provided that', rows:[
+   ['Zero conditional','If/When + present, present = general truths: When a post attracts attention, it is shown to more users.'],
+   ['First conditional','If + present, will/can/should = real possibilities: If you check the source, you will avoid most false stories.'],
+   ['Second conditional','If + past, would/could = imagined or unlikely situations: If I were an editor, I would check every claim twice.'],
+   ['unless','= if … not: Unless companies act (= if they do not act), false stories will continue to spread.'],
+   ['provided that / as long as','= only if: I will share it provided that (as long as) it comes from a reliable source.'],
+   ['Hedging adverbs of degree','slightly · fairly · relatively · rather · largely · partly · considerably: I largely agree. · It rose slightly.']]}
+]
+};
+</script>
+<script>
+const REVIEW = { items:[
+/* ---------- VOCABULARY 1–25 · from this session's pre-teach lists ---------- */
+{g:'V', q:'Rachel decided to ______ to the Gazette and have the paper delivered.', o:['subscribe','prescribe','describe','inscribe'], a:0, w:'“Subscribe to” = đăng ký mua / đọc dài hạn; “prescribe” = kê đơn; “describe” = mô tả.'},
+{g:'V', q:'Please don’t push the paper through the ______; leave it in the porch.', o:['letterbox','lunchbox','toolbox','jukebox'], a:0, w:'“Letterbox” = khe nhận thư ở cửa nhà.'},
+{g:'V', q:'The ______ editor showed the visitors around the newsroom.', o:['deputy','deputed','dispute','debut'], a:0, w:'“Deputy editor” = phó tổng biên tập.'},
+{g:'V', q:'The sub-editors write the ______ for every story.', o:['headlines','deadlines','hemlines','lifelines'], a:0, w:'“Headline” = tít báo; “deadline” = hạn chót.'},
+{g:'V', q:'If you hear about something happening in your street, send the newsroom a ______.', o:['tip','top','tap','type'], a:0, w:'“Tip” = tin báo, gợi ý đề tài.'},
+{g:'V', q:'When a printed story contains a mistake, a ______ appears on page two the following week.', o:['correction','collection','connection','corruption'], a:0, w:'“Correction” = lời đính chính; “collection” = bộ sưu tập, đợt thu gom.'},
+{g:'V', q:'Before the main survey, the students tested their questions in a ______.', o:['pilot','pillow','pilgrim','pillar'], a:0, w:'“Pilot” = đợt thử nghiệm trước (khảo sát thử).'},
+{g:'V', q:'In the national survey, 39 per cent of teenagers often got news from ______ on social media.', o:['influencers','influences','influenza','inflation'], a:0, w:'“Influencer” = người có ảnh hưởng trên mạng; “influence” = sự ảnh hưởng (không phải người).'},
+{g:'V', q:'The Moon story turned out to be a ______: none of it was true.', o:['hoax','hoarse','hose','hoe'], a:0, w:'“Hoax” = trò lừa bịp, chuyện bịa đặt.'},
+{g:'V', q:'The students rated lists of sixty ______ statements, some true and some false.', o:['plausible','playable','pleasurable','payable'], a:0, w:'“Plausible” = nghe có vẻ hợp lý, đáng tin.'},
+{g:'V', q:'Automated accounts, or ______, spread true and false news at the same rate.', o:['bots','bolts','boots','bats'], a:0, w:'“Bot” = tài khoản tự động do máy điều khiển.'},
+{g:'V', q:'The War of the Worlds was a radio ______, not real news.', o:['broadcast','breakfast','broadband','broadside'], a:0, w:'“Broadcast” = chương trình phát sóng.'},
+{g:'V', q:'Historians believe that the size of the panic was greatly ______.', o:['exaggerated','exasperated','examined','exacted'], a:0, w:'“Exaggerate” = phóng đại; “exasperate” = làm bực tức.'},
+{g:'V', q:'The Associated Press is a news ______ that supplies stories to newspapers.', o:['agency','urgency','legacy','agenda'], a:0, w:'“News agency” = hãng thông tấn.'},
+{g:'V', q:'Scare headlines and endless stories about crime made the yellow press very ______.', o:['sensational','sensitive','sensible','sensory'], a:0, w:'“Sensational” = giật gân; “sensitive” = nhạy cảm; “sensible” = hợp lý.'},
+{g:'V', q:'A claim that nobody has checked is ______.', o:['unverified','universal','unvarnished','unversed'], a:0, w:'“Unverified” = chưa được kiểm chứng.'},
+{g:'V', q:'Headlines that exploit a curiosity ______ make readers want to click.', o:['gap','gas','gag','gaze'], a:0, w:'“Curiosity gap” = khoảng trống tò mò.'},
+{g:'V', q:'In 2023, only 14 per cent of Republicans had a great deal or a fair amount of ______ in the media.', o:['confidence','conference','coincidence','consequence'], a:0, w:'“Confidence in” = sự tin tưởng vào; “conference” = hội nghị.'},
+{g:'V', q:'The football study of 1954 was an early ______ of the hostile media effect.', o:['forerunner','foreigner','forehead','forefinger'], a:0, w:'“Forerunner” = tiền thân, cái đi trước.'},
+{g:'V', q:'Other researchers have failed to ______ the sleeper effect in their own experiments.', o:['reproduce','reprimand','repaint','repay'], a:0, w:'“Reproduce” (một kết quả nghiên cứu) = làm lại thí nghiệm và thu được cùng kết quả.'},
+{g:'V', q:'If something important happens, I get a ______ on my phone.', o:['notification','nationality','notation','negotiation'], a:0, w:'“Notification” = thông báo (trên điện thoại).'},
+{g:'V', q:'Twelve boys and their coach were ______ in a flooded cave.', o:['trapped','tapped','wrapped','strapped'], a:0, w:'“Trapped” = bị mắc kẹt.'},
+{g:'V', q:'Journalists should question politicians and hold them to ______.', o:['account','count','amount','accent'], a:0, w:'“Hold someone to account” = buộc ai chịu trách nhiệm.'},
+{g:'V', q:'Mobile devices ______ computers as the most used type of device.', o:['overtook','overlooked','overtaxed','overturned'], a:0, w:'“Overtake” (quá khứ: overtook) = vượt qua; “overlook” = bỏ sót, nhìn ra.'},
+{g:'V', q:'Anyone whose post is removed should be able to ______ against the decision.', o:['appeal','appear','apply','applaud'], a:0, w:'“Appeal against a decision” = khiếu nại, kháng nghị một quyết định.'},
+
+/* ---------- GRAMMAR 26–50 · conditionals 0, 1, 2 · unless · provided that / as long as · adverbs of degree ---------- */
+{g:'G', q:'If you heat ice, it ______.', o:['melts','melted','would melt','has melted'], a:0, w:'Loại 0 (sự thật chung): If + hiện tại đơn, hiện tại đơn.'},
+{g:'G', q:'When a post gets a lot of likes, the app ______ it to more people.', o:['shows','showed','would show','will have shown'], a:0, w:'Loại 0 với when: điều luôn xảy ra → hiện tại đơn ở cả hai vế.'},
+{g:'G', q:'Water ______ at 100°C if you heat it at sea level.', o:['boils','boiled','would boil','is boiling'], a:0, w:'Sự thật khoa học → hiện tại đơn (loại 0), không dùng hiện tại tiếp diễn.'},
+{g:'G', q:'If it ______ tomorrow, the match will be cancelled.', o:['rains','will rain','rained','would rain'], a:0, w:'Loại 1: If + hiện tại đơn, will + V. Không dùng will trong mệnh đề if.'},
+{g:'G', q:'If you check the source first, you ______ most false stories.', o:['will avoid','avoided','would have avoided','avoiding'], a:0, w:'Loại 1 (khả năng có thật ở tương lai): If + hiện tại đơn, will + V.'},
+{g:'G', q:'I will share the story provided that it ______ from a reliable source.', o:['comes','will come','would come','came'], a:0, w:'Sau provided that (= chỉ khi) dùng hiện tại đơn để nói về tương lai, giống mệnh đề if loại 1.'},
+{g:'G', q:'If we don’t leave now, we ______ the train.', o:['will miss','would miss','missed','had missed'], a:0, w:'Loại 1: If + hiện tại đơn (don’t leave), will + V.'},
+{g:'G', q:'If I ______ more free time, I would read a newspaper every day.', o:['had','have','will have','would have'], a:0, w:'Loại 2 (giả định ở hiện tại): If + quá khứ đơn, would + V.'},
+{g:'G', q:'If I were a journalist, I ______ every claim twice.', o:['would check','will check','check','checked'], a:0, w:'Loại 2: If + were / quá khứ đơn, would + V.'},
+{g:'G', q:'If I ______ you, I wouldn’t share that article.', o:['were','am','will be','be'], a:0, w:'“If I were you” = nếu tôi là bạn (lời khuyên, loại 2).'},
+{g:'G', q:'What ______ you do if you found a wallet in the street?', o:['would','will','do','did'], a:0, w:'Mệnh đề if ở quá khứ (found) → vế chính dùng would (loại 2).'},
+{g:'G', q:'If fewer people ______ newspapers, many local papers would close.', o:['bought','buy','will buy','would buy'], a:0, w:'Vế chính có would close → mệnh đề if dùng quá khứ đơn (loại 2).'},
+{g:'G', q:'If governments controlled the news, people ______ trust it even less.', o:['would','will','do','are'], a:0, w:'Mệnh đề if ở quá khứ (controlled) → vế chính dùng would (loại 2).'},
+{g:'G', q:'______ you stop and think, you may share a false story.', o:['Unless','If','Provided that','As long as'], a:0, w:'Unless = if … not: nếu không dừng lại suy nghĩ thì có thể chia sẻ tin giả.'},
+{g:'G', q:'Unless the rules ______ clear, companies will remove too much.', o:['are','are not','will be','would be'], a:0, w:'Unless đã mang nghĩa phủ định → động từ sau nó ở dạng khẳng định, và không dùng will.'},
+{g:'G', q:'I won’t believe it unless I ______ it on a news website as well.', o:['see','don’t see','will see','saw'], a:0, w:'Unless + hiện tại đơn khẳng định (= if I don’t see it…).'},
+{g:'G', q:'“Unless you hurry, you’ll be late” means:', o:['If you don’t hurry, you’ll be late.','If you hurry, you’ll be late.','Even if you hurry, you’ll be late.','You’ll be late because you hurry.'], a:0, w:'Unless = if … not.'},
+{g:'G', q:'You can borrow my laptop ______ you bring it back by Friday.', o:['as long as','unless','even if','in case'], a:0, w:'As long as = miễn là, chỉ khi.'},
+{g:'G', q:'“I’ll lend you the money provided that you pay it back next week” means:', o:['I’ll lend it only if you pay it back next week.','I’ll lend it even if you don’t pay it back.','I won’t lend it if you pay it back.','I’ll lend it because you paid it back.'], a:0, w:'Provided that = chỉ khi, với điều kiện là.'},
+{g:'G', q:'The price of the paper rose ______ this year, from £1.00 to £1.05.', o:['slightly','sharply','enormously','dramatically'], a:0, w:'Tăng 5 xu là thay đổi nhỏ → slightly.'},
+{g:'G', q:'Mobile use rose ______, from 0.3 to 3.6 hours a day.', o:['dramatically','slightly','marginally','a little'], a:0, w:'Tăng gấp 12 lần là thay đổi rất lớn → dramatically.'},
+{g:'G', q:'Computer use remained ______ stable, between 2.0 and 2.3 hours a day.', o:['relatively','relative','relation','relate'], a:0, w:'Trạng từ (relatively) bổ nghĩa cho tính từ (stable).'},
+{g:'G', q:'It was ______ a surprise to see so many people at the meeting.', o:['rather','fairly','very','too'], a:0, w:'Rather có thể đứng trước a/an + danh từ (rather a surprise); fairly, very và too thì không.'},
+{g:'G', q:'The answer is only ______ correct: the first part is right, but the second part is wrong.', o:['partly','fully','totally','perfectly'], a:0, w:'Partly = một phần.'},
+{g:'G', q:'The new phone is ______ more expensive than the old one: it costs twice as much.', o:['considerably','slightly','fairly','quite'], a:0, w:'Trước so sánh hơn dùng considerably / much / far / slightly, không dùng fairly / quite; “gấp đôi” là chênh lệch lớn → considerably.'}
+]};
+/* ---------- band 6+ criteria (official IELTS band descriptors, updated May 2023) ---------- */
+const CRIT_SRC = 'Trích nguyên văn từ IELTS Writing / Speaking Band Descriptors (bản cập nhật 05/2023, ielts.org). Phần tiếng Việt là giải thích của giáo viên, không phải bản dịch chính thức.';
+const CRIT = {
+ wt1:[
+  {c:'Task Achievement', b6:'Key features which are selected are covered and adequately highlighted. A relevant overview is attempted. Information is appropriately selected and supported using figures/data.',
+   b7:'It presents a clear overview, the data are appropriately categorised, and main trends or differences are identified.',
+   vi:'Phải có đoạn overview (không số liệu) nêu đặc điểm chính. Với biểu đồ cột qua nhiều năm, overview nói xu hướng chung và thay đổi thứ hạng quan trọng nhất (ở đây thiết bị di động vượt máy tính); thân bài chọn số liệu tiêu biểu để so sánh, không đọc lần lượt từng cột. Overview sai sự thật hoặc phép so sánh sai (vd. viết “three times” khi chỉ gấp đôi) đều làm mất điểm.',
+   m:'Overview nêu ba đặc điểm chính và không có số liệu: tổng thời gian tăng đáng kể; thiết bị di động vượt máy tính thành loại được dùng nhiều nhất; máy tính tương đối ổn định và thiết bị khác luôn thấp nhất. Thân bài 1 so sánh di động với máy tính (0,3 → 2,3 → 3,6 giờ so với 2,2 → 2,3 → 2,0 giờ); thân bài 2 nói về thiết bị khác (0,2 → 0,3 → 0,7 giờ) và tổng thời gian (2,7 → 6,3 giờ, tức hơn gấp đôi). Mọi phép tính đều khớp biểu đồ: 3,6 gấp 12 lần 0,3; 0,7 hơn ba lần 0,2; 3,6 trên 6,3 là hơn một nửa. Bài mẫu không đoán nguyên nhân (vd. không giải thích vì sao người ta dùng điện thoại nhiều hơn).'},
+  {c:'Coherence & Cohesion', b6:'Information and ideas are generally arranged coherently and there is a clear overall progression. Cohesive devices are used to some good effect but cohesion within and/or between sentences may be faulty or mechanical due to misuse, overuse or omission.',
+   b7:'Information and ideas are logically organised and there is a clear progression throughout the response. A few lapses may occur. A range of cohesive devices including reference and substitution is used flexibly but with some inaccuracies or some over/under use.',
+   vi:'Chia đoạn rõ ràng, từ nối đúng chỗ, không nhồi. Band 7 cần thêm phép quy chiếu/thay thế (this figure, it, its) thay vì lặp lại danh từ.',
+   m:'4 đoạn: mở bài · overview · di động và máy tính · thiết bị khác và tổng. Từ nối: mainly because (lý do), compared with, meanwhile, but (so sánh, đối lập), before (thời gian), As a result (kết quả); mệnh đề quan hệ “which remained relatively stable” nối hai ý trong overview. Quy chiếu: “it had reached” (it = mức dùng thiết bị di động), “The figure” thay vì lặp lại danh từ.'},
+  {c:'Lexical Resource', b6:'The resource is generally adequate and appropriate for the task. The meaning is generally clear in spite of a rather restricted range or a lack of precision in word choice.',
+   b7:'The resource is sufficient to allow some flexibility and precision. There is some ability to use less common and/or idiomatic items. An awareness of style and collocation is evident, though inappropriacies occur.',
+   vi:'Từ vựng đủ để mô tả xu hướng, nghĩa rõ. Muốn lên 7 cần chọn đúng mức độ của thay đổi (rose sharply ≠ rose slightly), dùng cụm so sánh chính xác (twelve times the 2008 figure, more than doubled) và đổi cách diễn đạt thay vì lặp “increased… increased…”.',
+   m:'Từ vựng số liệu chính xác: overtook, accounted for, twelve times the 2008 figure, more than three times the 2008 level, more than doubled (tô vàng); thêm: broken down by, grew dramatically, exactly the same as, more than half of the total.'},
+  {c:'Grammatical Range & Accuracy', b6:'A mix of simple and complex sentence forms is used but flexibility is limited. Examples of more complex structures are not marked by the same level of accuracy as in simple structures.',
+   b7:'A variety of complex structures is used with some flexibility and accuracy. Grammar and punctuation are generally well controlled, and error-free sentences are frequent.',
+   vi:'Phải có cả câu đơn và câu phức. Band 6 vẫn có lỗi ở câu phức; band 7 phần lớn câu không lỗi. Bài này luyện trạng từ chỉ mức độ để nói thay đổi lớn hay nhỏ (rose sharply, rose slightly, remained relatively stable) và quá khứ hoàn thành với by (By 2018, it had reached…).',
+   m:'Trạng từ chỉ mức độ đi với động từ và tính từ để cho biết thay đổi lớn hay nhỏ (tô xanh): rose considerably, grew dramatically, rose sharply, rose slightly, falling slightly, remained relatively stable, a fairly small amount, changed very little. Quá khứ đơn cho các năm đã qua; quá khứ hoàn thành với by (By 2018, it had reached…).'}
+ ],
+ wt2:[
+  {c:'Task Response', b6:'The main parts of the prompt are addressed (though some may be more fully covered than others). A position is presented that is directly relevant to the prompt, although the conclusions drawn may be unclear, unjustified or repetitive. Main ideas are relevant, but some may be insufficiently developed or may lack clarity.',
+   b7:'The main parts of the prompt are appropriately addressed. A clear and developed position is presented. Main ideas are extended and supported but there may be a tendency to over-generalise or there may be a lack of focus and precision in supporting ideas/material.',
+   vi:'Đề “To what extent do you agree or disagree?” cần MỘT lập trường rõ ràng (đồng ý, không đồng ý, hoặc đồng ý một phần / có điều kiện), nêu ở mở bài, giữ nhất quán ở thân bài và nhắc lại ở kết bài. Nếu đồng ý có điều kiện, phải nói rõ điều kiện là gì và giải thích vì sao cần điều kiện đó. Mỗi ý chính cần được giải thích + ví dụ.',
+   m:'Lập trường rõ ngay ở mở bài (phần lớn đồng ý, kèm hai điều kiện: quy định rõ ràng và người dùng được khiếu nại) và nhắc lại ở kết bài. Đoạn thân 1: nền tảng không trung lập + nghiên cứu Twitter năm 2018 (tin sai lan nhanh hơn và xa hơn tin chính xác). Đoạn thân 2: chỉ nền tảng mới đủ tốc độ và quy mô; gắn nhãn cũng có tác dụng + nghiên cứu nhãn “disputed” (29% → 19%). Đoạn thân 3: nhượng bộ — nguy cơ xoá quá tay + luật NetzDG của Đức (2017; nền tảng lớn phải gỡ nội dung rõ ràng là phạm pháp trong 24 giờ; phạt tới 50 triệu euro; bị chỉ trích là có thể khiến các công ty xoá cả bài hợp pháp). Các ví dụ đều có thật và khớp với bài nghe Part 4.'},
+  {c:'Coherence & Cohesion', b6:'Information and ideas are generally arranged coherently and there is a clear overall progression. Cohesive devices are used to some good effect but cohesion within and/or between sentences may be faulty or mechanical due to misuse, overuse or omission. Paragraphing may not always be logical and/or the central topic may not always be clear.',
+   b7:'Information and ideas are logically organised and there is a clear progression throughout the response. A range of cohesive devices including reference and substitution is used flexibly but with some inaccuracies or some over/under use. Paragraphing is generally used effectively to support overall coherence, and the sequencing of ideas within a paragraph is generally logical.',
+   vi:'Mỗi đoạn một ý trung tâm, câu chủ đề ở đầu đoạn; từ nối dùng tự nhiên, không máy móc.',
+   m:'Câu chủ đề mở mỗi đoạn: “The main reason is that…”, “Moreover,…”, “However, this responsibility carries a real risk.”, “In conclusion,…” (tô xanh dương). Từ nối: precisely because, for example, Neither… nor, For this reason.'},
+  {c:'Lexical Resource', b6:'The resource is generally adequate and appropriate for the task. The meaning is generally clear in spite of a rather restricted range or a lack of precision in word choice.',
+   b7:'The resource is sufficient to allow some flexibility and precision. There is some ability to use less common and/or idiomatic items. An awareness of style and collocation is evident, though inappropriacies occur.',
+   vi:'Dùng từ đúng chủ đề, đúng văn phong học thuật.',
+   m:'spread significantly faster, fact-checkers, legitimate, as a precaution (tô vàng); thêm: platforms are not neutral, at the necessary speed and scale, spread unchecked, define false information narrowly, appeal, more good than harm.'},
+  {c:'Grammatical Range & Accuracy', b6:'A mix of simple and complex sentence forms is used but flexibility is limited. Examples of more complex structures are not marked by the same level of accuracy as in simple structures.',
+   b7:'A variety of complex structures is used with some flexibility and accuracy. Grammar and punctuation are generally well controlled, and error-free sentences are frequent.',
+   vi:'Kết hợp câu đơn với câu phức; ưu tiên câu phức mà bạn viết đúng được.',
+   m:'Câu điều kiện và từ chỉ điều kiện (tô xanh): loại 0 (when a post attracts attention, it is shown…), loại 1 (If a company designs…, it should take…; Unless companies use…, false stories will continue…), loại 2 (If firms faced…, they would probably remove…); provided that, as long as (= chỉ khi); trạng từ chỉ mức độ để rào đón: largely, considerably.'}
+ ],
+ speaking:[
+  {c:'Fluency & Coherence', b6:'Able to keep going and demonstrates a willingness to produce long turns. Coherence may be lost at times as a result of hesitation, repetition and/or self-correction. Uses a range of spoken discourse markers, connectives and cohesive features though not always appropriately.',
+   b7:'Able to keep going and readily produce long turns without noticeable effort. Some hesitation, repetition and/or self-correction may occur, often mid-sentence and indicate problems with accessing appropriate language. However, these will not affect coherence. Flexible use of spoken discourse markers, connectives and cohesive features.',
+   vi:'Nói dài, không dừng ở một câu. Dùng từ nối khi nói (I’d say, That said, On top of that, So…).'},
+  {c:'Lexical Resource', b6:'Resource sufficient to discuss topics at length. Vocabulary use may be inappropriate but meaning is clear. Generally able to paraphrase successfully.',
+   b7:'Resource flexibly used to discuss a variety of topics. Some ability to use less common and idiomatic items and an awareness of style and collocation is evident though inappropriacies occur. Effective use of paraphrase as required.',
+   vi:'Đủ từ để nói lâu về chủ đề; không lặp lại từ trong câu hỏi mà diễn đạt lại.'},
+  {c:'Grammatical Range & Accuracy', b6:'Produces a mix of short and complex sentence forms and a variety of structures with limited flexibility. Though errors frequently occur in complex structures, these rarely impede communication.',
+   b7:'A range of structures flexibly used. Error-free sentences are frequent. Both simple and complex sentences are used effectively despite some errors. A few basic errors persist.',
+   vi:'Trộn câu ngắn với câu phức: câu điều kiện, mệnh đề quan hệ, bị động, so sánh.'},
+  {c:'Pronunciation', b6:'Uses a range of phonological features, but control is variable. Chunking is generally appropriate, but rhythm may be affected by a lack of stress-timing and/or a rapid speech rate. Some effective use of intonation and stress, but this is not sustained. Can generally be understood throughout without much effort.',
+   b7:'Displays all the positive features of band 6, and some, but not all, of the positive features of band 8.',
+   vi:'Ngắt cụm từ hợp lý, nhấn trọng âm từ khoá, người nghe hiểu mà không phải cố. Hãy đọc to câu mẫu theo từng cụm (chunk).'}
+ ]
+};
+const SPK_WHERE = {
+ sp1:'Part 1: trả lời 2–4 câu — ý chính, lý do, một chi tiết cụ thể. Đây là phần thể hiện “keep going” (Fluency) ngay từ đầu.',
+ sp2:'Part 2: nói đủ 2 phút theo các gợi ý trên thẻ, dùng câu điều kiện và trạng từ chỉ mức độ tự nhiên (I remember being fairly sure, rather rare, If I were in a situation like that, I would…), kết bằng lý do vì sao mình còn nhớ — thể hiện “long turns” và nhiều cấu trúc ngữ pháp.',
+ sp3:'Part 3: 4 bước — quan điểm · giải thích + ví dụ cụ thể · phản biện · kết có điều kiện. Câu mẫu khoảng 70–90 từ: đủ dài để thể hiện “discuss topics at length” (band 6). Lưu ý: điểm Speaking là trung bình của cả 3 phần.'
+};
+function critTable(rows, withModel){
+  return `<div class="tablewrap"><table class="crit"><thead><tr><th style="width:150px">Tiêu chí</th><th>Band 6 · official</th><th>Band 7 · official</th><th style="width:26%">Nghĩa là gì${withModel?' · bài mẫu làm thế nào':''}</th></tr></thead>
+   <tbody>${rows.map(r=>`<tr><td><b>${esc(r.c)}</b></td><td class="q6">“${esc(r.b6)}”</td><td class="q7">“${esc(r.b7)}”</td>
+   <td>${esc(r.vi)}${withModel&&r.m?`<div class="cm"><b>Trong bài mẫu:</b> ${esc(r.m)}</div>`:''}</td></tr>`).join('')}</tbody></table></div>
+   <p class="ex">${CRIT_SRC} Một bài chỉ được chấm band 6 khi đáp ứng <b>đầy đủ</b> các đặc điểm tích cực của band 6 (“A script must fully fit the positive features of the descriptor at a particular level”).</p>`;
+}
+function critBox(key, title, withModel){
+  return `<details class="box critbox"><summary>🎯 ${title}</summary>${critTable(CRIT[key], withModel)}</details>`;
+}
+/* Listening & Academic Reading: ielts.org “IELTS scoring in detail” gives average raw marks out of 40:
+   band 6 ≈ 23/40, band 7 ≈ 30/40 (varies slightly by test version). Scaled to one part/passage. */
+function targetChip(n){
+  const b6=Math.round(n*23/40), b7=Math.round(n*30/40);
+  return `<span class="target" title="Quy đổi theo tỉ lệ từ bảng điểm chính thức của ielts.org: band 6 ≈ 23/40, band 7 ≈ 30/40 (thay đổi nhẹ theo từng đề).">🎯 Band 6 ≈ ${b6}/${n} · Band 7 ≈ ${b7}/${n}</span>`;
+}
+</script>
+<script>
+/* =========================== TABS =========================== */
+const TABS=[
+ {id:'listening',ic:'🎧',label:'Listening',sub:'4 parts · 40 questions'},
+ {id:'reading',  ic:'📖',label:'Reading',  sub:'3 passages · 40 questions'},
+ {id:'writing',  ic:'✍️',label:'Writing',  sub:'Task 1 + Task 2'},
+ {id:'speaking', ic:'🗣',label:'Speaking', sub:'Parts 1 · 2 · 3'},
+ {id:'review',   ic:'🧠',label:'Review',   sub:'50 questions'}
+];
+$('#tabbar').innerHTML = TABS.map((t,i)=>`<button class="tab" role="tab" data-t="${t.id}" aria-selected="${i===0}">
+  <span class="dot">${t.ic}</span><span>${t.label}<br><span style="font-size:12px;opacity:.75;font-weight:500">${t.sub}</span></span></button>`).join('');
+$('#tabbar').addEventListener('click',e=>{
+  const b=e.target.closest('.tab'); if(!b)return;
+  $$('.tab').forEach(x=>x.setAttribute('aria-selected', x===b));
+  TABS.forEach(t=>$('#pane-'+t.id).hidden = t.id!==b.dataset.t);
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+/* ==================== first-level sub-tab shell ==================== */
+function shell(paneId, title, lead, items){
+  const pane=$('#pane-'+paneId);
+  pane.innerHTML = `<div><h2>${title}</h2><p class="lead">${lead}</p></div>
+    <div class="subtabs" id="st-${paneId}">${items.map((s,i)=>`<button type="button" data-s="${i}" aria-pressed="${i===0}">${s.tab}</button>`).join('')}</div>
+    ${items.map((s,i)=>`<div class="stack" data-sp="${i}" ${i?'hidden':''}>${s.html}</div>`).join('')}`;
+  $('#st-'+paneId).addEventListener('click',e=>{
+    const b=e.target.closest('button'); if(!b)return;
+    $$('#st-'+paneId+' button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    $$('[data-sp]',pane).forEach(x=>x.hidden = x.dataset.sp!==b.dataset.s);
+    pane.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  return pane;
+}
+const bullets = a => `<div class="bl">${a.map(x=>`<div>${x}</div>`).join('')}</div>`;
+function framework(fw){
+  return `<div class="fw">${fw.map(r=>`<div class="fwr">
+    <div class="fwm"><b></b>${esc(r[0])}</div>
+    <div class="kw">${r[1].map(k=>`<span>${esc(k)}</span>`).join('')}</div></div>`).join('')}</div>`;
+}
+
+/* =========================== LISTENING =========================== */
+(function(){
+  const subs=[];
+  LISTENING.parts.forEach((p,pi)=>{
+    const {html:qs,n} = renderGroups(p.groups, p.id);
+    const from=p.groups[0].from, to=from+n-1;
+    subs.push({tab:`Part ${pi+1}`, html:`
+      <div class="box">
+        <h3>🎧 ${esc(p.title)}</h3>
+        <p class="lead">${esc(p.blurb)}</p>
+      </div>
+      <div class="audiobar">${audioSlot(p.id)}</div>
+      ${steps(p.id,[
+        {tab:'Vocabulary', html: preteach(PRE[p.id], p.id)},
+        {tab:`Listening test · Q${from}–${to}`, html:`
+          <div class="qpanel" id="pan-${p.id}">
+            <div class="exheader"><h4>Questions ${from}–${to}</h4>${targetChip(n)}<span class="score" data-score></span></div>
+            ${qs}
+            <div class="row"><button class="btn sun" data-submit type="button">✅ Submit &amp; show answers</button>
+              <button class="btn ghost" data-reset-test type="button">Reset</button></div>
+          </div>`},
+        {tab:'🔒 Transcript', html:`
+          <div id="src-${p.id}" class="passage flow">
+            <div data-locked class="locked"><div style="font-size:34px">🔒</div>
+              <b>Transcript locked</b><p>It opens as soon as you submit the ${n} questions in step 2.</p></div>
+            <div data-afterlock hidden>
+              <h3>Transcript · ${esc(p.title)}</h3>
+              <div class="tscript">${p.transcript.map(l=>`<p>${l.s?`<span class="spk">${esc(l.s)}:</span>`:''}${esc(l.t)}</p>`).join('')}</div>
+            </div>
+          </div>`}
+      ])}`});
+  });
+  const pane = shell('listening','🎧 Listening · 4 parts · 40 questions',
+    'Each part runs in three steps: learn the words, sit the test, then open the transcript. The audio player stays at the top of the part.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  LISTENING.parts.forEach(p=> wireTest($('#pan-'+p.id), '#src-'+p.id, `.steps[data-steps="${p.id}"] button[data-k="2"]`) );
+})();
+
+/* =========================== READING =========================== */
+(function(){
+  const subs=[];
+  READING.passages.forEach((p,pi)=>{
+    const {html:qs,n} = renderGroups(p.groups, p.id);
+    const from=p.groups[0].from, to=from+n-1;
+    subs.push({tab:`Passage ${pi+1}`, html:`
+      <div class="box"><h3>📖 ${esc(p.title)}</h3></div>
+      ${steps(p.id,[
+        {tab:'Vocabulary', html: preteach(PRE[p.id], p.id)},
+        {tab:`Reading test · Q${from}–${to}`, html:`
+          <div class="split">
+            <div class="passage" id="src-${p.id}">
+              <h3>${esc(p.title)}</h3>
+              <div class="ptxt">${p.paras.map(x=>`<p><span class="pl">${x.l}</span>${esc(x.t)}</p>`).join('')}</div>
+              <p class="srcnote"><b>Source</b> ${p.source}</p>
+            </div>
+            <div class="qpanel" id="pan-${p.id}">
+              <div class="exheader"><h4>Questions ${from}–${to}</h4>${targetChip(n)}<span class="score" data-score></span></div>
+              ${qs}
+              <div class="row"><button class="btn sun" data-submit type="button">✅ Submit &amp; show answers</button>
+                <button class="btn ghost" data-reset-test type="button">Reset</button></div>
+            </div>
+          </div>`}
+      ])}`});
+  });
+  const pane = shell('reading','📖 Reading · 3 passages · 40 questions',
+    'Two steps per passage: learn the words, then sit the test with the text beside the questions. Submitting shows the answers, the Vietnamese explanation and a 🔎 button that highlights the supporting line.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  READING.passages.forEach(p=> wireTest($('#pan-'+p.id), '#src-'+p.id) );
+})();
+
+/* =========================== WRITING =========================== */
+(function(){
+  const subs=[];
+  WRITING.tasks.forEach(t=>{
+    subs.push({tab:t.title, html:`
+      ${steps(t.id,[
+        {tab:'Vocabulary', html: preteach(PRE[t.id], t.id)},
+        {tab:'Question', html:`
+          <div class="box">
+            <h3>✍️ ${esc(t.title)}</h3>
+            <div class="prompt">${esc(t.prompt)}<b>${esc(t.instr)}</b></div>
+            ${t.chart?`<div class="chartbox">${t.chart}</div>`:''}
+            ${t.table?`<div class="tablewrap"><table class="datatable"><thead><tr>${t.table.head.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead>
+              <tbody>${t.table.rows.map(r=>`<tr>${r.map((c,i)=>`<td${i?' style="text-align:center;font-weight:600"':''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+              <p class="ex" style="text-align:center">${esc(t.table.note)}</p>`:''}
+            <h4>Four steps</h4>
+            ${bullets(t.steps.map(esc))}
+          </div>
+          ${critBox(t.id, 'Tiêu chí chấm band 6+ cho '+t.title+' (bấm để mở)', false)}`},
+        {tab:'Outline', html:`
+          <div class="box blurbox" data-blur>
+            <div class="cover">👁 Outline hidden<br><span style="font-weight:500;color:var(--muted)">Write your own outline first, then open this one</span></div>
+            <h3>Outline · sentence by sentence</h3>
+            <p class="lead">One row per sentence of the model: what that sentence has to do, and the keywords it is built from.</p>
+            <div class="tablewrap"><table><thead><tr><th style="width:150px">Paragraph</th><th style="width:230px">Sentence · its job</th><th style="width:130px">Your keywords</th><th>Keywords in the model</th></tr></thead>
+            <tbody>${t.outline.map(o=>o.s.map((sn,i)=>`<tr>
+              ${i===0?`<td rowspan="${o.s.length}" style="border-right:1px solid var(--line)"><b>${esc(o.p)}</b></td>`:''}
+              <td><span class="snum">${i+1}</span>${esc(sn.fn)}</td><td></td>
+              <td style="color:var(--ok)">${bullets(sn.k.map(k=>`<span style="font-weight:600">${esc(k)}</span>`))}</td></tr>`).join('')).join('')}</tbody></table></div>
+          </div>`},
+        {tab:'Model answer', html:`
+          <div class="box blurbox" data-blur>
+            <div class="cover">📄 Model answer hidden<br><span style="font-weight:500;color:var(--muted)">Open it only after you have finished writing</span></div>
+            <div class="exheader"><h3>Model answer · ${esc(t.wc)}</h3></div>
+            ${LEGEND}
+            <div class="mdl">${t.model}</div>
+          </div>
+          ${critBox(t.id, 'Vì sao bài mẫu đạt band 6+ · đối chiếu từng tiêu chí', true)}`}
+      ])}`});
+  });
+  subs.push({tab:'🧩 Sentence templates', html:`
+    <div class="box"><h3>Frames that work on any prompt</h3>
+      <p class="lead">Learn the frame, change the content in the gaps. Underlined words stay as they are.</p></div>
+    ${WRITING.templates.map(t=>`<div class="box"><h4>${esc(t.h)}</h4>
+      <div class="tablewrap"><table><tbody>${t.rows.map(r=>`<tr><td style="width:200px"><b>${esc(r[0])}</b></td><td class="ex" style="font-style:normal;color:var(--fg)">${r[1]}</td></tr>`).join('')}</tbody></table></div></div>`).join('')}`});
+
+  const pane = shell('writing','✍️ Writing · Task 1 + Task 2',
+    'Four steps per task: words, question, outline, model answer. The outline and the model stay blurred until you open them, and the model is colour-coded by vocabulary, grammar and sentence frame.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  $$('[data-blur]',pane).forEach(b=> $('.cover',b).onclick=()=>b.classList.add('open') );
+  wireLegend(pane);
+})();
+
+/* =========================== SPEAKING =========================== */
+(function(){
+  const qHead = (it,i)=>`<div class="box">
+      <h4>${i!=null?`${i}. `:''}${esc(it.q)}</h4>
+      <div><span class="sub">Framework · choose the words you want</span>${framework(it.fw)}</div>
+    </div>`;
+  const qModel = (it,i)=>`<div class="box">
+      ${i!=null?`<h4>${i}. ${esc(it.q)}</h4>`:''}
+      <div class="blurbox" data-blur><div class="cover">🗣 Say your own answer first, then open the model</div>
+        ${LEGEND}
+        <div class="mdl" style="margin-top:10px">${it.model}</div>
+        <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th style="width:44%">Word / phrase in the model</th><th>Vietnamese meaning</th></tr></thead>
+          <tbody>${it.vocab.map(v=>`<tr><td class="word">${esc(v[0])}</td><td><span class="vn">${esc(v[1])}</span></td></tr>`).join('')}</tbody></table></div>
+      </div></div>`;
+  const both = (it,i)=>`<div class="box">
+      <h4>${i!=null?`${i}. `:''}${esc(it.q)}</h4>
+      <div><span class="sub">Framework · choose the words you want</span>${framework(it.fw)}</div>
+      <div class="blurbox" data-blur><div class="cover">🗣 Say your own answer first, then open the model</div>
+        ${LEGEND}
+        <div class="mdl" style="margin-top:10px">${it.model}</div>
+        <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th style="width:44%">Word / phrase in the model</th><th>Vietnamese meaning</th></tr></thead>
+          <tbody>${it.vocab.map(v=>`<tr><td class="word">${esc(v[0])}</td><td><span class="vn">${esc(v[1])}</span></td></tr>`).join('')}</tbody></table></div>
+      </div></div>`;
+
+  const subs=[];
+  SPEAKING.parts.forEach((p,pi)=>{
+    const how=`<div class="box"><h3>🗣 ${esc(p.title)}</h3>
+      <h4>How to answer</h4>${bullets(p.method.map(esc))}
+      ${SPK_WHERE[p.id]?`<p class="ex" style="margin-top:10px">🎯 ${esc(SPK_WHERE[p.id])}</p>`:''}</div>
+      ${critBox('speaking', 'Tiêu chí chấm Speaking band 6+ (bấm để mở)', false)}`;
+    let st=[{tab:'Vocabulary', html: preteach(PRE[p.id], p.id)}];
+    if(p.cue){
+      st.push({tab:'Cue card', html:`
+        <div class="box" style="background:var(--hero);border:none;color:#fff">
+          <div style="font-family:var(--f-head);font-size:21px;font-weight:700;line-height:1.3">${esc(p.cue.t)}</div>
+          <div style="color:#cfe6e6;font-size:15.5px;line-height:1.7;margin-top:8px">You should say:<br>${p.cue.b.map(x=>'· '+esc(x)).join('<br>')}</div>
+          <div style="color:var(--sun);font-weight:700;margin-top:8px">${esc(p.cue.end)}</div>
+          <div style="font-size:13px;color:#a8c9c9;margin-top:10px">${esc(p.cue.src)}</div></div>
+        ${qHead(p.items[0], null)}
+        <div class="box"><h4>Cue cards from the same group</h4><div class="chips">${p.alt.map(a=>`<span>${esc(a)}</span>`).join('')}</div></div>`});
+      st.push({tab:'Model answer', html: qModel(p.items[0], null)});
+    } else {
+      const half=Math.ceil(p.items.length/2);
+      const g1=p.items.slice(0,half), g2=p.items.slice(half);
+      st.push({tab:`Questions 1–${half}`, html: g1.map((it,i)=>both(it,i+1)).join('')});
+      st.push({tab:`Questions ${half+1}–${p.items.length}`, html:
+        g2.map((it,i)=>both(it,half+i+1)).join('') +
+        (p.extra?`<div class="box"><h4>Two questions to answer on your own</h4><div class="chips">${p.extra.map(a=>`<span>${esc(a)}</span>`).join('')}</div></div>`:'')});
+    }
+    subs.push({tab:`Part ${pi+1}`, html: how + steps(p.id, st)});
+  });
+  const pane = shell('speaking','🗣 Speaking · Part 1 · 2 · 3',
+    'Words first, then the questions in short sets. Each question gives a framework of moves with several wordings to choose from; the model answer is blurred until you have spoken, and colour-coded when you open it.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  $$('[data-blur]',pane).forEach(b=> $('.cover',b).onclick=()=>b.classList.add('open') );
+  wireLegend(pane);
+})();
+
+/* =========================== REVIEW =========================== */
+(function(){
+  const all=REVIEW.items.map((it,i)=>{
+    const ord=shuffle(it.o.map((_,j)=>j));
+    return {...it, n:i+1, o:ord.map(j=>it.o[j]), a:ord.indexOf(it.a)};
+  });
+  const sets=[{tab:'Vocabulary · 1–25', items:all.filter(x=>x.g==='V')},
+              {tab:'Grammar · 26–50',   items:all.filter(x=>x.g==='G')}];
+  const block=(key,items)=>`<div class="side">
+    <div class="sticky">
+      <div class="box">
+        <div class="exheader"><h4>Progress</h4><span class="score" data-sc>0 / ${items.length}</span></div>
+        <div class="bar"><i data-bar></i></div>
+        <div class="row" style="margin-top:10px"><button class="btn ghost" data-reveal type="button">Show all answers</button>
+          <button class="btn ghost" data-reset type="button">Reset</button></div>
+        <div class="rvgrid" data-grid style="margin-top:10px">${items.map(it=>`<button type="button" data-g="${it.n}">${it.n}</button>`).join('')}</div>
+        <p class="lead" style="font-size:13px">Grey = not answered · green = correct · red = wrong. Tap a number to jump to that question.</p>
+      </div>
+    </div>
+    <div class="stack" data-list>${items.map(it=>`<div class="qrow" data-n="${it.n}" data-a="${it.a}">
+      <div class="qh"><span class="qn">${it.n}</span><div class="qbody">
+        <p>${esc(it.q)}</p>
+        <div class="opts" style="margin-top:7px">${it.o.map((o,j)=>`<button class="opt" data-o="${j}" type="button">${String.fromCharCode(65+j)}. ${esc(o)}</button>`).join('')}</div>
+        <div class="fb"><div class="why">${esc(it.w)}</div></div>
+      </div></div></div>`).join('')}</div>
+  </div>`;
+  const pane = shell('review','🧠 Review · 50 questions',
+    'Two sets: vocabulary in questions 1–25, grammar in questions 26–50. Tap an option; a wrong answer shows the explanation at once.',
+    sets.map(s=>({tab:s.tab, html:block(s.tab,s.items)})));
+
+  $$('.side',pane).forEach(root=>{
+    const rows=$$('.qrow',root), cells=$$('[data-grid] button',root);
+    const byN=n=>rows.find(r=>r.dataset.n===String(n));
+    const upd=()=>{ const done=rows.filter(r=>r.classList.contains('marked')).length;
+      const ok=rows.filter(r=>r.classList.contains('ok')).length;
+      $('[data-sc]',root).textContent=`${ok} / ${rows.length} correct · ${done} done`;
+      $('[data-sc]',root).classList.toggle('good', ok===rows.length);
+      $('[data-bar]',root).style.width=(done/rows.length*100)+'%'; };
+    const mark=(r,pick)=>{ if(r.classList.contains('marked'))return;
+      const a=+r.dataset.a, i=rows.indexOf(r);
+      r.classList.add('marked', pick===a?'ok':'no');
+      $$('.opt',r).forEach(o=>{o.disabled=true; if(+o.dataset.o===a)o.classList.add('ok'); else if(+o.dataset.o===pick)o.classList.add('no');});
+      cells[i].classList.add(pick===a?'ok':'no'); upd(); };
+    $('[data-list]',root).addEventListener('click',e=>{ const o=e.target.closest('.opt'); if(!o||o.disabled)return; mark(o.closest('.qrow'),+o.dataset.o); });
+    $('[data-grid]',root).addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b)return;
+      byN(b.dataset.g).scrollIntoView({behavior:'smooth',block:'center'}); });
+    $('[data-reveal]',root).onclick=()=>rows.forEach(r=>mark(r,+r.dataset.a));
+    $('[data-reset]',root).onclick=()=>{ rows.forEach(r=>{r.classList.remove('marked','ok','no');
+        $$('.opt',r).forEach(o=>{o.disabled=false;o.classList.remove('ok','no');});});
+      cells.forEach(c=>c.classList.remove('ok','no')); upd(); };
+    upd();
+  });
+})();
+</script>
+<!-- Road to IELTS: tên học viên, theo dõi tiến độ, Homework -->
+<script src="../../data/lessons.js"></script>
+<script src="../../data/config.js"></script>
+<script src="../../assets/rti-core.js"></script>
+<script src="../../assets/rti-lesson.js" data-root="../../"></script>
+</body>
+</html>
