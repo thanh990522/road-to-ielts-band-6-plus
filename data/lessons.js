@@ -397,13 +397,13 @@ window.LESSONS = [
   "freqVi": "Hay gặp",
   "grammar": "Conditionals 3 and mixed · wishes with wish and if only · participle clauses",
   "listening": [
-   "P1 Joining a sports club",
-   "P2 A guide to a new sports centre",
+   "P1 Kestrel Badminton Club: joining as a new member",
+   "P2 A guide to the new Millbrook Sports Centre",
    "P3 A project on why people stop playing sport",
-   "P4 Lecture: why one sport declined"
+   "P4 Lecture: the rise and fall of jai alai in the United States"
   ],
   "reading": [
-   "P1 Why a sport declined",
+   "P1 Why a sport declined: cricket in the United States",
    "P2 Should sport be compulsory at school?",
    "P3 Measuring participation"
   ],
@@ -413,14 +413,15 @@ window.LESSONS = [
    "Part 3 Sport, facilities and participation"
   ],
   "writing": [
-   "Task 1 · line graph",
-   "Task 2 · discuss both views"
+   "Task 1 · line graph: who Americans spend their time with, 2010–2024",
+   "Task 2 · discuss both views: host major sporting events or fund local facilities?"
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
   "homework": { "status": "soon", "path": null },
-  "status": "planned",
-  "path": null,
+  "status": "published",
+  "path": "lessons/topic-12-sport-leisure-free-time/",
+  "publishedAt": "2026-12-26",
   "slug": "topic-12-sport-leisure-free-time"
  },
  {
