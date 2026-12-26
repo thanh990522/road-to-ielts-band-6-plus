@@ -511,7 +511,8 @@ const TTS = (()=>{
   const load=()=>{ voices = synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang)); };
   load(); if(synth.onvoiceschanged!==undefined) synth.onvoiceschanged=load;
   const pick=(i)=>{ const gb=voices.filter(v=>/GB/i.test(v.lang)), pool=(gb.length>=2?gb:voices); return pool.length? pool[i%pool.length] : null; };
-  const split=t=>t.match(/[^.!?—]+[.!?—]*\s*/g)||[t];
+  /* split into sentences, but keep decimals such as 44.3 or 0.5 in one piece */
+  const split=t=>t.match(/(?:\d\.\d|[^.!?—])+[.!?—]*\s*/g)||[t];
   function stop(){ if(run){ run.cancelled=true; run.ui.st.textContent='Stopped'; run.ui.play.textContent='▶ Play'; run=null; } synth.cancel(); }
   function start(part, ui){
     stop(); load();
@@ -718,8 +719,8 @@ parts: [
   {s:'Joanne', t:'F-E-double R-E-I-R-A. And your address?'},
   {s:'Daniel', t:'It’s 28 Linden Grove. Linden is L-I-N-D-E-N.'},
   {s:'Joanne', t:'L-I-N-D-E-N. Lovely, that’s only ten minutes from where we play. And a phone number?'},
-  {s:'Daniel', t:'My mobile is 07700 900416. Oh, sorry, I always get that wrong. It ends in four-six-one, not four-one-six. So it’s 07700 900461.'},
-  {s:'Joanne', t:'07700 900461. Got it. Now, how would you describe your level? We put new members into three groups: beginner, intermediate and advanced.'},
+  {s:'Daniel', t:'My mobile is oh double seven double oh, nine double oh, four one six. Oh, sorry, I always get that wrong. It ends in four-six-one, not four-one-six. So it’s oh double seven double oh, nine double oh, four six one.'},
+  {s:'Joanne', t:'Oh double seven double oh, nine double oh, four six one. Got it. Now, how would you describe your level? We put new members into three groups: beginner, intermediate and advanced.'},
   {s:'Daniel', t:'Hmm. I used to be quite good, but I’m very out of practice. I’m certainly not a beginner, though. I’d say intermediate.'},
   {s:'Joanne', t:'Intermediate it is. If you find it’s too easy, we can always move you up.'},
   {s:'Daniel', t:'That sounds fair. When do you play?'},
@@ -746,7 +747,7 @@ parts: [
   {kind:'gap', from:1, instr:'Questions 1–10 · Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.', items:[
    {q:'Name: Daniel ______', a:['Ferreira'], find:'That’s F-E-R-R-E-I-R-A.', why:'Họ được đánh vần F-E-R-R-E-I-R-A (hai chữ R liền nhau).'},
    {q:'Address: 28 ______ Grove', a:['Linden'], find:'Linden is L-I-N-D-E-N.', why:'Tên đường được đánh vần L-I-N-D-E-N.'},
-   {q:'Mobile: ______', a:['07700 900461','07700900461'], find:'So it’s 07700 900461.', why:'Anh đọc nhầm đuôi 416 rồi sửa lại: số đúng kết thúc bằng 461.'},
+   {q:'Mobile: ______', a:['07700 900461','07700900461'], find:'So it’s oh double seven double oh, nine double oh, four six one.', why:'Anh đọc nhầm đuôi 416 rồi sửa lại: số đúng kết thúc bằng 461. “Oh” = 0, “double seven” = 77, “double oh” = 00 → 07700 900461.'},
    {q:'Level: ______', a:['intermediate'], find:'I’d say intermediate.', why:'Không phải beginner, cũng không còn giỏi như trước; anh tự xếp mình vào nhóm intermediate.'},
    {q:'Club night: ______ (with coaching)', a:['Thursday','Thursdays'], find:'So Thursday, please.', why:'Tối thứ Ba anh đã chơi bóng đá, nên chọn tối thứ Năm (có huấn luyện viên).'},
    {q:'Free first visit: ______ January', a:['16','16th','sixteenth'], find:'That would be Thursday the sixteenth of January.', why:'Thứ Năm ngày 9 anh đi công tác, nên đến buổi đầu tiên vào thứ Năm ngày 16.'},
@@ -1418,11 +1419,11 @@ tasks:[
   ]},
   {p:'Body 3 · my opinion', s:[
    {fn:'Main point', k:['a far better investment']},
-   {fn:'Reason', k:['a tiny fraction of an olympic stadium']},
+   {fn:'Reason', k:['a tiny fraction of an Olympic stadium']},
    {fn:'Mixed conditional', k:['more people would be playing sport today']}
   ]},
   {p:'Conclusion', s:[
-   {fn:'Restate the opinion', k:['in conclusion','part of a long-term plan','if only every host city had planned as carefully as barcelona']}
+   {fn:'Restate the opinion', k:['in conclusion','part of a long-term plan','if only every host city had planned as carefully as Barcelona']}
   ]}
  ],
  model:'<p>Some people believe that hosting major sporting events such as the Olympic Games brings a country lasting benefits. Others argue that the money would be better spent on sports facilities for local people. <span class="ht">Although</span> a well-planned event can transform a city, I believe that, in most cases, the second view is more convincing.</p>'

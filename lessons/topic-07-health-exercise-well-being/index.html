@@ -511,7 +511,8 @@ const TTS = (()=>{
   const load=()=>{ voices = synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang)); };
   load(); if(synth.onvoiceschanged!==undefined) synth.onvoiceschanged=load;
   const pick=(i)=>{ const gb=voices.filter(v=>/GB/i.test(v.lang)), pool=(gb.length>=2?gb:voices); return pool.length? pool[i%pool.length] : null; };
-  const split=t=>t.match(/[^.!?—]+[.!?—]*\s*/g)||[t];
+  /* split into sentences, but keep decimals such as 44.3 or 0.5 in one piece */
+  const split=t=>t.match(/(?:\d\.\d|[^.!?—])+[.!?—]*\s*/g)||[t];
   function stop(){ if(run){ run.cancelled=true; run.ui.st.textContent='Stopped'; run.ui.play.textContent='▶ Play'; run=null; } synth.cancel(); }
   function start(part, ui){
     stop(); load();

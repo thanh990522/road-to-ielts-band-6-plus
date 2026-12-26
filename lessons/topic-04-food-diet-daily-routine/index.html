@@ -849,7 +849,7 @@ parts: [
   ]},
   {kind:'gap', from:27, instr:'Questions 27–30 · Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.', items:[
    {q:'27. Main variable: number of ______ a week a student cooks from basic ingredients.', a:['days'], find:'counting how many days a week someone cooks a meal from basic ingredients', why:'Biến chính là số NGÀY trong tuần có nấu ăn từ nguyên liệu cơ bản.'},
-   {q:'28. Cost should be treated as something to ______, not to assume.', a:['find out','discover'], find:'treat cost as something to find out, not something to assume', why:'Dr Hale: coi chi phí là thứ phải đi tìm hiểu.'},
+   {q:'28. Cost should be treated as something to ______ out, not to assume.', a:['find'], find:'treat cost as something to find out, not something to assume', why:'Dr Hale: “treat cost as something to find out” — coi chi phí là thứ phải đi tìm hiểu. Chữ “out” đã có sẵn sau chỗ trống, nên chỉ điền 1 từ: find.'},
    {q:'29. Ethics approval is expected to take about ______ weeks.', a:['3','three'], find:'We were told to expect about three weeks', why:'Khoảng ba tuần.'},
    {q:'30. The literature review should be no more than a ______ of the word count.', a:['fifth'], find:'No more than a fifth', why:'Không quá một phần năm; nhiều nhóm viết tới một nửa.'}
   ]}
@@ -1238,7 +1238,7 @@ parts:[
       src:'Reported from the exam room by a candidate — United Kingdom, January 2026 (ielts-blog.com).'},
  alt:['Describe a time you cooked a meal for other people.','Describe a traditional food from your country.','Describe someone you know who is a good cook.'],
  items:[
-  {q:'Full model answer · 216 words',
+  {q:'Full model answer · 217 words',
    fw:[['1 · Open · 15 s',['I’d like to talk about','two friends from school','about a year ago','nothing fancy','best evening in a long time']],
        ['2 · Set the scene · 30 s',['during Tết','back to our home town','a tiny place near the market','swore by','six tables, a plastic sign','while it was raining']],
        ['3 · The food · 35 s',['shared a hotpot','incredibly rich','slightly sweet','a lot of lemongrass','so tender that','a squeeze of lime','much fresher than']],
@@ -1445,13 +1445,13 @@ const REVIEW = { items:[
 {g:'G',q:'Home cooking is ______ healthier than eating out every evening.',o:['very','much','more','most'],a:1,w:'very không đứng trước so sánh hơn; much / far thì được.'},
 {g:'G',q:'Ready meals are far more widely available ______ they were twenty years ago.',o:['as','than','that','then'],a:1,w:'So sánh hơn đi với THAN.'},
 {g:'G',q:'This was the highest rate ______ Europe.',o:['of','in','at','on'],a:1,w:'IN đi với nơi chốn; OF đi với nhóm (the highest of the four).'},
-{g:'G',q:'People ate three times ______ chicken ______ beef.',o:['as much … as','more … than','as many … as','so much … that'],a:0,w:'Bội số: twice / three times as much + danh từ không đếm được + as.'},
+{g:'G',q:'People ate three times ______ chicken ______ beef.',o:['as much … as','much … than','as many … as','so much … that'],a:0,w:'Bội số: twice / three times as much + danh từ không đếm được + as.'},
 {g:'G',q:'The ______ people earned, the ______ red meat they consumed.',o:['more … less','most … least','more … fewer','much … little'],a:0,w:'Càng…càng: The + so sánh hơn …, the + so sánh hơn … . meat không đếm được → less.'},
 {g:'G',q:'I ______ skip breakfast, but now I always eat something.',o:['use to','used to','am used to','was used to'],a:1,w:'used to + V nguyên thể cho thói quen đã chấm dứt.'},
 {g:'G',q:'Over the last two years I ______ down on fast food.',o:['cut','have cut','cutted','was cutting'],a:1,w:'“over the last two years” → hiện tại hoàn thành.'},
 {g:'G',q:'I ______ cook at home during the week.',o:['cook usually','usually cook','am usually cook','cook am usually'],a:1,w:'Trạng từ tần suất đứng TRƯỚC động từ thường.'},
 {g:'G',q:'By the time the meal began, the whole family ______ back to her house.',o:['went','has gone','had gone','was going'],a:2,w:'Việc xảy ra TRƯỚC một mốc quá khứ khác → quá khứ hoàn thành.'},
-{g:'G',q:'We ate at nine, ______ outside.',o:['while it rained','while it was raining','while it rains','while raining it'],a:1,w:'Bối cảnh kéo dài quanh một việc → quá khứ tiếp diễn.'},
+{g:'G',q:'We ate at nine, ______ outside.',o:['while it has rained','while it was raining','while it rains','while raining it'],a:1,w:'Bối cảnh kéo dài quanh một việc → quá khứ tiếp diễn.'},
 {g:'G',q:'The chicken was ______ tender ______ it fell apart.',o:['so … that','such … that','too … to','as … as'],a:0,w:'so + TÍNH TỪ + that + mệnh đề.'}
 ]};
 </script>
@@ -1680,7 +1680,10 @@ function framework(fw){
 
 /* =========================== REVIEW =========================== */
 (function(){
-  const all=REVIEW.items.map((it,i)=>({...it, n:i+1}));
+  const all=REVIEW.items.map((it,i)=>{
+    const ord=shuffle(it.o.map((_,j)=>j));
+    return {...it, n:i+1, o:ord.map(j=>it.o[j]), a:ord.indexOf(it.a)};
+  });
   const sets=[{tab:'Vocabulary · 1–25', items:all.filter(x=>x.g==='V')},
               {tab:'Grammar · 26–50',   items:all.filter(x=>x.g==='G')}];
   const block=(key,items)=>`<div class="side">

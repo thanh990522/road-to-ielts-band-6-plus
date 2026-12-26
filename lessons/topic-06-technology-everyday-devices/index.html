@@ -511,7 +511,8 @@ const TTS = (()=>{
   const load=()=>{ voices = synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang)); };
   load(); if(synth.onvoiceschanged!==undefined) synth.onvoiceschanged=load;
   const pick=(i)=>{ const gb=voices.filter(v=>/GB/i.test(v.lang)), pool=(gb.length>=2?gb:voices); return pool.length? pool[i%pool.length] : null; };
-  const split=t=>t.match(/[^.!?—]+[.!?—]*\s*/g)||[t];
+  /* split into sentences, but keep decimals such as 44.3 or 0.5 in one piece */
+  const split=t=>t.match(/(?:\d\.\d|[^.!?—])+[.!?—]*\s*/g)||[t];
   function stop(){ if(run){ run.cancelled=true; run.ui.st.textContent='Stopped'; run.ui.play.textContent='▶ Play'; run=null; } synth.cancel(); }
   function start(part, ui){
     stop(); load();
@@ -744,7 +745,7 @@ parts: [
    {q:'The fault started after a software ______', a:['update'], find:'It started the day after a software update', why:'Lỗi bắt đầu sau bản cập nhật phần mềm.'},
    {q:'Customer has already tried ______ the tablet', a:['restarting'], find:'I’ve tried restarting it, several times.', why:'Khách đã thử khởi động lại; KHÔNG khôi phục cài đặt gốc (reset).'},
    {q:'Warranty period: ______ years', a:['2','two'], find:'Our warranty lasts for two years from the date of purchase', why:'Bảo hành 2 năm, nên sửa miễn phí.'},
-   {q:'Tablet will be collected by ______', a:['courier','a courier'], find:'we can send a courier to collect it from your home', why:'Khách làm việc ở nhà nên chọn courier (người giao nhận).'},
+   {q:'Tablet will be collected by ______', a:['courier'], find:'we can send a courier to collect it from your home', why:'Khách làm việc ở nhà nên chọn courier (người giao nhận). Chỉ điền 1 từ: “a courier” có 2 từ.'},
    {q:'Collection day: ______', a:['Thursday'], find:'Thursday, please.', why:'Thứ Ba khách vắng nhà cả ngày, nên chọn thứ Năm.'},
    {q:'Repair reference: ______', a:['RT5083','RT 5083'], find:'Your repair reference is R T five zero eight three.', why:'“R T five zero eight three” = RT5083.'}
   ]}
@@ -865,10 +866,10 @@ parts: [
    {q:'His father was convinced by a ______ in 1936.', a:['drought'], find:'It was the drought of 1936.', why:'Hạn hán 1936: ngô lai nhà hàng xóm vẫn đứng vững.'},
    {q:'Ryan and Gross: adoption took more than ______ years.', a:['ten','10'], find:'adoption took more than ten years', why:'Hơn 10 năm dù lợi ích rất lớn.'},
    {q:'At first, most farmers planted only a ______ of their fields with the new seed.', a:['fraction'], find:'most planted only a fraction of their fields', why:'Chỉ trồng một phần nhỏ (fraction) để tự thử.'},
-   {q:'The final group of adopters are called ______.', a:['laggards','the laggards'], find:'and finally the laggards', why:'Thứ tự: innovators → early adopters → early majority → late majority → laggards.'},
+   {q:'The final group of adopters are called ______.', a:['laggards'], find:'and finally the laggards', why:'Thứ tự: innovators → early adopters → early majority → late majority → laggards. Chỉ điền 1 từ, không thêm “the”.'},
    {q:'Observability: are the benefits ______ to other people?', a:['visible'], find:'are the benefits visible to other people?', why:'Observability = lợi ích có nhìn thấy được không.'},
    {q:'Total adoption over time forms a curve shaped like the letter ______.', a:['S'], find:'a curve shaped like the letter S', why:'Đường cong chữ S: chậm, dốc, rồi phẳng.'},
-   {q:'The gap between early adopters and the early majority is called a ______.', a:['chasm','the chasm'], find:'They called the gap between the early adopters and the early majority a chasm', why:'“Chasm” = vực sâu, khoảng trống giữa hai nhóm.'}
+   {q:'The gap between early adopters and the early majority is called a ______.', a:['chasm'], find:'They called the gap between the early adopters and the early majority a chasm', why:'“Chasm” = vực sâu, khoảng trống giữa hai nhóm. Mạo từ “a” đã có sẵn trong câu, chỉ điền 1 từ.'}
   ]}
  ]
 }
@@ -1520,7 +1521,7 @@ const CRIT = {
 };
 const SPK_WHERE = {
  sp1:'Part 1: trả lời 2–4 câu — ý chính, lý do, một chi tiết cụ thể. Đây là phần thể hiện “keep going” (Fluency) ngay từ đầu.',
- sp2:'Part 2: nói đủ 2 phút theo các gợi ý trên thẻ, phối hợp quá khứ (lúc có được), hiện tại (cách dùng) và tương lai (will have lasted, will be using), kết bằng cảm nhận — thể hiện “long turns” và nhiều cấu trúc ngữ pháp.',
+ sp2:'Part 2: nói đủ 2 phút theo các gợi ý trên thẻ, phối hợp quá khứ (lúc có được), hiện tại (cách dùng) và tương lai (will have lasted, will probably be using), kết bằng cảm nhận — thể hiện “long turns” và nhiều cấu trúc ngữ pháp.',
  sp3:'Part 3: 4 bước — quan điểm · giải thích + ví dụ cụ thể · phản biện · kết có điều kiện. Câu mẫu khoảng 70–90 từ: đủ dài để thể hiện “discuss topics at length” (band 6). Lưu ý: điểm Speaking là trung bình của cả 3 phần.'
 };
 function critTable(rows, withModel){

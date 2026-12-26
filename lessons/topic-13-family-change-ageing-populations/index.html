@@ -511,7 +511,8 @@ const TTS = (()=>{
   const load=()=>{ voices = synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang)); };
   load(); if(synth.onvoiceschanged!==undefined) synth.onvoiceschanged=load;
   const pick=(i)=>{ const gb=voices.filter(v=>/GB/i.test(v.lang)), pool=(gb.length>=2?gb:voices); return pool.length? pool[i%pool.length] : null; };
-  const split=t=>t.match(/[^.!?—]+[.!?—]*\s*/g)||[t];
+  /* split into sentences, but keep decimals such as 44.3 or 0.5 in one piece */
+  const split=t=>t.match(/(?:\d\.\d|[^.!?—])+[.!?—]*\s*/g)||[t];
   function stop(){ if(run){ run.cancelled=true; run.ui.st.textContent='Stopped'; run.ui.play.textContent='▶ Play'; run=null; } synth.cancel(); }
   function start(part, ui){
     stop(); load();
@@ -1303,11 +1304,11 @@ tasks:[
   ]},
   {p:'Overview · no details', s:[
    {fn:'Main trend', k:['increased in five of the six countries','remained very low throughout']},
-   {fn:'Highest now and in the future', k:['japan had the highest proportion in 2020','projected to overtake it by 2050']}
+   {fn:'Highest now and in the future', k:['Japan had the highest proportion in 2020','projected to overtake it by 2050']}
   ]},
   {p:'Body 1 · the United States and Japan', s:[
-   {fn:'Starting point', k:['the united states had the largest share of older people','all below 6%']},
-   {fn:'Japan', k:['so rapidly that','almost caught up with the us by 1990','far higher than in any other country']},
+   {fn:'Starting point', k:['the United States had the largest share of older people','all below 6%']},
+   {fn:'Japan', k:['so rapidly that','almost caught up with the US by 1990','far higher than in any other country']},
    {fn:'United States', k:['grew relatively slowly','23.1% in 2050']}
   ]},
   {p:'Body 2 · South Korea, China, Vietnam and Nigeria', s:[

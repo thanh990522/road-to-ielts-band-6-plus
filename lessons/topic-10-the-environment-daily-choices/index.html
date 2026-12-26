@@ -511,7 +511,8 @@ const TTS = (()=>{
   const load=()=>{ voices = synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang)); };
   load(); if(synth.onvoiceschanged!==undefined) synth.onvoiceschanged=load;
   const pick=(i)=>{ const gb=voices.filter(v=>/GB/i.test(v.lang)), pool=(gb.length>=2?gb:voices); return pool.length? pool[i%pool.length] : null; };
-  const split=t=>t.match(/[^.!?—]+[.!?—]*\s*/g)||[t];
+  /* split into sentences, but keep decimals such as 44.3 or 0.5 in one piece */
+  const split=t=>t.match(/(?:\d\.\d|[^.!?—])+[.!?—]*\s*/g)||[t];
   function stop(){ if(run){ run.cancelled=true; run.ui.st.textContent='Stopped'; run.ui.play.textContent='▶ Play'; run=null; } synth.cancel(); }
   function start(part, ui){
     stop(); load();
@@ -853,7 +854,7 @@ parts: [
  transcript:[
   {s:'Lecturer', t:'Good morning. Today I want to look at a puzzle. After years of rapid growth, household recycling rates in the UK have more or less stopped rising. I’ll start with a little history and then look at four reasons for this.'},
   {s:'Lecturer', t:'Organised household recycling is older than many people think. In 1884, in Paris, Eugène Poubelle introduced the first integrated system of kerbside collection and recycling. Residents had to separate their waste into three groups: perishable items, paper and cloth, and crockery and shells. Poubelle’s name has lasted. In French, a poubelle is now simply the word for a bin.'},
-  {s:'Lecturer', t:'In the UK, recycling took off much later. Between 2000/01 and 2009/10, household recycling in England increased by 235 per cent. Part of the reason was the law. The Household Waste Recycling Act 2003 required councils in England to provide every household with a separate collection of at least two types of recyclable materials by 2010. And under EU law, the UK was required to recycle fifty per cent of household waste by 2020.'},
+  {s:'Lecturer', t:'In the UK, recycling took off much later. Between the financial years 2000 to 2001 and 2009 to 2010, household recycling in England increased by 235 per cent. Part of the reason was the law. The Household Waste Recycling Act 2003 required councils in England to provide every household with a separate collection of at least two types of recyclable materials by 2010. And under EU law, the UK was required to recycle fifty per cent of household waste by 2020.'},
   {s:'Lecturer', t:'In recent years, however, progress has stalled. In 2015, 44.3 per cent of household waste in the UK was recycled. In 2022, the figure was 44 per cent. So why has the rate stopped rising?'},
   {s:'Lecturer', t:'The first reason is confusion. Each council designed its own system, so what you could recycle, and which bin it went in, depended on where you lived. In 2010, Newcastle-under-Lyme introduced a system with nine bins, which was widely criticised as too confusing. In late 2024, the government responded by standardising the system in England: by default, councils provide no more than four containers, and the same items can be recycled everywhere.'},
   {s:'Lecturer', t:'The second reason is almost the opposite problem. Some areas made recycling as easy as possible by using a single bin for all dry recyclables, which is known as single-stream recycling. It’s convenient for residents, but it leads to more contamination — greasy cardboard or unwashed plastic, for example, mixed in with clean materials — and contaminated paper and plastic can be worth less. In the United States, The New York Times reported in 2018 that in some cases twenty-five per cent of the recyclables collected were being sent to landfill.'},
