@@ -432,9 +432,9 @@ window.LESSONS = [
   "freqVi": "Hay gặp",
   "grammar": "although, despite and while · so and such · intensifiers",
   "listening": [
-   "P1 Arranging home care",
-   "P2 A tour of a day centre for older people",
-   "P3 A project on living arrangements",
+   "P1 Larchwood Home Care: arranging visits after a hip operation",
+   "P2 A tour of Elmwood Day Centre for new volunteers",
+   "P3 A project on living arrangements in later life",
    "P4 Lecture: what an ageing population costs"
   ],
   "reading": [
@@ -448,14 +448,15 @@ window.LESSONS = [
    "Part 3 Ageing, care and generations"
   ],
   "writing": [
-   "Task 1 · table",
-   "Task 2 · advantages and disadvantages"
+   "Task 1 · table: population aged 65 and over in six countries, 1960–2050",
+   "Task 2 · advantages and disadvantages: grandparents looking after grandchildren"
   ],
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
   "homework": { "status": "soon", "path": null },
-  "status": "planned",
-  "path": null,
+  "status": "published",
+  "path": "lessons/topic-13-family-change-ageing-populations/",
+  "publishedAt": "2026-12-26",
   "slug": "topic-13-family-change-ageing-populations"
  },
  {
