@@ -1,0 +1,1810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IELTS Topic 1 · People, Identity &amp; Relationships</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root{
+  --bg:#f3f8f7; --surface:#ffffff; --fg:#17292b; --muted:#557074; --line:#d6e5e3;
+  --accent:#0d7277; --accent-soft:#e0f2f0; --ok:#1d7a4a; --ok-soft:#e5f4ec; --bad:#c2412f; --bad-soft:#fdece8;
+  --warn:#8a5a00; --warn-soft:#fff3d6; --hl:#ffeaa0;
+  --hero:#0a4f54; --hero-2:#0d6b70; --on-hero:#ffffff; --sun:#ffc53d; --coral:#ff7a59; --lilac:#7c6cf0;
+  --t1:#d8f0ed; --t2:#ffe3da; --t3:#fff0c7; --t4:#e7e3ff; --ink:#163235;
+  --f-head:"Lexend","Source Sans 3","Segoe UI",sans-serif;
+  --f-body:"Source Sans 3","Segoe UI",Roboto,Arial,sans-serif;
+  --f-read:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1a1b; --surface:#162425; --fg:#e3eeed; --muted:#93acaf; --line:#27393b;
+  --accent:#5fd0c7; --accent-soft:#173a3a; --ok:#5cc28c; --ok-soft:#173326; --bad:#f08a76; --bad-soft:#3b1f1a;
+  --warn:#f0c060; --warn-soft:#3a2f17; --hl:#5a4a16;
+  --hero:#08393d; --hero-2:#0b4f53; --sun:#ffcf5c; --coral:#ff8a6c; --lilac:#a497ff;
+  --t1:#163d3b; --t2:#40261f; --t3:#3d3418; --t4:#29264a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1a1b; --surface:#162425; --fg:#e3eeed; --muted:#93acaf; --line:#27393b;
+  --accent:#5fd0c7; --accent-soft:#173a3a; --ok:#5cc28c; --ok-soft:#173326; --bad:#f08a76; --bad-soft:#3b1f1a;
+  --warn:#f0c060; --warn-soft:#3a2f17; --hl:#5a4a16;
+  --hero:#08393d; --hero-2:#0b4f53; --sun:#ffcf5c; --coral:#ff8a6c; --lilac:#a497ff;
+  --t1:#163d3b; --t2:#40261f; --t3:#3d3418; --t4:#29264a; color-scheme:dark}
+html,body{height:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.55;margin:0}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+p{margin:0}
+h2,h3,h4{font-family:var(--f-head);font-weight:600;margin:0;text-wrap:balance}
+h2{font-size:24px} h3{font-size:18px} h4{font-size:16px}
+ul{margin:0;padding-left:20px} li+li{margin-top:3px}
+
+/* ---------- banner ---------- */
+.hero{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.09) 1px,transparent 0) 0 0/22px 22px,linear-gradient(120deg,var(--hero),var(--hero-2));color:var(--on-hero);padding:14px 24px}
+.hero-in{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between}
+.hero .t{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.hero .badge{background:var(--sun);color:var(--ink);font-family:var(--f-head);font-weight:700;padding:3px 11px;border-radius:999px;font-size:14px;align-self:center}
+.hero h1{font-family:var(--f-head);font-weight:800;font-size:clamp(26px,3.6vw,38px);line-height:1.05;margin:0}
+.hero h1 .hl{background:linear-gradient(transparent 62%,var(--coral) 62%,var(--coral) 92%,transparent 92%);padding:0 4px}
+.hero .vi-t{font-family:var(--f-head);color:var(--sun);font-weight:600;font-size:17px}
+.hero .meta{font-size:14px;opacity:.9}
+.hero .tools{display:flex;gap:8px;align-items:center}
+.hero .tools button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:5px 13px;font-weight:600;font-size:14px}
+.hero .tools button:hover{background:rgba(255,255,255,.24)}
+
+/* ---------- tabs ---------- */
+nav.tabs{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs-in{display:flex;padding:0 16px}
+.tab{background:none;border:0;border-bottom:3px solid transparent;padding:9px 13px 7px;color:var(--muted);font-weight:600;white-space:nowrap;font-size:15px;display:flex;gap:7px;align-items:center}
+.tab .dot{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:inline-grid;place-items:center;font-size:14px;background:var(--surface)}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab[aria-selected="true"] .dot{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+main{padding:18px 24px 40px}
+section.pane{display:flex;flex-direction:column;gap:16px}
+.lead{color:var(--muted);margin-top:4px}
+
+/* ---------- blocks ---------- */
+.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+.box>*+*{margin-top:12px}
+.tag{align-self:flex-start;display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:3px 9px;border-radius:5px}
+.tag.sun{color:var(--warn);background:var(--warn-soft)}
+.tag.coral{color:#a2402a;background:var(--t2)}
+.row{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.sub{font-family:var(--f-head);font-size:13px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.stack{display:flex;flex-direction:column;gap:16px;min-width:0}
+.side{display:grid;grid-template-columns:minmax(300px,420px) minmax(0,1fr);gap:16px;align-items:start}
+.side>.sticky{position:sticky;top:62px;max-height:calc(100vh - 78px);overflow:auto;display:flex;flex-direction:column;gap:14px}
+.callout.srcline{border-left-color:var(--lilac);background:var(--surface);font-size:13.5px;color:var(--muted)}
+.hero .tools .home{background:var(--sun);color:var(--ink);border-radius:999px;padding:5px 13px;font-weight:700;font-size:14px;text-decoration:none}
+.hero .tools .home:hover{filter:brightness(1.06)}
+.critbox>summary{cursor:pointer;font-family:var(--f-head);font-weight:700;font-size:17px;list-style-position:inside}
+.critbox[open]>summary{margin-bottom:10px}
+table.crit td{vertical-align:top;font-size:14px;line-height:1.55}
+table.crit td.q6{background:#fff8e6} table.crit td.q7{background:#eef7f1}
+table.crit .cm{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);color:var(--ok)}
+.target{font-size:13px;font-weight:700;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.exheader{flex-wrap:wrap;gap:8px}
+.chartbox{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 10px 6px;margin-top:12px}
+.srcnote{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:9px;line-height:1.5}
+.srcnote b{font-family:var(--f-head);color:var(--fg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{border:1px solid var(--line);background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 10px;font-size:14px;font-weight:600}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.mini{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--surface)}
+.mini b{display:block;color:var(--accent)} .mini span{font-size:12px;color:var(--muted)} .mini p{font-size:14px;margin-top:4px}
+
+/* ---------- sub-tabs ---------- */
+.subtabs{display:flex;gap:8px;flex-wrap:wrap}
+.subtabs button{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:6px 16px;font-weight:600;display:inline-flex;gap:8px;align-items:center}
+.subtabs button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.subtabs button .cnt{font-size:12px;opacity:.8}
+/* second level: steps inside one part */
+.steps{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--surface);flex-wrap:wrap;max-width:100%}
+.steps button{border:0;background:transparent;color:var(--muted);border-radius:999px;padding:6px 15px 6px 7px;font-weight:600;font-size:14.5px;display:inline-flex;gap:8px;align-items:center}
+.steps button b{flex:none;width:21px;height:21px;border-radius:50%;background:var(--bg);border:1px solid var(--line);color:var(--muted);display:grid;place-items:center;font-size:12px}
+.steps button:hover{color:var(--fg)}
+.steps button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
+.steps button[aria-pressed="true"] b{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.steps button.done b{background:var(--ok);border-color:var(--ok);color:#fff}
+.audiobar{position:sticky;top:58px;z-index:12}
+.audiobar .player{box-shadow:0 3px 12px rgba(0,0,0,.08)}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+td.num{color:var(--muted);font-variant-numeric:tabular-nums;width:36px}
+.word{font-weight:700}
+.snum{display:inline-grid;place-items:center;width:19px;height:19px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:11.5px;margin-right:7px;vertical-align:1px}
+.ex{font-family:var(--f-read);font-style:italic;color:var(--muted);font-size:14.5px}
+.pos{color:var(--muted);font-size:13px;margin-left:4px;font-style:italic}
+.vn{filter:blur(5px);cursor:pointer;transition:filter .2s;user-select:none}
+.vn.show,.reveal-all .vn{filter:none;user-select:auto}
+
+/* ---------- exercises ---------- */
+.exheader{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between}
+.score{font-family:var(--f-head);font-weight:700;background:var(--sun);color:var(--ink);border-radius:999px;padding:4px 13px;font-size:14px;white-space:nowrap}
+.score.good{background:var(--ok);color:#fff}
+.score.bad{background:var(--bad);color:#fff}
+.btn{border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:999px;padding:6px 16px;font-weight:600;font-size:14.5px}
+.btn.ghost{background:var(--surface);color:var(--accent)}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.btn:disabled{opacity:.5;cursor:default}
+.bank{display:flex;flex-wrap:wrap;gap:8px;padding:11px;border:2px dashed var(--line);border-radius:12px;background:var(--bg)}
+.tok{border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:5px 14px;font-weight:600;font-size:15px;cursor:grab;user-select:none}
+.tok.sel{background:var(--accent);color:#fff}
+.tok.used{opacity:.25;pointer-events:none}
+.gapline{font-size:16px;line-height:2.3}
+.gap{display:inline-flex;align-items:center;justify-content:center;min-width:120px;height:33px;margin:0 3px;border-bottom:2.5px dashed var(--accent);background:var(--accent-soft);border-radius:6px 6px 0 0;font-weight:700;color:var(--accent);cursor:pointer;padding:0 8px;vertical-align:middle}
+.gap.hot{background:var(--warn-soft);border-color:var(--warn)}
+.gap.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok);border-bottom-style:solid}
+.gap.no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);border-bottom-style:solid}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{border:1.5px solid var(--line);background:var(--surface);color:var(--fg);border-radius:8px;padding:6px 13px;font-size:15px;text-align:left}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.opt.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok);font-weight:700}
+.opt.no{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.qrow{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--surface)}
+.qrow+.qrow{margin-top:8px}
+.qrow .qh{display:flex;gap:10px;align-items:flex-start}
+.qn{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:13px}
+.qrow.ok .qn{background:var(--ok);color:#fff} .qrow.no .qn{background:var(--bad);color:#fff}
+.qbody{flex:1;min-width:0}
+.ti{border:1.5px solid var(--line);border-radius:8px;padding:5px 10px;font-size:15px;font-weight:600;color:var(--fg);background:var(--surface);min-width:170px}
+.ti.ok{border-color:var(--ok);background:var(--ok-soft)} .ti.no{border-color:var(--bad);background:var(--bad-soft)}
+.fb{display:none;margin-top:8px;border-top:1px dashed var(--line);padding-top:8px;font-size:14.5px}
+.qrow.marked .fb{display:block}
+.fb .ans{font-weight:700;color:var(--ok)}
+.fb .why{color:var(--muted);margin-top:3px}
+.locate{border:1px solid var(--lilac);color:var(--lilac);background:var(--surface);border-radius:999px;padding:2px 11px;font-size:13px;font-weight:600;margin-top:6px}
+.locate:hover{background:var(--t4)}
+mark.find{background:var(--hl);color:var(--fg);border-radius:3px;padding:0 2px}
+mark.find.flash{animation:fl 1.4s ease-out}
+@keyframes fl{0%{background:var(--coral);color:#fff}100%{background:var(--hl)}}
+
+/* ---------- reading / listening split ---------- */
+.split{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:16px;align-items:start}
+.passage{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px;max-height:calc(100vh - 150px);overflow:auto;position:sticky;top:62px}
+.passage.flow{max-height:none;overflow:visible;position:static}
+.passage h3{font-family:var(--f-head);margin-bottom:4px}
+.passage .ptxt{font-family:var(--f-read);font-size:16.5px;line-height:1.72}
+.passage .ptxt p{margin-top:12px}
+.passage .pl{font-weight:700;font-family:var(--f-head);color:var(--accent);margin-right:6px}
+.qpanel{display:flex;flex-direction:column;gap:12px;min-width:0}
+.rub{font-size:14.5px;background:var(--accent-soft);border-radius:8px;padding:8px 12px;color:var(--accent);font-weight:600}
+.player{display:flex;flex-wrap:wrap;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:11px 13px;background:var(--surface)}
+.player audio{height:38px;flex:1;min-width:240px}
+.dl{border:1px solid var(--accent);color:var(--accent);background:var(--surface);border-radius:999px;padding:5px 14px;font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
+.dl:hover{background:var(--accent-soft)}
+.tscript{font-family:var(--f-read);font-size:16px;line-height:1.7}
+.tscript p{margin-top:10px}
+.tscript .spk{font-family:var(--f-head);font-weight:700;color:var(--accent);margin-right:5px}
+.locked{display:grid;place-items:center;text-align:center;gap:8px;min-height:220px;color:var(--muted);border:2px dashed var(--line);border-radius:12px;padding:24px}
+
+/* ---------- speaking ---------- */
+.mdl{border:1px solid var(--line);border-left:5px solid var(--ok);border-radius:10px;background:var(--ok-soft);padding:13px 15px;font-size:15.5px;line-height:1.75}
+.mdl p+p{margin-top:11px}
+.hv{background:#ffeaa0;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #e0a800}
+.hg{background:#d3f3e0;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #1d7a4a}
+.ht{background:#d9e6ff;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #1d4ed8}
+:root[data-theme="dark"] .hv,@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hv{color:#20150a}}
+.legend{display:flex;flex-wrap:wrap;gap:8px}
+.legend button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 12px;font-size:13.5px;font-weight:600;color:var(--fg);display:inline-flex;gap:7px;align-items:center}
+.legend button i{width:15px;height:15px;border-radius:4px;display:inline-block}
+.legend button.off{opacity:.42;text-decoration:line-through}
+.noV .hv,.noG .hg,.noT .ht{background:transparent;box-shadow:none}
+.kw{display:flex;flex-wrap:wrap;gap:6px}
+.kw span{border:1px dashed var(--accent);color:var(--accent);border-radius:8px;padding:3px 10px;font-size:14px;font-weight:600}
+.fw{display:flex;flex-direction:column;gap:7px;counter-reset:fwc}
+.fwr{display:grid;grid-template-columns:168px minmax(0,1fr);gap:6px 12px;align-items:start;padding:8px 0;border-top:1px dashed var(--line)}
+.fwr:first-child{border-top:0}
+.fwm{font-family:var(--f-head);font-weight:700;font-size:14px;color:var(--accent);display:flex;gap:7px;align-items:baseline}
+.fwm b{counter-increment:fwc;flex:none;width:21px;height:21px;border-radius:50%;background:var(--accent);color:var(--surface);display:grid;place-items:center;font-size:12px}
+.fwm b::before{content:counter(fwc)}
+.fwr .kw span{background:var(--surface)}
+.bl{display:flex;flex-direction:column;gap:5px;font-size:15px}
+.bl>div{display:grid;grid-template-columns:16px minmax(0,1fr);gap:8px}
+.bl>div::before{content:"\25B8";color:var(--accent);font-weight:700}
+
+/* ---------- writing ---------- */
+.blurbox{position:relative}
+.blurbox .cover{position:absolute;inset:0;display:grid;place-items:center;background:color-mix(in srgb,var(--surface) 72%,transparent);backdrop-filter:blur(6px);border-radius:10px;cursor:pointer;font-weight:700;color:var(--accent);text-align:center;padding:14px;z-index:2}
+.blurbox.open .cover{display:none}
+.datatable td{font-variant-numeric:tabular-nums}
+.prompt{background:var(--accent-soft);border-left:6px solid var(--accent);border-radius:10px;padding:13px 16px;font-size:16px;line-height:1.6}
+.prompt b{display:block;margin-top:6px}
+
+/* ---------- review ---------- */
+.rvgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(32px,1fr));gap:5px}
+.rvgrid button{border:1px solid var(--line);background:var(--surface);border-radius:7px;padding:4px 0;font-size:13px;font-weight:700;color:var(--muted)}
+.rvgrid button.done{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.rvgrid button.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok)}
+.rvgrid button.no{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.bar{height:9px;border-radius:999px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+
+@media (max-width:1000px){
+  .split{grid-template-columns:1fr}
+  .passage{position:static;max-height:none}
+  .side{grid-template-columns:1fr}
+  .side>.sticky{position:static;max-height:none}
+  }
+@media print{nav.tabs,.hero .tools{display:none}}
+.player.tts{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.tts-rate{font-size:14px;color:var(--muted);display:flex;gap:6px;align-items:center}
+.tts-st{font-size:14px;font-weight:600;color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="t">
+      <span class="badge">Topic 1</span>
+      <h1>People, Identity &amp; <span class="hl">Relationships</span></h1>
+      <span class="vi-t">Listening · Reading · Writing · Speaking · Review</span>
+    </div>
+    <div class="tools">
+      <a class="home" href="../../" title="Về thư viện bài dạy">← Thư viện</a>
+      <button id="revealAll" type="button">👁 Show Vietnamese</button>
+      <button id="themeBtn" type="button">🌓 Theme</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs"><div class="tabs-in" id="tabbar" role="tablist"></div></nav>
+
+<main>
+  <section class="pane" id="pane-listening" role="tabpanel"></section>
+  <section class="pane" id="pane-reading" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-writing" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-speaking" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-review" role="tabpanel" hidden></section>
+</main>
+<script>
+/* ===================================================================
+   ENGINE — vocabulary tables, gap-fill drills, skill tests, players
+   Nothing here is topic-specific: it renders whatever is in DATA.
+   =================================================================== */
+const $  = (s,r)=> (r||document).querySelector(s);
+const $$ = (s,r)=> [...(r||document).querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm = s => String(s).toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9'\s%.-]/g,' ').replace(/\s+/g,' ').trim();
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=(Math.random()*(i+1))|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+
+/* ---------- theme + global reveal ---------- */
+$('#themeBtn').onclick = ()=>{
+  const r=document.documentElement;
+  const dark = r.getAttribute('data-theme')==='dark' || (!r.getAttribute('data-theme') && matchMedia('(prefers-color-scheme:dark)').matches);
+  r.setAttribute('data-theme', dark?'light':'dark');
+};
+$('#revealAll').onclick = e=>{
+  document.body.classList.toggle('reveal-all');
+  e.target.textContent = document.body.classList.contains('reveal-all') ? '🙈 Hide Vietnamese' : '👁 Show Vietnamese';
+};
+document.addEventListener('click',e=>{ const v=e.target.closest('.vn'); if(v) v.classList.toggle('show'); });
+
+/* ---------- vocabulary table (word · part of speech · Vietnamese) ---------- */
+function vocabTable(words){
+  return `<div class="box">
+    <div class="exheader"><h3>📚 Pre-teach vocabulary · ${words.length} items</h3>
+      <span class="sub">tap a blurred cell for the Vietnamese</span></div>
+    <div class="tablewrap"><table><thead><tr>
+      <th style="width:34px">#</th><th style="width:46%">Word / phrase</th><th>Vietnamese meaning</th>
+    </tr></thead><tbody>
+    ${words.map((w,i)=>`<tr>
+      <td class="num">${i+1}</td>
+      <td><span class="word">${esc(w.w)}</span>${w.pos?`<span class="pos">${esc(w.pos)}</span>`:''}</td>
+      <td><span class="vn">${esc(w.vn)}</span></td></tr>`).join('')}
+    </tbody></table></div></div>`;
+}
+
+/* ---------- drill: gap fill with a shuffled word bank ---------- */
+function exBank(ex,id){
+  const toks = shuffle(ex.words);
+  const items = shuffle(ex.items.map((it,i)=>({it,i})));
+  return `<div class="box" data-ex="${id}" data-kind="bank">
+    <div class="exheader"><h4>${esc(ex.title)}</h4><span class="score" data-sc>0 / ${items.length}</span></div>
+    <p class="lead">${esc(ex.instr)}</p>
+    <div class="bank">${toks.map(w=>`<span class="tok" draggable="true" data-w="${esc(w)}">${esc(w)}</span>`).join('')}</div>
+    <div class="gapline">${items.map((o,i)=>`<div style="margin-top:6px"><b style="color:var(--accent)">${i+1}.</b> ${esc(o.it.t).replace('___',`<span class="gap" data-ans="${esc(o.it.a)}"></span>`)}</div>`).join('')}</div>
+    <div class="row"><button class="btn" data-check type="button">✓ Check</button><button class="btn ghost" data-reveal type="button">Show answers</button><button class="btn ghost" data-reset type="button">Reset</button></div>
+  </div>`;
+}
+function wireBank(box){
+  const gaps=$$('.gap',box), toks=$$('.tok',box), sc=$('[data-sc]',box);
+  let sel=null;
+  const sync=()=>{ const used=gaps.map(g=>g.dataset.tok).filter(Boolean);
+    toks.forEach(t=>t.classList.toggle('used', used.includes(t.dataset.w))); };
+  const put=(tok,gap)=>{ gap.dataset.tok=tok.dataset.w; gap.textContent=tok.dataset.w; gap.classList.remove('ok','no','hot');
+    toks.forEach(t=>t.classList.remove('sel')); sel=null; gaps.forEach(g=>g.classList.remove('hot')); sync(); };
+  box.addEventListener('click',e=>{
+    const t=e.target.closest('.tok');
+    if(t){ toks.forEach(x=>x!==t&&x.classList.remove('sel')); t.classList.toggle('sel'); sel=t.classList.contains('sel')?t:null;
+      gaps.forEach(g=>g.classList.toggle('hot',!!sel)); return; }
+    const g=e.target.closest('.gap');
+    if(g){ if(sel){put(sel,g);return;} if(g.dataset.tok){delete g.dataset.tok;g.textContent='';g.classList.remove('ok','no');sync();} }
+  });
+  box.addEventListener('dragstart',e=>{const t=e.target.closest('.tok'); if(t)e.dataTransfer.setData('text/plain',t.dataset.w);});
+  gaps.forEach(g=>{ g.addEventListener('dragover',e=>{e.preventDefault();g.classList.add('hot');});
+    g.addEventListener('dragleave',()=>g.classList.remove('hot'));
+    g.addEventListener('drop',e=>{e.preventDefault();const t=toks.find(x=>x.dataset.w===e.dataTransfer.getData('text/plain')); if(t)put(t,g);}); });
+  const score=()=>{ let n=0; gaps.forEach(g=>{ g.classList.remove('ok','no'); if(!g.dataset.tok)return;
+      const ok=norm(g.dataset.tok)===norm(g.dataset.ans); g.classList.add(ok?'ok':'no'); if(ok)n++; });
+    sc.textContent=`${n} / ${gaps.length}`; sc.classList.toggle('good',n===gaps.length);
+    sc.classList.toggle('bad',n<gaps.length&&gaps.some(g=>g.classList.contains('no'))); };
+  $('[data-check]',box).onclick=score;
+  $('[data-reveal]',box).onclick=()=>{ gaps.forEach(g=>{g.dataset.tok=g.dataset.ans;g.textContent=g.dataset.ans;g.classList.remove('no');g.classList.add('ok');}); sync();
+    sc.textContent=`${gaps.length} / ${gaps.length}`; sc.classList.add('good'); };
+  $('[data-reset]',box).onclick=()=>{ gaps.forEach(g=>{delete g.dataset.tok;g.textContent='';g.className='gap';}); sc.textContent=`0 / ${gaps.length}`; sc.className='score'; sync(); };
+}
+/* one pre-teach block = vocabulary table + one shuffled gap-fill drill */
+function preteach(pt, id){ return vocabTable(pt.words) + exBank(pt.drill, id); }
+
+/* ===================================================================
+   SECOND-LEVEL TABS — the steps inside one part
+   =================================================================== */
+function steps(key, items){
+  return `<div class="steps" data-steps="${key}" role="tablist">${items.map((s,i)=>
+      `<button type="button" role="tab" data-k="${i}" aria-pressed="${i===0}"><b>${i+1}</b>${s.tab}</button>`).join('')}
+    </div>
+    ${items.map((s,i)=>`<div class="stack" data-kp="${key}:${i}"${i?' hidden':''}>${s.html}</div>`).join('')}`;
+}
+function openStep(key, idx, scroll){
+  const bar=document.querySelector(`.steps[data-steps="${key}"]`); if(!bar) return;
+  $$('button',bar).forEach(b=>b.setAttribute('aria-pressed', b.dataset.k===String(idx)));
+  $$(`[data-kp^="${key}:"]`).forEach(p=>p.hidden = p.dataset.kp!==`${key}:${idx}`);
+  if(scroll && bar.getBoundingClientRect().top<58) bar.scrollIntoView({behavior:'smooth',block:'center'});
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.steps button'); if(!b)return;
+  openStep(b.closest('.steps').dataset.steps, b.dataset.k, true);
+});
+/* make an element visible whatever tab it is parked on */
+function revealPanel(el){
+  let p=el.closest('[data-kp]');
+  while(p){ const [key,idx]=p.dataset.kp.split(':'); openStep(key, idx, false);
+    p = p.parentElement && p.parentElement.closest('[data-kp]'); }
+  const sp=el.closest('[data-sp]');
+  if(sp && sp.hidden){ const pane=sp.closest('.pane');
+    $$('button',$('.subtabs',pane)).forEach(b=>b.setAttribute('aria-pressed', b.dataset.s===sp.dataset.sp));
+    $$('[data-sp]',pane).forEach(x=>x.hidden = x!==sp); }
+}
+
+/* ===================================================================
+   SKILL TEST RUNNER  (Reading passages / Listening parts)
+   =================================================================== */
+function renderGroups(groups, ctxId){
+  let html='', n=0;
+  groups.forEach(g=>{
+    const from = g.from;
+    html += `<div class="rub">${esc(g.instr)}</div>`;
+    if(g.kind==='match' && g.options){
+      html += `<div class="box" style="padding:12px"><div class="chips">${g.options.map(o=>`<span><b>${esc(o.k)}</b> &nbsp;${esc(o.label)}</span>`).join('')}</div></div>`;
+    }
+    g.items.forEach((it,ii)=>{
+      const qid = `${ctxId}-q${from+ii}`;
+      const find = it.find ? ` data-find="${esc(it.find)}"` : '';
+      let input='';
+      if(g.kind==='mcq') input = `<div class="opts" style="margin-top:7px">${it.opts.map((o,j)=>`<button class="opt" data-o="${String.fromCharCode(65+j)}" type="button">${String.fromCharCode(65+j)}. ${esc(o)}</button>`).join('')}</div>`;
+      else if(g.kind==='tfng'||g.kind==='ynng'){
+        const set = g.kind==='tfng'?['TRUE','FALSE','NOT GIVEN']:['YES','NO','NOT GIVEN'];
+        input = `<div class="opts" style="margin-top:7px">${set.map(o=>`<button class="opt" data-o="${o}" type="button">${o}</button>`).join('')}</div>`;
+      } else if(g.kind==='match'){
+        input = `<div class="opts" style="margin-top:7px">${g.options.map(o=>`<button class="opt" data-o="${esc(o.k)}" type="button">${esc(o.k)}</button>`).join('')}</div>`;
+      } else {
+        input = `<div style="margin-top:7px"><input class="ti" type="text" autocomplete="off" placeholder="type your answer"></div>`;
+      }
+      html += `<div class="qrow" id="${qid}" data-ans="${esc(Array.isArray(it.a)?it.a[0]:it.a)}" data-all="${esc((Array.isArray(it.a)?it.a:[it.a]).join('|'))}" data-kind="${g.kind}"${find}>
+        <div class="qh"><span class="qn">${from+ii}</span><div class="qbody">
+          <p>${it.q?esc(String(it.q).replace(/^\s*\d+[.)]\s*/,'')):''}</p>${input}
+          <div class="fb"><div><span class="ans"></span></div><div class="why">${esc(it.why||'')}</div>
+          ${it.find?`<button class="locate" type="button">🔎 Locate in text</button>`:''}</div>
+        </div></div></div>`;
+      n++;
+    });
+  });
+  return {html, n};
+}
+
+function wireTest(panel, srcSel, lockBtnSel){
+  const rows = $$('.qrow',panel);
+  const src = $(srcSel);
+  rows.forEach(r=>{
+    $$('.opt',r).forEach(o=>o.onclick=()=>{ if(r.classList.contains('marked'))return;
+      $$('.opt',r).forEach(x=>x.classList.remove('pick')); o.classList.add('pick'); });
+  });
+  const markAll = ()=>{
+    let n=0;
+    rows.forEach(r=>{
+      const all = r.dataset.all.split('|').map(norm);
+      let given='';
+      const pick=$('.opt.pick',r); const inp=$('.ti',r);
+      if(pick) given=pick.dataset.o; else if(inp) given=inp.value;
+      const ok = given!=='' && all.includes(norm(given));
+      r.classList.add('marked', ok?'ok':'no'); if(ok)n++;
+      $$('.opt',r).forEach(o=>{ o.disabled=true;
+        if(all.includes(norm(o.dataset.o))) o.classList.add('ok');
+        else if(pick===o) o.classList.add('no'); });
+      if(inp){ inp.disabled=true; inp.classList.add(ok?'ok':'no'); }
+      $('.ans',r).textContent = 'Answer: ' + r.dataset.all.split('|').join('  /  ');
+    });
+    return n;
+  };
+  const sc=$('[data-score]',panel), btn=$('[data-submit]',panel);
+  btn.onclick=()=>{
+    const n=markAll();
+    sc.textContent=`${n} / ${rows.length} correct`;
+    sc.classList.add(n>=Math.ceil(rows.length*0.65)?'good':'bad');
+    btn.disabled=true;
+    const locked=src&&$('[data-locked]',src); if(locked) locked.remove();
+    const after=src&&$('[data-afterlock]',src); if(after) after.hidden=false;
+    if(lockBtnSel){ const lb=$(lockBtnSel); if(lb){ lb.classList.add('done'); lb.lastChild.textContent=' Transcript'; } }
+    panel.scrollIntoView({behavior:'smooth',block:'start'});
+  };
+  const reset=$('[data-reset-test]',panel);
+  if(reset) reset.onclick=()=>{ rows.forEach(r=>{ r.classList.remove('marked','ok','no');
+      $$('.opt',r).forEach(o=>{o.disabled=false;o.classList.remove('ok','no','pick');});
+      const i=$('.ti',r); if(i){i.disabled=false;i.value='';i.classList.remove('ok','no');} });
+    sc.textContent=''; sc.className='score'; btn.disabled=false; };
+  // locate + highlight the supporting line in the passage / transcript
+  panel.addEventListener('click',e=>{
+    const b=e.target.closest('.locate'); if(!b)return;
+    const row=b.closest('.qrow'); const needle=row.dataset.find; if(!needle)return;
+    if(!src)return;
+    if($('[data-locked]',src)){ b.textContent='submit first'; return; }
+    revealPanel(src);
+    $$('mark.find',src).forEach(m=>m.replaceWith(document.createTextNode(m.textContent)));
+    src.normalize();
+    const walk=document.createTreeWalker(src,NodeFilter.SHOW_TEXT);
+    const nodes=[]; let t; while((t=walk.nextNode())) nodes.push(t);
+    const full=nodes.map(x=>x.nodeValue).join('');
+    const idx=full.indexOf(needle);
+    if(idx<0){ b.textContent='not found'; return; }
+    let pos=0, started=false, left=needle.length;
+    for(const node of nodes){
+      const len=node.nodeValue.length;
+      if(!started && idx<pos+len){
+        const s=idx-pos, e=Math.min(len,s+left);
+        const range=document.createRange(); range.setStart(node,s); range.setEnd(node,e);
+        const m=document.createElement('mark'); m.className='find flash';
+        try{ range.surroundContents(m); }catch(_){}
+        left-=(e-s); started=true;
+        if(left<=0){ m.scrollIntoView({behavior:'smooth',block:'center'}); break; }
+      } else if(started){
+        const e=Math.min(len,left);
+        const range=document.createRange(); range.setStart(node,0); range.setEnd(node,e);
+        const m=document.createElement('mark'); m.className='find flash';
+        try{ range.surroundContents(m); }catch(_){}
+        left-=e; if(left<=0){ m.scrollIntoView({behavior:'smooth',block:'center'}); break; }
+      }
+      pos+=len;
+    }
+  });
+}
+
+/* ---------- audio player + download link ----------
+   HAS_MP3=false: no recorded audio yet, so the browser reads the transcript
+   aloud (Web Speech API). Put audio/lp1.mp3 … lp4.mp3 in place and set it to true. */
+const HAS_MP3 = false;
+function audioSlot(id){
+  const f = `audio/${id}.mp3`;
+  if(HAS_MP3) return `<div class="player">
+    <audio controls preload="metadata" src="${f}"></audio>
+    <a class="dl" href="${f}" download="IELTS_Topic01_${id}.mp3">⬇ Download mp3</a>
+  </div>`;
+  const ok = 'speechSynthesis' in window;
+  return `<div class="player tts" data-tts="${id}">
+    <button class="btn" type="button" data-tts-play ${ok?'':'disabled'}>▶ Play</button>
+    <button class="btn ghost" type="button" data-tts-stop ${ok?'':'disabled'}>■ Stop</button>
+    <label class="tts-rate">Speed <select data-tts-rate><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.1">1.1×</option></select></label>
+    <span class="tts-st" data-tts-st>${ok?'Ready':'This browser cannot read text aloud — try Chrome, Edge or Safari.'}</span>
+    <p class="ex" style="flex-basis:100%;margin:0">🔊 Chưa có file mp3 cho bài này: trình duyệt sẽ đọc transcript bằng giọng máy (chất lượng giọng tuỳ thiết bị). Hãy nghe một lần như thi thật rồi mới mở transcript.</p>
+  </div>`;
+}
+const TTS = (()=>{
+  if(!('speechSynthesis' in window)) return null;
+  const synth = window.speechSynthesis;
+  let voices=[], run=null;
+  const load=()=>{ voices = synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang)); };
+  load(); if(synth.onvoiceschanged!==undefined) synth.onvoiceschanged=load;
+  const pick=(i)=>{ const gb=voices.filter(v=>/GB/i.test(v.lang)), pool=(gb.length>=2?gb:voices); return pool.length? pool[i%pool.length] : null; };
+  /* split into sentences, but keep decimals such as 44.3 or 0.5 in one piece */
+  const split=t=>t.match(/(?:\d\.\d|[^.!?—])+[.!?—]*\s*/g)||[t];
+  function stop(){ if(run){ run.cancelled=true; run.ui.st.textContent='Stopped'; run.ui.play.textContent='▶ Play'; run=null; } synth.cancel(); }
+  function start(part, ui){
+    stop(); load();
+    const speakers=[...new Set(part.transcript.map(l=>l.s||''))];
+    const queue=[]; part.transcript.forEach((l,li)=>split(l.t).forEach(x=>queue.push({t:x.trim(),v:pick(speakers.indexOf(l.s||'')),li})));
+    const me={cancelled:false, ui, i:0}; run=me; ui.play.textContent='⏸ Pause';
+    const next=()=>{
+      if(me.cancelled) return;
+      if(me.i>=queue.length){ ui.st.textContent='Finished — now submit your answers'; ui.play.textContent='▶ Play again'; run=null; return; }
+      const q=queue[me.i++]; if(!q.t){ next(); return; }
+      const u=new SpeechSynthesisUtterance(q.t);
+      if(q.v){ u.voice=q.v; u.lang=q.v.lang; } else u.lang='en-GB';
+      u.rate=+ui.rate.value;
+      u.onend=()=>setTimeout(next, 250); u.onerror=()=>setTimeout(next, 250);
+      ui.st.textContent=`Line ${q.li+1} / ${part.transcript.length}`;
+      synth.speak(u);
+    };
+    next();
+  }
+  function toggle(part, ui){
+    if(run && run.ui===ui){
+      if(synth.paused){ synth.resume(); ui.play.textContent='⏸ Pause'; ui.st.textContent=ui.st.textContent.replace(' · paused',''); }
+      else { synth.pause(); ui.play.textContent='▶ Resume'; ui.st.textContent+=' · paused'; }
+    } else start(part, ui);
+  }
+  document.addEventListener('click',e=>{
+    const box=e.target.closest('[data-tts]'); if(!box) return;
+    const part=LISTENING.parts.find(p=>p.id===box.dataset.tts);
+    const ui={play:$('[data-tts-play]',box), st:$('[data-tts-st]',box), rate:$('[data-tts-rate]',box)};
+    if(e.target.closest('[data-tts-play]')) toggle(part, ui);
+    else if(e.target.closest('[data-tts-stop]') && run && run.ui.play===ui.play) stop();
+  });
+  addEventListener('pagehide', ()=>synth.cancel());
+  return {stop};
+})();
+/* inside the Claude artifact viewer a plain download link is blocked,
+   so route the same file through the downloads capability when it is there */
+let DL=null;
+if(window.claude && typeof claude.use==='function'){
+  claude.use('downloads').then(d=>{DL=d;}).catch(()=>{});
+}
+document.addEventListener('click', async e=>{
+  const a=e.target.closest('a.dl'); if(!a||!DL) return;
+  e.preventDefault();
+  const label=a.textContent; a.textContent='… preparing';
+  try{
+    const r=await fetch(a.getAttribute('href'));
+    await DL.save({filename:a.getAttribute('download'), data:await r.blob()});
+    a.textContent=label;
+  }catch(_){ a.textContent=label; }
+});
+
+/* ---------- colour legend for model answers ---------- */
+const LEGEND = `<div class="legend" data-legend>
+  <button type="button" data-k="V"><i style="background:#ffeaa0"></i>Vocabulary</button>
+  <button type="button" data-k="G"><i style="background:#d3f3e0"></i>Grammar</button>
+  <button type="button" data-k="T"><i style="background:#d9e6ff"></i>Template / linker</button></div>`;
+function wireLegend(pane){
+  pane.addEventListener('click',e=>{
+    const b=e.target.closest('[data-legend] button'); if(!b)return;
+    const host=b.closest('.blurbox')||b.closest('.box'); b.classList.toggle('off');
+    host.classList.toggle('no'+b.dataset.k, b.classList.contains('off'));
+  });
+}
+</script>
+<script>
+const READING = {
+passages: [
+/* ================= PASSAGE 1 ================= */
+{
+ id:'rp1', title:'Keeping Kinship Records',
+ source:'Original passage written for this course. Facts from: Wikipedia, “Parish register”, “Census in the United Kingdom”, “1921 United Kingdom census”, “FamilySearch Library” and “Granite Mountain (Salt Lake County, Utah)”. The comments in paragraphs A and G are the course writer’s.',
+ paras:[
+  {l:'A', t:'Almost everyone who starts to research their family history begins with the same question: who were my great-grandparents? For most of human history, the answer depended on memory. Families passed down the names of their ancestors by word of mouth, and when the oldest members of a family died, much of what they knew died with them. Today, the answer usually depends on written records, and the story of how those records came to be kept is also the story of how governments became interested in the lives of ordinary people.'},
+  {l:'B', t:'In England and Wales, one of the most important dates for family historians is 5 September 1538. On that day, Thomas Cromwell, chief minister to King Henry VIII, issued an order that every parish of the Church of England must keep a register of all baptisms, marriages and burials. Before this, only a few religious houses and priests had kept informal notes, mostly about the important local families. Cromwell’s order had nothing to do with religious belief; instead, it reflected the government’s wish to know more about the population of the country. Each register was to be kept in a secure chest with two locks: one key was held by the parish priest and the other by the churchwardens, and a parish that failed to obey could be fined. Even so, many parishes ignored the order at first, because it was widely believed that a new tax would follow.'},
+  {l:'C', t:'The system became more reliable in 1597, when Queen Elizabeth I and the Church of England confirmed the order and made two important additions. First, registers now had to be kept in books of parchment, and all earlier entries, most of which had been written in a less durable form, had to be copied into the new books. Second, every parish had to send a copy of its entries to the bishop each year. Only some of these copies, known as bishop’s transcripts, have survived, but they sometimes fill gaps where an original register was lost through war, carelessness or fire.'},
+  {l:'D', t:'Parish registers recorded baptisms, marriages and burials, but they did not show where people were living at a particular moment. For that, family historians turn to the census. A national census has been taken in Britain every ten years since 1801, with a few exceptions, the best known being 1941, during the Second World War. However, the first four censuses were mainly headcounts: they recorded how many people lived in each place, but almost nothing about who those people were. The 1841 census was the first that set out to record the name of every person in a household. Unfortunately, not every census has survived. The returns for England and Wales from the 1931 census were destroyed in an accidental fire during the Second World War.'},
+  {l:'E', t:'Census returns are also kept closed for a long time. Under the Census Act 1920, information about individuals cannot be made public for 100 years after a census is taken. As a result, the 1921 census for England and Wales was not released until 6 January 2022, when it appeared on the website of Findmypast, the company that had won the contract to put it online. Researchers have to pay a fee to see each household’s entry. The census itself had been carried out on 19 June 1921, two months later than planned because of industrial unrest. It was the first in the UK to ask about people’s place of work and whether a marriage had ended in divorce, and it showed a society still recovering from the First World War: there were 1.7 million more women than men. Some people filled in the form with a sense of humour. One mother described the occupations of her three young children as ‘Getting into mischief’, ‘Getting into more mischief’ and, for her 11-month-old baby, ‘occupying feeding bottles’.'},
+  {l:'F', t:'The largest collection of family records, however, is not in Britain at all. In 1894, the Genealogical Society of Utah was founded in Salt Lake City in the United States, and in 1938 it began to copy records containing family information from around the world onto microfilm. Its library, now called the FamilySearch Library, is the largest genealogical library in the world, and it is open to the public free of charge. The library is run by FamilySearch, part of the Church of Jesus Christ of Latter-day Saints, and the church stores its microfilms in the Granite Mountain Records Vault, a dry, climate-controlled archive dug 600 feet into the side of a canyon not far from the city. The vault holds more than 2.4 million rolls of microfilm and a million microfiche, equal to about three billion pages of records. Since 1999, the church has been digitising the films, and many of the records can now be seen online.'},
+  {l:'G', t:'It is tempting to think that the internet has made these old records less important. In my view, the opposite is true. A website can make a register easier to search, but it cannot create information that nobody wrote down. Every name a researcher finds today is there because, long ago, a priest, a clerk or a census official decided that ordinary lives were worth recording.'}
+ ],
+ groups:[
+  {kind:'tfng', from:1, instr:'Questions 1–7 · Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.', items:[
+   {q:'Cromwell’s order was mainly intended to give the government better information about the population.', a:'TRUE', find:'it reflected the government’s wish to know more about the population of the country', why:'Đoạn B: lệnh của Cromwell không liên quan đến niềm tin tôn giáo mà phản ánh mong muốn của chính phủ được biết nhiều hơn về dân số cả nước (= better information about the population).'},
+   {q:'The parish priest kept the only key to the chest in which the register was stored.', a:'FALSE', find:'one key was held by the parish priest and the other by the churchwardens', why:'Rương có hai ổ khóa: linh mục giữ một chìa, các churchwardens (người quản lý tài sản giáo xứ) giữ chìa còn lại. Vậy linh mục không giữ chìa duy nhất.'},
+   {q:'Some parishes did not obey Cromwell’s order because they expected a new tax.', a:'TRUE', find:'many parishes ignored the order at first, because it was widely believed that a new tax would follow', why:'Nhiều giáo xứ lúc đầu phớt lờ (ignored = did not obey) lệnh này vì người ta tin rằng sắp có một loại thuế mới.'},
+   {q:'Bishop’s transcripts are usually more accurate than the original registers.', a:'NOT GIVEN', find:'they sometimes fill gaps where an original register was lost through war, carelessness or fire', why:'Đoạn C chỉ nói các bản sao gửi giám mục đôi khi lấp được chỗ trống khi sổ gốc bị mất; bài không so sánh độ chính xác của bản sao và sổ gốc.'},
+   {q:'The 1841 census took longer to carry out than the censuses before it.', a:'NOT GIVEN', find:'The 1841 census was the first that set out to record the name of every person in a household.', why:'Bài chỉ nói 1841 là cuộc điều tra đầu tiên ghi tên từng người trong hộ; không nói gì về thời gian thực hiện.'},
+   {q:'The 1921 census was the first in the UK to ask whether a marriage had ended in divorce.', a:'TRUE', find:'It was the first in the UK to ask about people’s place of work and whether a marriage had ended in divorce', why:'Đoạn E: đây là cuộc điều tra dân số đầu tiên ở Anh hỏi về nơi làm việc và việc hôn nhân đã kết thúc bằng ly hôn hay chưa.'},
+   {q:'Researchers can see individual entries from the 1921 census without paying.', a:'FALSE', find:'Researchers have to pay a fee to see each household’s entry.', why:'Muốn xem thông tin của từng hộ phải trả phí (pay a fee), nên “without paying” là sai.'}
+  ]},
+  {kind:'gap', from:8, instr:'Questions 8–13 · Complete the notes. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.', items:[
+   {q:'1597: registers to be kept in books of ______', a:['parchment'], find:'registers now had to be kept in books of parchment', why:'Từ năm 1597, sổ phải được ghi trong sách làm bằng giấy da (parchment).'},
+   {q:'each parish to send a yearly copy of its entries to the ______', a:['bishop'], find:'every parish had to send a copy of its entries to the bishop each year', why:'Mỗi năm các giáo xứ gửi một bản sao cho giám mục (bishop); vì vậy chúng được gọi là bishop’s transcripts.'},
+   {q:'first four censuses: mainly ______', a:['headcounts'], find:'the first four censuses were mainly headcounts', why:'Bốn cuộc điều tra đầu tiên chủ yếu chỉ đếm số người (headcounts), hầu như không có thông tin về từng người.'},
+   {q:'1931 census: returns for England and Wales destroyed by ______', a:['fire'], find:'The returns for England and Wales from the 1931 census were destroyed in an accidental fire', why:'Hồ sơ năm 1931 của Anh và xứ Wales bị cháy (an accidental fire) trong Chiến tranh thế giới thứ hai.'},
+   {q:'Census Act 1920: details of individuals kept closed for ______ years', a:['100','one hundred','a hundred'], find:'information about individuals cannot be made public for 100 years after a census is taken', why:'Thông tin cá nhân không được công bố trong 100 năm; vì thế điều tra năm 1921 đến năm 2022 mới được công bố.'},
+   {q:'Genealogical Society of Utah: from 1938, copied records onto ______', a:['microfilm'], find:'in 1938 it began to copy records containing family information from around the world onto microfilm', why:'Từ năm 1938, hội bắt đầu chụp các hồ sơ gia đình trên khắp thế giới lên vi phim (microfilm).'}
+  ]}
+ ]
+},
+/* ================= PASSAGE 2 ================= */
+{
+ id:'rp2', title:'Do We Still Know Our Neighbours?',
+ source:'Original passage written for this course. Facts from: Wikipedia, “Bowling Alone” (contents, reception and Putnam’s 2024 interview). The opinions in paragraphs A, C, F and G are the course writer’s.',
+ paras:[
+  {l:'A', t:'‘Nobody knows their neighbours any more.’ It is one of the most common complaints about modern life, and most of us have said something like it at some point. In my view, the complaint is partly true, but it is also exaggerated, not least because nostalgia makes the communities of the past seem friendlier than they really were. To understand what has actually changed, it helps to look at the most famous attempt to measure it.'},
+  {l:'B', t:'In 1995, Robert Putnam published an essay in the Journal of Democracy called ‘Bowling Alone: America’s Declining Social Capital’, which he developed into a book in 2000. Putnam argued that social capital in the United States had been declining since 1950, and he described a fall in the many forms of face-to-face contact on which Americans had built their social lives. Fewer people voted, attended public meetings or worked for political parties, and many organisations, from parent–teacher associations to groups of Red Cross volunteers, had lost members. His most memorable example came from bowling. Between 1980 and 1993, the total number of bowlers in America increased by 10 per cent, while bowling in leagues decreased by 40 per cent. People who bowl alone, Putnam pointed out, miss the social interaction, and occasionally even the conversations about civic matters, that take place in a league.'},
+  {l:'C', t:'Putnam also drew a useful distinction between two kinds of social capital. ‘Bonding’ social capital develops within a group of similar people, while ‘bridging’ social capital connects people from different groups. For neighbourhoods, I would argue that the second kind matters more. We rarely choose our neighbours, and they are often quite unlike us in age, background and opinions; a street works well when people who have little in common are still willing to help one another.'},
+  {l:'D', t:'Why was American social capital declining? Putnam considered several explanations. One was the movement of women into paid work. Another, which he called the ‘re-potting hypothesis’, was that people become less involved in their community when they often move to a new town, but he found that Americans were actually moving less often than in previous decades. Suburbs, economic pressures and lack of time had some effect, although average working hours had in fact become shorter. His main suspect, however, was technology, especially television and the internet, which turned leisure time into something people did on their own. By his estimate, about half of the fall in civic engagement after 1965 was due to generational change, a quarter to electronic entertainment, especially television, and ten per cent each to the pressures of work and to the growth of suburbs and commuting, while part of the fall remained unexplained.'},
+  {l:'E', t:'Not everyone was convinced. Everett Carll Ladd argued that Putnam had ignored earlier field studies, such as the famous Middletown studies, which had raised the same worries in the 1920s, except that the technology accused of isolating people then was radio rather than television. The journalist Nicholas Lemann suggested that, instead of declining, community life had simply changed its form: while bowling leagues had shrunk, other activities, such as youth soccer leagues, had grown. Even reviewers who admired the book had doubts. The Economist called it ‘a prodigious achievement’, and C. S. Fischer, a sociology professor at the University of California, gave it a positive review, but Fischer also felt that ‘social capital’ was an awkward metaphor, although he praised the book’s wide use of data.'},
+  {l:'F', t:'My own view is that both sides are partly right. Lemann is correct that people still join things; they simply join different things, and many of them now organise their local lives through online groups and messaging apps. These are excellent for practical matters, such as finding a plumber or returning a lost cat, but in my experience they rarely turn neighbours into friends. Putnam’s central point therefore still stands: there is no real substitute for meeting face to face.'},
+  {l:'G', t:'Putnam himself has not changed his mind. In a 2024 interview, he said that what he had written in Bowling Alone was ‘even more relevant now’ and that people had become more socially isolated. If he is right, the solution may be surprisingly modest. We do not need to rebuild the bowling leagues of the 1960s; we simply need to learn the names of the people who live on either side of us, and stop to talk to them now and then.'}
+ ],
+ groups:[
+  {kind:'ynng', from:14, instr:'Questions 14–19 · Do the following statements agree with the claims of the writer? Write YES, NO or NOT GIVEN.', items:[
+   {q:'The complaint that people no longer know their neighbours is completely untrue.', a:'NO', find:'the complaint is partly true, but it is also exaggerated', why:'Tác giả cho rằng lời than phiền này “đúng một phần” nhưng bị phóng đại, tức là không hoàn toàn sai.'},
+   {q:'People tend to remember past communities as friendlier than they really were.', a:'YES', find:'nostalgia makes the communities of the past seem friendlier than they really were', why:'Theo tác giả, nỗi hoài niệm (nostalgia) khiến cộng đồng ngày xưa có vẻ thân thiện hơn thực tế.'},
+   {q:'Bridging social capital is more important than bonding social capital for a neighbourhood.', a:'YES', find:'For neighbourhoods, I would argue that the second kind matters more.', why:'“The second kind” là bridging social capital (kết nối những nhóm khác nhau). Tác giả cho rằng với khu phố, loại này quan trọng hơn.'},
+   {q:'Putnam’s book is too long for most general readers.', a:'NOT GIVEN', find:'which he developed into a book in 2000', why:'Tác giả không nhận xét gì về độ dài hay độ khó của cuốn sách.'},
+   {q:'Online neighbourhood groups often turn neighbours into close friends.', a:'NO', find:'in my experience they rarely turn neighbours into friends', why:'Tác giả nói các nhóm trực tuyến tốt cho việc thực tế nhưng hiếm khi (rarely) biến hàng xóm thành bạn bè, trái với “often”.'},
+   {q:'Local councils should pay for events that bring neighbours together.', a:'NOT GIVEN', find:'the solution may be surprisingly modest', why:'Tác giả chỉ đề xuất những việc nhỏ: biết tên hàng xóm hai bên và thỉnh thoảng dừng lại trò chuyện. Bài không nói gì về chính quyền địa phương hay việc chi tiền cho sự kiện.'}
+  ]},
+  {kind:'match', from:20, instr:'Questions 20–23 · Match each statement with the correct person or publication, A–E.',
+   options:[{k:'A',label:'Robert Putnam'},{k:'B',label:'Everett Carll Ladd'},{k:'C',label:'Nicholas Lemann'},{k:'D',label:'C. S. Fischer'},{k:'E',label:'The Economist'}],
+   items:[
+    {q:'pointed out that similar fears about isolation had been expressed decades earlier', a:'B', find:'which had raised the same worries in the 1920s', why:'Ladd cho rằng Putnam bỏ qua các nghiên cứu Middletown, vốn đã nêu đúng những lo ngại này từ thập niên 1920, chỉ khác là khi đó người ta đổ lỗi cho radio.'},
+    {q:'suggested that people had not stopped taking part in group activities but had changed the activities they chose', a:'C', find:'instead of declining, community life had simply changed its form', why:'Lemann: đời sống cộng đồng không suy giảm mà chỉ đổi hình thức: giải bowling ít đi, nhưng giải bóng đá thiếu niên lại tăng.'},
+    {q:'examined whether often moving to a new town makes people less involved in their community', a:'A', find:'people become less involved in their community when they often move to a new town', why:'Đây là “re-potting hypothesis” mà chính Putnam xem xét, rồi bác bỏ vì người Mỹ thực ra chuyển chỗ ở ít hơn trước.'},
+    {q:'objected to one of the terms used in the book while praising its use of evidence', a:'D', find:'Fischer also felt that ‘social capital’ was an awkward metaphor, although he praised the book’s wide use of data', why:'Fischer chê cụm “social capital” là một ẩn dụ vụng về nhưng khen cuốn sách dùng dữ liệu phong phú. The Economist chỉ khen, không chê.'}
+   ]},
+  {kind:'gap', from:24, instr:'Questions 24–26 · Complete the summary. Choose ONE WORD ONLY from the passage for each answer.', items:[
+   {q:'Putnam noticed that although more Americans were going bowling, fewer of them were bowling in ______.', a:['leagues'], find:'while bowling in leagues decreased by 40 per cent', why:'Từ 1980 đến 1993, tổng số người chơi bowling ở Mỹ tăng 10% nhưng chơi bowling trong các giải đấu (leagues) lại giảm 40%.'},
+   {q:'He believed the main cause of the decline was ______, in particular television and the internet.', a:['technology'], find:'His main suspect, however, was technology', why:'“Main suspect” = nguyên nhân chính mà ông nghi ngờ: công nghệ (technology), nhất là tivi và internet. Television chỉ là một ví dụ của technology nên không điền vào chỗ này.'},
+   {q:'He estimated that about half of the fall in civic engagement after 1965 was due to ______ change.', a:['generational'], find:'about half of the fall in civic engagement after 1965 was due to generational change', why:'Khoảng một nửa mức suy giảm là do thay đổi giữa các thế hệ (generational change); một phần tư do giải trí điện tử.'}
+  ]}
+ ]
+},
+/* ================= PASSAGE 3 ================= */
+{
+ id:'rp3', title:'Measuring Identity in Social Research',
+ source:'Original passage written for this course. Facts from: Wikipedia, “Race and ethnicity in the United States census”, “Classification of ethnicity in the United Kingdom”, “Jedi census phenomenon”, “Minimal group paradigm” and “Social identity theory”; Kuhn and McPartland (1954), American Sociological Review; MacKinnon and Heise (2010), Self, Identity, and Social Institutions; Lay and Verkuyten (1999), The Journal of Social Psychology; Tajfel, Billig, Bundy and Flament (1971), European Journal of Social Psychology; Aron, Aron and Smollan (1992), Journal of Personality and Social Psychology; Gächter, Starmer and Tufano (2015), PLoS ONE. The comments in paragraphs A and H are the course writer’s.',
+ paras:[
+  {l:'A', t:'Ask a social researcher what makes identity so difficult to study, and you are likely to hear the same answer: it cannot be seen. A person’s age can be checked against a birth certificate and their income against a payslip, but their sense of who they are exists only in their own mind. Researchers have therefore had to find indirect ways of measuring it, and each method reveals as much about the assumptions of the people who designed it as about the people who answer it.'},
+  {l:'B', t:'One basic choice is whether people should describe themselves or be described by someone else. For most of its history, the United States census took the second approach. From the first census in 1790 to the census of 1960, census enumerators, the officials who collected the information, decided a person’s race. Since 1970, Americans have identified their own race, and since 2000 they have been able to choose more than one. In the 2000 census, nearly seven million Americans identified themselves as members of two or more races, a group that the earlier system had simply had no way of recording.'},
+  {l:'C', t:'Designing a question that people are willing to answer can take many years. In Britain, field trials began in 1975 to find out whether a question about ethnic group could be written in a way that the public would accept. Many different questions and lists of answers were suggested and tested, ending with a census test in April 1989, and the 1991 census became the first in the UK to include a question on ethnicity.'},
+  {l:'D', t:'Allowing people to describe themselves also gives them the freedom to answer in unexpected ways. In 2001, an email circulated in several English-speaking countries claiming that any religion with more than a certain number of followers (the figure given was either 8,000 or 10,000) would receive some form of official recognition, and people were encouraged to write ‘Jedi’, the name of the knights in the Star Wars films, as their religion. In England and Wales, 390,127 people did so, almost 0.8 per cent of the population, which made Jedi the fourth-largest religion reported, ahead of Sikhism, Judaism and Buddhism. The claim in the email was an urban legend, but the episode showed that an answer on a census form is not always a sincere statement of identity.'},
+  {l:'E', t:'A second basic choice concerns the form of the question. Census forms give people a list of categories, which means that the researcher decides in advance which identities matter. In 1954, Manford Kuhn, of the University of Iowa, and Thomas McPartland published a method that avoided this problem. Their Twenty Statements Test simply asks people to write twenty answers to the question ‘Who am I?’. Because respondents use their own words, the test shows which identities come to mind and which are never mentioned at all. Later researchers found that American respondents typically name fewer than a dozen social identities, such as ‘a student’ or ‘a mother’, even when they are given more than twenty spaces; their other answers describe personal qualities and other things. A 1999 study of Chinese teenagers in Canada used a version of the test and found that those who had been born abroad were more likely than those born in Canada to mention their ethnicity in their answers.'},
+  {l:'F', t:'Other researchers have studied identity by creating it in the laboratory. In the early 1970s, Henri Tajfel and his colleagues, working at the University of Bristol, divided participants into two groups, apparently on the basis of something as trivial as a preference for the paintings of Paul Klee or those of Wassily Kandinsky. The participants then shared out money or points between other people, who were identified only by a code number and the group they belonged to. Although they generally tried to be fair, they showed a clear tendency to give more to members of their own group. These ‘minimal group’ experiments suggested that simply being placed in a group, however meaningless, is enough to make people favour it.'},
+  {l:'G', t:'In the 1970s and 1980s, Tajfel and John Turner formulated social identity theory, which defines social identity as the part of a person’s self-concept that comes from belonging to a social group. How close a person feels to someone else is also hard to put into words, so some researchers have turned to pictures. In 1992, Arthur Aron, Elaine Aron and Danny Smollan published the Inclusion of Other in the Self Scale, which asks people to choose, from a set of simple diagrams, the one that best represents their relationship with another person. Although it consists of a single item, the scale proved reliable, and in the original research it even predicted whether romantic relationships were still intact three months later. A 2015 evaluation described it as very easy to understand and found that it takes less than a minute to complete.'},
+  {l:'H', t:'None of these methods is perfect. Fixed categories are easy to count but may force people into boxes that do not fit them; open questions capture people’s own words but take a long time to analyse; laboratory groups are artificial; and a picture can show how close a relationship feels without explaining why. In my opinion, the best research combines several approaches and treats every answer as a reflection of both the person and the question they were asked.'}
+ ],
+ groups:[
+  {kind:'match', from:27, instr:'Questions 27–31 · Which paragraph contains the following information? Write the correct letter A–H.',
+   options:[{k:'A',label:'Paragraph A'},{k:'B',label:'Paragraph B'},{k:'C',label:'Paragraph C'},{k:'D',label:'Paragraph D'},{k:'E',label:'Paragraph E'},{k:'F',label:'Paragraph F'},{k:'G',label:'Paragraph G'},{k:'H',label:'Paragraph H'}],
+   items:[
+    {q:'an example of people giving an answer that was not a sincere description of themselves', a:'D', find:'an answer on a census form is not always a sincere statement of identity', why:'Đoạn D: 390.127 người ghi tôn giáo là “Jedi” vì một email lan truyền, cho thấy câu trả lời trong phiếu điều tra không phải lúc nào cũng thành thật.'},
+    {q:'a reference to a study comparing young people born in two different places', a:'E', find:'those who had been born abroad were more likely than those born in Canada', why:'Đoạn E: nghiên cứu năm 1999 so sánh thanh thiếu niên gốc Hoa sinh ở nước ngoài và sinh tại Canada.'},
+    {q:'the reason why it took many years to introduce a new census question', a:'C', find:'whether a question about ethnic group could be written in a way that the public would accept', why:'Đoạn C: từ năm 1975 đã thử nghiệm để tìm cách hỏi về nhóm sắc tộc mà công chúng chấp nhận được; đến 1991 câu hỏi mới chính thức có trong điều tra.'},
+    {q:'a measure that was able to predict what would happen to couples', a:'G', find:'it even predicted whether romantic relationships were still intact three months later', why:'Đoạn G: thang đo IOS dự đoán được các cặp đôi có còn bên nhau sau ba tháng hay không.'},
+    {q:'the claim that identity cannot be observed directly', a:'A', find:'it cannot be seen', why:'Đoạn A: bản sắc “không thể nhìn thấy”, chỉ tồn tại trong suy nghĩ của mỗi người, nên phải đo gián tiếp.'}
+   ]},
+  {kind:'match', from:32, instr:'Questions 32–35 · Which method does each statement describe? Write the correct letter A–E.',
+   options:[{k:'A',label:'the Twenty Statements Test'},{k:'B',label:'the minimal group experiments'},{k:'C',label:'the Inclusion of Other in the Self Scale'},{k:'D',label:'classification by census enumerators'},{k:'E',label:'the British census question on ethnicity'}],
+   items:[
+    {q:'Someone other than the person concerned chooses the answer.', a:'D', find:'census enumerators, the officials who collected the information, decided a person’s race', why:'Đến năm 1960, người điều tra viên (enumerator) quyết định chủng tộc của từng người chứ không phải người đó tự khai.'},
+    {q:'People are free to describe themselves in their own words.', a:'A', find:'Because respondents use their own words', why:'Bài kiểm tra 20 câu “Who am I?” để người trả lời tự viết bằng lời của mình, không chọn từ danh sách có sẵn.'},
+    {q:'Participants are put into groups that have almost no real meaning.', a:'B', find:'simply being placed in a group, however meaningless, is enough to make people favour it', why:'Trong thí nghiệm “minimal group”, người tham gia được chia nhóm theo tiêu chí rất vụn vặt (thích tranh Klee hay Kandinsky).'},
+    {q:'It consists of only one question but was found to be reliable.', a:'C', find:'Although it consists of a single item, the scale proved reliable', why:'Thang đo IOS chỉ có một câu hỏi (a single item) bằng hình vẽ nhưng vẫn đáng tin cậy.'}
+   ]},
+  {kind:'gap', from:36, instr:'Questions 36–40 · Complete the sentences. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.', items:[
+   {q:'Until 1960, a person’s race in the US census was decided by ______.', a:['census enumerators','enumerators'], find:'census enumerators, the officials who collected the information, decided a person’s race', why:'Từ 1790 đến 1960, điều tra viên (census enumerators) quyết định chủng tộc của mỗi người.'},
+   {q:'In the 2000 US census, nearly ______ Americans said they belonged to two or more races.', a:['seven million','7 million','7000000','7,000,000'], find:'nearly seven million Americans identified themselves as members of two or more races', why:'Gần bảy triệu người Mỹ tự nhận thuộc từ hai chủng tộc trở lên trong điều tra năm 2000.'},
+   {q:'Field trials for a British census question on ethnic group started in ______.', a:['1975'], find:'field trials began in 1975', why:'Các cuộc thử nghiệm thực địa bắt đầu năm 1975; câu hỏi chỉ xuất hiện chính thức trong điều tra năm 1991.'},
+   {q:'The chain email claimed that a religion with enough followers would receive some form of official ______.', a:['recognition'], find:'would receive some form of official recognition', why:'Email nói tôn giáo nào đủ số tín đồ (8.000 hoặc 10.000) sẽ được công nhận chính thức (official recognition).'},
+   {q:'In the 2001 census, Jedi was the ______ religion reported in England and Wales.', a:['fourth-largest','fourth largest'], find:'which made Jedi the fourth-largest religion reported', why:'Với 390.127 người, Jedi là tôn giáo được khai nhiều thứ tư, xếp trên đạo Sikh, Do Thái và Phật giáo. Từ có gạch nối tính là một từ.'}
+  ]}
+ ]
+}
+]
+};
+</script>
+<script>
+const LISTENING = {
+parts: [
+/* ---------------- PART 1 ---------------- */
+{
+ id:'lp1', title:'Part 1 · Joining a community centre',
+ blurb:'A woman who has just moved to the area phones a community centre to become a member. Form completion: spelling and numbers must be exact.',
+ transcript:[
+  {s:'Martin', t:'Good morning, Hollybrook Community Centre. Martin speaking.'},
+  {s:'Laura', t:'Oh, hello. I’ve just moved to the area, and I’d like to find out about becoming a member.'},
+  {s:'Martin', t:'Of course. We’re always happy to welcome new people. Are you thinking of joining today?'},
+  {s:'Laura', t:'Yes, if possible. I don’t know anyone here yet, so I’m keen to get involved in something.'},
+  {s:'Martin', t:'Great. I’ll fill in the form for you, then. Can I take your name?'},
+  {s:'Laura', t:'It’s Laura Fenwick. That’s F-E-N-W-I-C-K.'},
+  {s:'Martin', t:'F-E-N-W-I-C-K. And your address?'},
+  {s:'Laura', t:'Flat 4, 23 Wexley Road. That’s W-E-X-L-E-Y.'},
+  {s:'Martin', t:'W-E-X-L-E-Y. Oh, that’s just round the corner from us. And what’s the best number to contact you on?'},
+  {s:'Laura', t:'My mobile, really. It’s oh double seven double oh, nine double oh, one two six.'},
+  {s:'Martin', t:'Oh double seven double oh, nine double oh, one two six. Now, we have three types of membership. There’s family membership, standard membership for one adult, and a concession rate for students and people over sixty-five.'},
+  {s:'Laura', t:'Well, my partner’s working in Singapore at the moment, but he’s coming back in the summer. So I suppose it’s just me for now. Standard, please.'},
+  {s:'Martin', t:'Fine. You can always change to family membership when he gets back. Standard membership is normally forty pounds a year, but anyone who has moved to the area in the last six months pays half price in their first year.'},
+  {s:'Laura', t:'Oh, that’s nice. So that’s twenty pounds?'},
+  {s:'Martin', t:'That’s right, twenty pounds. Now, is there anything in particular that you’re interested in?'},
+  {s:'Laura', t:'Well, I was hoping to do the pottery class on Tuesday evenings.'},
+  {s:'Martin', t:'Ah, I’m afraid that one’s full until September. A lot of people are asking about it at the moment. But there are still a few places on the photography class.'},
+  {s:'Laura', t:'That might be fun, actually. I’ve got a good camera, and I hardly ever use it. When is it?'},
+  {s:'Martin', t:'Thursday evenings, from seven till nine.'},
+  {s:'Laura', t:'I usually work late on Wednesdays, but Thursdays are fine.'},
+  {s:'Martin', t:'I’ll put you down for that, then. We also have a few groups that meet at weekends. There’s a running club on Sunday mornings…'},
+  {s:'Laura', t:'I don’t think running is for me!'},
+  {s:'Martin', t:'… and a walking group that meets here every Saturday morning at nine. They usually walk about eight kilometres and stop for coffee on the way.'},
+  {s:'Laura', t:'Now that sounds perfect. Yes, please put me down for the walking group.'},
+  {s:'Martin', t:'Lovely. Can I ask how you heard about the centre? We like to know whether our advertising is working.'},
+  {s:'Laura', t:'Well, I did look at your website, but actually it was my neighbour who told me about you. She’s been coming here for years.'},
+  {s:'Martin', t:'That’s good to hear. And finally, we’re always looking for volunteers. Would you be interested in helping out?'},
+  {s:'Laura', t:'Possibly. What kind of things do volunteers do?'},
+  {s:'Martin', t:'Some work in the café, some help with the children’s activities, and some help with the gardening. We have quite a big garden behind the building.'},
+  {s:'Laura', t:'The café would be difficult, because I work during the day. But I’d love to help with the gardening. I don’t have a garden of my own at the moment.'},
+  {s:'Martin', t:'Wonderful. I’ll pass your details on to our garden team, and I’ll email you a welcome pack today.'}
+ ],
+ groups:[
+  {kind:'gap', from:1, instr:'Questions 1–10 · Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.', items:[
+   {q:'Name: Laura ______', a:['Fenwick'], find:'That’s F-E-N-W-I-C-K.', why:'Họ được đánh vần F-E-N-W-I-C-K.'},
+   {q:'Address: Flat 4, 23 ______ Road', a:['Wexley'], find:'That’s W-E-X-L-E-Y.', why:'Tên đường được đánh vần W-E-X-L-E-Y.'},
+   {q:'Mobile: ______', a:['07700 900126','07700900126'], find:'It’s oh double seven double oh, nine double oh, one two six.', why:'Cách đọc số kiểu Anh: oh = 0, double seven = 77, double oh = 00. Vậy số là 07700 900126.'},
+   {q:'Type of membership: ______', a:['standard'], find:'Standard, please.', why:'Chồng/bạn đời của chị đang làm việc ở Singapore đến mùa hè, nên hiện tại chị chỉ đăng ký cho một người: standard. Family là phương án có thể đổi sau.'},
+   {q:'Fee for first year: £______', a:['20','twenty'], find:'That’s right, twenty pounds.', why:'Giá thường là £40/năm, nhưng người mới chuyển đến trong sáu tháng gần đây được giảm nửa giá năm đầu: £20.'},
+   {q:'Class: ______', a:['photography'], find:'But there are still a few places on the photography class.', why:'Lớp gốm (pottery) đã kín chỗ đến tháng Chín, nên chị chọn lớp nhiếp ảnh (photography).'},
+   {q:'Day of class: ______ evenings', a:['Thursday','Thursdays'], find:'Thursday evenings, from seven till nine.', why:'Lớp nhiếp ảnh học tối thứ Năm. Thứ Ba là lịch lớp gốm; thứ Tư là ngày chị thường làm muộn.'},
+   {q:'Also joining: the ______ group (Saturdays)', a:['walking'], find:'Yes, please put me down for the walking group.', why:'Chị từ chối câu lạc bộ chạy bộ (Chủ nhật) và chọn nhóm đi bộ vào sáng thứ Bảy.'},
+   {q:'Heard about the centre from: her ______', a:['neighbour','neighbor'], find:'it was my neighbour who told me about you', why:'Chị có xem website, nhưng người giới thiệu trung tâm cho chị là bà hàng xóm (neighbour).'},
+   {q:'Volunteering: help with the ______', a:['gardening'], find:'But I’d love to help with the gardening.', why:'Chị làm việc ban ngày nên không giúp quán café được; chị muốn giúp làm vườn (gardening).'}
+  ]}
+ ]
+},
+/* ---------------- PART 2 ---------------- */
+{
+ id:'lp2', title:'Part 2 · A guide to a family history centre',
+ blurb:'A volunteer welcomes new visitors to a local family history centre and explains how to start researching a family. Matching and multiple choice.',
+ transcript:[
+  {s:'Guide', t:'Good morning, everyone, and welcome to the Barrowfield Family History Centre. My name’s Patrick, and I’m one of the volunteers here. The centre is run entirely by volunteers, so entry is free, and we’re open from Tuesday to Saturday. Before you start, I’d like to explain where everything is and give you a few tips.'},
+  {s:'Guide', t:'Let’s start with the building. On your left is the reading room. A lot of people expect to find old documents in there, but in fact we don’t keep any original documents here at all; they’re all at the county record office in town. What the reading room does have is every copy of the local newspaper since 1850, stored on microfilm, and the machines you need to read them.'},
+  {s:'Guide', t:'Next to it is the computer suite. Most of the big family history websites charge quite a lot for a subscription, but the centre pays for them, so you can use them here free of charge. There are twelve computers, and you can book one for up to two hours at a time.'},
+  {s:'Guide', t:'Upstairs, you’ll find the map room. It has maps of Barrowfield from different periods, going back more than three hundred years, so you can see how the streets where your ancestors lived have changed. Many of them have disappeared completely.'},
+  {s:'Guide', t:'The help desk is just behind me. If you get stuck, this is where you can book a one-hour session with one of our more experienced volunteers. We used to sell copies of old photographs of the town at the desk as well, but we had to stop because of problems with copyright.'},
+  {s:'Guide', t:'And finally, at the end of the corridor is the lecture room. Every second Wednesday evening, someone gives a talk there on a particular topic, for example, how to read old handwriting. The talks are very popular, so do come early if you want a seat.'},
+  {s:'Guide', t:'Now, some advice for beginners. The biggest mistake people make is to go straight to a computer and type in their surname. My advice is to start with what you know and work backwards. Before you go anywhere near a website, talk to your oldest relatives. Ask them about names, dates and places, and write everything down, because once that knowledge is gone, it’s gone for good.'},
+  {s:'Guide', t:'You’ll also find a lot of family trees online that other people have put together. They can be useful, but please be careful with them. The problem is not that they cost money; most are free. The problem is that people copy each other’s trees without checking them, so a single mistake can appear in hundreds of different trees. Always check the original record if you can.'},
+  {s:'Guide', t:'A couple of practical points. In the reading room, we ask you to use pencils only. Pens aren’t allowed, because ink marks can damage the books and maps. You’re welcome to take photographs with your phone, as long as you don’t use the flash.'},
+  {s:'Guide', t:'If you want to take copies home, photocopies cost ten pence a page, and printing from the computers costs twenty pence a page. We can also make a high-quality scan of a newspaper page, but that costs fifty pence.'},
+  {s:'Guide', t:'Lastly, a word about our volunteers. People often assume they’re all retired teachers. Many of them are retired, it’s true, but they come from all kinds of backgrounds. Some of them have been researching their own families for decades, and others started only last year. What we really need at the moment is more people on Saturdays, which is our busiest day, so if you enjoy your visit, please think about joining us.'},
+  {s:'Guide', t:'Right, that’s enough from me. Please feel free to look around, and come and find me at the help desk if you have any questions.'}
+ ],
+ groups:[
+  {kind:'match', from:11, instr:'Questions 11–15 · What can visitors do in each of the following places? Choose FIVE answers from the box and write the correct letter, A–G.',
+   options:[{k:'A',label:'look at original documents'},{k:'B',label:'use websites without paying'},{k:'C',label:'see how the town has changed'},{k:'D',label:'arrange help from an expert'},{k:'E',label:'buy copies of old photographs'},{k:'F',label:'listen to a talk'},{k:'G',label:'read old local newspapers'}],
+   items:[
+    {q:'the reading room', a:'G', find:'every copy of the local newspaper since 1850, stored on microfilm', why:'Phòng đọc có mọi số báo địa phương từ năm 1850 trên vi phim. Tài liệu gốc (A) không để ở đây mà ở văn phòng lưu trữ của hạt.'},
+    {q:'the computer suite', a:'B', find:'so you can use them here free of charge', why:'Trung tâm trả phí thuê bao các website gia phả, nên khách dùng miễn phí (without paying) trong phòng máy tính.'},
+    {q:'the map room', a:'C', find:'so you can see how the streets where your ancestors lived have changed', why:'Phòng bản đồ có bản đồ thị trấn qua nhiều thời kỳ, cho thấy những con phố đã thay đổi thế nào.'},
+    {q:'the help desk', a:'D', find:'this is where you can book a one-hour session with one of our more experienced volunteers', why:'Ở quầy hỗ trợ có thể đặt một buổi một tiếng với tình nguyện viên giàu kinh nghiệm. Việc bán ảnh cũ (E) đã dừng vì vấn đề bản quyền.'},
+    {q:'the lecture room', a:'F', find:'Every second Wednesday evening, someone gives a talk there on a particular topic', why:'Cứ hai tuần một lần, vào tối thứ Tư, có một buổi nói chuyện ở phòng giảng.'}
+   ]},
+  {kind:'mcq', from:16, instr:'Questions 16–20 · Choose the correct letter, A, B or C.', items:[
+   {q:'What does Patrick recommend beginners do first?', opts:['search for their surname online','talk to their oldest relatives','visit the county record office'], a:'B',
+    find:'Before you go anywhere near a website, talk to your oldest relatives.', why:'Patrick nói sai lầm lớn nhất là lên mạng gõ họ của mình ngay; nên bắt đầu bằng việc hỏi những người lớn tuổi nhất trong gia đình.'},
+   {q:'What is Patrick’s main concern about family trees on the internet?', opts:['They are often expensive.','They may repeat other people’s mistakes.','They are difficult to find.'], a:'B',
+    find:'people copy each other’s trees without checking them, so a single mistake can appear in hundreds of different trees', why:'Vấn đề không phải là tiền (đa số miễn phí) mà là người ta chép cây gia phả của nhau mà không kiểm tra, nên một lỗi có thể lặp lại ở hàng trăm cây.'},
+   {q:'What are visitors not allowed to use in the reading room?', opts:['pencils','pens','phone cameras'], a:'B',
+    find:'Pens aren’t allowed', why:'Phòng đọc chỉ cho dùng bút chì; không được dùng bút mực. Được chụp ảnh bằng điện thoại nếu không bật đèn flash.'},
+   {q:'How much does it cost to print a page from the computers?', opts:['10p','20p','50p'], a:'B',
+    find:'printing from the computers costs twenty pence a page', why:'In từ máy tính: 20 pence/trang. 10p là giá photocopy; 50p là giá scan chất lượng cao.'},
+   {q:'What does Patrick say about the centre’s volunteers?', opts:['Most of them used to be teachers.','They have all researched their families for many years.','More of them are needed on Saturdays.'], a:'C',
+    find:'What we really need at the moment is more people on Saturdays', why:'Trung tâm đang cần thêm người vào thứ Bảy, ngày đông khách nhất. Không phải ai cũng là giáo viên về hưu, và có người mới bắt đầu tìm hiểu từ năm ngoái.'}
+  ]}
+ ]
+},
+/* ---------------- PART 3 ---------------- */
+{
+ id:'lp3', title:'Part 3 · Planning a project on family networks',
+ blurb:'Two sociology students discuss their project on how families keep in touch with their tutor. Multiple choice and matching.',
+ transcript:[
+  {s:'Dr Harris', t:'Come in, both of you. So, you’ve chosen family networks for your project. Remind me what the question is.'},
+  {s:'Mai', t:'We want to find out how families keep in touch when their members live a long way apart.'},
+  {s:'Dr Harris', t:'And why did you choose that topic?'},
+  {s:'Josh', t:'It was Mai’s idea, really. Her family is spread across three countries.'},
+  {s:'Mai', t:'That’s right. My parents live in Da Nang, my brother is studying in Australia and my aunt’s family lives in Canada. So I see the problem every day. Josh liked the idea because he thought it would be easy to find people to interview, but it was my family that made us think of it.'},
+  {s:'Dr Harris', t:'Good. Now, in your plan you say you’re going to survey two hundred people. I have to say, that’s far too ambitious for a project of this length. You’d spend all your time collecting data and none of it thinking about what it means.'},
+  {s:'Josh', t:'We wondered about that. So what would you suggest instead?'},
+  {s:'Dr Harris', t:'Fewer people, but more depth. What about choosing ten families and interviewing three generations in each?'},
+  {s:'Mai', t:'Ten families, three generations. That would be about thirty interviews. I think we can manage that.'},
+  {s:'Josh', t:'Yes, let’s do that. Later on, we could find most of the families through the international students’ society.'},
+  {s:'Dr Harris', t:'Fine. Now, how are you going to collect the information? You mention an online questionnaire.'},
+  {s:'Josh', t:'We were going to, but I’m not sure it’s a good idea now. Some of the grandparents won’t be comfortable filling in a form online. My own grandmother would never do it.'},
+  {s:'Mai', t:'And with interviews, we can ask follow-up questions, which a questionnaire doesn’t allow.'},
+  {s:'Dr Harris', t:'I agree. Interviews it is. But you’ll also want some way of measuring how close people feel to each relative. One simple method is a network map. You draw three circles, one inside the other, with the word ‘me’ in the middle, and people write the names of their relatives in the circles: the closest people in the inner circle, and so on.'},
+  {s:'Josh', t:'That sounds quick.'},
+  {s:'Dr Harris', t:'It is, and it gives people something to talk about. It also works well with children, as long as someone helps them with the writing.'},
+  {s:'Mai', t:'We could do a pilot interview with my family first, to see how long it takes.'},
+  {s:'Dr Harris', t:'Good idea. Now, you said you’ve already done some reading. What have you found out about the different ways families keep in touch?'},
+  {s:'Josh', t:'Well, the first thing that surprised me was phone calls. We assumed they were disappearing, but in the families we’ve spoken to so far, the grandparents still prefer an ordinary phone call to anything else. They say they like hearing a voice without having to worry about a screen.'},
+  {s:'Mai', t:'Family group chats are interesting, too. People imagine everyone chatting all day, but when we looked at my family’s group chat, most of the messages were about practical arrangements: flight times, who’s bringing what to a party, that kind of thing.'},
+  {s:'Dr Harris', t:'And video calls?'},
+  {s:'Mai', t:'Because of the time differences, we hardly ever manage them on an ordinary day. We tend to save them for special occasions, like birthdays or Tet, when everyone makes the effort to be online at the same time.'},
+  {s:'Josh', t:'And then there are letters. My grandmother used to write to her sister in Ireland every month, but she stopped a few years ago. Most of the people we’ve asked say the same thing: letters are becoming much less common.'},
+  {s:'Dr Harris', t:'That all sounds promising. Do any of these methods cause problems between family members?'},
+  {s:'Mai', t:'Not really, at least not so far. People seem fairly relaxed about it.'},
+  {s:'Dr Harris', t:'Good. Once you’ve done the pilot, write up your interview questions and send them to me by Friday.'},
+  {s:'Josh', t:'Friday. We’ll do that.'}
+ ],
+ groups:[
+  {kind:'mcq', from:21, instr:'Questions 21–26 · Choose the correct letter, A, B or C.', items:[
+   {q:'What made the students think of this topic?', opts:['Mai’s own family lives in different countries.','Josh thought it would be easy to find interviewees.','Their tutor suggested it.'], a:'A',
+    find:'it was my family that made us think of it', why:'Gia đình Mai sống ở ba nước nên hai bạn nghĩ ra đề tài này (Mai nói rõ: it was my family that made us think of it). Josh chỉ thích ý tưởng vì nghĩ sẽ dễ tìm người phỏng vấn; thầy không gợi ý đề tài.'},
+   {q:'What does Dr Harris think of the plan to survey two hundred people?', opts:['It is far too ambitious.','It is not enough for reliable results.','It would work if they started early.'], a:'A',
+    find:'that’s far too ambitious for a project of this length', why:'Thầy nói khảo sát 200 người là quá tham vọng với một dự án ngắn như vậy: sẽ mất hết thời gian thu thập dữ liệu.'},
+   {q:'Who will the students interview?', opts:['thirty students from different countries','three generations in each of ten families','ten grandparents from the international students’ society'], a:'B',
+    find:'What about choosing ten families and interviewing three generations in each?', why:'Mười gia đình, mỗi gia đình ba thế hệ, khoảng ba mươi buổi phỏng vấn. Hội sinh viên quốc tế chỉ là nơi để tìm các gia đình.'},
+   {q:'Why does Josh now doubt the idea of an online questionnaire?', opts:['It would take too long to design.','Some older people would not want to complete it.','It would not produce enough answers.'], a:'B',
+    find:'Some of the grandparents won’t be comfortable filling in a form online.', why:'Josh lo một số ông bà sẽ không thoải mái khi điền phiếu trực tuyến; bà của Josh sẽ không bao giờ làm việc đó.'},
+   {q:'What does Dr Harris say about the network map?', opts:['It is suitable for children if they get some help.','It takes a long time to explain.','It should only be used in the pilot interview.'], a:'A',
+    find:'It also works well with children, as long as someone helps them with the writing.', why:'Bản đồ mạng lưới (ba vòng tròn lồng nhau) làm rất nhanh và dùng được với trẻ em nếu có người giúp các em viết.'},
+   {q:'What will the students do first?', opts:['contact the international students’ society','carry out a pilot interview with Mai’s family','send their questions to Dr Harris'], a:'B',
+    find:'We could do a pilot interview with my family first, to see how long it takes.', why:'Việc đầu tiên là phỏng vấn thử (pilot) với gia đình Mai để xem mất bao lâu. Thầy dặn làm xong pilot rồi mới viết và gửi câu hỏi (Once you’ve done the pilot…); tìm các gia đình qua hội sinh viên là việc làm sau (Later on).'}
+  ]},
+  {kind:'match', from:27, instr:'Questions 27–30 · What do the students say about each way of keeping in touch? Choose FOUR answers from the box and write the correct letter, A–F.',
+   options:[{k:'A',label:'mainly used for practical arrangements'},{k:'B',label:'preferred by the oldest generation'},{k:'C',label:'used all day by most families'},{k:'D',label:'often causes arguments'},{k:'E',label:'becoming much less common'},{k:'F',label:'kept for special occasions'}],
+   items:[
+    {q:'phone calls', a:'B', find:'the grandparents still prefer an ordinary phone call to anything else', why:'Ông bà vẫn thích gọi điện thoại thường hơn mọi cách khác vì được nghe giọng mà không phải lo màn hình.'},
+    {q:'family group chats', a:'A', find:'most of the messages were about practical arrangements', why:'Người ta tưởng cả nhà nhắn tin cả ngày (C), nhưng phần lớn tin nhắn là về việc sắp xếp: giờ bay, ai mang gì đến tiệc.'},
+    {q:'video calls', a:'F', find:'We tend to save them for special occasions, like birthdays or Tet', why:'Vì lệch múi giờ nên gọi video chủ yếu để dành cho dịp đặc biệt như sinh nhật hay Tết.'},
+    {q:'letters', a:'E', find:'letters are becoming much less common', why:'Bà của Josh đã thôi viết thư; hầu hết những người được hỏi đều nói thư tay ngày càng hiếm. Không cách nào gây mâu thuẫn (D).'}
+   ]}
+ ]
+},
+/* ---------------- PART 4 ---------------- */
+{
+ id:'lp4', title:'Part 4 · Lecture: how communities hold together',
+ blurb:'A sociology lecture on four ideas about what holds communities together. Note completion: the answers come in the same order as the lecture.',
+ transcript:[
+  {s:'Lecturer', t:'Good morning. Today I want to look at a question that sociologists have been asking for well over a century: what actually holds a community together? I’m going to discuss four ideas, beginning with two classic theories from the nineteenth century and then moving on to two more recent ones.'},
+  {s:'Lecturer', t:'The first comes from the German sociologist Ferdinand Tönnies, who in 1887 published a book called Gemeinschaft und Gesellschaft. These two German words are generally translated as ‘community’ and ‘society’, and Tönnies used them to divide social relationships into two types. Gemeinschaft is typified by the traditional bonds of family and local community. Gesellschaft, on the other hand, is associated with modern society and rational self-interest. Think of the relationship between a shop and its customers, where each side wants something from the other. And in Gesellschaft, that kind of self-interest weakens the traditional bonds of family and local community.'},
+  {s:'Lecturer', t:'Six years later, in 1893, Émile Durkheim offered a different way of looking at the same change in his book The Division of Labour in Society. Durkheim distinguished between two kinds of solidarity. In small, traditional societies, he argued, people are held together by what he called mechanical solidarity. They feel connected because they are alike: they do similar work, and their ties are usually based on kinship. In modern industrial societies, by contrast, people do very different, specialised jobs, and what holds them together is organic solidarity, the interdependence that comes from the specialisation of work. A farmer needs a doctor, the doctor needs a teacher for her children, and so on. So for Durkheim, a modern society holds together not because people are similar, but because they depend on one another.'},
+  {s:'Lecturer', t:'Let’s now jump forward to 1973, when the sociologist Mark Granovetter published a paper called ‘The Strength of Weak Ties’. Granovetter was interested in how people find jobs, and in his research he surveyed 282 professional, technical and managerial workers. What he found was surprising. People who found their job through someone they knew had usually heard about it not from close friends and family, what we call strong ties, but from acquaintances, or weak ties.'},
+  {s:'Lecturer', t:'Look at the figures for the people who found their job through a personal contact. Only 16.7 per cent of them saw that contact often. 55.6 per cent saw the contact only occasionally, and 27.8 per cent saw them rarely. Why should this be? The answer is that our close friends tend to know the same people as we do and hear the same things. Acquaintances, on the other hand, know people that we don’t, so they are much more likely to bring us new information.'},
+  {s:'Lecturer', t:'The third idea comes from the sociologist Ray Oldenburg, whose book The Great Good Place was published in 1989. Oldenburg argued that third places are important for democracy and civic engagement. The first place is the home, and the second place is the workplace. The third place is somewhere separate from both, where people meet informally: cafés, bars, libraries, parks, gyms, bookshops and so on. Oldenburg and his co-author Karen Christensen list seven characteristics of a good third place. For example, it’s open and inviting, there are regulars, laughter is frequent, and conversation is the main activity. So it’s perhaps not surprising that people often feel a real sense of loss when a local café or library closes.'},
+  {s:'Lecturer', t:'Finally, a word about numbers. In the 1990s, the British anthropologist Robin Dunbar proposed that there is a limit to the number of people with whom we can maintain stable social relationships, and that this limit is about 150. Dunbar based this figure on research on primates: the number of group members a primate can keep track of appears to be limited by the size of the neocortex, the outer layer of the brain. Within our 150, he suggested, there’s an inner core of about five people, to whom we give around 40 per cent of our social time.'},
+  {s:'Lecturer', t:'I should add that Dunbar’s number is controversial. In 2021, a study that repeated his analysis with updated data produced wildly different numbers, and its authors concluded that a limit on human group size cannot be calculated in this way. So it’s best to treat 150 as an interesting idea rather than a law of nature.'},
+  {s:'Lecturer', t:'Next week, we’ll look at how these four ideas have been applied to online communities. Please read the first chapter of Oldenburg’s book before then.'}
+ ],
+ groups:[
+  {kind:'gap', from:31, instr:'Questions 31–40 · Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.', items:[
+   {q:'Tönnies (1887): Gemeinschaft is usually translated as ‘______’', a:['community'], find:'These two German words are generally translated as ‘community’ and ‘society’', why:'Gemeinschaft được dịch là “community” (cộng đồng), Gesellschaft là “society” (xã hội). Thứ tự hai từ tương ứng với thứ tự hai từ tiếng Đức.'},
+   {q:'Gesellschaft: linked with modern society and rational ______', a:['self-interest'], find:'is associated with modern society and rational self-interest', why:'Gesellschaft gắn với xã hội hiện đại và tư lợi có tính toán (rational self-interest). Từ có gạch nối tính là một từ; viết tách thành self interest thì thành hai từ, vượt giới hạn ONE WORD.'},
+   {q:'Durkheim (1893), mechanical solidarity: people are alike and do ______ work', a:['similar'], find:'they do similar work, and their ties are usually based on kinship', why:'Trong xã hội truyền thống, người ta gắn kết vì giống nhau: làm những công việc tương tự (similar work).'},
+   {q:'organic solidarity: based on ______ between people with specialised jobs', a:['interdependence'], find:'the interdependence that comes from the specialisation of work', why:'Đoàn kết hữu cơ dựa trên sự phụ thuộc lẫn nhau (interdependence) do chuyên môn hóa công việc.'},
+   {q:'Granovetter (1973): surveyed ______ workers', a:['282'], find:'he surveyed 282 professional, technical and managerial workers', why:'Granovetter khảo sát 282 người lao động chuyên môn, kỹ thuật và quản lý.'},
+   {q:'largest group (55.6%) saw the contact who helped them only ______', a:['occasionally'], find:'55.6 per cent saw the contact only occasionally', why:'55,6% chỉ thỉnh thoảng (occasionally) gặp người giúp mình tìm việc; 16,7% gặp thường xuyên (often), 27,8% hiếm khi (rarely).'},
+   {q:'acquaintances are more likely to bring us new ______', a:['information'], find:'so they are much more likely to bring us new information', why:'Người quen sơ biết những người mà ta không biết, nên dễ mang lại thông tin mới (new information) hơn bạn thân.'},
+   {q:'Oldenburg (1989): the second place is the ______', a:['workplace'], find:'the second place is the workplace', why:'Nơi thứ nhất là nhà, nơi thứ hai là nơi làm việc (workplace), nơi thứ ba là chỗ gặp gỡ thân mật như quán cà phê, thư viện.'},
+   {q:'in a good third place, ______ is the main activity', a:['conversation'], find:'conversation is the main activity', why:'Đặc điểm quan trọng nhất của một “nơi thứ ba” tốt là trò chuyện (conversation) là hoạt động chính.'},
+   {q:'Dunbar: the limit is linked to the size of the ______ in primates', a:['neocortex'], find:'appears to be limited by the size of the neocortex', why:'Số thành viên nhóm mà loài linh trưởng theo dõi được có vẻ bị giới hạn bởi kích thước vỏ não mới (neocortex).'}
+  ]}
+ ]
+}
+]
+};
+</script>
+<script>
+/* ===================================================================
+   PRE-TEACH — one vocabulary set + one shuffled gap-fill per part.
+   Every word is taken from the text, transcript or model of that part.
+   =================================================================== */
+const PRE = {
+
+/* ---------------- LISTENING ---------------- */
+lp1:{ words:[
+  {w:'a community centre', pos:'n', vn:'trung tâm cộng đồng (nơi tổ chức lớp học, hoạt động cho người dân trong khu vực)'},
+  {w:'get involved (in)', pos:'phr', vn:'tham gia (vào một hoạt động)'},
+  {w:'membership', pos:'n', vn:'tư cách hội viên; gói hội viên'},
+  {w:'a concession rate', pos:'n', vn:'giá ưu đãi (cho sinh viên, người cao tuổi…)'},
+  {w:'half price', pos:'n', vn:'nửa giá'},
+  {w:'full', pos:'adj', vn:'(lớp học, khóa học) đã kín chỗ'},
+  {w:'put someone down for', pos:'phr', vn:'ghi tên ai vào (danh sách, lớp học)'},
+  {w:'a volunteer', pos:'n', vn:'tình nguyện viên'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['community centre','get involved','membership','concession rate','half price','full','put you down','volunteers'],
+  items:[
+   {t:'Laura phones the Hollybrook ___ because she wants to join some local activities.', a:'community centre'},
+   {t:'She doesn’t know anyone yet, so she is keen to ___ in something.', a:'get involved'},
+   {t:'Standard ___ normally costs forty pounds a year.', a:'membership'},
+   {t:'Students and people over sixty-five can join at the ___.', a:'concession rate'},
+   {t:'People who have just moved to the area pay only ___ in their first year: twenty pounds instead of forty.', a:'half price'},
+   {t:'The pottery class is ___ until September, so she chooses photography.', a:'full'},
+   {t:'“I’ll ___ for the photography class,” says Martin.', a:'put you down'},
+   {t:'The centre is always looking for ___ to help in the café and the garden.', a:'volunteers'}]}},
+
+lp2:{ words:[
+  {w:'a family history centre', pos:'n', vn:'trung tâm tra cứu lịch sử gia đình (gia phả)'},
+  {w:'an ancestor', pos:'n', vn:'tổ tiên'},
+  {w:'original documents', pos:'n', vn:'tài liệu gốc'},
+  {w:'microfilm', pos:'n', vn:'vi phim (phim chụp thu nhỏ tài liệu)'},
+  {w:'a subscription', pos:'n', vn:'phí thuê bao; việc đăng ký dùng dịch vụ định kỳ'},
+  {w:'work backwards', pos:'phr', vn:'đi ngược dần (từ hiện tại về quá khứ)'},
+  {w:'a family tree', pos:'n', vn:'cây gia phả'},
+  {w:'copyright', pos:'n', vn:'bản quyền'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['family history centre','ancestors','original documents','microfilm','subscription','work backwards','family trees','copyright'],
+  items:[
+   {t:'Patrick is a volunteer at a ___ that is free to visit.', a:'family history centre'},
+   {t:'The maps show how the streets where your ___ lived have changed.', a:'ancestors'},
+   {t:'People often expect to find ___ in the reading room, but these are all kept at the county record office.', a:'original documents'},
+   {t:'Old copies of the local newspaper are stored on ___.', a:'microfilm'},
+   {t:'The centre pays the ___ for the big websites, so visitors use them free of charge.', a:'subscription'},
+   {t:'Start with what you know and ___, talking to your oldest relatives first.', a:'work backwards'},
+   {t:'Some ___ online contain mistakes that people have copied from each other.', a:'family trees'},
+   {t:'The centre stopped selling old photographs because of ___ problems.', a:'copyright'}]}},
+
+lp3:{ words:[
+  {w:'keep in touch', pos:'phr', vn:'giữ liên lạc'},
+  {w:'spread across', pos:'phr', vn:'sống rải rác ở, trải khắp'},
+  {w:'ambitious', pos:'adj', vn:'tham vọng; (kế hoạch) quá sức'},
+  {w:'a generation', pos:'n', vn:'thế hệ'},
+  {w:'a follow-up question', pos:'n', vn:'câu hỏi tiếp nối, hỏi thêm'},
+  {w:'a pilot (interview)', pos:'n', vn:'buổi (phỏng vấn) thử nghiệm'},
+  {w:'practical arrangements', pos:'n', vn:'việc sắp xếp, tổ chức cụ thể'},
+  {w:'a time difference', pos:'n', vn:'chênh lệch múi giờ (số nhiều: time differences)'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['keep in touch','spread across','ambitious','generations','follow-up questions','pilot','practical arrangements','time differences'],
+  items:[
+   {t:'The project asks how families ___ when they live far apart.', a:'keep in touch'},
+   {t:'Mai’s family is ___ three countries.', a:'spread across'},
+   {t:'Surveying two hundred people is far too ___ for a short project.', a:'ambitious'},
+   {t:'In each family, the students will interview three ___.', a:'generations'},
+   {t:'Interviews allow the students to ask ___.', a:'follow-up questions'},
+   {t:'Before the real interviews, they will do a ___ with Mai’s family.', a:'pilot'},
+   {t:'Most messages in Mai’s family group chat are about ___, such as flight times.', a:'practical arrangements'},
+   {t:'Because of the ___, video calls are hard to arrange on ordinary days.', a:'time differences'}]}},
+
+lp4:{ words:[
+  {w:'solidarity', pos:'n', vn:'sự đoàn kết, gắn bó'},
+  {w:'kinship', pos:'n', vn:'quan hệ họ hàng, huyết thống'},
+  {w:'interdependence', pos:'n', vn:'sự phụ thuộc lẫn nhau'},
+  {w:'specialisation', pos:'n', vn:'sự chuyên môn hóa'},
+  {w:'an acquaintance', pos:'n', vn:'người quen (không thân)'},
+  {w:'strong ties / weak ties', pos:'n', vn:'quan hệ thân thiết / quan hệ sơ giao'},
+  {w:'a regular', pos:'n', vn:'khách quen'},
+  {w:'controversial', pos:'adj', vn:'gây tranh cãi'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['solidarity','kinship','interdependence','specialisation','acquaintances','strong ties','regulars','controversial'],
+  items:[
+   {t:'Durkheim described two kinds of ___: mechanical and organic.', a:'solidarity'},
+   {t:'Ties of ___ connect people who belong to the same family.', a:'kinship'},
+   {t:'The word ___ describes a situation in which people depend on one another.', a:'interdependence'},
+   {t:'The ___ of work means that each person does one particular kind of job.', a:'specialisation'},
+   {t:'In Granovetter’s study, people who found a job through someone they knew had usually heard about it from ___ rather than close friends.', a:'acquaintances'},
+   {t:'Granovetter called close friends and family ___, and acquaintances weak ties.', a:'strong ties'},
+   {t:'A good third place has ___ who come back again and again.', a:'regulars'},
+   {t:'Dunbar’s number is ___: a 2021 study produced very different figures.', a:'controversial'}]}},
+
+/* ---------------- READING ---------------- */
+rp1:{ words:[
+  {w:'a register', pos:'n', vn:'sổ đăng ký, sổ ghi chép chính thức'},
+  {w:'a baptism', pos:'n', vn:'lễ rửa tội'},
+  {w:'a parish', pos:'n', vn:'giáo xứ'},
+  {w:'comply (with)', pos:'v', vn:'tuân thủ, làm theo'},
+  {w:'durable', pos:'adj', vn:'bền'},
+  {w:'a headcount', pos:'n', vn:'việc đếm số người'},
+  {w:'digitise', pos:'v', vn:'số hóa'},
+  {w:'an archive', pos:'n', vn:'kho lưu trữ (tài liệu)'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['register','baptisms','parish','comply','durable','headcounts','digitising','archive'],
+  items:[
+   {t:'Every parish had to keep a ___ of baptisms, marriages and burials.', a:'register'},
+   {t:'Cromwell’s order covered ___, marriages and burials.', a:'baptisms'},
+   {t:'Cromwell’s order applied to every ___ of the Church of England.', a:'parish'},
+   {t:'A parish that failed to ___ with the order could be fined.', a:'comply'},
+   {t:'In 1597, earlier entries, most of which had been written in a less ___ form, had to be copied into parchment books.', a:'durable'},
+   {t:'The first four censuses were mainly ___, with almost no personal details.', a:'headcounts'},
+   {t:'Since 1999, the church has been ___ its microfilms.', a:'digitising'},
+   {t:'The Granite Mountain Records Vault is a dry, climate-controlled ___.', a:'archive'}]}},
+
+rp2:{ words:[
+  {w:'nostalgia', pos:'n', vn:'nỗi hoài niệm (nhớ về quá khứ, thường thấy quá khứ đẹp hơn thực tế)'},
+  {w:'exaggerated', pos:'adj', vn:'bị phóng đại'},
+  {w:'social capital', pos:'n', vn:'vốn xã hội (giá trị của các mối quan hệ, mạng lưới trong cộng đồng)'},
+  {w:'a league', pos:'n', vn:'giải đấu, liên đoàn thi đấu thường kỳ'},
+  {w:'a hypothesis', pos:'n', vn:'giả thuyết'},
+  {w:'the main suspect', pos:'n', vn:'nghi phạm chính; (nghĩa bóng) nguyên nhân bị nghi ngờ nhiều nhất'},
+  {w:'commuting', pos:'n', vn:'việc đi lại hằng ngày giữa nhà và nơi làm việc'},
+  {w:'a substitute (for)', pos:'n', vn:'thứ thay thế (cho)'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['nostalgia','exaggerated','social capital','leagues','hypothesis','main suspect','commuting','substitute'],
+  items:[
+   {t:'The writer thinks ___ makes past communities seem friendlier than they really were.', a:'nostalgia'},
+   {t:'The complaint is partly true, but it is also ___.', a:'exaggerated'},
+   {t:'Putnam distinguished between bonding and bridging ___.', a:'social capital'},
+   {t:'More Americans went bowling, but fewer bowled in ___.', a:'leagues'},
+   {t:'The ‘re-potting ___’ suggests that moving home often makes people less involved.', a:'hypothesis'},
+   {t:'Putnam’s ___ was technology, especially television.', a:'main suspect'},
+   {t:'Ten per cent of the fall was linked to the growth of suburbs and ___.', a:'commuting'},
+   {t:'According to the writer, there is no real ___ for meeting face to face.', a:'substitute'}]}},
+
+rp3:{ words:[
+  {w:'identity', pos:'n', vn:'bản sắc, danh tính'},
+  {w:'an enumerator', pos:'n', vn:'điều tra viên (người thu thập số liệu điều tra dân số)'},
+  {w:'identify (as)', pos:'v', vn:'tự nhận là'},
+  {w:'an ethnic group', pos:'n', vn:'nhóm sắc tộc, dân tộc'},
+  {w:'sincere', pos:'adj', vn:'thành thật'},
+  {w:'a respondent', pos:'n', vn:'người trả lời (khảo sát)'},
+  {w:'trivial', pos:'adj', vn:'vụn vặt, không quan trọng'},
+  {w:'reliable', pos:'adj', vn:'đáng tin cậy'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['identity','enumerators','identify','ethnic group','sincere','respondents','trivial','reliable'],
+  items:[
+   {t:'Social ___ theory was formulated by Tajfel and Turner.', a:'identity'},
+   {t:'Until 1960, the officials who collected census information, called ___, decided each person’s race.', a:'enumerators'},
+   {t:'Since 2000, Americans have been able to ___ as more than one race.', a:'identify'},
+   {t:'The 1991 census asked people which ___ they belonged to.', a:'ethnic group'},
+   {t:'If you are ___, you really mean what you say.', a:'sincere'},
+   {t:'In the Twenty Statements Test, ___ use their own words.', a:'respondents'},
+   {t:'Tajfel divided people into groups, apparently on the basis of something ___.', a:'trivial'},
+   {t:'Although it has only one item, the scale proved ___.', a:'reliable'}]}},
+
+/* ---------------- SPEAKING ---------------- */
+sp1:{ words:[
+  {w:'get on (well) with', pos:'phr', vn:'hòa thuận với'},
+  {w:'meet up', pos:'phr', vn:'gặp gỡ (bạn bè, theo hẹn)'},
+  {w:'in person', pos:'phr', vn:'trực tiếp'},
+  {w:'prefer quality to quantity', pos:'phr', vn:'coi trọng chất lượng hơn số lượng'},
+  {w:'a group chat', pos:'n', vn:'nhóm chat'},
+  {w:'a sense of humour', pos:'n', vn:'khiếu hài hước'},
+  {w:'take after', pos:'phr', vn:'giống (bố, mẹ) về tính cách hoặc ngoại hình'},
+  {w:'get to know', pos:'phr', vn:'làm quen, dần hiểu một người'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['get on','meet up','in person','quantity','group chat','sense of humour','take after','getting to know'],
+  items:[
+   {t:'I ___ well with my neighbours; we always say hello.', a:'get on'},
+   {t:'My university friends and I usually ___ on Friday evenings.', a:'meet up'},
+   {t:'For now, we video-call her instead of meeting ___.', a:'in person'},
+   {t:'When it comes to friends, I prefer quality to ___.', a:'quantity'},
+   {t:'Our ___ is always busy, with funny videos all day.', a:'group chat'},
+   {t:'People say I have my father’s ___.', a:'sense of humour'},
+   {t:'In personality, I ___ my mother: we both worry too much.', a:'take after'},
+   {t:'I’m slowly ___ a few people in my pottery class.', a:'getting to know'}]}},
+
+sp2:{ words:[
+  {w:'influence', pos:'v/n', vn:'ảnh hưởng (đến)'},
+  {w:'former', pos:'adj', vn:'cũ, trước đây'},
+  {w:'patient', pos:'adj', vn:'kiên nhẫn'},
+  {w:'raise your voice', pos:'phr', vn:'lớn tiếng, quát'},
+  {w:'terrified (of)', pos:'adj', vn:'vô cùng sợ hãi'},
+  {w:'speak up', pos:'phr', vn:'mạnh dạn phát biểu, lên tiếng'},
+  {w:'an attitude (to/towards)', pos:'n', vn:'thái độ, quan điểm (về điều gì)'},
+  {w:'admire', pos:'v', vn:'ngưỡng mộ'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['influenced','former','patient','raises','terrified','speaking up','attitude','admire'],
+  items:[
+   {t:'Describe a person who has ___ you.', a:'influenced'},
+   {t:'The speaker describes a ___ English teacher, Ms Lan.', a:'former'},
+   {t:'Ms Lan is one of the most ___ people the speaker knows.', a:'patient'},
+   {t:'She never ___ her voice in class.', a:'raises'},
+   {t:'At school, the speaker was ___ of getting things wrong.', a:'terrified'},
+   {t:'Ms Lan made the speaker feel comfortable ___ in class.', a:'speaking up'},
+   {t:'Ms Lan’s ___ to mistakes has stayed with the speaker.', a:'attitude'},
+   {t:'One of the things I ___ most about her is the way she treats mistakes.', a:'admire'}]}},
+
+sp3:{ words:[
+  {w:'lonely', pos:'adj', vn:'cô đơn'},
+  {w:'surrounded by', pos:'phr', vn:'được bao quanh bởi'},
+  {w:'a stranger', pos:'n', vn:'người lạ'},
+  {w:'shallow', pos:'adj', vn:'hời hợt, nông cạn'},
+  {w:'shared interests', pos:'n', vn:'sở thích chung'},
+  {w:'a newcomer', pos:'n', vn:'người mới đến'},
+  {w:'belong', pos:'v', vn:'thuộc về; cảm thấy mình là một phần của nơi nào đó'},
+  {w:'on someone’s behalf', pos:'phr', vn:'thay mặt ai, thay cho ai'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['lonely','surrounded by','strangers','shallow','shared interests','newcomer','belong','behalf'],
+  items:[
+   {t:'Some people feel ___ even though they live in a big city.', a:'lonely'},
+   {t:'Being ___ people is not the same as knowing them.', a:'surrounded by'},
+   {t:'In a big city, the bus driver and the person in the coffee shop are usually ___ to you.', a:'strangers'},
+   {t:'A lot of online contact is quite ___.', a:'shallow'},
+   {t:'People increasingly make friends through ___ rather than shared places.', a:'shared interests'},
+   {t:'A ___ is someone who has recently arrived somewhere.', a:'newcomer'},
+   {t:'Someone who helps at a local festival quickly feels they ___.', a:'belong'},
+   {t:'Nobody can join in on your ___.', a:'behalf'}]}},
+
+/* ---------------- WRITING ---------------- */
+wt1:{ words:[
+  {w:'a rate', pos:'n', vn:'tỉ lệ (tính trên một đơn vị, ví dụ trên 1.000 người)'},
+  {w:'per', pos:'prep', vn:'trên mỗi'},
+  {w:'plunge', pos:'v', vn:'lao dốc, giảm mạnh và nhanh'},
+  {w:'gradually', pos:'adv', vn:'dần dần'},
+  {w:'relatively', pos:'adv', vn:'tương đối'},
+  {w:'edge up', pos:'phr', vn:'nhích lên một chút'},
+  {w:'an exception', pos:'n', vn:'ngoại lệ'},
+  {w:'a downward trend', pos:'n', vn:'xu hướng giảm'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['rate','per','plunged','gradually','relatively','edged up','exception','downward trend'],
+  items:[
+   {t:'The marriage ___ fell in five of the six countries.', a:'rate'},
+   {t:'The table shows the number of marriages ___ 1,000 people.', a:'per'},
+   {t:'The South Korean rate ___ from 7.0 to 3.7 between 2000 and 2022.', a:'plunged'},
+   {t:'The American rate fell more ___, to 8.2 and then 6.2.', a:'gradually'},
+   {t:'The rates in Mexico, Japan and Italy changed ___ little between 1980 and 2000.', a:'relatively'},
+   {t:'Sweden’s rate ___ from 4.5 to 4.6.', a:'edged up'},
+   {t:'Sweden was the only ___ to the general pattern.', a:'exception'},
+   {t:'After 2000, the figures for Mexico, Japan and Italy followed a clear ___.', a:'downward trend'}]}},
+
+wt2:{ words:[
+  {w:'shape', pos:'v', vn:'định hình'},
+  {w:'pass on', pos:'phr', vn:'truyền lại (cho thế hệ sau)'},
+  {w:'values', pos:'n', vn:'các giá trị, quan niệm sống'},
+  {w:'rebel (against)', pos:'v', vn:'nổi loạn, chống đối'},
+  {w:'fit in', pos:'phr', vn:'hòa nhập, hợp với nhóm'},
+  {w:'resist', pos:'v', vn:'cưỡng lại, chống lại'},
+  {w:'a foundation', pos:'n', vn:'nền tảng'},
+  {w:'in competition (with)', pos:'phr', vn:'cạnh tranh (với)'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['shaped','pass on','values','rebel','fit in','resist','foundation','competition'],
+  items:[
+   {t:'Some people believe that identity is ___ mainly by the family.', a:'shaped'},
+   {t:'Parents ___ their language, religion and attitudes to work.', a:'pass on'},
+   {t:'The ___ that children learn at home stay with them for decades.', a:'values'},
+   {t:'Even teenagers who ___ against their parents keep some of their ideas.', a:'rebel'},
+   {t:'In the teenage years, young people want to ___ with their friends.', a:'fit in'},
+   {t:'A child who feels secure at home is better able to ___ pressure from the media.', a:'resist'},
+   {t:'In the writer’s view, the family provides the ___.', a:'foundation'},
+   {t:'Family and friends work together rather than in ___.', a:'competition'}]}}
+};
+</script>
+<script>
+const SPEAKING = {
+parts:[
+{
+ id:'sp1', title:'Part 1 · You and the people around you',
+ method:['Answer directly in the first half-sentence',
+         'Present simple for habits and permanent facts (we always say hello, my family lives…); present continuous for things happening now or for a limited time (at the moment, this semester)',
+         'Stative verbs (know, prefer, like, mean, belong, need) stay simple: I know, not I am knowing',
+         'Give one reason or one example, then stop'],
+ items:[
+  {q:'Do you get on well with your neighbours?',
+   fw:[['Direct answer',['yes, mostly']],
+       ['Habit',['we always say hello','look after each other’s keys']],
+       ['Something temporary',['the new owners of the flat upstairs are renovating it']],
+       ['Stop',['habit + one temporary problem']]],
+   model:'<span class="ht">Yes, mostly.</span> I live in a small apartment block, and we <span class="hg">always say</span> hello in the corridor and <span class="hv">look after each other’s keys</span> when someone goes away. <span class="ht">The only problem at the moment is that</span> the new owners of the flat upstairs <span class="hg">are renovating</span> it, so it’s quite noisy, but that’s <span class="hv">only temporary</span>.',
+   vocab:[['look after each other’s keys','giữ hộ chìa khóa cho nhau'],['we always say hello','lúc nào chúng tôi cũng chào nhau (present simple + always: thói quen)'],['are renovating','đang sửa sang nhà (present continuous: việc tạm thời đang diễn ra; chủ ngữ the new owners số nhiều → are)'],['only temporary','chỉ là tạm thời']]},
+
+  {q:'Who do you spend most of your free time with?',
+   fw:[['Direct answer',['mainly my university friends']],
+       ['Habit',['we usually meet up on Friday evenings']],
+       ['Something temporary',['one of them is working in Da Nang this semester']],
+       ['Stop',['who + what we do + one change']]],
+   model:'<span class="ht">Mainly my university friends.</span> There are four of us, and we <span class="hg">usually meet up</span> on Friday evenings to eat street food and chat. <span class="hg">One of them is working</span> in Da Nang this semester, though, so for now we video-call her instead of meeting <span class="hv">in person</span>.',
+   vocab:[['we usually meet up','chúng tôi thường gặp nhau (meet up: gặp gỡ bạn bè; present simple cho thói quen)'],['One of them is working in Da Nang this semester','một người trong nhóm đang làm việc ở Đà Nẵng học kỳ này (one of + danh từ số nhiều + động từ số ít; hiện tại tiếp diễn cho việc tạm thời)'],['in person','gặp trực tiếp']]},
+
+  {q:'Do you prefer to have a few close friends or a lot of friends?',
+   fw:[['Direct answer',['definitely a few close friends']],
+       ['Reason',['I prefer quality to quantity']],
+       ['Contrast',['I know a lot of people through work','only three or four people']],
+       ['Stop',['preference + reason']]],
+   model:'<span class="ht">Definitely a few close friends.</span> <span class="hg">I prefer</span> <span class="hv">quality to quantity</span>, really. <span class="hg">I know</span> a lot of people through work, but there <span class="hg">are</span> only three or four people I would call <span class="hv">in the middle of the night</span> if something went wrong.',
+   vocab:[['I prefer','tôi thích hơn (prefer là động từ trạng thái, không nói I am preferring)'],['quality to quantity','chất lượng hơn số lượng (prefer A to B)'],['I know','tôi quen biết (know là động từ trạng thái)'],['in the middle of the night','lúc nửa đêm']]},
+
+  {q:'How do you usually keep in touch with your friends?',
+   fw:[['Direct answer',['mostly through messaging apps']],
+       ['Habit',['a group chat that is always busy']],
+       ['Current change',['these days, I’m trying to meet people face to face more often']],
+       ['Stop',['method + reason for the change']]],
+   model:'<span class="ht">Mostly through messaging apps.</span> We have a group chat that <span class="hg">is</span> always busy, and we <span class="hg">send</span> each other funny videos all day. <span class="ht">These days, though,</span> <span class="hg">I’m trying</span> to meet people <span class="hv">face to face</span> more often, because messages <span class="hg">don’t feel</span> the same as a real conversation.',
+   vocab:[['send each other funny videos','gửi cho nhau video hài (each other = lẫn nhau)'],['a group chat that is always busy','nhóm chat lúc nào cũng nhộn nhịp (that thay cho a group chat số ít → is)'],['I’m trying','dạo này tôi đang cố gắng (present continuous cho thay đổi đang diễn ra)'],['face to face','trực tiếp, mặt đối mặt'],['don’t feel the same as','không có cảm giác giống như']]},
+
+  {q:'Do you think you are similar to your parents?',
+   fw:[['Direct answer',['in some ways, yes']],
+       ['Appearance',['I look a lot like my father','his sense of humour']],
+       ['Personality',['closer to my mother’s','we both worry too much about small things']],
+       ['Stop',['appearance + personality']]],
+   model:'<span class="ht">In some ways, yes.</span> <span class="hg">I look</span> a lot like my father, and people say <span class="hg">I have</span> his <span class="hv">sense of humour</span>. But my personality <span class="hg">is</span> closer to my mother’s: we both <span class="hg">worry</span> too much about small things, and we both <span class="hg">need</span> everything to be <span class="hv">planned in advance</span>.',
+   vocab:[['I look a lot like my father','ngoại hình tôi rất giống bố (look like = trông giống; dùng thì đơn)'],['I have his sense of humour','tôi có khiếu hài hước giống bố (have chỉ sự sở hữu là động từ trạng thái → không dùng I am having)'],['sense of humour','khiếu hài hước'],['closer to my mother’s','giống tính mẹ hơn (my mother’s = my mother’s personality)'],['planned in advance','lên kế hoạch trước']]},
+
+  {q:'Does your name have a special meaning?',
+   fw:[['Direct answer',['yes, it does']],
+       ['Meaning',['“Minh” means “bright” or “clever”']],
+       ['Why my parents chose it',['partly because it sounds nice','had high hopes for me']],
+       ['Stop',['meaning + a light comment']]],
+   model:'<span class="ht">Yes, it does.</span> My name is Minh Anh. “Minh” <span class="hg">means</span> “bright” or “clever”, and “Anh” <span class="hg">suggests</span> someone outstanding. My parents admit that they chose it partly because it <span class="hg">sounds</span> nice, but I <span class="hg">like</span> to think they <span class="hv">had high hopes for me</span>!',
+   vocab:[['means','có nghĩa là (động từ trạng thái: It means…, không nói It is meaning…)'],['sounds','nghe có vẻ (sound là động từ nối, dùng thì đơn: it sounds nice)'],['I like to think','tôi thích nghĩ rằng (like là động từ trạng thái)'],['had high hopes for me','đặt nhiều kỳ vọng vào tôi']]},
+
+  {q:'Is it easy to make new friends where you live?',
+   fw:[['Direct answer',['not as easy as it was at school']],
+       ['General truth',['adults are usually too busy']],
+       ['Something temporary',['I’m taking a weekend pottery class at the moment','getting to know a few people']],
+       ['Stop',['general point + my own example']]],
+   model:'<span class="ht">Not as easy as it was at school.</span> When you’re a student, you <span class="hg">see</span> the same people every day, but adults <span class="hg">are</span> usually too busy. <span class="ht">That said,</span> <span class="hg">I’m taking</span> a weekend pottery class at the moment, and I’m slowly <span class="hv">getting to know</span> a few people there.',
+   vocab:[['Not as easy as it was at school','không dễ như hồi còn đi học (not as + tính từ + as)'],['adults are usually too busy','người lớn thường quá bận (present simple cho sự thật chung)'],['I’m taking a weekend pottery class at the moment','hiện tôi đang học một lớp làm gốm cuối tuần (việc tạm thời)'],['getting to know','dần dần làm quen']]},
+
+  {q:'Would you like to live closer to your family?',
+   fw:[['Direct answer',['yes, I would']],
+       ['Situation',['my family lives in the countryside','about three hours from the city']],
+       ['Reason I stay',['everything I need for my career is here']],
+       ['Stop',['wish + reason']]],
+   model:'<span class="ht">Yes, I would.</span> <span class="hg">My family lives</span> in the countryside, about three hours from the city where I work, so I only go home about once a month. <span class="ht">The thing is,</span> <span class="hg">everything I need for my career is</span> here in the city, so moving back <span class="hg">isn’t</span> <span class="hv">realistic at the moment</span>.',
+   vocab:[['My family lives','gia đình tôi sống (family dùng với động từ số ít trong câu này)'],['everything I need for my career is','mọi thứ tôi cần cho sự nghiệp đều… (everything + động từ số ít, dù chủ ngữ dài)'],['realistic at the moment','thực tế vào lúc này']]}
+ ]
+},
+{
+ id:'sp2', title:'Part 2 · Cue card',
+ method:['1 minute to plan, then speak for 1.5–2 minutes',
+         'Four stages, roughly 15 s · 25 s · 45 s · 35 s',
+         'Present simple for permanent facts and habits (she teaches, she always asks); present continuous for what is happening around now (at the moment she’s writing…; I’m training to become…)',
+         'Stative verbs stay simple (I admire, she believes, it seems); after a long subject, find the main noun before you choose the verb (one of the things that I admire most is…)'],
+ cue:{t:'Describe a person who has influenced you.',
+      b:['who this person is','how you know this person','what this person is like'],
+      end:'and explain how this person has influenced you.',
+      src:'Cue card written for this course in the standard Part 2 format. It is not taken from a specific exam or exam period.'},
+ alt:['Describe a friend who is very different from you.','Describe a neighbour you know well.','Describe a family member you would like to be more like.'],
+ items:[
+  {q:'Full model answer · 212 words',
+   fw:[['1 · Open · 15 s',['my former English teacher, Ms Lan','teaches at the secondary school in my home town']],
+       ['2 · How I know her · 25 s',['we still keep in touch','I usually visit her when I go home for Tet']],
+       ['3 · What she is like · 45 s',['one of the most patient people I know','she always asks quiet students what they think','at the moment, she’s writing a book']],
+       ['4 · How she has influenced me · 35 s',['one of the things that I admire most about her is','she believes that mistakes are simply part of learning','I’m training to become a teacher myself']]],
+   model:'<span class="ht">The person I’d like to talk about is</span> my former English teacher, Ms Lan, who <span class="hg">teaches</span> at the secondary school in my home town. I first met her when I was fourteen, and although I left school years ago, we still <span class="hv">keep in touch</span>, and I <span class="hg">usually visit</span> her when I go home for Tet. <span class="ht">She’s in her fifties now, and</span> she’s <span class="hg">one of the most patient people I know</span>. She never <span class="hg">raises</span> her voice, and she always <span class="hg">asks</span> quiet students what they think, which is something most teachers don’t have time for. <span class="hg">At the moment, she’s writing</span> a book of short stories for teenagers who are learning English, which doesn’t surprise me at all. <span class="ht">As for how she has influenced me,</span> <span class="hg">one of the things that I admire most about her is</span> the way she <span class="hg">treats</span> mistakes. When I was at school, I was terrified of getting things wrong, but <span class="hg">she believes</span> that mistakes <span class="hg">are</span> simply part of learning, and she made me <span class="hv">feel comfortable speaking up</span> in class. That attitude has stayed with me. These days, <span class="hg">I’m training</span> to become a teacher myself, and whenever a student <span class="hg">seems</span> nervous, I <span class="hv">try to do what she did for me</span>. <span class="ht">I suppose</span> that’s the best way I <span class="hg">know</span> to say thank you.',
+   vocab:[['The person I’d like to talk about is','Người tôi muốn kể là… (câu mở bài Part 2)'],['keep in touch','giữ liên lạc'],['one of the most patient people I know','một trong những người kiên nhẫn nhất mà tôi biết (know là động từ trạng thái)'],['At the moment, she’s writing','hiện cô đang viết (present continuous: việc đang diễn ra quanh thời điểm nói)'],['one of the things that I admire most about her is','một trong những điều tôi ngưỡng mộ nhất ở cô là… (chủ ngữ chính là one → is, không phải are)'],['she believes','cô tin rằng (believe là động từ trạng thái)'],['feel comfortable speaking up','thấy thoải mái khi phát biểu'],['I’m training','tôi đang được đào tạo (việc tạm thời, đang diễn ra)'],['try to do what she did for me','cố làm điều cô đã làm cho tôi']]}
+ ]
+},
+{
+ id:'sp3', title:'Part 3 · Family, community and change',
+ method:['Talk about people in general, not only about yourself',
+         'State a position, then explain it with a reason and an example',
+         'Present simple for general truths (adults are busy, cities offer more clubs); present continuous for trends happening now (more young people are moving to cities)',
+         'Use a real source only if you are sure of it, and name it (in his 1995 essay ‘Bowling Alone’)'],
+ items:[
+  {q:'Do people know their neighbours less well than they used to?',
+   fw:[['1 · Position',['probably, at least in big cities']],
+       ['2 · Reasons',['rarely see anyone in the corridor','both parents work long hours']],
+       ['3 · Example with a source',['it isn’t a new worry, though','in his 1995 essay ‘Bowling Alone’']],
+       ['4 · Balance',['neighbours are now getting to know each other in new ways']]],
+   model:'<span class="ht">Probably, at least in big cities.</span> A lot of people <span class="hg">live</span> in apartment blocks where they <span class="hv">rarely see anyone in the corridor</span>, and in many families both parents <span class="hg">work</span> long hours. <span class="ht">It isn’t a new worry, though:</span> in his 1995 essay ‘Bowling Alone’, Robert Putnam pointed out that more Americans were bowling than ever before, but fewer of them were bowling in leagues. <span class="ht">On the other hand,</span> neighbours <span class="hg">are now getting to know</span> each other in new ways, for example through online groups for their building.',
+   vocab:[['rarely see anyone in the corridor','hiếm khi gặp ai ngoài hành lang'],['It isn’t a new worry, though','dù vậy, đây không phải nỗi lo mới'],['in his 1995 essay ‘Bowling Alone’','trong bài luận “Bowling Alone” năm 1995 (dẫn nguồn rõ ràng: ai, ở đâu, năm nào)'],['are now getting to know each other in new ways','giờ đang làm quen với nhau theo những cách mới (present continuous cho xu hướng đang diễn ra)']]},
+
+  {q:'Why do some people feel lonely even though they live in a big city?',
+   fw:[['1 · Position',['being surrounded by people isn’t the same as knowing them']],
+       ['2 · Explanation',['most of the people you meet every day are strangers']],
+       ['3 · Trend',['many young people are moving to cities for work']],
+       ['4 · Strongest objection',['cities offer far more clubs and activities','time and confidence']]],
+   model:'<span class="ht">I think it’s because</span> <span class="hg">being surrounded by people isn’t</span> the same as knowing them. In a big city, <span class="hg">most of the people you meet every day are</span> strangers: the bus driver, the person in the coffee shop, even your neighbours. <span class="ht">On top of that,</span> many young people <span class="hg">are moving</span> to cities for work, so their families and old friends are far away. <span class="ht">The strongest objection is that</span> cities <span class="hg">offer</span> far more clubs and activities than villages do. That’s true, but you still <span class="hg">need</span> <span class="hv">time and confidence</span> to join them.',
+   vocab:[['being surrounded by people isn’t','việc có nhiều người xung quanh không… (chủ ngữ là cụm V-ing → động từ số ít)'],['most of the people you meet every day are','phần lớn những người bạn gặp hằng ngày là… (chủ ngữ dài; động từ chia theo people → are)'],['are moving','đang chuyển đến (present continuous cho xu hướng hiện tại)'],['The strongest objection is that','Phản bác mạnh nhất là…'],['time and confidence','thời gian và sự tự tin']]},
+
+  {q:'How has technology changed the way people make and keep friends?',
+   fw:[['1 · Position',['in two main ways']],
+       ['2 · First change',['much easier to stay in touch','my cousin lives in Germany']],
+       ['3 · Second change',['increasingly making friends through shared interests']],
+       ['4 · Downside',['a lot of online contact is quite shallow','the number of followers someone has doesn’t tell you much']]],
+   model:'<span class="ht">In two main ways.</span> First, it’s much easier to <span class="hv">stay in touch</span>: my cousin <span class="hg">lives</span> in Germany, but we <span class="hg">talk</span> almost every week. Second, people <span class="hg">are increasingly making</span> friends through <span class="hv">shared interests rather than shared places</span>, for example in online gaming or study groups. <span class="ht">The downside is that</span> <span class="hg">a lot of online contact is</span> quite shallow, and <span class="hg">the number of followers someone has doesn’t tell</span> you much about how many real friends they <span class="hg">have</span>.',
+   vocab:[['stay in touch','giữ liên lạc'],['are increasingly making','ngày càng kết bạn (present continuous + increasingly cho xu hướng)'],['shared interests rather than shared places','sở thích chung thay vì nơi ở chung'],['a lot of online contact is','phần lớn giao tiếp trên mạng… (contact không đếm được → is)'],['the number of followers someone has doesn’t tell','số người theo dõi không nói lên… (the number of + danh từ số nhiều → động từ số ít)']]},
+
+  {q:'What can be done to help newcomers feel part of a community?',
+   fw:[['1 · Position',['quite a lot, and most of it costs very little']],
+       ['2 · Examples',['cheaper membership','knock on the door and introduce themselves']],
+       ['3 · The key point',['the most important thing, in my view, is','someone who helps in a community garden quickly feels they belong']],
+       ['4 · Condition',['it depends on the newcomer too']]],
+   model:'<span class="ht">Quite a lot, and most of it</span> <span class="hv">costs very little</span>. Community centres, for example, could offer cheaper membership to people who have just moved to the area, and neighbours can simply knock on the door and <span class="hv">introduce themselves</span>. <span class="ht">The most important thing, in my view, is</span> to give newcomers a role: <span class="hg">someone who helps</span> in a community garden or at a local festival quickly <span class="hg">feels</span> they <span class="hg">belong</span>. <span class="ht">That said,</span> <span class="hg">it depends</span> on the newcomer too, because nobody can join in on their behalf.',
+   vocab:[['costs very little','tốn rất ít tiền'],['introduce themselves','tự giới thiệu'],['someone who helps','người nào tham gia giúp đỡ (someone + động từ số ít: helps, feels)'],['belong','thuộc về (động từ trạng thái, không dùng are belonging)'],['it depends','điều đó còn tùy (depend là động từ trạng thái)']]}
+ ],
+ extra:['Is it better to have a few close friends or a wide circle of acquaintances?','Should schools teach children how to make and keep friends?']
+}
+]
+};
+</script>
+<script>
+const WRITING = {
+tasks:[
+{
+ id:'wt1', title:'Writing Task 1',
+ prompt:'The table below shows the number of marriages per 1,000 people in six countries in 1980, 2000 and 2022.',
+ instr:'Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.',
+ chart:'',
+ table:{title:'Number of marriages per 1,000 people, 1980–2022', head:['Country','1980','2000','2022'], rows:[['Italy','5.7','5.0','3.2'],['Japan','6.7','6.4','4.1'],['Mexico','7.1','7.0','3.9'],['South Korea','10.6','7.0','3.7'],['Sweden','4.5','4.5','4.6'],['United States','10.6','8.2','6.2']], note:'Crude marriage rate: marriages in a year for every 1,000 people in the population. Source: OECD Family Database (United States 1980: US Centers for Disease Control and Prevention), via Our World in Data; figures rounded to one decimal place.'},
+ steps:['Read the title and the headings: each figure is the number of marriages in a year for every 1,000 people in the population, a rate rather than a total, for six countries in three years',
+        'Find the main features for the overview: the rate fell in five of the six countries, while Sweden’s hardly changed; the United States had the highest rate in 2022, and South Korea saw the most dramatic decline',
+        'Group the countries: the two highest in 1980 (the United States and South Korea) in Body 1; Mexico, Japan and Italy, which changed relatively little until 2000, together with Sweden, the exception, in Body 2',
+        'Check agreement after long subjects: the rates in the United States and South Korea were…; the number of marriages per 1,000 people in the United States was…; the fall in each of these countries was…'],
+ outline:[
+  {p:'Introduction', s:[
+   {fn:'Paraphrase the prompt', k:['the table compares','marriages per 1,000 people']}
+  ]},
+  {p:'Overview · no details', s:[
+   {fn:'Main trend and the exception', k:['fell in five of the six countries','remained almost unchanged']},
+   {fn:'Highest rate and biggest fall', k:['the United States had the highest rate','the most dramatic decline']}
+  ]},
+  {p:'Body 1 · the United States and South Korea', s:[
+   {fn:'Starting point', k:['both stood at 10.6','the figures for the other four countries were']},
+   {fn:'South Korea', k:['plunged to','almost two thirds']},
+   {fn:'United States', k:['fell more gradually','still the highest']}
+  ]},
+  {p:'Body 2 · Mexico, Japan, Italy and Sweden', s:[
+   {fn:'Little change, then a sharp fall', k:['changed relatively little between 1980 and 2000','the fall in each of these countries was','fell sharply']},
+   {fn:'Lowest in 2022', k:['the lowest in the table']},
+   {fn:'Sweden', k:['the only exception','edged up','second highest']}
+  ]}
+ ],
+ model:'<p><span class="ht">The table compares</span> the number of <span class="hv">marriages per 1,000 people</span> in six countries in 1980, 2000 and 2022.</p>'
+  +'<p><span class="ht">Overall,</span> the marriage rate <span class="hv">fell in five of the six countries</span>, while Sweden’s figure <span class="hv">remained almost unchanged</span>. The United States had the highest rate at the end of the period, and South Korea saw <span class="hv">the most dramatic decline</span>.</p>'
+  +'<p>In 1980, <span class="hg">the rates in the United States and South Korea were</span> the highest in the table, as <span class="hv">both stood at 10.6</span>, while <span class="hg">the figures for the other four countries were</span> all between 4.5 and 7.1. <span class="ht">After that, however,</span> the two countries followed very different paths. The South Korean rate dropped to 7.0 in 2000 and then <span class="hv">plunged to</span> 3.7 in 2022, a fall of <span class="hv">almost two thirds</span>. The American rate <span class="hv">fell more gradually</span>, to 8.2 and then 6.2, so <span class="hg">the number of marriages per 1,000 people in the United States was</span> <span class="hv">still the highest</span> in 2022.</p>'
+  +'<p>In Mexico, Japan and Italy, the rate <span class="hv">changed relatively little between 1980 and 2000</span>: <span class="hg">the fall in each of these countries was</span> less than one point. <span class="ht">After 2000, however,</span> all three figures <span class="hv">fell sharply</span>, and by 2022 Italy’s rate, at 3.2, was <span class="hv">the lowest in the table</span>. Sweden was <span class="hv">the only exception</span> to this downward trend. Its rate, the lowest of all in 1980, stood at 4.5 in both 1980 and 2000 and <span class="hv">edged up</span> to 4.6 in 2022, which made it the <span class="hv">second highest</span> in the final year.</p>',
+ wc:'242 words'
+},
+{
+ id:'wt2', title:'Writing Task 2',
+ prompt:'Some people believe that a person’s identity is shaped mainly by their family. Others think that friends and the wider society have a greater influence on who we become.',
+ instr:'Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.',
+ steps:['“Discuss both these views and give your own opinion” has three jobs: explain the first view, explain the second view, and say clearly what you think',
+        'Give each view its own body paragraph with a reason and a typical example; state your opinion in the introduction, explain it in a short paragraph of its own, and repeat it in the conclusion',
+        'Use the present simple for general truths (children learn, parents pass on), the present continuous for trends happening now (more and more young people are moving away), and stative verbs in the simple form (believe, feel, depend)',
+        'Check agreement after long subjects: the values that children learn at home stay…; the influence of friends and classmates is…; each of these influences matters'],
+ outline:[
+  {p:'Introduction', s:[
+   {fn:'Paraphrase both views', k:['shaped mainly by the family','friends and the wider society']},
+   {fn:'Own opinion', k:['in my view','both matter, but at different stages of life']}
+  ]},
+  {p:'Body 1 · the family', s:[
+   {fn:'Values from home last', k:['the values that children learn at home stay with them']},
+   {fn:'What parents pass on', k:['language, religion and attitudes to work']},
+   {fn:'Example', k:['a family that values education']}
+  ]},
+  {p:'Body 2 · friends and society', s:[
+   {fn:'Teenage years', k:['the influence of friends and classmates is','want to fit in']},
+   {fn:'Current trend', k:['more and more young people are moving']},
+   {fn:'Wider society', k:['what society seems to expect']}
+  ]},
+  {p:'Body 3 · my opinion', s:[
+   {fn:'How the two work together', k:['the family provides the foundation','each of these influences matters']}
+  ]},
+  {p:'Conclusion', s:[
+   {fn:'Restate the opinion', k:['in conclusion','depends on the stage of life']}
+  ]}
+ ],
+ model:'<p>Whether we are shaped more by our families or by the people we meet outside the home is an old question. Some people argue that identity is <span class="hv">shaped mainly by the family</span>, while others believe that <span class="hv">friends and the wider society</span> have a greater influence. <span class="ht">In my view,</span> <span class="hv">both matter, but at different stages of life</span>.</p>'
+  +'<p><span class="ht">On the one hand,</span> the family is where identity begins. <span class="hg">The values that children learn at home stay</span> with them for decades, often without their realising it. Parents pass on their <span class="hv">language, religion and attitudes to work</span>, and many adults <span class="hg">find</span> that they react to problems exactly as their parents did. <span class="ht">For example,</span> someone who <span class="hg">grows up</span> in <span class="hv">a family that values education</span> usually <span class="hg">continues</span> to see learning as important, even if they <span class="hg">rebel</span> against their parents in other ways.</p>'
+  +'<p><span class="ht">On the other hand,</span> <span class="hg">the influence of friends and classmates is</span> particularly strong in the teenage years, when young people <span class="hv">want to fit in</span>. <span class="hg">Young people’s taste in music and clothes often comes</span> from their friends rather than their parents, and the same is sometimes true of their ambitions. <span class="ht">In addition,</span> <span class="hg">more and more young people are moving</span> away from their home towns to study or work, so they are surrounded by new ideas and by <span class="hv">what society seems to expect</span> of them, much of it communicated through social media.</p>'
+  +'<p><span class="ht">Personally, I believe that</span> <span class="hv">the family provides the foundation</span>, while friends and society shape what is built on it. A child who <span class="hg">feels</span> secure at home is better able to choose good friends and to resist pressure from the media. <span class="ht">In other words,</span> <span class="hg">each of these influences matters</span>, but they work together rather than in competition.</p>'
+  +'<p><span class="ht">In conclusion,</span> although the family gives us our first sense of who we are, the people we meet later have a powerful effect too, and which of them has the greater influence <span class="hg">depends</span> on the stage of life.</p>',
+ wc:'320 words'
+}
+],
+
+templates:[
+ {h:'Task 1 · Table · introduction and overview', rows:[
+   ['Introduction','The table compares the number of ____ per 1,000 people in ____ countries in ____, ____ and ____.'],
+   ['Overview: the main trend','Overall, the ____ rate fell in five of the six countries, while ____’s figure remained almost unchanged.'],
+   ['Overview: highest and biggest change','____ had the highest rate at the end of the period, and ____ saw the most dramatic decline.'],
+   ['A rate, not a total','“Marriages per 1,000 people” is a rate: write the marriage rate, the figure for ____, the American rate. Do not turn it into a total such as “10.6 people got married”.'],
+   ['No numbers in the overview','The overview names the main trend, the exception and the most important highest value or change; the figures go in the body paragraphs.']]},
+ {h:'Task 1 · Table · grouping and comparing', rows:[
+   ['The two highest at the start','In 1980, the rates in ____ and ____ were the highest in the table, as both stood at ____.'],
+   ['Contrast in one sentence','…, while the figures for the other four countries were all between ____ and ____.'],
+   ['Size of a fall','a fall of almost two thirds · roughly halved · fell by about a third · fell more gradually'],
+   ['Stable, then a sharp fall','In ____, ____ and ____, the rate changed relatively little between ____ and ____: the fall in each of these countries was less than ____. After ____, however, all three figures fell sharply.'],
+   ['The exception','____ was the only exception to this downward trend: its rate stood at ____ in both ____ and ____ and edged up to ____.']]},
+ {h:'Task 2 · Discuss both views and give your own opinion', rows:[
+   ['Introduction','Some people argue that ____, while others believe that ____. In my view, ____.'],
+   ['View 1','On the one hand, ____. The ____ that ____ stay with them for ____. For example, ____.'],
+   ['View 2','On the other hand, the influence of ____ is particularly strong ____. In addition, more and more ____ are ____.'],
+   ['Own opinion','Personally, I believe that ____, while ____. In other words, each of these ____ matters, but ____.'],
+   ['Conclusion','In conclusion, although ____, ____, and which of them has the greater influence depends on ____.']]},
+ {h:'Present simple vs continuous · stative verbs · subject–verb agreement', rows:[
+   ['Present simple: habits, facts, general truths','She teaches at a secondary school. · Children learn values at home. · We usually meet on Fridays.'],
+   ['Present continuous: now, temporary situations, current trends','She’s writing a book at the moment. · I’m staying with my aunt this month. · More and more young people are moving to cities.'],
+   ['Stative verbs (no -ing)','know, believe, prefer, like, want, need, mean, belong, seem, depend, own: I know her well (NOT I am knowing her). · It depends on the person.'],
+   ['Verbs with two meanings','I think it’s true (opinion: simple) · I’m thinking about moving (considering: continuous) · I have two brothers (possession) · I’m having lunch (an activity)'],
+   ['Agreement after a long subject','Find the main noun first: The number of people who live alone is rising. · The values that children learn at home stay with them. · One of my closest friends lives abroad.'],
+   ['each / everyone / one of / the number of','Each of the countries has… · Everyone in my family likes… · One of the things I admire most is… · The number of marriages was…']]}
+]
+};
+</script>
+<script>
+const REVIEW = { items:[
+/* ---------- VOCABULARY 1–25 · from this session's pre-teach lists ---------- */
+{g:'V', q:'Students and people over sixty-five can join at the ______ rate.', o:['concession','confession','concussion','condition'], a:0, w:'“Concession rate” = giá ưu đãi (cho sinh viên, người cao tuổi…); “confession” = lời thú tội.'},
+{g:'V', q:'I’m sorry, but the pottery class is ______ until September.', o:['full','fall','fill','fool'], a:0, w:'(Lớp học) “full” = đã kín chỗ.'},
+{g:'V', q:'The centre is always looking for ______ to help in the café, without pay.', o:['volunteers','voluntary','volumes','vultures'], a:0, w:'“Volunteer” = tình nguyện viên (danh từ); “voluntary” là tính từ.'},
+{g:'V', q:'At a family history centre, old maps show how the streets where your ______ lived three hundred years ago have changed.', o:['ancestors','descendants','successors','assistants'], a:0, w:'“Ancestors” = tổ tiên (người sống trước mình); “descendants” = con cháu (người sinh ra sau).'},
+{g:'V', q:'Old copies of the local newspaper are stored on ______.', o:['microfilm','microwave','microphone','microscope'], a:0, w:'“Microfilm” = vi phim, dùng để lưu bản chụp thu nhỏ của báo, sổ sách cũ.'},
+{g:'V', q:'The centre pays the ______ for the big websites, so visitors use them free of charge.', o:['subscription','prescription','description','inscription'], a:0, w:'“Subscription” = phí thuê bao định kỳ; “prescription” = đơn thuốc.'},
+{g:'V', q:'Surveying two hundred people is far too ______ for a short student project.', o:['ambitious','ambiguous','anxious','obvious'], a:0, w:'“Ambitious” (kế hoạch) = quá sức, đòi hỏi quá nhiều; “ambiguous” = mơ hồ, nhiều nghĩa.'},
+{g:'V', q:'Before the real interviews, the students will do a ______ interview with Mai’s family.', o:['pilot','pirate','pillar','pillow'], a:0, w:'“A pilot interview” = buổi phỏng vấn thử trước khi làm thật.'},
+{g:'V', q:'Ties based on family relationships, by blood or by marriage, are called ______ ties.', o:['kinship','friendship','membership','sponsorship'], a:0, w:'“Kinship” = quan hệ họ hàng, huyết thống (cùng máu mủ hoặc do hôn nhân).'},
+{g:'V', q:'Someone you know only slightly is an ______, not a close friend.', o:['acquaintance','acquisition','accountant','accommodation'], a:0, w:'“Acquaintance” = người quen (không thân); Granovetter gọi họ là weak ties.'},
+{g:'V', q:'A good third place has ______ who come back again and again.', o:['regulars','regulations','regularity','registers'], a:0, w:'“A regular” (danh từ) = khách quen.'},
+{g:'V', q:'Dunbar’s number is ______: many people quote it, but a 2021 study disputed it.', o:['controversial','conventional','confidential','conditional'], a:0, w:'“Controversial” = gây tranh cãi; “conventional” = thông thường, theo lệ.'},
+{g:'V', q:'A parish that failed to ______ with the order could be fined.', o:['comply','complain','compile','compete'], a:0, w:'“Comply with” = tuân thủ; “complain about” = phàn nàn.'},
+{g:'V', q:'Something that is ______ lasts a long time without being damaged.', o:['durable','dutiful','doubtful','desirable'], a:0, w:'“Durable” = bền, khó hỏng; “dutiful” = có trách nhiệm, biết bổn phận.'},
+{g:'V', q:'Since 1999, the church has been ______ its microfilms so that they can be viewed online.', o:['digitising','dignifying','dictating','dividing'], a:0, w:'“Digitise” = số hóa (chuyển tài liệu sang dạng kỹ thuật số).'},
+{g:'V', q:'The writer thinks that ______ makes past communities seem friendlier than they really were.', o:['nostalgia','neuralgia','nausea','novelty'], a:0, w:'“Nostalgia” = nỗi hoài niệm, nhớ về quá khứ (thường thấy quá khứ đẹp hơn thực tế).'},
+{g:'V', q:'More Americans went bowling, but fewer of them bowled in ______.', o:['leagues','leaks','legacies','legends'], a:0, w:'“League” = giải đấu thường kỳ giữa các đội.'},
+{g:'V', q:'Ten per cent of the decline was linked to suburbs and ______ to work.', o:['commuting','computing','communicating','compensating'], a:0, w:'“Commuting” = việc đi lại hằng ngày giữa nhà và nơi làm việc.'},
+{g:'V', q:'Until 1960, census ______ decided each person’s race in the United States.', o:['enumerators','entertainers','engineers','employers'], a:0, w:'“Enumerator” = điều tra viên, người đi thu thập thông tin cho cuộc điều tra dân số.'},
+{g:'V', q:'The people who answer the questions in a survey are called ______.', o:['respondents','residents','representatives','referees'], a:0, w:'“Respondent” = người trả lời khảo sát.'},
+{g:'V', q:'Tajfel divided people into groups on the basis of something so ______ that it should not have mattered, such as a preference for one painter.', o:['trivial','tribal','typical','tropical'], a:0, w:'“Trivial” = vụn vặt, không quan trọng.'},
+{g:'V', q:'Ms Lan is very ______: she never raises her voice, even with difficult students.', o:['patient','patent','passionate','patriotic'], a:0, w:'“Patient” = kiên nhẫn. Đây là câu mô tả tính cách quen thuộc trong Part 2.'},
+{g:'V', q:'She made me feel comfortable ______ in class.', o:['speaking up','speaking out of','speaking for','speaking back'], a:0, w:'“Speak up” = mạnh dạn phát biểu, nói lên ý kiến.'},
+{g:'V', q:'The South Korean marriage rate ______ from 7.0 to 3.7 between 2000 and 2022.', o:['plunged','plugged','pledged','plundered'], a:0, w:'“Plunge” = lao dốc, giảm mạnh và nhanh.'},
+{g:'V', q:'Parents ______ their language, religion and attitudes to work to their children.', o:['pass on','pass out','pass by','pass away'], a:0, w:'“Pass on (to)” = truyền lại (cho thế hệ sau); “pass out” = ngất xỉu; “pass away” = qua đời.'},
+/* ---------- GRAMMAR 26–50 · present simple vs continuous · stative verbs · subject–verb agreement ---------- */
+{g:'G', q:'My cousin ______ in Germany, but we talk almost every week.', o:['lives','are living','live','living'], a:0, w:'Chủ ngữ số ít (my cousin) → lives. “Are living” sai vì chủ ngữ số ít (nếu chỉ ở tạm thời thì nói is living); “live” thiếu -s; “living” thiếu trợ động từ.'},
+{g:'G', q:'Look! The new neighbours ______ a huge sofa up the stairs.', o:['are carrying','carry','carries','is carrying'], a:0, w:'“Look!” → việc đang xảy ra ngay lúc nói → hiện tại tiếp diễn; chủ ngữ số nhiều → are carrying.'},
+{g:'G', q:'We ______ up every Friday evening.', o:['usually meet','usually meets','meet usually','usually meeting'], a:0, w:'Thói quen → hiện tại đơn; trạng từ tần suất đứng trước động từ thường: usually meet. “Meets” sai vì chủ ngữ là we; “meeting” thiếu trợ động từ.'},
+{g:'G', q:'I ______ a pottery class at the moment, so I’m busy on Saturdays.', o:['am taking','take','takes','am take'], a:0, w:'“At the moment” + việc tạm thời → hiện tại tiếp diễn: am taking. “Take” không đi với at the moment; “takes” sai chủ ngữ; “am take” sai cấu trúc.'},
+{g:'G', q:'I ______ Ms Lan since I was fourteen.', o:['have known','am knowing','know','knew'], a:0, w:'Know là động từ trạng thái, không dùng dạng -ing; “since” + mốc thời gian → hiện tại hoàn thành: have known.'},
+{g:'G', q:'In Vietnamese, the name “Minh” ______ “bright”.', o:['means','is meaning','mean','are meaning'], a:0, w:'Mean (nghĩa là) là động từ trạng thái → hiện tại đơn; chủ ngữ số ít → means.'},
+{g:'G', q:'I ______ quality to quantity when it comes to friends.', o:['prefer','am preferring','prefers','preferring'], a:0, w:'Prefer là động từ trạng thái → hiện tại đơn; chủ ngữ I → prefer.'},
+{g:'G', q:'Wait a minute, I ______ about your question. Give me a second.', o:['am thinking','think','thinks','am think'], a:0, w:'Think = đang cân nhắc (một hoạt động) → có thể dùng tiếp diễn. Khi think = cho rằng (ý kiến) thì dùng thì đơn: I think it’s true.'},
+{g:'G', q:'I ______ that it’s easier to make friends at school than at work.', o:['believe','am believing','believes','believing'], a:0, w:'Believe là động từ trạng thái (nêu quan điểm) → hiện tại đơn: I believe. Không nói I am believing.'},
+{g:'G', q:'Sorry, I can’t talk now. We ______ dinner with my grandparents.', o:['are having','have','has','are have'], a:0, w:'Have = ăn (một hoạt động) → dùng được tiếp diễn: we’re having dinner. Have = sở hữu thì không: I have two brothers.'},
+{g:'G', q:'I ______ two older brothers and a younger sister.', o:['have','am having','has','having'], a:0, w:'Have = có (sở hữu, quan hệ) → động từ trạng thái → thì đơn.'},
+{g:'G', q:'More and more young people ______ to cities to find work.', o:['are moving','is moving','moves','moving'], a:0, w:'Xu hướng đang diễn ra (more and more) → hiện tại tiếp diễn; young people số nhiều → are moving.'},
+{g:'G', q:'Water ______ at 100 degrees Celsius at sea level.', o:['boils','is boiling','boil','are boiling'], a:0, w:'Sự thật khoa học → hiện tại đơn; water (không đếm được) → boils.'},
+{g:'G', q:'Whether the family or friends matter more ______ on the stage of life.', o:['depends','is depending','depend','are depending'], a:0, w:'Depend là động từ trạng thái → thì đơn. Chủ ngữ là cả mệnh đề “Whether…” → động từ số ít: depends.'},
+{g:'G', q:'The number of people who live alone ______ in many countries.', o:['is rising','are rising','rise','have risen up'], a:0, w:'“The number of + danh từ số nhiều” → động từ số ít: is rising. (A number of people are… thì dùng số nhiều.)'},
+{g:'G', q:'A number of my friends ______ abroad.', o:['live','lives','is living','has lived'], a:0, w:'“A number of + danh từ số nhiều” (= nhiều) → động từ số nhiều: live. Khác với “The number of… is”.'},
+{g:'G', q:'The values that children learn at home ______ with them for decades.', o:['stay','stays','is staying','has stayed'], a:0, w:'Chủ ngữ chính là “The values” (số nhiều); “that children learn at home” chỉ bổ nghĩa → stay.'},
+{g:'G', q:'One of my closest friends ______ in Da Nang.', o:['works','work','are working','have worked'], a:0, w:'“One of + danh từ số nhiều” → chủ ngữ chính là one → động từ số ít: works.'},
+{g:'G', q:'Each of the six countries ______ a different pattern.', o:['shows','show','are showing','have shown'], a:0, w:'“Each of + danh từ số nhiều” → động từ số ít: shows.'},
+{g:'G', q:'Everyone in my family ______ spicy food.', o:['likes','like','are liking','is liking'], a:0, w:'Everyone → động từ số ít; like là động từ trạng thái → không dùng dạng -ing.'},
+{g:'G', q:'The influence of friends and classmates ______ particularly strong in the teenage years.', o:['is','are','were being','have been'], a:0, w:'Chủ ngữ chính là “The influence” (số ít); “of friends and classmates” chỉ bổ nghĩa → is.'},
+{g:'G', q:'Being surrounded by people ______ the same as knowing them.', o:['isn’t','aren’t','don’t','weren’t'], a:0, w:'Chủ ngữ là cụm V-ing (Being surrounded by people) → động từ số ít: isn’t.'},
+{g:'G', q:'A lot of online contact ______ quite shallow.', o:['is','are','were','have been'], a:0, w:'Contact ở đây là danh từ không đếm được → “a lot of contact” đi với động từ số ít: is.'},
+{g:'G', q:'Most of the people you meet every day ______ strangers.', o:['are','is','was','has been'], a:0, w:'“Most of + danh từ số nhiều” (the people) → động từ số nhiều: are.'},
+{g:'G', q:'Everything I need for my career ______ here in the city.', o:['is','are','were','have been'], a:0, w:'Chủ ngữ chính là everything (số ít); “I need for my career” chỉ bổ nghĩa → is.'}
+]};
+/* ---------- band 6+ criteria (official IELTS band descriptors, updated May 2023) ---------- */
+const CRIT_SRC = 'Trích nguyên văn từ IELTS Writing / Speaking Band Descriptors (bản cập nhật 05/2023, ielts.org). Phần tiếng Việt là giải thích của giáo viên, không phải bản dịch chính thức.';
+const CRIT = {
+ wt1:[
+  {c:'Task Achievement', b6:'Key features which are selected are covered and adequately highlighted. A relevant overview is attempted. Information is appropriately selected and supported using figures/data.',
+   b7:'It presents a clear overview, the data are appropriately categorised, and main trends or differences are identified.',
+   vi:'Phải có đoạn overview (không số liệu) nêu đặc điểm chính. Với bảng số liệu, đừng chép lại từng ô: overview nói xu hướng chung (phần lớn tăng hay giảm), ngoại lệ đáng chú ý (ở đây là Thụy Điển) và nước cao nhất hoặc thay đổi lớn nhất; thân bài gom các nước có cùng xu hướng và chỉ chọn số liệu tiêu biểu (điểm đầu, điểm cuối, chỗ đổi hướng). Bảng này cho tỉ lệ trên 1.000 dân, không phải tổng số: viết the marriage rate / the figure, đừng viết “10.6 people got married”. Overview sai sự thật hoặc so sánh sai (vd. viết “halved” khi thực ra giảm gần hai phần ba) đều làm mất điểm.',
+   m:'Overview gồm hai câu và không có số liệu: (1) tỉ lệ kết hôn giảm ở năm trong sáu nước, còn Thụy Điển gần như không đổi; (2) Mỹ cao nhất vào cuối giai đoạn và Hàn Quốc giảm mạnh nhất. Thân bài 1 gom hai nước cao nhất năm 1980 (Mỹ và Hàn Quốc cùng 10,6; Hàn Quốc còn 7,0 năm 2000 rồi 3,7 năm 2022, giảm gần hai phần ba; Mỹ giảm từ từ hơn, 8,2 rồi 6,2, nên năm 2022 vẫn cao nhất). Thân bài 2 gom ba nước ít thay đổi đến năm 2000 rồi giảm mạnh (Mexico, Nhật và Ý đều giảm chưa đến 1 điểm trong giai đoạn 1980–2000; năm 2022 Ý chỉ còn 3,2, thấp nhất bảng) và ngoại lệ Thụy Điển (4,5 năm 1980 và 2000, thấp nhất năm 1980; 4,6 năm 2022, cao thứ hai). Số liệu lấy từ OECD Family Database qua Our World in Data (riêng Mỹ năm 1980 theo Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ, CDC) và làm tròn đến một chữ số thập phân. Bảng không dùng năm 2020: năm đó (thời kỳ đại dịch COVID-19) tỉ lệ kết hôn giảm ở cả sáu nước, và ở Ý, Mexico, Mỹ thì giảm đột ngột rồi tăng lại ngay năm 2021 (vd. Ý 3,1 năm 2019 → 1,6 năm 2020 → 3,1 năm 2021), nên số liệu năm 2020 không phản ánh đúng xu hướng dài hạn. Bài mẫu không đoán nguyên nhân (kết hôn muộn hơn, sống chung không đăng ký kết hôn) vì bảng không cho thông tin đó.'},
+  {c:'Coherence & Cohesion', b6:'Information and ideas are generally arranged coherently and there is a clear overall progression. Cohesive devices are used to some good effect but cohesion within and/or between sentences may be faulty or mechanical due to misuse, overuse or omission.',
+   b7:'Information and ideas are logically organised and there is a clear progression throughout the response. A few lapses may occur. A range of cohesive devices including reference and substitution is used flexibly but with some inaccuracies or some over/under use.',
+   vi:'Chia đoạn rõ ràng, từ nối đúng chỗ, không nhồi. Band 7 cần thêm phép quy chiếu/thay thế (the two countries, its, which made it…) thay vì lặp lại danh từ.',
+   m:'4 đoạn: mở bài · overview · thân bài 1 (Mỹ và Hàn Quốc) · thân bài 2 (Mexico, Nhật, Ý và Thụy Điển). Từ nối: Overall (overview), while (đối lập trong một câu), After that, however và After 2000, however (chuyển sang giai đoạn sau), then (thời gian), so (kết quả). Quy chiếu và thay thế: “the two countries” (= Mỹ và Hàn Quốc), “The South Korean rate”, “The American rate” thay vì lặp lại “the number of marriages per 1,000 people in…”, “these countries” và “all three figures” (= Mexico, Nhật, Ý), “this downward trend”, “Its rate” (= của Thụy Điển), “which made it…” (nhắc lại cả mệnh đề trước).'},
+  {c:'Lexical Resource', b6:'The resource is generally adequate and appropriate for the task. The meaning is generally clear in spite of a rather restricted range or a lack of precision in word choice.',
+   b7:'The resource is sufficient to allow some flexibility and precision. There is some ability to use less common and/or idiomatic items. An awareness of style and collocation is evident, though inappropriacies occur.',
+   vi:'Từ vựng đủ để so sánh và mô tả thay đổi, nghĩa rõ. Muốn lên 7 cần chọn đúng mức độ (plunged ≠ fell more gradually ≠ edged up; changed relatively little ≠ remained unchanged), dùng cụm so sánh chính xác (a fall of almost two thirds, still the highest in 2022, the second highest in the final year) và đổi cách gọi thay vì lặp “the number of marriages per 1,000 people…” trong mọi câu.',
+   m:'Từ vựng mô tả và so sánh chính xác (tô vàng): fell in five of the six countries, remained almost unchanged, the most dramatic decline, both stood at 10.6, plunged to, almost two thirds, fell more gradually, still the highest, changed relatively little, fell sharply, the lowest in the table, the only exception, edged up, second highest. Đổi cách gọi để tránh lặp: the number of marriages per 1,000 people → the marriage rate → the South Korean / American rate → the figure.'},
+  {c:'Grammatical Range & Accuracy', b6:'A mix of simple and complex sentence forms is used but flexibility is limited. Examples of more complex structures are not marked by the same level of accuracy as in simple structures.',
+   b7:'A variety of complex structures is used with some flexibility and accuracy. Grammar and punctuation are generally well controlled, and error-free sentences are frequent.',
+   vi:'Phải có cả câu đơn và câu phức. Band 6 vẫn có lỗi ở câu phức; band 7 phần lớn câu không lỗi. Bài này luyện hòa hợp chủ ngữ – động từ khi chủ ngữ dài: tìm danh từ chính trước khi chia động từ (the rates in the United States and South Korea were…; the number of marriages per 1,000 people in the United States was…; the fall in each of these countries was…), đồng thời dùng hiện tại đơn cho câu nói bảng làm gì (The table compares…) và quá khứ đơn cho số liệu của những năm đã qua.',
+   m:'Hòa hợp chủ ngữ – động từ khi chủ ngữ dài (tô xanh): the rates in the United States and South Korea were (danh từ chính là rates → were); the figures for the other four countries were; the number of marriages per 1,000 people in the United States was (the number of… → số ít); the fall in each of these countries was (danh từ chính là fall → was). Thì: hiện tại đơn cho câu nói bảng làm gì (The table compares), quá khứ đơn cho số liệu 1980, 2000 và 2022. Câu phức: while nối hai mệnh đề đối lập (…, while Sweden’s figure remained almost unchanged), as nêu lý do (as both stood at 10.6), so nêu kết quả (so the number of marriages… was still the highest in 2022) và which bổ sung cho cả mệnh đề trước (which made it the second highest in the final year).'}
+ ],
+ wt2:[
+  {c:'Task Response', b6:'The main parts of the prompt are addressed (though some may be more fully covered than others). A position is presented that is directly relevant to the prompt, although the conclusions drawn may be unclear, unjustified or repetitive. Main ideas are relevant, but some may be insufficiently developed or may lack clarity.',
+   b7:'The main parts of the prompt are appropriately addressed. A clear and developed position is presented. Main ideas are extended and supported but there may be a tendency to over-generalise or there may be a lack of focus and precision in supporting ideas/material.',
+   vi:'Đề “Discuss both these views and give your own opinion” có ba việc: trình bày quan điểm thứ nhất, trình bày quan điểm thứ hai và nêu ý kiến của mình. Bỏ sót một việc (thường là quên nêu ý kiến riêng) thì các phần chính của đề bị trả lời chưa đầy đủ — đó là mức mô tả của band 5. Ý kiến riêng nên nêu ở mở bài, giữ nhất quán và nhắc lại ở kết bài; mỗi quan điểm cần được giải thích + ví dụ cụ thể, kể cả quan điểm mình không theo.',
+   m:'Ý kiến riêng nêu ngay ở mở bài (cả hai đều quan trọng, nhưng ở những giai đoạn khác nhau của cuộc đời), được giải thích trong một đoạn riêng và nhắc lại ở kết bài (bên nào ảnh hưởng nhiều hơn tùy vào giai đoạn). Thân bài 1 trình bày quan điểm thứ nhất: gia đình là nơi bản sắc bắt đầu — giá trị học ở nhà theo ta hàng chục năm, cha mẹ truyền lại ngôn ngữ, tôn giáo và thái độ với công việc; ví dụ: người lớn lên trong gia đình coi trọng học hành thường vẫn coi trọng việc học. Thân bài 2 trình bày quan điểm thứ hai: bạn bè ảnh hưởng mạnh ở tuổi thiếu niên (muốn hòa nhập; gu âm nhạc, quần áo, đôi khi cả hoài bão), và ngày càng nhiều người trẻ rời quê đi học, đi làm nên chịu ảnh hưởng của xã hội, phần lớn qua mạng xã hội. Thân bài 3 nêu ý kiến riêng: gia đình là nền móng, bạn bè và xã hội định hình phần xây trên đó; hai bên bổ trợ chứ không cạnh tranh. Bài không dùng số liệu: dạng đề này chấm lập luận, không cần thống kê, và không nên bịa số.'},
+  {c:'Coherence & Cohesion', b6:'Information and ideas are generally arranged coherently and there is a clear overall progression. Cohesive devices are used to some good effect but cohesion within and/or between sentences may be faulty or mechanical due to misuse, overuse or omission. Paragraphing may not always be logical and/or the central topic may not always be clear.',
+   b7:'Information and ideas are logically organised and there is a clear progression throughout the response. A range of cohesive devices including reference and substitution is used flexibly but with some inaccuracies or some over/under use. Paragraphing is generally used effectively to support overall coherence, and the sequencing of ideas within a paragraph is generally logical.',
+   vi:'Mỗi đoạn một ý trung tâm, câu chủ đề ở đầu đoạn; từ nối dùng tự nhiên, không máy móc.',
+   m:'5 đoạn: mở bài · quan điểm thứ nhất · quan điểm thứ hai · ý kiến riêng · kết bài. Câu mở mỗi đoạn thân báo trước nội dung (tô xanh dương): “On the one hand,…”, “On the other hand,…”, “Personally, I believe that…”; kết bài mở bằng “In conclusion,…”. Từ nối: For example (ví dụ), In addition (thêm ý), so (kết quả), In other words (diễn đạt lại), although (nhượng bộ ở kết bài). Quy chiếu: them, their, they thay cho children và young people; “each of these influences” và “which of them” thay vì lặp lại “the family” và “friends and the wider society”.'},
+  {c:'Lexical Resource', b6:'The resource is generally adequate and appropriate for the task. The meaning is generally clear in spite of a rather restricted range or a lack of precision in word choice.',
+   b7:'The resource is sufficient to allow some flexibility and precision. There is some ability to use less common and/or idiomatic items. An awareness of style and collocation is evident, though inappropriacies occur.',
+   vi:'Dùng từ đúng chủ đề, đúng văn phong học thuật.',
+   m:'shaped mainly by the family, friends and the wider society, both matter, but at different stages of life, language, religion and attitudes to work, a family that values education, want to fit in, what society seems to expect, the family provides the foundation (tô vàng); thêm: pass on, react to problems exactly as their parents did, rebel against, taste in music and clothes, surrounded by new ideas, feels secure at home, resist pressure from the media, work together rather than in competition, a powerful effect.'},
+  {c:'Grammatical Range & Accuracy', b6:'A mix of simple and complex sentence forms is used but flexibility is limited. Examples of more complex structures are not marked by the same level of accuracy as in simple structures.',
+   b7:'A variety of complex structures is used with some flexibility and accuracy. Grammar and punctuation are generally well controlled, and error-free sentences are frequent.',
+   vi:'Kết hợp câu đơn với câu phức; ưu tiên câu phức mà bạn viết đúng được.',
+   m:'Hiện tại đơn, hiện tại tiếp diễn, động từ trạng thái và hòa hợp chủ ngữ – động từ (tô xanh): hiện tại đơn cho sự thật chung (many adults find…, someone who grows up… usually continues…, even if they rebel…); hiện tại tiếp diễn cho xu hướng đang diễn ra (more and more young people are moving away…); động từ trạng thái giữ ở thì đơn (A child who feels secure at home…; which of them has the greater influence depends on…); chủ ngữ dài: The values that children learn at home stay (danh từ chính là values → stay), the influence of friends and classmates is (influence → is), Young people’s taste in music and clothes often comes (taste → comes), each of these influences matters (each of… → số ít). Câu phức: mệnh đề quan hệ (someone who grows up in a family that values education), mệnh đề trạng ngữ với when, even if và although.'}
+ ],
+ speaking:[
+  {c:'Fluency & Coherence', b6:'Able to keep going and demonstrates a willingness to produce long turns. Coherence may be lost at times as a result of hesitation, repetition and/or self-correction. Uses a range of spoken discourse markers, connectives and cohesive features though not always appropriately.',
+   b7:'Able to keep going and readily produce long turns without noticeable effort. Some hesitation, repetition and/or self-correction may occur, often mid-sentence and indicate problems with accessing appropriate language. However, these will not affect coherence. Flexible use of spoken discourse markers, connectives and cohesive features.',
+   vi:'Nói dài, không dừng ở một câu. Dùng từ nối khi nói (I’d say, That said, On top of that, So…).'},
+  {c:'Lexical Resource', b6:'Resource sufficient to discuss topics at length. Vocabulary use may be inappropriate but meaning is clear. Generally able to paraphrase successfully.',
+   b7:'Resource flexibly used to discuss a variety of topics. Some ability to use less common and idiomatic items and an awareness of style and collocation is evident though inappropriacies occur. Effective use of paraphrase as required.',
+   vi:'Đủ từ để nói lâu về chủ đề; không lặp lại từ trong câu hỏi mà diễn đạt lại.'},
+  {c:'Grammatical Range & Accuracy', b6:'Produces a mix of short and complex sentence forms and a variety of structures with limited flexibility. Though errors frequently occur in complex structures, these rarely impede communication.',
+   b7:'A range of structures flexibly used. Error-free sentences are frequent. Both simple and complex sentences are used effectively despite some errors. A few basic errors persist.',
+   vi:'Trộn câu ngắn với câu phức: câu điều kiện, mệnh đề quan hệ, bị động, so sánh.'},
+  {c:'Pronunciation', b6:'Uses a range of phonological features, but control is variable. Chunking is generally appropriate, but rhythm may be affected by a lack of stress-timing and/or a rapid speech rate. Some effective use of intonation and stress, but this is not sustained. Can generally be understood throughout without much effort.',
+   b7:'Displays all the positive features of band 6, and some, but not all, of the positive features of band 8.',
+   vi:'Ngắt cụm từ hợp lý, nhấn trọng âm từ khoá, người nghe hiểu mà không phải cố. Hãy đọc to câu mẫu theo từng cụm (chunk).'}
+ ]
+};
+const SPK_WHERE = {
+ sp1:'Part 1: trả lời 2–4 câu — ý chính, lý do, một chi tiết cụ thể. Đây là phần thể hiện “keep going” (Fluency) ngay từ đầu.',
+ sp2:'Part 2: nói đủ 2 phút theo các gợi ý trên thẻ, dùng hiện tại đơn cho sự thật và thói quen (who teaches at the secondary school in my home town; she always asks quiet students what they think), hiện tại tiếp diễn cho việc đang diễn ra (At the moment, she’s writing a book; These days, I’m training to become a teacher), động từ trạng thái ở thì đơn (she believes that mistakes are simply part of learning; one of the most patient people I know) và chia đúng động từ sau chủ ngữ dài (one of the things that I admire most about her is…), kết bằng việc người đó đã ảnh hưởng đến mình thế nào — thể hiện “long turns” và nhiều cấu trúc ngữ pháp.',
+ sp3:'Part 3: 4 bước — quan điểm · giải thích + ví dụ cụ thể · phản biện · kết có điều kiện. Câu mẫu khoảng 70–90 từ: đủ dài để thể hiện “discuss topics at length” (band 6). Lưu ý: điểm Speaking là trung bình của cả 3 phần.'
+};
+function critTable(rows, withModel){
+  return `<div class="tablewrap"><table class="crit"><thead><tr><th style="width:150px">Tiêu chí</th><th>Band 6 · official</th><th>Band 7 · official</th><th style="width:26%">Nghĩa là gì${withModel?' · bài mẫu làm thế nào':''}</th></tr></thead>
+   <tbody>${rows.map(r=>`<tr><td><b>${esc(r.c)}</b></td><td class="q6">“${esc(r.b6)}”</td><td class="q7">“${esc(r.b7)}”</td>
+   <td>${esc(r.vi)}${withModel&&r.m?`<div class="cm"><b>Trong bài mẫu:</b> ${esc(r.m)}</div>`:''}</td></tr>`).join('')}</tbody></table></div>
+   <p class="ex">${CRIT_SRC} Một bài chỉ được chấm band 6 khi đáp ứng <b>đầy đủ</b> các đặc điểm tích cực của band 6 (“A script must fully fit the positive features of the descriptor at a particular level”).</p>`;
+}
+function critBox(key, title, withModel){
+  return `<details class="box critbox"><summary>🎯 ${title}</summary>${critTable(CRIT[key], withModel)}</details>`;
+}
+/* Listening & Academic Reading: ielts.org “IELTS scoring in detail” gives average raw marks out of 40:
+   band 6 ≈ 23/40, band 7 ≈ 30/40 (varies slightly by test version). Scaled to one part/passage. */
+function targetChip(n){
+  const b6=Math.round(n*23/40), b7=Math.round(n*30/40);
+  return `<span class="target" title="Quy đổi theo tỉ lệ từ bảng điểm chính thức của ielts.org: band 6 ≈ 23/40, band 7 ≈ 30/40 (thay đổi nhẹ theo từng đề).">🎯 Band 6 ≈ ${b6}/${n} · Band 7 ≈ ${b7}/${n}</span>`;
+}
+</script>
+<script>
+/* =========================== TABS =========================== */
+const TABS=[
+ {id:'listening',ic:'🎧',label:'Listening',sub:'4 parts · 40 questions'},
+ {id:'reading',  ic:'📖',label:'Reading',  sub:'3 passages · 40 questions'},
+ {id:'writing',  ic:'✍️',label:'Writing',  sub:'Task 1 + Task 2'},
+ {id:'speaking', ic:'🗣',label:'Speaking', sub:'Parts 1 · 2 · 3'},
+ {id:'review',   ic:'🧠',label:'Review',   sub:'50 questions'}
+];
+$('#tabbar').innerHTML = TABS.map((t,i)=>`<button class="tab" role="tab" data-t="${t.id}" aria-selected="${i===0}">
+  <span class="dot">${t.ic}</span><span>${t.label}<br><span style="font-size:12px;opacity:.75;font-weight:500">${t.sub}</span></span></button>`).join('');
+$('#tabbar').addEventListener('click',e=>{
+  const b=e.target.closest('.tab'); if(!b)return;
+  $$('.tab').forEach(x=>x.setAttribute('aria-selected', x===b));
+  TABS.forEach(t=>$('#pane-'+t.id).hidden = t.id!==b.dataset.t);
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+/* ==================== first-level sub-tab shell ==================== */
+function shell(paneId, title, lead, items){
+  const pane=$('#pane-'+paneId);
+  pane.innerHTML = `<div><h2>${title}</h2><p class="lead">${lead}</p></div>
+    <div class="subtabs" id="st-${paneId}">${items.map((s,i)=>`<button type="button" data-s="${i}" aria-pressed="${i===0}">${s.tab}</button>`).join('')}</div>
+    ${items.map((s,i)=>`<div class="stack" data-sp="${i}" ${i?'hidden':''}>${s.html}</div>`).join('')}`;
+  $('#st-'+paneId).addEventListener('click',e=>{
+    const b=e.target.closest('button'); if(!b)return;
+    $$('#st-'+paneId+' button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    $$('[data-sp]',pane).forEach(x=>x.hidden = x.dataset.sp!==b.dataset.s);
+    pane.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  return pane;
+}
+const bullets = a => `<div class="bl">${a.map(x=>`<div>${x}</div>`).join('')}</div>`;
+function framework(fw){
+  return `<div class="fw">${fw.map(r=>`<div class="fwr">
+    <div class="fwm"><b></b>${esc(r[0])}</div>
+    <div class="kw">${r[1].map(k=>`<span>${esc(k)}</span>`).join('')}</div></div>`).join('')}</div>`;
+}
+
+/* =========================== LISTENING =========================== */
+(function(){
+  const subs=[];
+  LISTENING.parts.forEach((p,pi)=>{
+    const {html:qs,n} = renderGroups(p.groups, p.id);
+    const from=p.groups[0].from, to=from+n-1;
+    subs.push({tab:`Part ${pi+1}`, html:`
+      <div class="box">
+        <h3>🎧 ${esc(p.title)}</h3>
+        <p class="lead">${esc(p.blurb)}</p>
+      </div>
+      <div class="audiobar">${audioSlot(p.id)}</div>
+      ${steps(p.id,[
+        {tab:'Vocabulary', html: preteach(PRE[p.id], p.id)},
+        {tab:`Listening test · Q${from}–${to}`, html:`
+          <div class="qpanel" id="pan-${p.id}">
+            <div class="exheader"><h4>Questions ${from}–${to}</h4>${targetChip(n)}<span class="score" data-score></span></div>
+            ${qs}
+            <div class="row"><button class="btn sun" data-submit type="button">✅ Submit &amp; show answers</button>
+              <button class="btn ghost" data-reset-test type="button">Reset</button></div>
+          </div>`},
+        {tab:'🔒 Transcript', html:`
+          <div id="src-${p.id}" class="passage flow">
+            <div data-locked class="locked"><div style="font-size:34px">🔒</div>
+              <b>Transcript locked</b><p>It opens as soon as you submit the ${n} questions in step 2.</p></div>
+            <div data-afterlock hidden>
+              <h3>Transcript · ${esc(p.title)}</h3>
+              <div class="tscript">${p.transcript.map(l=>`<p>${l.s?`<span class="spk">${esc(l.s)}:</span>`:''}${esc(l.t)}</p>`).join('')}</div>
+            </div>
+          </div>`}
+      ])}`});
+  });
+  const pane = shell('listening','🎧 Listening · 4 parts · 40 questions',
+    'Each part runs in three steps: learn the words, sit the test, then open the transcript. The audio player stays at the top of the part.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  LISTENING.parts.forEach(p=> wireTest($('#pan-'+p.id), '#src-'+p.id, `.steps[data-steps="${p.id}"] button[data-k="2"]`) );
+})();
+
+/* =========================== READING =========================== */
+(function(){
+  const subs=[];
+  READING.passages.forEach((p,pi)=>{
+    const {html:qs,n} = renderGroups(p.groups, p.id);
+    const from=p.groups[0].from, to=from+n-1;
+    subs.push({tab:`Passage ${pi+1}`, html:`
+      <div class="box"><h3>📖 ${esc(p.title)}</h3></div>
+      ${steps(p.id,[
+        {tab:'Vocabulary', html: preteach(PRE[p.id], p.id)},
+        {tab:`Reading test · Q${from}–${to}`, html:`
+          <div class="split">
+            <div class="passage" id="src-${p.id}">
+              <h3>${esc(p.title)}</h3>
+              <div class="ptxt">${p.paras.map(x=>`<p><span class="pl">${x.l}</span>${esc(x.t)}</p>`).join('')}</div>
+              <p class="srcnote"><b>Source</b> ${p.source}</p>
+            </div>
+            <div class="qpanel" id="pan-${p.id}">
+              <div class="exheader"><h4>Questions ${from}–${to}</h4>${targetChip(n)}<span class="score" data-score></span></div>
+              ${qs}
+              <div class="row"><button class="btn sun" data-submit type="button">✅ Submit &amp; show answers</button>
+                <button class="btn ghost" data-reset-test type="button">Reset</button></div>
+            </div>
+          </div>`}
+      ])}`});
+  });
+  const pane = shell('reading','📖 Reading · 3 passages · 40 questions',
+    'Two steps per passage: learn the words, then sit the test with the text beside the questions. Submitting shows the answers, the Vietnamese explanation and a 🔎 button that highlights the supporting line.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  READING.passages.forEach(p=> wireTest($('#pan-'+p.id), '#src-'+p.id) );
+})();
+
+/* =========================== WRITING =========================== */
+(function(){
+  const subs=[];
+  WRITING.tasks.forEach(t=>{
+    subs.push({tab:t.title, html:`
+      ${steps(t.id,[
+        {tab:'Vocabulary', html: preteach(PRE[t.id], t.id)},
+        {tab:'Question', html:`
+          <div class="box">
+            <h3>✍️ ${esc(t.title)}</h3>
+            <div class="prompt">${esc(t.prompt)}<b>${esc(t.instr)}</b></div>
+            ${t.chart?`<div class="chartbox">${t.chart}</div>`:''}
+            ${t.table?`${t.table.title?`<p class="tabletitle" style="text-align:center;font-family:var(--f-head);font-weight:700;margin:4px 0 6px">${esc(t.table.title)}</p>`:''}<div class="tablewrap"><table class="datatable"><thead><tr>${t.table.head.map((h,i)=>`<th${i?' style="text-align:center"':''}>${esc(h)}</th>`).join('')}</tr></thead>
+              <tbody>${t.table.rows.map(r=>`<tr>${r.map((c,i)=>`<td${i?' style="text-align:center;font-weight:600"':''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+              <p class="ex" style="text-align:center">${esc(t.table.note)}</p>`:''}
+            <h4>Four steps</h4>
+            ${bullets(t.steps.map(esc))}
+          </div>
+          ${critBox(t.id, 'Tiêu chí chấm band 6+ cho '+t.title+' (bấm để mở)', false)}`},
+        {tab:'Outline', html:`
+          <div class="box blurbox" data-blur>
+            <div class="cover">👁 Outline hidden<br><span style="font-weight:500;color:var(--muted)">Write your own outline first, then open this one</span></div>
+            <h3>Outline · sentence by sentence</h3>
+            <p class="lead">One row per sentence of the model: what that sentence has to do, and the keywords it is built from.</p>
+            <div class="tablewrap"><table><thead><tr><th style="width:150px">Paragraph</th><th style="width:230px">Sentence · its job</th><th style="width:130px">Your keywords</th><th>Keywords in the model</th></tr></thead>
+            <tbody>${t.outline.map(o=>o.s.map((sn,i)=>`<tr>
+              ${i===0?`<td rowspan="${o.s.length}" style="border-right:1px solid var(--line)"><b>${esc(o.p)}</b></td>`:''}
+              <td><span class="snum">${i+1}</span>${esc(sn.fn)}</td><td></td>
+              <td style="color:var(--ok)">${bullets(sn.k.map(k=>`<span style="font-weight:600">${esc(k)}</span>`))}</td></tr>`).join('')).join('')}</tbody></table></div>
+          </div>`},
+        {tab:'Model answer', html:`
+          <div class="box blurbox" data-blur>
+            <div class="cover">📄 Model answer hidden<br><span style="font-weight:500;color:var(--muted)">Open it only after you have finished writing</span></div>
+            <div class="exheader"><h3>Model answer · ${esc(t.wc)}</h3></div>
+            ${LEGEND}
+            <div class="mdl">${t.model}</div>
+          </div>
+          ${critBox(t.id, 'Vì sao bài mẫu đạt band 6+ · đối chiếu từng tiêu chí', true)}`}
+      ])}`});
+  });
+  subs.push({tab:'🧩 Sentence templates', html:`
+    <div class="box"><h3>Frames that work on any prompt</h3>
+      <p class="lead">Learn the frame, change the content in the gaps. Underlined words stay as they are.</p></div>
+    ${WRITING.templates.map(t=>`<div class="box"><h4>${esc(t.h)}</h4>
+      <div class="tablewrap"><table><tbody>${t.rows.map(r=>`<tr><td style="width:200px"><b>${esc(r[0])}</b></td><td class="ex" style="font-style:normal;color:var(--fg)">${r[1]}</td></tr>`).join('')}</tbody></table></div></div>`).join('')}`});
+
+  const pane = shell('writing','✍️ Writing · Task 1 + Task 2',
+    'Four steps per task: words, question, outline, model answer. The outline and the model stay blurred until you open them, and the model is colour-coded by vocabulary, grammar and sentence frame.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  $$('[data-blur]',pane).forEach(b=> $('.cover',b).onclick=()=>b.classList.add('open') );
+  wireLegend(pane);
+})();
+
+/* =========================== SPEAKING =========================== */
+(function(){
+  const qHead = (it,i)=>`<div class="box">
+      <h4>${i!=null?`${i}. `:''}${esc(it.q)}</h4>
+      <div><span class="sub">Framework · choose the words you want</span>${framework(it.fw)}</div>
+    </div>`;
+  const qModel = (it,i)=>`<div class="box">
+      ${i!=null?`<h4>${i}. ${esc(it.q)}</h4>`:''}
+      <div class="blurbox" data-blur><div class="cover">🗣 Say your own answer first, then open the model</div>
+        ${LEGEND}
+        <div class="mdl" style="margin-top:10px">${it.model}</div>
+        <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th style="width:44%">Word / phrase in the model</th><th>Vietnamese meaning</th></tr></thead>
+          <tbody>${it.vocab.map(v=>`<tr><td class="word">${esc(v[0])}</td><td><span class="vn">${esc(v[1])}</span></td></tr>`).join('')}</tbody></table></div>
+      </div></div>`;
+  const both = (it,i)=>`<div class="box">
+      <h4>${i!=null?`${i}. `:''}${esc(it.q)}</h4>
+      <div><span class="sub">Framework · choose the words you want</span>${framework(it.fw)}</div>
+      <div class="blurbox" data-blur><div class="cover">🗣 Say your own answer first, then open the model</div>
+        ${LEGEND}
+        <div class="mdl" style="margin-top:10px">${it.model}</div>
+        <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th style="width:44%">Word / phrase in the model</th><th>Vietnamese meaning</th></tr></thead>
+          <tbody>${it.vocab.map(v=>`<tr><td class="word">${esc(v[0])}</td><td><span class="vn">${esc(v[1])}</span></td></tr>`).join('')}</tbody></table></div>
+      </div></div>`;
+
+  const subs=[];
+  SPEAKING.parts.forEach((p,pi)=>{
+    const how=`<div class="box"><h3>🗣 ${esc(p.title)}</h3>
+      <h4>How to answer</h4>${bullets(p.method.map(esc))}
+      ${SPK_WHERE[p.id]?`<p class="ex" style="margin-top:10px">🎯 ${esc(SPK_WHERE[p.id])}</p>`:''}</div>
+      ${critBox('speaking', 'Tiêu chí chấm Speaking band 6+ (bấm để mở)', false)}`;
+    let st=[{tab:'Vocabulary', html: preteach(PRE[p.id], p.id)}];
+    if(p.cue){
+      st.push({tab:'Cue card', html:`
+        <div class="box" style="background:var(--hero);border:none;color:#fff">
+          <div style="font-family:var(--f-head);font-size:21px;font-weight:700;line-height:1.3">${esc(p.cue.t)}</div>
+          <div style="color:#cfe6e6;font-size:15.5px;line-height:1.7;margin-top:8px">You should say:<br>${p.cue.b.map(x=>'· '+esc(x)).join('<br>')}</div>
+          <div style="color:var(--sun);font-weight:700;margin-top:8px">${esc(p.cue.end)}</div>
+          <div style="font-size:13px;color:#a8c9c9;margin-top:10px">${esc(p.cue.src)}</div></div>
+        ${qHead(p.items[0], null)}
+        <div class="box"><h4>Cue cards from the same group</h4><div class="chips">${p.alt.map(a=>`<span>${esc(a)}</span>`).join('')}</div></div>`});
+      st.push({tab:'Model answer', html: qModel(p.items[0], null)});
+    } else {
+      const half=Math.ceil(p.items.length/2);
+      const g1=p.items.slice(0,half), g2=p.items.slice(half);
+      st.push({tab:`Questions 1–${half}`, html: g1.map((it,i)=>both(it,i+1)).join('')});
+      st.push({tab:`Questions ${half+1}–${p.items.length}`, html:
+        g2.map((it,i)=>both(it,half+i+1)).join('') +
+        (p.extra?`<div class="box"><h4>Two questions to answer on your own</h4><div class="chips">${p.extra.map(a=>`<span>${esc(a)}</span>`).join('')}</div></div>`:'')});
+    }
+    subs.push({tab:`Part ${pi+1}`, html: how + steps(p.id, st)});
+  });
+  const pane = shell('speaking','🗣 Speaking · Part 1 · 2 · 3',
+    'Words first, then the questions in short sets. Each question gives a framework of moves with several wordings to choose from; the model answer is blurred until you have spoken, and colour-coded when you open it.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  $$('[data-blur]',pane).forEach(b=> $('.cover',b).onclick=()=>b.classList.add('open') );
+  wireLegend(pane);
+})();
+
+/* =========================== REVIEW =========================== */
+(function(){
+  const all=REVIEW.items.map((it,i)=>{
+    const ord=shuffle(it.o.map((_,j)=>j));
+    return {...it, n:i+1, o:ord.map(j=>it.o[j]), a:ord.indexOf(it.a)};
+  });
+  const sets=[{tab:'Vocabulary · 1–25', items:all.filter(x=>x.g==='V')},
+              {tab:'Grammar · 26–50',   items:all.filter(x=>x.g==='G')}];
+  const block=(key,items)=>`<div class="side">
+    <div class="sticky">
+      <div class="box">
+        <div class="exheader"><h4>Progress</h4><span class="score" data-sc>0 / ${items.length}</span></div>
+        <div class="bar"><i data-bar></i></div>
+        <div class="row" style="margin-top:10px"><button class="btn ghost" data-reveal type="button">Show all answers</button>
+          <button class="btn ghost" data-reset type="button">Reset</button></div>
+        <div class="rvgrid" data-grid style="margin-top:10px">${items.map(it=>`<button type="button" data-g="${it.n}">${it.n}</button>`).join('')}</div>
+        <p class="lead" style="font-size:13px">Grey = not answered · green = correct · red = wrong. Tap a number to jump to that question.</p>
+      </div>
+    </div>
+    <div class="stack" data-list>${items.map(it=>`<div class="qrow" data-n="${it.n}" data-a="${it.a}">
+      <div class="qh"><span class="qn">${it.n}</span><div class="qbody">
+        <p>${esc(it.q)}</p>
+        <div class="opts" style="margin-top:7px">${it.o.map((o,j)=>`<button class="opt" data-o="${j}" type="button">${String.fromCharCode(65+j)}. ${esc(o)}</button>`).join('')}</div>
+        <div class="fb"><div class="why">${esc(it.w)}</div></div>
+      </div></div></div>`).join('')}</div>
+  </div>`;
+  const pane = shell('review','🧠 Review · 50 questions',
+    'Two sets: vocabulary in questions 1–25, grammar in questions 26–50. Tap an option; a wrong answer shows the explanation at once.',
+    sets.map(s=>({tab:s.tab, html:block(s.tab,s.items)})));
+
+  $$('.side',pane).forEach(root=>{
+    const rows=$$('.qrow',root), cells=$$('[data-grid] button',root);
+    const byN=n=>rows.find(r=>r.dataset.n===String(n));
+    const upd=()=>{ const done=rows.filter(r=>r.classList.contains('marked')).length;
+      const ok=rows.filter(r=>r.classList.contains('ok')).length;
+      $('[data-sc]',root).textContent=`${ok} / ${rows.length} correct · ${done} done`;
+      $('[data-sc]',root).classList.toggle('good', ok===rows.length);
+      $('[data-bar]',root).style.width=(done/rows.length*100)+'%'; };
+    const mark=(r,pick)=>{ if(r.classList.contains('marked'))return;
+      const a=+r.dataset.a, i=rows.indexOf(r);
+      r.classList.add('marked', pick===a?'ok':'no');
+      $$('.opt',r).forEach(o=>{o.disabled=true; if(+o.dataset.o===a)o.classList.add('ok'); else if(+o.dataset.o===pick)o.classList.add('no');});
+      cells[i].classList.add(pick===a?'ok':'no'); upd(); };
+    $('[data-list]',root).addEventListener('click',e=>{ const o=e.target.closest('.opt'); if(!o||o.disabled)return; mark(o.closest('.qrow'),+o.dataset.o); });
+    $('[data-grid]',root).addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b)return;
+      byN(b.dataset.g).scrollIntoView({behavior:'smooth',block:'center'}); });
+    $('[data-reveal]',root).onclick=()=>rows.forEach(r=>mark(r,+r.dataset.a));
+    $('[data-reset]',root).onclick=()=>{ rows.forEach(r=>{r.classList.remove('marked','ok','no');
+        $$('.opt',r).forEach(o=>{o.disabled=false;o.classList.remove('ok','no');});});
+      cells.forEach(c=>c.classList.remove('ok','no')); upd(); };
+    upd();
+  });
+})();
+</script>
+<!-- Road to IELTS: tên học viên, theo dõi tiến độ, Homework -->
+<script src="../../data/lessons.js"></script>
+<script src="../../data/config.js"></script>
+<script src="../../assets/rti-core.js"></script>
+<script src="../../assets/rti-lesson.js" data-root="../../"></script>
+</body>
+</html>

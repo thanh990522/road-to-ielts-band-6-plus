@@ -37,8 +37,9 @@ window.LESSONS = [
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
   "homework": { "status": "soon", "path": null },
-  "status": "coming",
-  "path": null,
+  "status": "published",
+  "path": "lessons/topic-01-people-identity-relationships/",
+  "publishedAt": "2026-12-26",
   "slug": "topic-01-people-identity-relationships"
  },
  {
