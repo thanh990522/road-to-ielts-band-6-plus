@@ -39,7 +39,7 @@ window.LESSONS = [
   "homework": { "status": "soon", "path": null },
   "status": "published",
   "path": "lessons/topic-01-people-identity-relationships/",
-  "publishedAt": "2026-12-26",
+  "publishedAt": "2026-12-27",
   "slug": "topic-01-people-identity-relationships"
  },
  {
