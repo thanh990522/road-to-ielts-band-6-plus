@@ -1,0 +1,1790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IELTS Topic 2 · Home, Neighbourhood &amp; City Life</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root{
+  --bg:#f3f8f7; --surface:#ffffff; --fg:#17292b; --muted:#557074; --line:#d6e5e3;
+  --accent:#0d7277; --accent-soft:#e0f2f0; --ok:#1d7a4a; --ok-soft:#e5f4ec; --bad:#c2412f; --bad-soft:#fdece8;
+  --warn:#8a5a00; --warn-soft:#fff3d6; --hl:#ffeaa0;
+  --hero:#0a4f54; --hero-2:#0d6b70; --on-hero:#ffffff; --sun:#ffc53d; --coral:#ff7a59; --lilac:#7c6cf0;
+  --t1:#d8f0ed; --t2:#ffe3da; --t3:#fff0c7; --t4:#e7e3ff; --ink:#163235;
+  --f-head:"Lexend","Source Sans 3","Segoe UI",sans-serif;
+  --f-body:"Source Sans 3","Segoe UI",Roboto,Arial,sans-serif;
+  --f-read:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1a1b; --surface:#162425; --fg:#e3eeed; --muted:#93acaf; --line:#27393b;
+  --accent:#5fd0c7; --accent-soft:#173a3a; --ok:#5cc28c; --ok-soft:#173326; --bad:#f08a76; --bad-soft:#3b1f1a;
+  --warn:#f0c060; --warn-soft:#3a2f17; --hl:#5a4a16;
+  --hero:#08393d; --hero-2:#0b4f53; --sun:#ffcf5c; --coral:#ff8a6c; --lilac:#a497ff;
+  --t1:#163d3b; --t2:#40261f; --t3:#3d3418; --t4:#29264a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1a1b; --surface:#162425; --fg:#e3eeed; --muted:#93acaf; --line:#27393b;
+  --accent:#5fd0c7; --accent-soft:#173a3a; --ok:#5cc28c; --ok-soft:#173326; --bad:#f08a76; --bad-soft:#3b1f1a;
+  --warn:#f0c060; --warn-soft:#3a2f17; --hl:#5a4a16;
+  --hero:#08393d; --hero-2:#0b4f53; --sun:#ffcf5c; --coral:#ff8a6c; --lilac:#a497ff;
+  --t1:#163d3b; --t2:#40261f; --t3:#3d3418; --t4:#29264a; color-scheme:dark}
+html,body{height:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.55;margin:0}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+p{margin:0}
+h2,h3,h4{font-family:var(--f-head);font-weight:600;margin:0;text-wrap:balance}
+h2{font-size:24px} h3{font-size:18px} h4{font-size:16px}
+ul{margin:0;padding-left:20px} li+li{margin-top:3px}
+
+/* ---------- banner ---------- */
+.hero{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.09) 1px,transparent 0) 0 0/22px 22px,linear-gradient(120deg,var(--hero),var(--hero-2));color:var(--on-hero);padding:14px 24px}
+.hero-in{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between}
+.hero .t{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.hero .badge{background:var(--sun);color:var(--ink);font-family:var(--f-head);font-weight:700;padding:3px 11px;border-radius:999px;font-size:14px;align-self:center}
+.hero h1{font-family:var(--f-head);font-weight:800;font-size:clamp(26px,3.6vw,38px);line-height:1.05;margin:0}
+.hero h1 .hl{background:linear-gradient(transparent 62%,var(--coral) 62%,var(--coral) 92%,transparent 92%);padding:0 4px}
+.hero .vi-t{font-family:var(--f-head);color:var(--sun);font-weight:600;font-size:17px}
+.hero .meta{font-size:14px;opacity:.9}
+.hero .tools{display:flex;gap:8px;align-items:center}
+.hero .tools button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:5px 13px;font-weight:600;font-size:14px}
+.hero .tools button:hover{background:rgba(255,255,255,.24)}
+
+/* ---------- tabs ---------- */
+nav.tabs{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs-in{display:flex;padding:0 16px}
+.tab{background:none;border:0;border-bottom:3px solid transparent;padding:9px 13px 7px;color:var(--muted);font-weight:600;white-space:nowrap;font-size:15px;display:flex;gap:7px;align-items:center}
+.tab .dot{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:inline-grid;place-items:center;font-size:14px;background:var(--surface)}
+.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tab[aria-selected="true"] .dot{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+main{padding:18px 24px 40px}
+section.pane{display:flex;flex-direction:column;gap:16px}
+.lead{color:var(--muted);margin-top:4px}
+
+/* ---------- blocks ---------- */
+.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+.box>*+*{margin-top:12px}
+.tag{align-self:flex-start;display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:3px 9px;border-radius:5px}
+.tag.sun{color:var(--warn);background:var(--warn-soft)}
+.tag.coral{color:#a2402a;background:var(--t2)}
+.row{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.sub{font-family:var(--f-head);font-size:13px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.stack{display:flex;flex-direction:column;gap:16px;min-width:0}
+.side{display:grid;grid-template-columns:minmax(300px,420px) minmax(0,1fr);gap:16px;align-items:start}
+.side>.sticky{position:sticky;top:62px;max-height:calc(100vh - 78px);overflow:auto;display:flex;flex-direction:column;gap:14px}
+.callout.srcline{border-left-color:var(--lilac);background:var(--surface);font-size:13.5px;color:var(--muted)}
+.hero .tools .home{background:var(--sun);color:var(--ink);border-radius:999px;padding:5px 13px;font-weight:700;font-size:14px;text-decoration:none}
+.hero .tools .home:hover{filter:brightness(1.06)}
+.critbox>summary{cursor:pointer;font-family:var(--f-head);font-weight:700;font-size:17px;list-style-position:inside}
+.critbox[open]>summary{margin-bottom:10px}
+table.crit td{vertical-align:top;font-size:14px;line-height:1.55}
+table.crit td.q6{background:#fff8e6} table.crit td.q7{background:#eef7f1}
+table.crit .cm{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);color:var(--ok)}
+.target{font-size:13px;font-weight:700;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.exheader{flex-wrap:wrap;gap:8px}
+.chartbox{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 10px 6px;margin-top:12px}
+.srcnote{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:9px;line-height:1.5}
+.srcnote b{font-family:var(--f-head);color:var(--fg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{border:1px solid var(--line);background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 10px;font-size:14px;font-weight:600}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.mini{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--surface)}
+.mini b{display:block;color:var(--accent)} .mini span{font-size:12px;color:var(--muted)} .mini p{font-size:14px;margin-top:4px}
+
+/* ---------- sub-tabs ---------- */
+.subtabs{display:flex;gap:8px;flex-wrap:wrap}
+.subtabs button{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:6px 16px;font-weight:600;display:inline-flex;gap:8px;align-items:center}
+.subtabs button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.subtabs button .cnt{font-size:12px;opacity:.8}
+/* second level: steps inside one part */
+.steps{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--surface);flex-wrap:wrap;max-width:100%}
+.steps button{border:0;background:transparent;color:var(--muted);border-radius:999px;padding:6px 15px 6px 7px;font-weight:600;font-size:14.5px;display:inline-flex;gap:8px;align-items:center}
+.steps button b{flex:none;width:21px;height:21px;border-radius:50%;background:var(--bg);border:1px solid var(--line);color:var(--muted);display:grid;place-items:center;font-size:12px}
+.steps button:hover{color:var(--fg)}
+.steps button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
+.steps button[aria-pressed="true"] b{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.steps button.done b{background:var(--ok);border-color:var(--ok);color:#fff}
+.audiobar{position:sticky;top:58px;z-index:12}
+.audiobar .player{box-shadow:0 3px 12px rgba(0,0,0,.08)}
+
+/* ---------- tables ---------- */
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+td.num{color:var(--muted);font-variant-numeric:tabular-nums;width:36px}
+.word{font-weight:700}
+.snum{display:inline-grid;place-items:center;width:19px;height:19px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:11.5px;margin-right:7px;vertical-align:1px}
+.ex{font-family:var(--f-read);font-style:italic;color:var(--muted);font-size:14.5px}
+.pos{color:var(--muted);font-size:13px;margin-left:4px;font-style:italic}
+.vn{filter:blur(5px);cursor:pointer;transition:filter .2s;user-select:none}
+.vn.show,.reveal-all .vn{filter:none;user-select:auto}
+
+/* ---------- exercises ---------- */
+.exheader{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between}
+.score{font-family:var(--f-head);font-weight:700;background:var(--sun);color:var(--ink);border-radius:999px;padding:4px 13px;font-size:14px;white-space:nowrap}
+.score.good{background:var(--ok);color:#fff}
+.score.bad{background:var(--bad);color:#fff}
+.btn{border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:999px;padding:6px 16px;font-weight:600;font-size:14.5px}
+.btn.ghost{background:var(--surface);color:var(--accent)}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.btn:disabled{opacity:.5;cursor:default}
+.bank{display:flex;flex-wrap:wrap;gap:8px;padding:11px;border:2px dashed var(--line);border-radius:12px;background:var(--bg)}
+.tok{border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:5px 14px;font-weight:600;font-size:15px;cursor:grab;user-select:none}
+.tok.sel{background:var(--accent);color:#fff}
+.tok.used{opacity:.25;pointer-events:none}
+.gapline{font-size:16px;line-height:2.3}
+.gap{display:inline-flex;align-items:center;justify-content:center;min-width:120px;height:33px;margin:0 3px;border-bottom:2.5px dashed var(--accent);background:var(--accent-soft);border-radius:6px 6px 0 0;font-weight:700;color:var(--accent);cursor:pointer;padding:0 8px;vertical-align:middle}
+.gap.hot{background:var(--warn-soft);border-color:var(--warn)}
+.gap.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok);border-bottom-style:solid}
+.gap.no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);border-bottom-style:solid}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{border:1.5px solid var(--line);background:var(--surface);color:var(--fg);border-radius:8px;padding:6px 13px;font-size:15px;text-align:left}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.opt.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok);font-weight:700}
+.opt.no{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.qrow{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--surface)}
+.qrow+.qrow{margin-top:8px}
+.qrow .qh{display:flex;gap:10px;align-items:flex-start}
+.qn{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:13px}
+.qrow.ok .qn{background:var(--ok);color:#fff} .qrow.no .qn{background:var(--bad);color:#fff}
+.qbody{flex:1;min-width:0}
+.ti{border:1.5px solid var(--line);border-radius:8px;padding:5px 10px;font-size:15px;font-weight:600;color:var(--fg);background:var(--surface);min-width:170px}
+.ti.ok{border-color:var(--ok);background:var(--ok-soft)} .ti.no{border-color:var(--bad);background:var(--bad-soft)}
+.fb{display:none;margin-top:8px;border-top:1px dashed var(--line);padding-top:8px;font-size:14.5px}
+.qrow.marked .fb{display:block}
+.fb .ans{font-weight:700;color:var(--ok)}
+.fb .why{color:var(--muted);margin-top:3px}
+.locate{border:1px solid var(--lilac);color:var(--lilac);background:var(--surface);border-radius:999px;padding:2px 11px;font-size:13px;font-weight:600;margin-top:6px}
+.locate:hover{background:var(--t4)}
+mark.find{background:var(--hl);color:var(--fg);border-radius:3px;padding:0 2px}
+mark.find.flash{animation:fl 1.4s ease-out}
+@keyframes fl{0%{background:var(--coral);color:#fff}100%{background:var(--hl)}}
+
+/* ---------- reading / listening split ---------- */
+.split{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:16px;align-items:start}
+.passage{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px;max-height:calc(100vh - 150px);overflow:auto;position:sticky;top:62px}
+.passage.flow{max-height:none;overflow:visible;position:static}
+.passage h3{font-family:var(--f-head);margin-bottom:4px}
+.passage .ptxt{font-family:var(--f-read);font-size:16.5px;line-height:1.72}
+.passage .ptxt p{margin-top:12px}
+.passage .pl{font-weight:700;font-family:var(--f-head);color:var(--accent);margin-right:6px}
+.qpanel{display:flex;flex-direction:column;gap:12px;min-width:0}
+.rub{font-size:14.5px;background:var(--accent-soft);border-radius:8px;padding:8px 12px;color:var(--accent);font-weight:600}
+.player{display:flex;flex-wrap:wrap;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:11px 13px;background:var(--surface)}
+.player audio{height:38px;flex:1;min-width:240px}
+.dl{border:1px solid var(--accent);color:var(--accent);background:var(--surface);border-radius:999px;padding:5px 14px;font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
+.dl:hover{background:var(--accent-soft)}
+.tscript{font-family:var(--f-read);font-size:16px;line-height:1.7}
+.tscript p{margin-top:10px}
+.tscript .spk{font-family:var(--f-head);font-weight:700;color:var(--accent);margin-right:5px}
+.locked{display:grid;place-items:center;text-align:center;gap:8px;min-height:220px;color:var(--muted);border:2px dashed var(--line);border-radius:12px;padding:24px}
+
+/* ---------- speaking ---------- */
+.mdl{border:1px solid var(--line);border-left:5px solid var(--ok);border-radius:10px;background:var(--ok-soft);padding:13px 15px;font-size:15.5px;line-height:1.75}
+.mdl p+p{margin-top:11px}
+.hv{background:#ffeaa0;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #e0a800}
+.hg{background:#d3f3e0;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #1d7a4a}
+.ht{background:#d9e6ff;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #1d4ed8}
+:root[data-theme="dark"] .hv,@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hv{color:#20150a}}
+.legend{display:flex;flex-wrap:wrap;gap:8px}
+.legend button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 12px;font-size:13.5px;font-weight:600;color:var(--fg);display:inline-flex;gap:7px;align-items:center}
+.legend button i{width:15px;height:15px;border-radius:4px;display:inline-block}
+.legend button.off{opacity:.42;text-decoration:line-through}
+.noV .hv,.noG .hg,.noT .ht{background:transparent;box-shadow:none}
+.kw{display:flex;flex-wrap:wrap;gap:6px}
+.kw span{border:1px dashed var(--accent);color:var(--accent);border-radius:8px;padding:3px 10px;font-size:14px;font-weight:600}
+.fw{display:flex;flex-direction:column;gap:7px;counter-reset:fwc}
+.fwr{display:grid;grid-template-columns:168px minmax(0,1fr);gap:6px 12px;align-items:start;padding:8px 0;border-top:1px dashed var(--line)}
+.fwr:first-child{border-top:0}
+.fwm{font-family:var(--f-head);font-weight:700;font-size:14px;color:var(--accent);display:flex;gap:7px;align-items:baseline}
+.fwm b{counter-increment:fwc;flex:none;width:21px;height:21px;border-radius:50%;background:var(--accent);color:var(--surface);display:grid;place-items:center;font-size:12px}
+.fwm b::before{content:counter(fwc)}
+.fwr .kw span{background:var(--surface)}
+.bl{display:flex;flex-direction:column;gap:5px;font-size:15px}
+.bl>div{display:grid;grid-template-columns:16px minmax(0,1fr);gap:8px}
+.bl>div::before{content:"\25B8";color:var(--accent);font-weight:700}
+
+/* ---------- writing ---------- */
+.blurbox{position:relative}
+.blurbox .cover{position:absolute;inset:0;display:grid;place-items:center;background:color-mix(in srgb,var(--surface) 72%,transparent);backdrop-filter:blur(6px);border-radius:10px;cursor:pointer;font-weight:700;color:var(--accent);text-align:center;padding:14px;z-index:2}
+.blurbox.open .cover{display:none}
+.datatable td{font-variant-numeric:tabular-nums}
+.prompt{background:var(--accent-soft);border-left:6px solid var(--accent);border-radius:10px;padding:13px 16px;font-size:16px;line-height:1.6}
+.prompt b{display:block;margin-top:6px}
+
+/* ---------- review ---------- */
+.rvgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(32px,1fr));gap:5px}
+.rvgrid button{border:1px solid var(--line);background:var(--surface);border-radius:7px;padding:4px 0;font-size:13px;font-weight:700;color:var(--muted)}
+.rvgrid button.done{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.rvgrid button.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok)}
+.rvgrid button.no{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.bar{height:9px;border-radius:999px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+
+@media (max-width:1000px){
+  .split{grid-template-columns:1fr}
+  .passage{position:static;max-height:none}
+  .side{grid-template-columns:1fr}
+  .side>.sticky{position:static;max-height:none}
+  }
+@media print{nav.tabs,.hero .tools{display:none}}
+.player.tts{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.tts-rate{font-size:14px;color:var(--muted);display:flex;gap:6px;align-items:center}
+.tts-st{font-size:14px;font-weight:600;color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="t">
+      <span class="badge">Topic 2</span>
+      <h1>Home, Neighbourhood &amp; <span class="hl">City Life</span></h1>
+      <span class="vi-t">Listening · Reading · Writing · Speaking · Review</span>
+    </div>
+    <div class="tools">
+      <a class="home" href="../../" title="Về thư viện bài dạy">← Thư viện</a>
+      <button id="revealAll" type="button">👁 Show Vietnamese</button>
+      <button id="themeBtn" type="button">🌓 Theme</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs"><div class="tabs-in" id="tabbar" role="tablist"></div></nav>
+
+<main>
+  <section class="pane" id="pane-listening" role="tabpanel"></section>
+  <section class="pane" id="pane-reading" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-writing" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-speaking" role="tabpanel" hidden></section>
+  <section class="pane" id="pane-review" role="tabpanel" hidden></section>
+</main>
+<script>
+/* ===================================================================
+   ENGINE — vocabulary tables, gap-fill drills, skill tests, players
+   Nothing here is topic-specific: it renders whatever is in DATA.
+   =================================================================== */
+const $  = (s,r)=> (r||document).querySelector(s);
+const $$ = (s,r)=> [...(r||document).querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm = s => String(s).toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9'\s%.-]/g,' ').replace(/\s+/g,' ').trim();
+const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=(Math.random()*(i+1))|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+
+/* ---------- theme + global reveal ---------- */
+$('#themeBtn').onclick = ()=>{
+  const r=document.documentElement;
+  const dark = r.getAttribute('data-theme')==='dark' || (!r.getAttribute('data-theme') && matchMedia('(prefers-color-scheme:dark)').matches);
+  r.setAttribute('data-theme', dark?'light':'dark');
+};
+$('#revealAll').onclick = e=>{
+  document.body.classList.toggle('reveal-all');
+  e.target.textContent = document.body.classList.contains('reveal-all') ? '🙈 Hide Vietnamese' : '👁 Show Vietnamese';
+};
+document.addEventListener('click',e=>{ const v=e.target.closest('.vn'); if(v) v.classList.toggle('show'); });
+
+/* ---------- vocabulary table (word · part of speech · Vietnamese) ---------- */
+function vocabTable(words){
+  return `<div class="box">
+    <div class="exheader"><h3>📚 Pre-teach vocabulary · ${words.length} items</h3>
+      <span class="sub">tap a blurred cell for the Vietnamese</span></div>
+    <div class="tablewrap"><table><thead><tr>
+      <th style="width:34px">#</th><th style="width:46%">Word / phrase</th><th>Vietnamese meaning</th>
+    </tr></thead><tbody>
+    ${words.map((w,i)=>`<tr>
+      <td class="num">${i+1}</td>
+      <td><span class="word">${esc(w.w)}</span>${w.pos?`<span class="pos">${esc(w.pos)}</span>`:''}</td>
+      <td><span class="vn">${esc(w.vn)}</span></td></tr>`).join('')}
+    </tbody></table></div></div>`;
+}
+
+/* ---------- drill: gap fill with a shuffled word bank ---------- */
+function exBank(ex,id){
+  const toks = shuffle(ex.words);
+  const items = shuffle(ex.items.map((it,i)=>({it,i})));
+  return `<div class="box" data-ex="${id}" data-kind="bank">
+    <div class="exheader"><h4>${esc(ex.title)}</h4><span class="score" data-sc>0 / ${items.length}</span></div>
+    <p class="lead">${esc(ex.instr)}</p>
+    <div class="bank">${toks.map(w=>`<span class="tok" draggable="true" data-w="${esc(w)}">${esc(w)}</span>`).join('')}</div>
+    <div class="gapline">${items.map((o,i)=>`<div style="margin-top:6px"><b style="color:var(--accent)">${i+1}.</b> ${esc(o.it.t).replace('___',`<span class="gap" data-ans="${esc(o.it.a)}"></span>`)}</div>`).join('')}</div>
+    <div class="row"><button class="btn" data-check type="button">✓ Check</button><button class="btn ghost" data-reveal type="button">Show answers</button><button class="btn ghost" data-reset type="button">Reset</button></div>
+  </div>`;
+}
+function wireBank(box){
+  const gaps=$$('.gap',box), toks=$$('.tok',box), sc=$('[data-sc]',box);
+  let sel=null;
+  const sync=()=>{ const used=gaps.map(g=>g.dataset.tok).filter(Boolean);
+    toks.forEach(t=>t.classList.toggle('used', used.includes(t.dataset.w))); };
+  const put=(tok,gap)=>{ gap.dataset.tok=tok.dataset.w; gap.textContent=tok.dataset.w; gap.classList.remove('ok','no','hot');
+    toks.forEach(t=>t.classList.remove('sel')); sel=null; gaps.forEach(g=>g.classList.remove('hot')); sync(); };
+  box.addEventListener('click',e=>{
+    const t=e.target.closest('.tok');
+    if(t){ toks.forEach(x=>x!==t&&x.classList.remove('sel')); t.classList.toggle('sel'); sel=t.classList.contains('sel')?t:null;
+      gaps.forEach(g=>g.classList.toggle('hot',!!sel)); return; }
+    const g=e.target.closest('.gap');
+    if(g){ if(sel){put(sel,g);return;} if(g.dataset.tok){delete g.dataset.tok;g.textContent='';g.classList.remove('ok','no');sync();} }
+  });
+  box.addEventListener('dragstart',e=>{const t=e.target.closest('.tok'); if(t)e.dataTransfer.setData('text/plain',t.dataset.w);});
+  gaps.forEach(g=>{ g.addEventListener('dragover',e=>{e.preventDefault();g.classList.add('hot');});
+    g.addEventListener('dragleave',()=>g.classList.remove('hot'));
+    g.addEventListener('drop',e=>{e.preventDefault();const t=toks.find(x=>x.dataset.w===e.dataTransfer.getData('text/plain')); if(t)put(t,g);}); });
+  const score=()=>{ let n=0; gaps.forEach(g=>{ g.classList.remove('ok','no'); if(!g.dataset.tok)return;
+      const ok=norm(g.dataset.tok)===norm(g.dataset.ans); g.classList.add(ok?'ok':'no'); if(ok)n++; });
+    sc.textContent=`${n} / ${gaps.length}`; sc.classList.toggle('good',n===gaps.length);
+    sc.classList.toggle('bad',n<gaps.length&&gaps.some(g=>g.classList.contains('no'))); };
+  $('[data-check]',box).onclick=score;
+  $('[data-reveal]',box).onclick=()=>{ gaps.forEach(g=>{g.dataset.tok=g.dataset.ans;g.textContent=g.dataset.ans;g.classList.remove('no');g.classList.add('ok');}); sync();
+    sc.textContent=`${gaps.length} / ${gaps.length}`; sc.classList.add('good'); };
+  $('[data-reset]',box).onclick=()=>{ gaps.forEach(g=>{delete g.dataset.tok;g.textContent='';g.className='gap';}); sc.textContent=`0 / ${gaps.length}`; sc.className='score'; sync(); };
+}
+/* one pre-teach block = vocabulary table + one shuffled gap-fill drill */
+function preteach(pt, id){ return vocabTable(pt.words) + exBank(pt.drill, id); }
+
+/* ===================================================================
+   SECOND-LEVEL TABS — the steps inside one part
+   =================================================================== */
+function steps(key, items){
+  return `<div class="steps" data-steps="${key}" role="tablist">${items.map((s,i)=>
+      `<button type="button" role="tab" data-k="${i}" aria-pressed="${i===0}"><b>${i+1}</b>${s.tab}</button>`).join('')}
+    </div>
+    ${items.map((s,i)=>`<div class="stack" data-kp="${key}:${i}"${i?' hidden':''}>${s.html}</div>`).join('')}`;
+}
+function openStep(key, idx, scroll){
+  const bar=document.querySelector(`.steps[data-steps="${key}"]`); if(!bar) return;
+  $$('button',bar).forEach(b=>b.setAttribute('aria-pressed', b.dataset.k===String(idx)));
+  $$(`[data-kp^="${key}:"]`).forEach(p=>p.hidden = p.dataset.kp!==`${key}:${idx}`);
+  if(scroll && bar.getBoundingClientRect().top<58) bar.scrollIntoView({behavior:'smooth',block:'center'});
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.steps button'); if(!b)return;
+  openStep(b.closest('.steps').dataset.steps, b.dataset.k, true);
+});
+/* make an element visible whatever tab it is parked on */
+function revealPanel(el){
+  let p=el.closest('[data-kp]');
+  while(p){ const [key,idx]=p.dataset.kp.split(':'); openStep(key, idx, false);
+    p = p.parentElement && p.parentElement.closest('[data-kp]'); }
+  const sp=el.closest('[data-sp]');
+  if(sp && sp.hidden){ const pane=sp.closest('.pane');
+    $$('button',$('.subtabs',pane)).forEach(b=>b.setAttribute('aria-pressed', b.dataset.s===sp.dataset.sp));
+    $$('[data-sp]',pane).forEach(x=>x.hidden = x!==sp); }
+}
+
+/* ===================================================================
+   SKILL TEST RUNNER  (Reading passages / Listening parts)
+   =================================================================== */
+function renderGroups(groups, ctxId){
+  let html='', n=0;
+  groups.forEach(g=>{
+    const from = g.from;
+    html += `<div class="rub">${esc(g.instr)}</div>`;
+    if(g.kind==='match' && g.options){
+      html += `<div class="box" style="padding:12px"><div class="chips">${g.options.map(o=>`<span><b>${esc(o.k)}</b> &nbsp;${esc(o.label)}</span>`).join('')}</div></div>`;
+    }
+    g.items.forEach((it,ii)=>{
+      const qid = `${ctxId}-q${from+ii}`;
+      const find = it.find ? ` data-find="${esc(it.find)}"` : '';
+      let input='';
+      if(g.kind==='mcq') input = `<div class="opts" style="margin-top:7px">${it.opts.map((o,j)=>`<button class="opt" data-o="${String.fromCharCode(65+j)}" type="button">${String.fromCharCode(65+j)}. ${esc(o)}</button>`).join('')}</div>`;
+      else if(g.kind==='tfng'||g.kind==='ynng'){
+        const set = g.kind==='tfng'?['TRUE','FALSE','NOT GIVEN']:['YES','NO','NOT GIVEN'];
+        input = `<div class="opts" style="margin-top:7px">${set.map(o=>`<button class="opt" data-o="${o}" type="button">${o}</button>`).join('')}</div>`;
+      } else if(g.kind==='match'){
+        input = `<div class="opts" style="margin-top:7px">${g.options.map(o=>`<button class="opt" data-o="${esc(o.k)}" type="button">${esc(o.k)}</button>`).join('')}</div>`;
+      } else {
+        input = `<div style="margin-top:7px"><input class="ti" type="text" autocomplete="off" placeholder="type your answer"></div>`;
+      }
+      html += `<div class="qrow" id="${qid}" data-ans="${esc(Array.isArray(it.a)?it.a[0]:it.a)}" data-all="${esc((Array.isArray(it.a)?it.a:[it.a]).join('|'))}" data-kind="${g.kind}"${find}>
+        <div class="qh"><span class="qn">${from+ii}</span><div class="qbody">
+          <p>${it.q?esc(String(it.q).replace(/^\s*\d+[.)]\s*/,'')):''}</p>${input}
+          <div class="fb"><div><span class="ans"></span></div><div class="why">${esc(it.why||'')}</div>
+          ${it.find?`<button class="locate" type="button">🔎 Locate in text</button>`:''}</div>
+        </div></div></div>`;
+      n++;
+    });
+  });
+  return {html, n};
+}
+
+function wireTest(panel, srcSel, lockBtnSel){
+  const rows = $$('.qrow',panel);
+  const src = $(srcSel);
+  rows.forEach(r=>{
+    $$('.opt',r).forEach(o=>o.onclick=()=>{ if(r.classList.contains('marked'))return;
+      $$('.opt',r).forEach(x=>x.classList.remove('pick')); o.classList.add('pick'); });
+  });
+  const markAll = ()=>{
+    let n=0;
+    rows.forEach(r=>{
+      const all = r.dataset.all.split('|').map(norm);
+      let given='';
+      const pick=$('.opt.pick',r); const inp=$('.ti',r);
+      if(pick) given=pick.dataset.o; else if(inp) given=inp.value;
+      const ok = given!=='' && all.includes(norm(given));
+      r.classList.add('marked', ok?'ok':'no'); if(ok)n++;
+      $$('.opt',r).forEach(o=>{ o.disabled=true;
+        if(all.includes(norm(o.dataset.o))) o.classList.add('ok');
+        else if(pick===o) o.classList.add('no'); });
+      if(inp){ inp.disabled=true; inp.classList.add(ok?'ok':'no'); }
+      $('.ans',r).textContent = 'Answer: ' + r.dataset.all.split('|').join('  /  ');
+    });
+    return n;
+  };
+  const sc=$('[data-score]',panel), btn=$('[data-submit]',panel);
+  btn.onclick=()=>{
+    const n=markAll();
+    sc.textContent=`${n} / ${rows.length} correct`;
+    sc.classList.add(n>=Math.ceil(rows.length*0.65)?'good':'bad');
+    btn.disabled=true;
+    const locked=src&&$('[data-locked]',src); if(locked) locked.remove();
+    const after=src&&$('[data-afterlock]',src); if(after) after.hidden=false;
+    if(lockBtnSel){ const lb=$(lockBtnSel); if(lb){ lb.classList.add('done'); lb.lastChild.textContent=' Transcript'; } }
+    panel.scrollIntoView({behavior:'smooth',block:'start'});
+  };
+  const reset=$('[data-reset-test]',panel);
+  if(reset) reset.onclick=()=>{ rows.forEach(r=>{ r.classList.remove('marked','ok','no');
+      $$('.opt',r).forEach(o=>{o.disabled=false;o.classList.remove('ok','no','pick');});
+      const i=$('.ti',r); if(i){i.disabled=false;i.value='';i.classList.remove('ok','no');} });
+    sc.textContent=''; sc.className='score'; btn.disabled=false; };
+  // locate + highlight the supporting line in the passage / transcript
+  panel.addEventListener('click',e=>{
+    const b=e.target.closest('.locate'); if(!b)return;
+    const row=b.closest('.qrow'); const needle=row.dataset.find; if(!needle)return;
+    if(!src)return;
+    if($('[data-locked]',src)){ b.textContent='submit first'; return; }
+    revealPanel(src);
+    $$('mark.find',src).forEach(m=>m.replaceWith(document.createTextNode(m.textContent)));
+    src.normalize();
+    const walk=document.createTreeWalker(src,NodeFilter.SHOW_TEXT);
+    const nodes=[]; let t; while((t=walk.nextNode())) nodes.push(t);
+    const full=nodes.map(x=>x.nodeValue).join('');
+    const idx=full.indexOf(needle);
+    if(idx<0){ b.textContent='not found'; return; }
+    let pos=0, started=false, left=needle.length;
+    for(const node of nodes){
+      const len=node.nodeValue.length;
+      if(!started && idx<pos+len){
+        const s=idx-pos, e=Math.min(len,s+left);
+        const range=document.createRange(); range.setStart(node,s); range.setEnd(node,e);
+        const m=document.createElement('mark'); m.className='find flash';
+        try{ range.surroundContents(m); }catch(_){}
+        left-=(e-s); started=true;
+        if(left<=0){ m.scrollIntoView({behavior:'smooth',block:'center'}); break; }
+      } else if(started){
+        const e=Math.min(len,left);
+        const range=document.createRange(); range.setStart(node,0); range.setEnd(node,e);
+        const m=document.createElement('mark'); m.className='find flash';
+        try{ range.surroundContents(m); }catch(_){}
+        left-=e; if(left<=0){ m.scrollIntoView({behavior:'smooth',block:'center'}); break; }
+      }
+      pos+=len;
+    }
+  });
+}
+
+/* ---------- audio player + download link ----------
+   HAS_MP3=false: no recorded audio yet, so the browser reads the transcript
+   aloud (Web Speech API). Put audio/lp1.mp3 … lp4.mp3 in place and set it to true. */
+const HAS_MP3 = false;
+function audioSlot(id){
+  const f = `audio/${id}.mp3`;
+  if(HAS_MP3) return `<div class="player">
+    <audio controls preload="metadata" src="${f}"></audio>
+    <a class="dl" href="${f}" download="IELTS_Topic02_${id}.mp3">⬇ Download mp3</a>
+  </div>`;
+  const ok = 'speechSynthesis' in window;
+  return `<div class="player tts" data-tts="${id}">
+    <button class="btn" type="button" data-tts-play ${ok?'':'disabled'}>▶ Play</button>
+    <button class="btn ghost" type="button" data-tts-stop ${ok?'':'disabled'}>■ Stop</button>
+    <label class="tts-rate">Speed <select data-tts-rate><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.1">1.1×</option></select></label>
+    <span class="tts-st" data-tts-st>${ok?'Ready':'This browser cannot read text aloud — try Chrome, Edge or Safari.'}</span>
+    <p class="ex" style="flex-basis:100%;margin:0">🔊 Chưa có file mp3 cho bài này: trình duyệt sẽ đọc transcript bằng giọng máy (chất lượng giọng tuỳ thiết bị). Hãy nghe một lần như thi thật rồi mới mở transcript.</p>
+  </div>`;
+}
+const TTS = (()=>{
+  if(!('speechSynthesis' in window)) return null;
+  const synth = window.speechSynthesis;
+  let voices=[], run=null;
+  const load=()=>{ voices = synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang)); };
+  load(); if(synth.onvoiceschanged!==undefined) synth.onvoiceschanged=load;
+  const pick=(i)=>{ const gb=voices.filter(v=>/GB/i.test(v.lang)), pool=(gb.length>=2?gb:voices); return pool.length? pool[i%pool.length] : null; };
+  /* split into sentences, but keep decimals such as 44.3 or 0.5 in one piece */
+  const split=t=>t.match(/(?:\d\.\d|[^.!?—])+[.!?—]*\s*/g)||[t];
+  function stop(){ if(run){ run.cancelled=true; run.ui.st.textContent='Stopped'; run.ui.play.textContent='▶ Play'; run=null; } synth.cancel(); }
+  function start(part, ui){
+    stop(); load();
+    const speakers=[...new Set(part.transcript.map(l=>l.s||''))];
+    const queue=[]; part.transcript.forEach((l,li)=>split(l.t).forEach(x=>queue.push({t:x.trim(),v:pick(speakers.indexOf(l.s||'')),li})));
+    const me={cancelled:false, ui, i:0}; run=me; ui.play.textContent='⏸ Pause';
+    const next=()=>{
+      if(me.cancelled) return;
+      if(me.i>=queue.length){ ui.st.textContent='Finished — now submit your answers'; ui.play.textContent='▶ Play again'; run=null; return; }
+      const q=queue[me.i++]; if(!q.t){ next(); return; }
+      const u=new SpeechSynthesisUtterance(q.t);
+      if(q.v){ u.voice=q.v; u.lang=q.v.lang; } else u.lang='en-GB';
+      u.rate=+ui.rate.value;
+      u.onend=()=>setTimeout(next, 250); u.onerror=()=>setTimeout(next, 250);
+      ui.st.textContent=`Line ${q.li+1} / ${part.transcript.length}`;
+      synth.speak(u);
+    };
+    next();
+  }
+  function toggle(part, ui){
+    if(run && run.ui===ui){
+      if(synth.paused){ synth.resume(); ui.play.textContent='⏸ Pause'; ui.st.textContent=ui.st.textContent.replace(' · paused',''); }
+      else { synth.pause(); ui.play.textContent='▶ Resume'; ui.st.textContent+=' · paused'; }
+    } else start(part, ui);
+  }
+  document.addEventListener('click',e=>{
+    const box=e.target.closest('[data-tts]'); if(!box) return;
+    const part=LISTENING.parts.find(p=>p.id===box.dataset.tts);
+    const ui={play:$('[data-tts-play]',box), st:$('[data-tts-st]',box), rate:$('[data-tts-rate]',box)};
+    if(e.target.closest('[data-tts-play]')) toggle(part, ui);
+    else if(e.target.closest('[data-tts-stop]') && run && run.ui.play===ui.play) stop();
+  });
+  addEventListener('pagehide', ()=>synth.cancel());
+  return {stop};
+})();
+/* inside the Claude artifact viewer a plain download link is blocked,
+   so route the same file through the downloads capability when it is there */
+let DL=null;
+if(window.claude && typeof claude.use==='function'){
+  claude.use('downloads').then(d=>{DL=d;}).catch(()=>{});
+}
+document.addEventListener('click', async e=>{
+  const a=e.target.closest('a.dl'); if(!a||!DL) return;
+  e.preventDefault();
+  const label=a.textContent; a.textContent='… preparing';
+  try{
+    const r=await fetch(a.getAttribute('href'));
+    await DL.save({filename:a.getAttribute('download'), data:await r.blob()});
+    a.textContent=label;
+  }catch(_){ a.textContent=label; }
+});
+
+/* ---------- colour legend for model answers ---------- */
+const LEGEND = `<div class="legend" data-legend>
+  <button type="button" data-k="V"><i style="background:#ffeaa0"></i>Vocabulary</button>
+  <button type="button" data-k="G"><i style="background:#d3f3e0"></i>Grammar</button>
+  <button type="button" data-k="T"><i style="background:#d9e6ff"></i>Template / linker</button></div>`;
+function wireLegend(pane){
+  pane.addEventListener('click',e=>{
+    const b=e.target.closest('[data-legend] button'); if(!b)return;
+    const host=b.closest('.blurbox')||b.closest('.box'); b.classList.toggle('off');
+    host.classList.toggle('no'+b.dataset.k, b.classList.contains('off'));
+  });
+}
+</script>
+<script>
+const READING = {
+passages: [
+/* ================= PASSAGE 1 ================= */
+{
+ id:'rp1', title:'A Street That Changed Twice',
+ source:'Original passage written for this course. Facts from: Wikipedia, “Cheonggyecheon” (including the figures it reports for traffic, wildlife, temperature, land prices and cost) and “Braess’s paradox”. The comments in paragraphs A and G are the course writer’s.',
+ paras:[
+  {l:'A', t:'Today, residents and tourists stroll beside a stream in the centre of Seoul. The stream, Cheonggyecheon, runs for almost eleven kilometres through the heart of the city before it joins another stream that flows into the Han River. It is hard to believe that, within living memory, there was no stream to be seen here at all. For decades, its water lay hidden beneath a concrete road, and above that road ran an elevated highway. In less than fifty years, this part of Seoul changed twice: first from a stream into a road, and then from a road back into a stream.'},
+  {l:'B', t:'Cheonggyecheon is a natural stream, but people have been managing it for more than six hundred years. Beginning in 1406, King Taejong, the third king of the Joseon dynasty, had its bed dredged and embankments built along both sides, and in 1411 the government set up a temporary office to look after it. After the first works to turn it into part of the city’s drainage system, it became known as Gaecheon, which means ‘open stream’. For centuries afterwards, its bed was dredged, its banks were strengthened and bridges were built across it every two or three years, and King Yeongjo later carried out the work as a national project. The stream received its present name when Korea was under Japanese rule. During that period, the colonial authorities tried several times to cover it over, but money problems prevented them, and only parts of it were covered.'},
+  {l:'C', t:'The real change came after the Korean War. Large numbers of people moved to Seoul to make a living, and many of them settled along the banks of the stream in makeshift houses. Rubbish, sand and waste built up in the water, and by the mid-1950s the area was regarded as one of the most typical slums in Seoul. The government’s answer was to make the stream disappear. Large-scale covering began in 1958, and over the next twenty years the stream was buried under concrete. Above the new road, an elevated highway 5.6 kilometres long and 16 metres wide was opened in stages between March 1969 and July 1976. At the time, the area was seen as an example of South Korea’s successful industrialisation and modernisation.'},
+  {l:'D', t:'In July 2003, Lee Myung-bak, who was then the Mayor of Seoul, launched a project to remove the highway and bring the stream back. It was a huge undertaking. Not only did the highway have to be demolished, but years of neglect and development had left the stream almost dry. To keep it flowing, 120,000 tons of water a day were to be pumped in from the Han River and its tributaries, together with groundwater from subway stations. Traffic was another concern, so the project’s headquarters introduced measures to manage the flow of vehicles in the parts of the city centre affected by the work. There were also arguments about history: several interest groups put forward different views on how two historic bridges, Gwangtonggyo and Supyogyo, should be restored and whether they should be replaced.'},
+  {l:'E', t:'The stream was opened to the public in September 2005 and was praised as a major success in urban renewal. The project had attracted a great deal of public criticism at first, but since it opened it has become popular with residents and tourists. Supporters point to its effect on wildlife: between 2003, before the work began, and the end of 2008, the number of fish species recorded there rose from 4 to 25, bird species from 6 to 36 and insect species from 15 to 192. The stream also helps to cool the city. Along its banks, temperatures are between 3.3 and 5.9 °C lower than on a parallel road four to seven blocks away. Perhaps most surprisingly, traffic around the city moved faster, not slower, once the highway had gone. The number of vehicles entering downtown Seoul fell by 2.3 per cent as more people took buses and the subway, and the project has been cited as a real-life example of Braess’s paradox, the observation that adding roads to a network can slow traffic down, which has been used to explain why traffic sometimes flows better when a major road is closed.'},
+  {l:'F', t:'Not everyone is convinced, however. The project was budgeted at 349 billion won, but its final cost was over 386 billion won, about US$281 million, and the bills did not stop when it opened. Between October 2005 and the end of 2016, maintaining and managing the stream cost a further 85.7 billion won, an average of 7.1 billion won a year. Some Korean environmental organisations have criticised the high cost and the lack of ecological and historical authenticity, describing the project as purely symbolic and of little real benefit to the city’s environment. Instead, they have called for a gradual, long-term recovery of the whole Cheonggyecheon basin. Landowners, on the other hand, have done well: the price of land within 50 metres of the stream rose by 30 to 50 per cent, double the rate of increase in other parts of Seoul.'},
+  {l:'G', t:'In 2010, the project won the Veronica Rudge Green Prize in Urban Design from Harvard University’s Graduate School of Design. Bringing a buried river back to the surface is known as ‘daylighting’, and Cheonggyecheon is an example of it. In my view, however, its real lesson is not that every urban highway should be pulled down. It is that a city’s streets are never fixed. A place that has been a stream, a slum and a highway can become something else again if the people who live there decide that they want a different kind of street.'}
+ ],
+ groups:[
+  {kind:'tfng', from:1, instr:'Questions 1–7 · Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.', items:[
+   {q:'The stream’s earlier name described it as open.', a:'TRUE', find:'it became known as Gaecheon, which means ‘open stream’', why:'Đoạn B: tên cũ Gaecheon có nghĩa là “dòng suối mở” (open stream).'},
+   {q:'The Japanese colonial authorities covered most of the stream.', a:'FALSE', find:'only parts of it were covered', why:'Chính quyền thuộc địa thử che suối nhiều lần nhưng thiếu tiền, nên chỉ một phần suối được che. “Most of the stream” (phần lớn) là sai.'},
+   {q:'Many of the people who settled beside the stream after the Korean War had come to Seoul to earn a living.', a:'TRUE', find:'Large numbers of people moved to Seoul to make a living', why:'Đoạn C: nhiều người chuyển đến Seoul để kiếm sống (make a living = earn a living) và dựng nhà tạm dọc bờ suối.'},
+   {q:'The elevated highway was opened to traffic all at once in 1976.', a:'FALSE', find:'was opened in stages between March 1969 and July 1976', why:'Đường trên cao được thông xe từng đoạn (in stages) từ tháng 3/1969 đến tháng 7/1976, không phải cùng một lúc.'},
+   {q:'Most of the water now flowing in the stream comes from subway stations.', a:'NOT GIVEN', find:'together with groundwater from subway stations', why:'Đoạn D chỉ liệt kê các nguồn nước (sông Hán, các nhánh sông, nước ngầm từ ga tàu điện ngầm) mà không nói nguồn nào chiếm phần lớn.'},
+   {q:'The work on the two historic bridges was finished before the stream was opened to the public.', a:'NOT GIVEN', find:'how two historic bridges, Gwangtonggyo and Supyogyo, should be restored', why:'Bài chỉ nói các nhóm có ý kiến khác nhau về cách phục hồi hai cây cầu; không nói khi nào công việc hoàn thành.'},
+   {q:'More vehicles entered downtown Seoul after the highway was removed.', a:'FALSE', find:'The number of vehicles entering downtown Seoul fell by 2.3 per cent', why:'Số xe vào trung tâm Seoul giảm 2,3% vì nhiều người chuyển sang xe buýt và tàu điện ngầm.'}
+  ]},
+  {kind:'gap', from:8, instr:'Questions 8–13 · Complete the notes. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.', items:[
+   {q:'2003: project launched by the city’s ______', a:['mayor'], find:'who was then the Mayor of Seoul', why:'Người khởi động dự án năm 2003 là Lee Myung-bak, khi đó là thị trưởng (Mayor) Seoul.'},
+   {q:'water to be pumped in every day: ______ tons', a:['120,000','120000','one hundred and twenty thousand','a hundred and twenty thousand','one hundred twenty thousand'], find:'120,000 tons of water a day were to be pumped in', why:'Mỗi ngày cần bơm 120.000 tấn nước từ sông Hán, các nhánh sông và nước ngầm ở ga tàu điện ngầm.'},
+   {q:'fish species, 2003–2008: rose from 4 to ______', a:['25','twenty-five','twenty five'], find:'the number of fish species recorded there rose from 4 to 25', why:'Số loài cá tăng từ 4 lên 25. Đừng nhầm với số loài chim (6 → 36) hay côn trùng (15 → 192).'},
+   {q:'temperatures 3.3–5.9 °C lower than on a ______ road', a:['parallel'], find:'than on a parallel road four to seven blocks away', why:'Nhiệt độ dọc bờ suối thấp hơn 3,3–5,9 °C so với một con đường song song (parallel) cách đó 4–7 dãy nhà.'},
+   {q:'environmental groups: the project is purely ______', a:['symbolic'], find:'describing the project as purely symbolic', why:'Một số tổ chức môi trường cho rằng dự án chỉ mang tính biểu tượng (purely symbolic), ít lợi ích thật cho môi trường.'},
+   {q:'2010 prize from Harvard’s Graduate School of ______', a:['Design'], find:'Harvard University’s Graduate School of Design', why:'Giải Veronica Rudge Green về thiết kế đô thị do Graduate School of Design của Đại học Harvard trao năm 2010.'}
+  ]}
+ ]
+},
+/* ================= PASSAGE 2 ================= */
+{
+ id:'rp2', title:'Should Cities Build Up or Build Out?',
+ source:'Original passage written for this course. Facts from: Wikipedia, “Urban sprawl”, “Pruitt–Igoe”, “Public housing in Singapore”, “Tour Montparnasse”, “Paris” (population density), “Height of Buildings Act of 1910” and “Missing middle housing”. The opinions in paragraphs A, D and G are the course writer’s.',
+ paras:[
+  {l:'A', t:'As cities grow, they face a basic choice. They can build up, adding taller buildings on land that is already in use, or they can build out, spreading into the countryside around them. Most cities do some of both, but the balance between the two affects everything from the price of a flat to the length of the journey to work. It is a debate in which strong opinions are common, while clear evidence is often harder to find.'},
+  {l:'B', t:'Building out has a poor reputation, and the term most often used to describe it makes matters worse. ‘Urban sprawl’ has been defined as the rapid expansion of the geographic extent of cities and towns, often with low-density housing, single-use zoning and an increased reliance on the private car. Frederic Osborn used the term in a letter to Lewis Mumford as early as 1941, and it has almost always carried negative connotations. Critics link sprawl to longer journeys, higher transport costs, pollution and the loss of countryside. Yet there is widespread disagreement about what sprawl actually is and how it should be measured, and some suburbs described as sprawl have less detached housing and a higher density than the city next to them.'},
+  {l:'C', t:'Building up, meanwhile, has its own cautionary tale. Pruitt–Igoe, a public housing complex in St Louis, Missouri, consisted of 33 eleven-storey blocks designed by the architect Minoru Yamasaki, and its first residents moved in in 1954. Conditions began to deteriorate soon after it was completed. By the mid-1960s, the complex was suffering from poor maintenance and crime; by 1970, more than two thirds of it was empty; and in 1972 several of its buildings were brought down in a demolition that was shown on television. The critic Charles Jencks described the demolition as ‘the day Modern architecture died’, and for many years the complex’s problems were widely blamed on its design.'},
+  {l:'D', t:'More recent accounts tell a different story. Yamasaki’s first proposal included low-rise and medium-rise buildings as well as tall ones, but it exceeded the cost limits set by the federal Public Housing Administration, which then imposed a uniform height of eleven floors. In a 1991 article titled ‘The Pruitt–Igoe Myth’, Katharine Bristol acknowledged flaws in the design but pointed to the underfunding of public housing, which left the housing authority unable to maintain the buildings properly, and to the effects of poverty and racial discrimination on the residents. Lee Rainwater, a sociologist who studied the complex in the 1960s, even reported that 78 per cent of residents were satisfied with their flats. In my view, the lesson of Pruitt–Igoe is less about height than about money and management, and it is a mistake to treat it as a verdict on tall buildings in general.'},
+  {l:'E', t:'Supporters of building up also point to places where high-density living is normal. In Singapore, the government built public housing at high densities to make the most of the limited land available, and in 2025 close to 80 per cent of the resident population lived in public housing. Yet height is not the only way to fit many people into a small area. In Paris, two years after the 210-metre Tour Montparnasse was completed in 1973, the construction of buildings over seven storeys tall was banned in the city centre, after Parisians had criticised the tower as out of place. Even so, in 2012 Paris was the most densely populated city in the European Union, with 21,616 people per square kilometre. Washington, D.C., has restricted building heights for more than a century: under a law passed in 1910, the height of a building is generally limited to the width of the street in front of it plus 20 feet, up to a fixed maximum.'},
+  {l:'F', t:'This is one reason why many planners now talk about the ‘missing middle’. The term was coined by the architect Daniel Parolek in 2010 to describe medium-density housing that is still similar in scale and height to single-family homes, such as duplexes, row houses and courtyard apartments. Many buildings of this kind were built in American cities before the 1940s, but after the Second World War, zoning rules made such housing difficult to build. Some governments are now changing those rules. In 2019, for example, the US state of Oregon passed a law requiring its medium-sized cities to allow duplexes on all residential plots that had previously been zoned for single-family houses.'},
+  {l:'G', t:'In my view, ‘up or out?’ is the wrong question. Tall buildings can work well when they are properly funded and managed, and outward growth is not always as harmful as its critics claim. The most promising option, however, is the one that receives the least attention: allowing existing neighbourhoods to become gradually denser, a few homes at a time. It is less dramatic than a new tower or a new suburb, but it is more likely to produce the kind of streets that people actually want to live in.'}
+ ],
+ groups:[
+  {kind:'ynng', from:14, instr:'Questions 14–19 · Do the following statements agree with the claims of the writer? Write YES, NO or NOT GIVEN.', items:[
+   {q:'Clear evidence about whether cities should build up or out is easy to find.', a:'NO', find:'while clear evidence is often harder to find', why:'Đoạn A: tác giả cho rằng ý kiến mạnh thì nhiều, còn bằng chứng rõ ràng lại thường khó tìm hơn — ngược với “easy to find”.'},
+   {q:'The term usually used for outward growth contributes to its poor reputation.', a:'YES', find:'the term most often used to describe it makes matters worse', why:'Đoạn B: việc xây lan ra ngoài vốn mang tiếng xấu, và cái tên thường dùng để gọi nó (urban sprawl) còn làm mọi chuyện tệ hơn (makes matters worse) — tức là góp phần làm tiếng xấu thêm.'},
+   {q:'The problems at Pruitt–Igoe prove that tall buildings are unsuitable for public housing.', a:'NO', find:'it is a mistake to treat it as a verdict on tall buildings in general', why:'Đoạn D: tác giả cho rằng bài học của Pruitt–Igoe chủ yếu là về tiền và cách quản lý, và coi nó là phán quyết về nhà cao tầng nói chung là sai lầm.'},
+   {q:'Yamasaki’s first design for Pruitt–Igoe would have been cheaper to maintain.', a:'NOT GIVEN', find:'Yamasaki’s first proposal included low-rise and medium-rise buildings as well as tall ones', why:'Bài chỉ nói thiết kế đầu tiên vượt giới hạn chi phí xây dựng; không nói gì về chi phí bảo trì của nó.'},
+   {q:'Washington’s height limit has made the city less attractive to large companies.', a:'NOT GIVEN', find:'Washington, D.C., has restricted building heights for more than a century', why:'Bài chỉ mô tả giới hạn chiều cao ở Washington; không nói đến tác động với các công ty.'},
+   {q:'Making existing neighbourhoods gradually denser deserves more attention than it receives.', a:'YES', find:'The most promising option, however, is the one that receives the least attention', why:'Đoạn G: tác giả gọi việc tăng mật độ dần dần ở các khu hiện có là lựa chọn hứa hẹn nhất nhưng ít được chú ý nhất.'}
+  ]},
+  {kind:'match', from:20, instr:'Questions 20–23 · Match each statement with the correct person, A–E.', options:[{k:'A',label:'Frederic Osborn'},{k:'B',label:'Charles Jencks'},{k:'C',label:'Katharine Bristol'},{k:'D',label:'Daniel Parolek'},{k:'E',label:'Minoru Yamasaki'}], items:[
+   {q:'linked the demolition of a housing complex to the end of an architectural movement', a:'B', find:'described the demolition as ‘the day Modern architecture died’', why:'Charles Jencks gọi vụ phá dỡ là “ngày Kiến trúc Hiện đại chết”.'},
+   {q:'blamed a lack of money, among other factors, for a housing project’s decline', a:'C', find:'pointed to the underfunding of public housing', why:'Katharine Bristol chỉ ra việc thiếu kinh phí (underfunding), cùng với nghèo đói và phân biệt chủng tộc.'},
+   {q:'used a negative term for outward growth in private correspondence', a:'A', find:'Frederic Osborn used the term in a letter to Lewis Mumford as early as 1941', why:'Frederic Osborn dùng từ “urban sprawl” trong một lá thư (private correspondence) gửi Lewis Mumford năm 1941.'},
+   {q:'gave a name to a type of medium-density housing', a:'D', find:'The term was coined by the architect Daniel Parolek in 2010', why:'Daniel Parolek đặt ra thuật ngữ “missing middle” năm 2010.'}
+  ]},
+  {kind:'gap', from:24, instr:'Questions 24–26 · Complete the notes. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.', items:[
+   {q:'Singapore, 2025: close to ______ per cent of residents lived in public housing', a:['80','eighty'], find:'in 2025 close to 80 per cent of the resident population lived in public housing', why:'Năm 2025, gần 80% cư dân Singapore sống trong nhà ở công.'},
+   {q:'Paris: buildings of more than ______ storeys banned in the city centre', a:['seven','7'], find:'the construction of buildings over seven storeys tall was banned in the city centre', why:'Hai năm sau khi tháp Montparnasse hoàn thành, Paris cấm xây nhà cao hơn bảy tầng ở trung tâm.'},
+   {q:'Oregon, 2019: medium-sized cities must allow ______ on plots once zoned for single-family houses', a:['duplexes'], find:'to allow duplexes on all residential plots that had previously been zoned for single-family houses', why:'Luật năm 2019 của bang Oregon buộc các thành phố cỡ vừa cho phép xây nhà song lập (duplexes) trên những lô đất trước đây chỉ dành cho nhà một hộ.'}
+  ]}
+ ]
+},
+/* ================= PASSAGE 3 ================= */
+{
+ id:'rp3', title:'Measuring What Makes a Neighbourhood Work',
+ source:'Original passage written for this course. Facts from: Wikipedia, “The Death and Life of Great American Cities”, “The Image of the City”, “William H. Whyte”, “Donald Appleyard”, “Jan Gehl”, “Strøget” and “Walk Score”; the Whyte quotation as cited in published research indexed by OpenAlex. The comments in paragraphs A and H are the course writer’s.',
+ paras:[
+  {l:'A', t:'What makes one neighbourhood feel alive while another, a few streets away, feels empty? People who live in a city usually know the answer when they see it, but turning that feeling into something that can be measured has occupied researchers for more than sixty years. They have used notebooks, cameras, traffic counts and computer programs, and each method has revealed something that the others missed.'},
+  {l:'B', t:'One of the most influential answers came not from a professional planner but from a writer and activist, Jane Jacobs. In The Death and Life of Great American Cities (1961), she attacked the planning policies of the 1950s, which she held responsible for the decline of many city neighbourhoods in the United States. Her method was to look closely at how real streets worked, such as Hudson Street in New York’s Greenwich Village. A well-used street, she argued, is likely to be relatively safe, while a deserted street is likely to be unsafe, because a busy street is watched by the ‘eyes on the street’ of passers-by and people in nearby buildings. She also identified four conditions that generate diversity: a mix of primary uses, so that streets are busy at different times of the day; short blocks; buildings of various ages and states of repair; and density.'},
+  {l:'C', t:'A year earlier, the urban theorist Kevin Lynch had taken a different approach. His book The Image of the City (1960) was the result of a five-year study of Boston, Jersey City and Los Angeles, which examined how people take in information about a city and use it to make mental maps. Lynch concluded that these maps are built from five basic elements: paths, such as streets, pavements and canals, along which people travel; edges, such as walls and shorelines; districts, areas with shared characteristics that a person can enter and leave; nodes, which serve as focal points; and landmarks, memorable points of reference that a person cannot enter, such as a distinctive building or a mountain.'},
+  {l:'D', t:'Other researchers preferred simply to watch. In 1969, while he was working with the New York City Planning Commission, William H. Whyte began to use direct observation to describe how people behaved in urban settings. With research assistants carrying still cameras, movie cameras and notebooks, he set out to describe public life in an objective and measurable way, and in the 1970s he filmed a variety of the city’s plazas. This work, which became known as the Street Life Project, led to his book The Social Life of Small Urban Spaces (1980), in which he made an observation that seems obvious once it has been stated: ‘people tend to sit most where there are places to sit’. Whyte later worked closely on the renovation of Bryant Park in New York.'},
+  {l:'E', t:'Donald Appleyard, an urban designer who taught at the University of California, Berkeley, focused on a single factor: traffic. In his 1981 book Livable Streets, he compared three streets in San Francisco that were similar in form but carried very different amounts of traffic: 2,000, 8,000 and 16,000 vehicles a day. The effect on residents’ social lives was striking. People living on the street with the least traffic had twice as many acquaintances as those living on the street with the most.'},
+  {l:'F', t:'In Copenhagen, the architect Jan Gehl turned observation into a tool for change. In 1965, he and his wife Ingrid, a psychologist, travelled to Italy to study the everyday use of public spaces in Tuscan and Umbrian cities and in Rome, where they were impressed by the human activity in cities that had never been formally planned. Copenhagen itself had already begun an experiment. On 17 November 1962, Strøget, a group of streets in the city centre that is now one of the longest pedestrian shopping areas in Europe, was closed to cars as a temporary trial. Many local shopkeepers feared that the change would drive customers away, but it soon brought more shoppers and cafés, and it was made permanent in 1964. Gehl used Strøget as a living laboratory for observing how people used public space. His book Life Between Buildings (1971) recommends a simple cycle: document how a space is used, improve it gradually, and then document it again. The book has been published in more than 40 languages.'},
+  {l:'G', t:'More recently, measurement has been automated. Walk Score, a Seattle-based company founded in July 2007, assigns a numerical walkability score to any address in the United States, Canada and Australia, and higher scores have been linked to higher property values. Critics, however, point out what the numbers leave out. Walk Score does not consider whether there are pavements, how many lanes of traffic a pedestrian has to cross, how much crime there is or what the weather is usually like, and it does not distinguish between different kinds of amenities, such as a large supermarket and a small shop selling mostly snacks.'},
+  {l:'H', t:'Each of these methods captures part of the picture. Counting cars or shops is quick and cheap; watching people and asking how they see their city is slow, but it reveals things that no computer program can. In my view, the most useful lesson comes from Gehl’s cycle of measuring, changing and measuring again. A neighbourhood is never finished, and the best way to find out whether a change has worked is to go back and look.'}
+ ],
+ groups:[
+  {kind:'match', from:27, instr:'Questions 27–31 · Which paragraph contains the following information? Choose the correct letter, A–H.', options:[{k:'A',label:'Paragraph A'},{k:'B',label:'Paragraph B'},{k:'C',label:'Paragraph C'},{k:'D',label:'Paragraph D'},{k:'E',label:'Paragraph E'},{k:'F',label:'Paragraph F'},{k:'G',label:'Paragraph G'},{k:'H',label:'Paragraph H'}], items:[
+   {q:'a list of the features people use to form a mental picture of a city', a:'C', find:'Lynch concluded that these maps are built from five basic elements', why:'Đoạn C: Lynch kết luận “bản đồ trong đầu” (mental maps) được tạo từ năm yếu tố: paths, edges, districts, nodes, landmarks.'},
+   {q:'some limitations of an automated way of measuring neighbourhoods', a:'G', find:'Critics, however, point out what the numbers leave out.', why:'Đoạn G: Walk Score không xét vỉa hè, số làn xe phải băng qua, tội phạm, thời tiết, và không phân biệt loại tiện ích — đó là những hạn chế (limitations).'},
+   {q:'a comparison of streets that carried different amounts of traffic', a:'E', find:'he compared three streets in San Francisco that were similar in form but carried very different amounts of traffic', why:'Đoạn E: Appleyard so sánh ba con phố ở San Francisco với 2.000, 8.000 và 16.000 xe mỗi ngày.'},
+   {q:'a reference to a study trip abroad', a:'F', find:'travelled to Italy to study the everyday use of public spaces', why:'Đoạn F: năm 1965 Gehl và vợ sang Ý để nghiên cứu cách người dân sử dụng không gian công cộng (study trip abroad).'},
+   {q:'the claim that busy streets tend to be safer than empty ones', a:'B', find:'A well-used street, she argued, is likely to be relatively safe, while a deserted street is likely to be unsafe', why:'Đoạn B: theo Jacobs, phố đông người qua lại thường khá an toàn, còn phố vắng thì dễ mất an toàn.'}
+  ]},
+  {kind:'match', from:32, instr:'Questions 32–35 · Match each finding or recommendation with the correct person, A–E. NB You may use any letter more than once.', options:[{k:'A',label:'Jane Jacobs'},{k:'B',label:'Kevin Lynch'},{k:'C',label:'William H. Whyte'},{k:'D',label:'Donald Appleyard'},{k:'E',label:'Jan Gehl'}], items:[
+   {q:'Residents of quieter streets know more of the people around them.', a:'D', find:'People living on the street with the least traffic had twice as many acquaintances as those living on the street with the most.', why:'Appleyard: người sống ở phố ít xe nhất có số người quen gấp đôi người sống ở phố đông xe nhất.'},
+   {q:'Where people spend time in a public space depends partly on whether they can sit down.', a:'C', find:'‘people tend to sit most where there are places to sit’', why:'Whyte: người ta ngồi nhiều nhất ở chỗ có chỗ để ngồi — chỗ ngồi ảnh hưởng đến nơi mọi người dừng lại.'},
+   {q:'Public spaces should be improved step by step, with their use recorded before and after.', a:'E', find:'document how a space is used, improve it gradually, and then document it again', why:'Gehl: ghi lại cách không gian được dùng, cải thiện dần dần, rồi ghi lại lần nữa (step by step = gradually).'},
+   {q:'Buildings of different ages help a neighbourhood to stay diverse.', a:'A', find:'buildings of various ages and states of repair', why:'Một trong bốn điều kiện tạo nên sự đa dạng của Jacobs là có những tòa nhà ở nhiều độ tuổi và tình trạng khác nhau.'}
+  ]},
+  {kind:'gap', from:36, instr:'Questions 36–40 · Complete the summary. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.', items:[
+   {q:'Lynch’s book was based on a study that lasted ______ years.', a:['five','5'], find:'was the result of a five-year study of Boston, Jersey City and Los Angeles', why:'Đoạn C: cuốn sách là kết quả của một nghiên cứu kéo dài năm năm (five-year study).'},
+   {q:'Whyte’s research assistants carried still cameras, movie cameras and ______.', a:['notebooks'], find:'With research assistants carrying still cameras, movie cameras and notebooks', why:'Các trợ lý nghiên cứu mang theo máy ảnh, máy quay phim và sổ ghi chép (notebooks).'},
+   {q:'The busiest of Appleyard’s three streets carried ______ vehicles a day.', a:['16,000','16000','sixteen thousand'], find:'2,000, 8,000 and 16,000 vehicles a day', why:'Ba con phố có 2.000, 8.000 và 16.000 xe mỗi ngày; phố đông nhất là 16.000.'},
+   {q:'Closing Strøget to cars began as a temporary ______ in 1962.', a:['trial'], find:'was closed to cars as a temporary trial', why:'Năm 1962 việc cấm ô tô ở Strøget chỉ là thử nghiệm tạm thời (a temporary trial); đến năm 1964 mới thành lâu dài.'},
+   {q:'Life Between Buildings has appeared in more than ______ languages.', a:['40','forty'], find:'The book has been published in more than 40 languages.', why:'Cuốn sách đã được xuất bản bằng hơn 40 ngôn ngữ.'}
+  ]}
+ ]
+}
+]
+};
+</script>
+<script>
+const LISTENING = {
+parts: [
+/* ---------------- PART 1 ---------------- */
+{
+ id:'lp1', title:'Part 1 · Renting a flat',
+ blurb:'A man who has just started a new job phones a letting agency because he needs a one-bedroom flat. Form completion: spelling and numbers must be exact.',
+ transcript:[
+  {s:'Rachel', t:'Good afternoon, Mossgate Lettings. Rachel speaking.'},
+  {s:'Daniel', t:'Oh, hello. I saw on your website that you have some one-bedroom flats to rent, and I wanted to find out a bit more about them.'},
+  {s:'Rachel', t:'Of course. I’ll just take a few details first, so that I can match you with the right properties. Can I have your name?'},
+  {s:'Daniel', t:'Yes, it’s Daniel Ferreira. That’s F-E-R-R-E-I-R-A.'},
+  {s:'Rachel', t:'F-E-R-R-E-I-R-A. Thank you. And are you renting somewhere at the moment?'},
+  {s:'Daniel', t:'Not exactly. I was living with my sister until last month, but then she moved abroad, so I’m staying with a friend for now. I really need a place of my own as soon as possible.'},
+  {s:'Rachel', t:'I understand. And can I ask what you do?'},
+  {s:'Daniel', t:'I’m a nurse. I started a new job at the city hospital three weeks ago.'},
+  {s:'Rachel', t:'Congratulations. So would you like to live near the hospital?'},
+  {s:'Daniel', t:'Ideally, yes. I often work night shifts, and the buses are terrible late at night, so I’d like to be within walking distance of the hospital if possible.'},
+  {s:'Rachel', t:'That makes sense. And what’s your budget?'},
+  {s:'Daniel', t:'Well, when I was a student, I used to pay six hundred pounds a month for a room in a shared house, but I know prices have gone up since then. I think my absolute maximum is eight hundred and fifty pounds a month.'},
+  {s:'Rachel', t:'Is that including bills?'},
+  {s:'Daniel', t:'No, that’s just the rent.'},
+  {s:'Rachel', t:'Fine. Is there anything that the flat must have?'},
+  {s:'Daniel', t:'I don’t mind whether it’s furnished, because my parents have offered me their old sofa and bed. But I do need somewhere safe to keep my bike. Someone stole my last one while I was visiting a friend in the city centre.'},
+  {s:'Rachel', t:'Oh, that’s annoying. And do you have any pets?'},
+  {s:'Daniel', t:'No, no pets.'},
+  {s:'Rachel', t:'Good, because quite a few of our landlords don’t accept them. Right, there’s one flat that I think might suit you. It’s on Harland Road, about ten minutes’ walk from the hospital.'},
+  {s:'Daniel', t:'That sounds perfect. Which floor is it on?'},
+  {s:'Rachel', t:'It’s on the second floor. The building has four floors, but there’s no lift, I’m afraid.'},
+  {s:'Daniel', t:'That’s fine. I could do with the exercise. What about my bike?'},
+  {s:'Rachel', t:'There’s a locked shed in the garden where tenants keep their bikes, so that shouldn’t be a problem.'},
+  {s:'Daniel', t:'Great. And how much is the rent?'},
+  {s:'Rachel', t:'It’s eight hundred and twenty-five pounds a month. The previous tenant was paying a bit less, but the landlord had a new kitchen fitted after he moved out.'},
+  {s:'Daniel', t:'Well, that’s still within my budget. Is there a deposit?'},
+  {s:'Rachel', t:'Yes, the deposit is five weeks’ rent, and you’d pay that before you move in.'},
+  {s:'Daniel', t:'OK. When could I see it?'},
+  {s:'Rachel', t:'Let me check. Are you free on Wednesday evening?'},
+  {s:'Daniel', t:'Unfortunately I’m working late on Wednesday. Could we do Friday instead?'},
+  {s:'Rachel', t:'Friday at six o’clock?'},
+  {s:'Daniel', t:'Yes, that’s fine.'},
+  {s:'Rachel', t:'Lovely. And just one more question: how did you hear about us?'},
+  {s:'Daniel', t:'A colleague at the hospital recommended you. She found her flat through you last year.'},
+  {s:'Rachel', t:'That’s good to hear. I’ll text you the address, and I’ll see you there on Friday.'}
+ ],
+ groups:[
+  {kind:'gap', from:1, instr:'Questions 1–10 · Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.', items:[
+   {q:'Name: Daniel ______', a:['Ferreira'], find:'That’s F-E-R-R-E-I-R-A.', why:'Họ được đánh vần F-E-R-R-E-I-R-A (hai chữ R liền nhau).'},
+   {q:'Occupation: ______', a:['nurse'], find:'I’m a nurse.', why:'Anh là y tá (nurse), vừa bắt đầu làm ở bệnh viện thành phố ba tuần trước.'},
+   {q:'Wants to be within walking distance of the ______', a:['hospital'], find:'I’d like to be within walking distance of the hospital', why:'Anh hay làm ca đêm và xe buýt đêm rất tệ, nên muốn ở gần bệnh viện để đi bộ đi làm.'},
+   {q:'Maximum rent: £______ a month', a:['850','eight hundred and fifty','eight hundred fifty'], find:'my absolute maximum is eight hundred and fifty pounds a month', why:'£600 là tiền anh từng trả hồi còn là sinh viên (used to pay); mức tối đa bây giờ là £850.'},
+   {q:'Must have: a safe place to keep his ______', a:['bike','bicycle'], find:'But I do need somewhere safe to keep my bike.', why:'Anh không cần nhà có sẵn đồ đạc, nhưng phải có chỗ an toàn để cất xe đạp (bike), vì chiếc trước đã bị trộm.'},
+   {q:'Flat on Harland Road: on the ______ floor', a:['second','2nd'], find:'It’s on the second floor.', why:'Căn hộ ở tầng hai (second floor). Tòa nhà có bốn tầng — “four” là chi tiết gây nhiễu.'},
+   {q:'Rent: £______ a month', a:['825','eight hundred and twenty-five','eight hundred and twenty five','eight hundred twenty-five','eight hundred twenty five'], find:'It’s eight hundred and twenty-five pounds a month.', why:'Giá thuê là £825/tháng. Người thuê trước trả ít hơn, nhưng chủ nhà đã lắp bếp mới.'},
+   {q:'Deposit: ______ weeks’ rent', a:['five','5'], find:'the deposit is five weeks’ rent', why:'Tiền đặt cọc bằng năm tuần tiền thuê, trả trước khi dọn vào.'},
+   {q:'Viewing: ______ at 6 pm', a:['Friday'], find:'Could we do Friday instead?', why:'Thứ Tư anh phải làm muộn, nên hai bên hẹn xem nhà lúc 6 giờ tối thứ Sáu.'},
+   {q:'Heard about the agency from: a ______', a:['colleague'], find:'A colleague at the hospital recommended you.', why:'Một đồng nghiệp (colleague) ở bệnh viện đã giới thiệu công ty này.'}
+  ]}
+ ]
+},
+/* ---------------- PART 2 ---------------- */
+{
+ id:'lp2', title:'Part 2 · A tour of a regenerated district',
+ blurb:'A guide leads a walking tour of Tannery Wharf, an old riverside industrial district that has been given new uses. Matching and multiple choice.',
+ transcript:[
+  {s:'Guide', t:'Good morning, everyone, and welcome to Tannery Wharf. My name’s Helen, and I’ll be your guide for the next hour and a half. We’ll walk about two kilometres in total, mostly along the river, so I hope you’re all wearing comfortable shoes.'},
+  {s:'Guide', t:'Let me start with a little history. A lot of visitors assume that this area grew up around the railway, but in fact the railway came much later. Tannery Wharf was built in the eighteen-thirties to serve the river port. Ships used to unload grain, timber and animal skins here, and the skins went to the tannery that gave the area its name. By the nineteen-seventies, however, the ships had stopped coming, because they had become too big for the river, and most of the buildings were standing empty.'},
+  {s:'Guide', t:'When the city council decided to regenerate the area in the nineteen-nineties, its first plan was to knock everything down and put up office blocks. Local people campaigned against the plan, and in the end the council agreed to keep the old buildings and find new uses for them. That’s why the district looks the way it does today.'},
+  {s:'Guide', t:'We’re standing outside the old tannery itself. It was the first building to be restored, and for a few years it was used as a furniture showroom. These days, though, if you look through the windows, you’ll see people climbing the walls, quite literally. It’s now an indoor climbing centre, and it’s very popular with students.'},
+  {s:'Guide', t:'Across the road is the grain warehouse. The developers originally planned to turn it into a hotel, but there wasn’t enough demand, so it was converted into apartments instead. There are sixty of them, and they were all sold within a month.'},
+  {s:'Guide', t:'Further along the river is the pumping station, which used to pump water out of the docks. Its original steam engines are still inside. It’s now a museum of the area’s industrial history, and entry is free. On the first Sunday of every month, volunteers run the engines for visitors, so if you’d like to see them working, you’ll need to come back then.'},
+  {s:'Guide', t:'Next to it is the old customs house, where ships’ cargoes used to be checked. People often think it’s still an office building, because of the flag on the roof, but it actually reopened last year as a cinema, with three screens.'},
+  {s:'Guide', t:'And finally there’s the railway goods shed. The railway didn’t arrive until the eighteen-seventies, and the shed was used to store goods before they were loaded onto trains. Now it’s home to a food market with around forty stalls, which is open from Thursday to Sunday.'},
+  {s:'Guide', t:'I should say that the regeneration hasn’t pleased everyone. Rents in the district have gone up a lot, and some of the small businesses that moved in during the early years have had to leave. To help, the council now keeps a third of the units in the food market for local traders, at a reduced rent.'},
+  {s:'Guide', t:'Before we set off, a quick word about our route. You can see the new footbridge over there. It opened only two years ago, and it’s already the busiest crossing in the city for cyclists. It’s closed this morning for repairs, though, so we’ll cross the river by the old swing bridge instead.'},
+  {s:'Guide', t:'We’ll finish at about half past twelve at the goods shed, and your ticket includes lunch at any of the stalls in the market. Some of you have asked about the boat trips that leave from the wharf. I’m afraid they only run in the summer, so they won’t be operating today. Right, if you’d like to follow me…'}
+ ],
+ groups:[
+  {kind:'match', from:11, instr:'Questions 11–15 · What is each building used for now? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 11–15.', options:[{k:'A',label:'apartments'},{k:'B',label:'a food market'},{k:'C',label:'a climbing centre'},{k:'D',label:'a museum'},{k:'E',label:'a cinema'},{k:'F',label:'offices'},{k:'G',label:'a hotel'}], items:[
+   {q:'the tannery', a:'C', find:'It’s now an indoor climbing centre', why:'Xưởng thuộc da từng là phòng trưng bày đồ nội thất trong vài năm, nhưng bây giờ là trung tâm leo núi trong nhà.'},
+   {q:'the grain warehouse', a:'A', find:'it was converted into apartments instead', why:'Ban đầu định làm khách sạn (hotel) nhưng không đủ nhu cầu, nên kho thóc được chuyển thành căn hộ.'},
+   {q:'the pumping station', a:'D', find:'It’s now a museum of the area’s industrial history', why:'Trạm bơm giờ là bảo tàng về lịch sử công nghiệp của khu vực, vào cửa miễn phí.'},
+   {q:'the customs house', a:'E', find:'it actually reopened last year as a cinema', why:'Nhiều người tưởng đây vẫn là văn phòng vì lá cờ trên mái, nhưng thực ra nó đã mở lại thành rạp chiếu phim.'},
+   {q:'the railway goods shed', a:'B', find:'Now it’s home to a food market with around forty stalls', why:'Nhà kho hàng của đường sắt giờ là chợ ẩm thực với khoảng 40 quầy.'}
+  ]},
+  {kind:'mcq', from:16, instr:'Questions 16–20 · Choose the correct letter, A, B or C.', items:[
+   {q:'Why was Tannery Wharf first built?', opts:['A  to provide homes for tannery workers','B  to serve the river port','C  to be a centre for the railway'], a:'B', find:'Tannery Wharf was built in the eighteen-thirties to serve the river port.', why:'Khu này được xây vào những năm 1830 để phục vụ cảng sông. Đường sắt đến muộn hơn nhiều (những năm 1870).'},
+   {q:'What happened to the council’s first plan for the area?', opts:['A  It was changed because it was too expensive.','B  It was delayed by problems with the old buildings.','C  It was dropped after opposition from local people.'], a:'C', find:'Local people campaigned against the plan, and in the end the council agreed to keep the old buildings', why:'Người dân phản đối kế hoạch phá bỏ để xây văn phòng, và hội đồng thành phố đồng ý giữ lại các tòa nhà cũ.'},
+   {q:'How does the council help local businesses?', opts:['A  It offers some market units at a lower rent.','B  It gives grants to businesses that have had to move.','C  It limits rent increases across the district.'], a:'A', find:'the council now keeps a third of the units in the food market for local traders, at a reduced rent', why:'Hội đồng giữ một phần ba số gian hàng trong chợ ẩm thực cho người kinh doanh địa phương với giá thuê thấp hơn.'},
+   {q:'Why will the group cross the river by the swing bridge?', opts:['A  It has the best view of the wharf.','B  It is the quickest route to the goods shed.','C  The footbridge is closed for repairs.'], a:'C', find:'It’s closed this morning for repairs, though, so we’ll cross the river by the old swing bridge instead.', why:'Cầu đi bộ mới đóng cửa sửa chữa sáng nay, nên cả đoàn đi qua cầu quay cũ.'},
+   {q:'What will the group do at the end of the tour?', opts:['A  watch the steam engines working','B  have lunch in the food market','C  take a boat trip on the river'], a:'B', find:'your ticket includes lunch at any of the stalls in the market', why:'Vé đã bao gồm bữa trưa ở chợ. Máy hơi nước chỉ chạy vào Chủ nhật đầu tiên của tháng, còn thuyền chỉ chạy vào mùa hè.'}
+  ]}
+ ]
+},
+/* ---------------- PART 3 ---------------- */
+{
+ id:'lp3', title:'Part 3 · A project on how a street changed',
+ blurb:'Two geography students, Leah and Kofi, discuss their project on the history of one street with their tutor. Multiple choice and matching.',
+ transcript:[
+  {s:'Tutor', t:'Come in, Leah, Kofi. So, how’s the project on Station Road going?'},
+  {s:'Leah', t:'Really well, thanks. We’ve collected far more material than we expected.'},
+  {s:'Tutor', t:'Remind me why you chose that street.'},
+  {s:'Kofi', t:'Well, at first we were going to study the high street, because it seemed the obvious choice. But while we were looking at some old maps, we noticed that Station Road had changed much more. It used to be the main shopping street, and now it’s mostly cafés and flats.'},
+  {s:'Leah', t:'It’s also close to where I live, which helps, but that wasn’t really why we picked it.'},
+  {s:'Tutor', t:'Good. And what sources have you used?'},
+  {s:'Leah', t:'We started with the trade directories. They list every business on the street, year by year, with the owner’s name, so we could see exactly who ran each shop in 1900.'},
+  {s:'Kofi', t:'Then we looked at the census returns. They told us who was living above the shops. In 1911, for example, nearly every shop had a family living upstairs, and some had lodgers as well.'},
+  {s:'Tutor', t:'Did anything in the census surprise you?'},
+  {s:'Leah', t:'Yes, how young the shopkeepers were. We’d assumed that most of them would be middle-aged, but lots of them were in their twenties. The number of lodgers was about what we’d expected.'},
+  {s:'Tutor', t:'Interesting. What about photographs?'},
+  {s:'Kofi', t:'The local library has a big collection of old postcards and photos. They were really useful for showing what the shop fronts looked like, because the directories don’t tell you that.'},
+  {s:'Leah', t:'And the old maps turned out to be useful for more than choosing the street. One from 1880 shows a stream running along the back of the gardens. It was covered over when the railway was extended.'},
+  {s:'Kofi', t:'We wanted to look at old newspapers too, but the newspaper archive is closed for renovation until next year.'},
+  {s:'Tutor', t:'That’s a pity. Did you talk to anyone who remembers the street?'},
+  {s:'Kofi', t:'Yes, we interviewed four people who’ve lived there for over fifty years. One of them told us why the cinema closed: the owner had died, and his children didn’t want to run it.'},
+  {s:'Tutor', t:'That’s the kind of detail you’d never find in official records. A word of advice, though. People’s memories aren’t always reliable, so wherever possible, check what they tell you against another source.'},
+  {s:'Leah', t:'OK, we’ll do that. We’ve already asked all four if we can use their names, and they’re happy for us to.'},
+  {s:'Tutor', t:'Excellent. So what did you find out about the decline of the shops?'},
+  {s:'Kofi', t:'Most of them closed in the nineteen-eighties. A big supermarket had opened on the edge of town in 1979, and people would drive there to do their weekly shopping instead.'},
+  {s:'Leah', t:'At first we thought it was because the station closed, but that didn’t happen until 1990, and by then most of the shops had already gone.'},
+  {s:'Tutor', t:'Very good. How are you going to present all this?'},
+  {s:'Leah', t:'We’re planning to draw a map of the street for each decade, so the audience can see the changes at a glance.'},
+  {s:'Kofi', t:'And we’d like to include a few short audio clips from the interviews.'},
+  {s:'Tutor', t:'Both good ideas, but keep the clips short. You’ve only got ten minutes. What’s left to do?'},
+  {s:'Leah', t:'The main problem is that the trade directories stop in 1974, so we don’t have a complete list of the businesses after that. We’re hoping the council’s records will fill the gap.'}
+ ],
+ groups:[
+  {kind:'mcq', from:21, instr:'Questions 21–25 · Choose the correct letter, A, B or C.', items:[
+   {q:'Why did the students choose Station Road?', opts:['A  It is still the main shopping street.','B  It had changed more than the high street.','C  Leah lives close to it.'], a:'B', find:'we noticed that Station Road had changed much more', why:'Khi xem bản đồ cũ, họ thấy Station Road thay đổi nhiều hơn phố chính. Leah có sống gần đó, nhưng đó không phải lý do họ chọn con phố này.'},
+   {q:'What surprised the students in the census returns?', opts:['A  the number of lodgers','B  how many families lived above the shops','C  the age of the shopkeepers'], a:'C', find:'how young the shopkeepers were', why:'Điều làm họ ngạc nhiên là chủ cửa hàng còn rất trẻ (nhiều người mới ngoài 20). Số người ở trọ thì đúng như họ dự đoán.'},
+   {q:'What does the tutor advise them to do with the interview material?', opts:['A  check it against other sources','B  get permission to use people’s names','C  interview more people'], a:'A', find:'check what they tell you against another source', why:'Trí nhớ không phải lúc nào cũng chính xác, nên cần đối chiếu với nguồn khác. Việc xin phép dùng tên thì họ đã làm rồi.'},
+   {q:'According to the students, why did most of the shops close?', opts:['A  The railway station closed.','B  A supermarket opened outside the town centre.','C  The rents became too high.'], a:'B', find:'A big supermarket had opened on the edge of town in 1979', why:'Một siêu thị lớn mở ở rìa thị trấn năm 1979 và mọi người lái xe đến đó mua sắm. Nhà ga đến năm 1990 mới đóng, khi phần lớn cửa hàng đã đóng cửa (had already gone).'},
+   {q:'What problem do the students still have to solve?', opts:['A  Some of the photographs are not clear.','B  One of the interviewees has changed their mind.','C  They lack information about businesses after 1974.'], a:'C', find:'the trade directories stop in 1974, so we don’t have a complete list of the businesses after that', why:'Danh bạ thương mại chỉ có đến năm 1974, nên họ thiếu danh sách cửa hàng sau năm đó.'}
+  ]},
+  {kind:'match', from:26, instr:'Questions 26–30 · Which source gave the students each piece of information? Choose FIVE answers from the box and write the correct letter, A–F, next to Questions 26–30.', options:[{k:'A',label:'trade directories'},{k:'B',label:'census returns'},{k:'C',label:'photographs'},{k:'D',label:'interviews'},{k:'E',label:'old maps'},{k:'F',label:'newspapers'}], items:[
+   {q:'the names of the people who ran the shops in 1900', a:'A', find:'They list every business on the street, year by year, with the owner’s name', why:'Danh bạ thương mại liệt kê từng cửa hàng theo năm, kèm tên chủ.'},
+   {q:'who lived above the shops', a:'B', find:'They told us who was living above the shops.', why:'Hồ sơ điều tra dân số cho biết ai sống ở tầng trên các cửa hàng.'},
+   {q:'what the shop fronts looked like', a:'C', find:'They were really useful for showing what the shop fronts looked like', why:'Bưu thiếp và ảnh cũ ở thư viện cho thấy mặt tiền cửa hàng trông thế nào.'},
+   {q:'where a stream used to run', a:'E', find:'One from 1880 shows a stream running along the back of the gardens.', why:'Một bản đồ năm 1880 cho thấy dòng suối chạy phía sau các khu vườn.'},
+   {q:'why the cinema closed', a:'D', find:'One of them told us why the cinema closed', why:'Một người được phỏng vấn kể rằng chủ rạp đã qua đời và các con không muốn tiếp tục. Báo cũ (newspapers) thì họ chưa xem được vì kho lưu trữ đang sửa.'}
+  ]}
+ ]
+},
+/* ---------------- PART 4 ---------------- */
+{
+ id:'lp4', title:'Part 4 · Lecture: why cities spread outwards',
+ blurb:'A lecture in an urban geography course on transport, land prices and the attempts to stop cities from spreading. Note completion: one word or a number.',
+ transcript:[
+  {s:'Lecturer', t:'Good morning, everyone. Today I want to look at a question that sounds quite simple: why do cities spread outwards? I’m going to suggest two kinds of answer. The first has to do with transport, and the second with the price of land. And at the end, I’ll look at how governments have tried to stop cities from spreading.'},
+  {s:'Lecturer', t:'Let’s begin with an idea known as Marchetti’s constant, which is named after the Italian physicist Cesare Marchetti. The idea is that, on average, people spend about one hour a day travelling to and from work, so that’s roughly half an hour each way. Interestingly, Marchetti himself said that the one-hour finding came from a transport engineer called Yacov Zahavi. Zahavi noticed that people seem to have what he called a travel time budget: a fairly stable amount of time that they make available for travel each day. And the important point is that people adjust their lives, including where they live in relation to where they work, so that the time they spend travelling stays roughly the same.'},
+  {s:'Lecturer', t:'So what happens when transport gets faster? You might expect people to spend less time travelling. But David Metz, a former chief scientist at the UK’s Department for Transport, has looked at figures from the British National Travel Survey, and they support Marchetti and Zahavi. It appears that when a new road or railway saves people time, they use the time saved to travel a longer distance. In other words, faster transport doesn’t shorten our journeys. It stretches our cities.'},
+  {s:'Lecturer', t:'History gives us plenty of examples. In America, the horse-drawn omnibus, which was introduced around 1830, was the first mass transit system. It ran along a fixed route with regular stops, and it allowed passengers to travel three miles sitting down in the time it would take them to walk two. Horse-drawn streetcars followed, and they allowed cities to expand into areas that were even more distant. Even at this stage, transport began to separate social classes for the first time, because the rich could afford to live further out, while working-class and middle-class families stayed closer to the centre.'},
+  {s:'Lecturer', t:'By the late nineteenth century, cable cars and electric streetcars were allowing homes to be built even further from the urban core. In the United States and Canada, these new neighbourhoods are known as streetcar suburbs, and they allowed the growing middle class to move beyond the borders of the central city. You can often recognise them today by their straight streets and fairly narrow plots of land.'},
+  {s:'Lecturer', t:'In London, one railway company did more than carry people to the suburbs: it built them. Unlike other railway companies, which had to sell off land they didn’t need, the Metropolitan Railway was allowed to keep its surplus land. From 1919, a company set up by the railway developed this land for housing. By then, the railway’s marketing department had already invented a name for the area north-west of London that its trains served. In 1915, its guide to the line became the Metro-land guide, and the slogan Live in Metro-land was even put on the door handles of its carriages. It was selling a dream: a modern home in beautiful countryside, with a fast train to central London.'},
+  {s:'Lecturer', t:'After the Second World War, suburbs began to be built on a much larger scale. Probably the best-known example is Levittown, on Long Island near New York. It was built by the firm Levitt and Sons between 1947 and 1951 as a planned community for returning war veterans, and it’s often described as the first truly mass-produced suburb. William Levitt had learned how to mass-produce military housing during the war, using uniform and interchangeable parts, and by July 1948 the firm was building thirty houses a day. Then, in 1956, the Federal-Aid Highway Act provided twenty-five billion dollars to build forty-one thousand miles of interstate highway over ten years. If Marchetti is right, faster roads like these would lead people to live further from work, rather than to spend less time travelling.'},
+  {s:'Lecturer', t:'The second kind of explanation is economic. Bid rent theory, which was developed by William Alonso in 1964, describes how the price of land changes as you move away from the central business district. All kinds of land users compete for the most accessible land in the centre, and commerce, especially large department stores, is willing to pay the most for it. So land gets cheaper as you move outwards, and many households choose to give up being close to the centre, because at the edge of a city the same amount of money buys more land. That also helps to explain why, in many North American cities, lower-income housing is often found in the inner city, and higher-income housing at the edges.'},
+  {s:'Lecturer', t:'Finally, can cities be stopped from spreading? London has been trying for a long time. For some years after 1580, Queen Elizabeth the First banned new building in a belt three miles wide around the City of London, in an attempt to stop the spread of plague, although the ban wasn’t widely enforced. The modern Metropolitan Green Belt was first formally proposed in 1935, and an act of parliament followed in 1938. Then, in 1955, the government urged local councils outside London to set up green belts too, for example to check the growth of large built-up areas or to prevent neighbouring towns from merging into one another. Whether green belts actually work is the question for next week’s seminar, so please read the chapter on London before then.'}
+ ],
+ groups:[
+  {kind:'gap', from:31, instr:'Questions 31–40 · Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.', items:[
+   {q:'Marchetti’s constant: people spend about one ______ a day travelling to and from work', a:['hour'], find:'people spend about one hour a day travelling to and from work', why:'Trung bình mỗi người mất khoảng một giờ mỗi ngày để đi làm và về (nửa giờ mỗi chiều).'},
+   {q:'Zahavi: people have a stable daily travel time ______', a:['budget'], find:'what he called a travel time budget', why:'Zahavi gọi đó là “travel time budget”: lượng thời gian khá cố định mà mỗi người dành cho việc đi lại mỗi ngày.'},
+   {q:'Metz: time saved by faster transport is used to travel a longer ______', a:['distance'], find:'they use the time saved to travel a longer distance', why:'Theo số liệu của Metz, thời gian tiết kiệm được nhờ đường mới được dùng để đi xa hơn (a longer distance), chứ không phải để đi ít thời gian hơn.'},
+   {q:'Horse-drawn omnibus (c. 1830): ______ miles sitting down in the time needed to walk two', a:['three','3'], find:'travel three miles sitting down in the time it would take them to walk two', why:'Xe ngựa chở khách giúp người ta đi được ba dặm (ngồi) trong thời gian đi bộ hai dặm.'},
+   {q:'Metropolitan Railway: allowed to keep its ______ land', a:['surplus'], find:'the Metropolitan Railway was allowed to keep its surplus land', why:'Khác với các công ty đường sắt khác phải bán đất thừa, Metropolitan Railway được giữ lại đất thừa (surplus land) rồi xây nhà trên đó.'},
+   {q:'name ‘Metro-land’ invented by its ______ department (1915)', a:['marketing'], find:'the railway’s marketing department had already invented a name', why:'Cái tên “Metro-land” do bộ phận tiếp thị (marketing department) của công ty đường sắt nghĩ ra năm 1915.'},
+   {q:'Levittown (1947–51): built for returning war ______', a:['veterans'], find:'as a planned community for returning war veterans', why:'Levittown được xây cho các cựu chiến binh (veterans) trở về sau Thế chiến thứ hai.'},
+   {q:'by July 1948: ______ houses built a day', a:['30','thirty'], find:'by July 1948 the firm was building thirty houses a day', why:'Đến tháng 7/1948, công ty xây được 30 ngôi nhà mỗi ngày nhờ cách sản xuất hàng loạt.'},
+   {q:'Bid rent theory (Alonso, 1964): at the edge of a city, the same money buys more ______', a:['land'], find:'the same amount of money buys more land', why:'Đất rẻ dần khi ra xa trung tâm, nên ở rìa thành phố cùng một số tiền mua được nhiều đất hơn.'},
+   {q:'1955: councils urged to create green belts, e.g. to stop neighbouring towns from ______', a:['merging'], find:'to prevent neighbouring towns from merging into one another', why:'Năm 1955 chính phủ Anh khuyến khích các hội đồng địa phương lập vành đai xanh, chẳng hạn để ngăn các thị trấn lân cận nhập vào nhau (merging).'}
+  ]}
+ ]
+}
+]
+};
+</script>
+<script>
+/* ===================================================================
+   PRE-TEACH — one vocabulary set + one shuffled gap-fill per part.
+   Every word is taken from the text, transcript or model of that part.
+   =================================================================== */
+const PRE = {
+
+/* ---------------- LISTENING ---------------- */
+lp1:{ words:[
+  {w:'within walking distance (of)', pos:'phr', vn:'đủ gần để đi bộ tới'},
+  {w:'a night shift', pos:'n', vn:'ca đêm'},
+  {w:'a budget', pos:'n', vn:'ngân sách, số tiền có thể chi'},
+  {w:'bills', pos:'n', vn:'các hóa đơn (điện, nước, internet…)'},
+  {w:'furnished', pos:'adj', vn:'(nhà) có sẵn đồ đạc'},
+  {w:'a lift', pos:'n', vn:'thang máy (Anh-Anh; Anh-Mỹ: elevator)'},
+  {w:'a deposit', pos:'n', vn:'tiền đặt cọc'},
+  {w:'recommend', pos:'v', vn:'giới thiệu, khuyên dùng'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['walking distance','night shifts','budget','bills','furnished','lift','deposit','recommend'],
+  items:[
+   {t:'The station is only a few minutes away, so it’s within ___ of the flat.', a:'walking distance'},
+   {t:'People who work ___ often have to sleep during the day.', a:'night shifts'},
+   {t:'Before you start looking for a flat, decide on your ___: the most you can afford to pay each month.', a:'budget'},
+   {t:'The rent is £700 a month, but you also have to pay ___ for electricity, water and the internet.', a:'bills'},
+   {t:'The flat is ___, so you don’t need to buy a bed or a sofa.', a:'furnished'},
+   {t:'The building has eight floors, so I’m glad it has a ___.', a:'lift'},
+   {t:'Most landlords ask for a ___ before you move in, and they return it when you leave if nothing is damaged.', a:'deposit'},
+   {t:'If you’re happy with our service, please ___ us to your friends.', a:'recommend'}]}},
+
+lp2:{ words:[
+  {w:'regenerate', pos:'v', vn:'cải tạo, làm hồi sinh (một khu vực xuống cấp)'},
+  {w:'campaign (against)', pos:'v', vn:'vận động, đấu tranh (phản đối điều gì)'},
+  {w:'convert (into)', pos:'v', vn:'chuyển đổi (công năng) thành'},
+  {w:'demand (for)', pos:'n', vn:'nhu cầu (đối với)'},
+  {w:'a stall', pos:'n', vn:'quầy hàng, sạp hàng'},
+  {w:'reduced', pos:'adj', vn:'được giảm (giá, giá thuê)'},
+  {w:'a footbridge', pos:'n', vn:'cầu đi bộ'},
+  {w:'a customs house', pos:'n', vn:'trạm hải quan (nơi kiểm tra hàng hóa trên tàu)'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['regenerate','campaigned','converted','demand','stalls','reduced','footbridge','customs'],
+  items:[
+   {t:'In the 1990s, the city council decided to ___ the old riverside district.', a:'regenerate'},
+   {t:'Residents ___ against the new motorway for three years, and in the end it was never built.', a:'campaigned'},
+   {t:'The old church has been ___ into a library.', a:'converted'},
+   {t:'The bakery sells out by ten every morning, because there is so much ___ for its bread.', a:'demand'},
+   {t:'The night market has more than a hundred ___ selling food and clothes.', a:'stalls'},
+   {t:'Students can visit the museum at a ___ price.', a:'reduced'},
+   {t:'A new ___ lets pedestrians and cyclists cross the river without using the busy road bridge.', a:'footbridge'},
+   {t:'Ships’ cargoes used to be checked in the ___ house.', a:'customs'}]}},
+
+lp3:{ words:[
+  {w:'obvious', pos:'adj', vn:'hiển nhiên, dễ thấy'},
+  {w:'a lodger', pos:'n', vn:'người ở trọ (thuê một phòng trong nhà người khác)'},
+  {w:'cover over', pos:'phr', vn:'che phủ, lấp lên trên'},
+  {w:'renovation', pos:'n', vn:'việc sửa sang, cải tạo (tòa nhà)'},
+  {w:'reliable', pos:'adj', vn:'đáng tin cậy'},
+  {w:'decline', pos:'n', vn:'sự suy giảm, sa sút'},
+  {w:'at a glance', pos:'phr', vn:'chỉ cần liếc qua là thấy'},
+  {w:'on the edge of town', pos:'phr', vn:'ở rìa thị trấn, ngoài khu trung tâm'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['obvious','lodgers','covered over','renovation','reliable','decline','at a glance','edge of town'],
+  items:[
+   {t:'It was ___ from the start that the old shop would close: hardly anyone ever went in.', a:'obvious'},
+   {t:'My grandmother rented out two rooms in her house to ___.', a:'lodgers'},
+   {t:'The old well in the garden was ___ to make it safe for children.', a:'covered over'},
+   {t:'The museum is closed for ___ and will reopen next spring.', a:'renovation'},
+   {t:'You can’t trust that website: the information on it isn’t ___.', a:'reliable'},
+   {t:'There has been a steady ___ in the number of people shopping in the town centre.', a:'decline'},
+   {t:'The map shows the main changes ___, without any need to read the text.', a:'at a glance'},
+   {t:'The new hospital was built on the ___, where land is cheaper.', a:'edge of town'}]}},
+
+lp4:{ words:[
+  {w:'outwards', pos:'adv', vn:'ra phía ngoài'},
+  {w:'constant', pos:'adj', vn:'không đổi, ổn định'},
+  {w:'stretch', pos:'v', vn:'trải dài; kéo giãn ra'},
+  {w:'mass transit', pos:'n', vn:'giao thông công cộng (chở được nhiều người cùng lúc)'},
+  {w:'a suburb', pos:'n', vn:'vùng ngoại ô'},
+  {w:'mass-produced', pos:'adj', vn:'được sản xuất hàng loạt'},
+  {w:'compete (with / for)', pos:'v', vn:'cạnh tranh (với ai / để giành cái gì)'},
+  {w:'enforce', pos:'v', vn:'thực thi (luật, lệnh cấm)'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['outwards','constant','stretches','mass transit','suburbs','mass-produced','compete','enforced'],
+  items:[
+   {t:'As the population grew, the city spread ___ into the surrounding farmland.', a:'outwards'},
+   {t:'The temperature in the cave stays ___ all year round.', a:'constant'},
+   {t:'The beach ___ for more than ten kilometres along the coast.', a:'stretches'},
+   {t:'Buses, trams and underground trains are all forms of ___.', a:'mass transit'},
+   {t:'Many families moved out of the city centre to the ___, where houses had gardens.', a:'suburbs'},
+   {t:'Cheap furniture is usually ___ in large factories.', a:'mass-produced'},
+   {t:'Small cafés find it hard to ___ with big international chains.', a:'compete'},
+   {t:'The new law is strictly ___: drivers who break it are fined immediately.', a:'enforced'}]}},
+
+/* ---------------- READING ---------------- */
+rp1:{ words:[
+  {w:'stroll', pos:'v', vn:'đi dạo, tản bộ'},
+  {w:'makeshift', pos:'adj', vn:'tạm bợ, dựng tạm từ những thứ có sẵn'},
+  {w:'a slum', pos:'n', vn:'khu ổ chuột'},
+  {w:'elevated', pos:'adj', vn:'(đường, cầu) trên cao'},
+  {w:'a tributary', pos:'n', vn:'nhánh sông, phụ lưu'},
+  {w:'urban renewal', pos:'n', vn:'cải tạo đô thị'},
+  {w:'maintenance', pos:'n', vn:'việc bảo trì, bảo dưỡng'},
+  {w:'wildlife', pos:'n', vn:'động vật hoang dã (chim, cá, côn trùng…)'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['stroll','makeshift','slum','elevated','tributaries','urban renewal','maintenance','wildlife'],
+  items:[
+   {t:'On Sunday afternoons, families ___ along the river and stop for ice cream.', a:'stroll'},
+   {t:'We had no furniture yet, so we used two boxes and an old door as a ___ table.', a:'makeshift'},
+   {t:'Thousands of families lived in the ___, in crowded homes with no clean water.', a:'slum'},
+   {t:'An ___ railway runs above the street on tall concrete pillars.', a:'elevated'},
+   {t:'The great river is fed by dozens of smaller rivers, or ___.', a:'tributaries'},
+   {t:'Turning run-down streets into parks, shops and new homes is an example of ___.', a:'urban renewal'},
+   {t:'The bridge is closed every Tuesday for ___, when engineers check it for damage.', a:'maintenance'},
+   {t:'Since the river was cleaned up, ___ such as fish, birds and insects has returned.', a:'wildlife'}]}},
+
+rp2:{ words:[
+  {w:'sprawl', pos:'n', vn:'sự lan rộng tràn lan (của đô thị ra vùng xung quanh)'},
+  {w:'zoning', pos:'n', vn:'quy hoạch phân vùng (quy định khu nào được xây loại công trình gì)'},
+  {w:'reliance (on)', pos:'n', vn:'sự phụ thuộc (vào)'},
+  {w:'deteriorate', pos:'v', vn:'xuống cấp, tồi tệ đi'},
+  {w:'demolition', pos:'n', vn:'việc phá dỡ (công trình)'},
+  {w:'underfunding', pos:'n', vn:'tình trạng được cấp không đủ kinh phí'},
+  {w:'densely populated', pos:'adj', vn:'đông dân, mật độ dân số cao'},
+  {w:'gradual', pos:'adj', vn:'dần dần, từ từ'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['sprawl','zoning','reliance','deteriorate','demolition','underfunding','densely populated','gradual'],
+  items:[
+   {t:'As the city kept growing, urban ___ swallowed up the farmland around it.', a:'sprawl'},
+   {t:'Strict ___ rules mean that only houses can be built in this area, not shops or offices.', a:'zoning'},
+   {t:'In many suburbs, there is a heavy ___ on the private car.', a:'reliance'},
+   {t:'If nobody repairs the roof, the building will ___ quickly.', a:'deteriorate'},
+   {t:'The ___ of the old factory took three weeks, and now the site is completely empty.', a:'demolition'},
+   {t:'Years of ___ left the school without enough teachers or books.', a:'underfunding'},
+   {t:'The city centre is very ___: thousands of people live in every square kilometre.', a:'densely populated'},
+   {t:'There was no sudden change: the improvement was slow and ___.', a:'gradual'}]}},
+
+rp3:{ words:[
+  {w:'deserted', pos:'adj', vn:'vắng tanh, không một bóng người'},
+  {w:'mixed-use', pos:'adj', vn:'đa chức năng (vừa để ở, vừa kinh doanh…)'},
+  {w:'density', pos:'n', vn:'mật độ'},
+  {w:'a mental map', pos:'n', vn:'bản đồ trong đầu (hình dung của một người về một nơi)'},
+  {w:'a plaza', pos:'n', vn:'quảng trường (khoảng sân công cộng giữa các tòa nhà)'},
+  {w:'pedestrianised', pos:'adj', vn:'(phố) chỉ dành cho người đi bộ, cấm xe'},
+  {w:'an acquaintance', pos:'n', vn:'người quen (không thân)'},
+  {w:'observe', pos:'v', vn:'quan sát'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['deserted','mixed-use','density','mental map','plaza','pedestrianised','acquaintances','observing'],
+  items:[
+   {t:'At night the business district is ___: there is nobody on the streets.', a:'deserted'},
+   {t:'The new ___ building has shops on the ground floor and flats above them.', a:'mixed-use'},
+   {t:'Population ___ is the number of people living in a given area, such as a square kilometre.', a:'density'},
+   {t:'Without looking at a real map, draw a ___ of your neighbourhood from memory.', a:'mental map'},
+   {t:'The ___ in front of the town hall is a popular place to meet friends.', a:'plaza'},
+   {t:'The main shopping street has been ___, so cars can no longer drive along it.', a:'pedestrianised'},
+   {t:'I have a few close friends and many ___ whom I only say hello to.', a:'acquaintances'},
+   {t:'She spent months ___ how people behaved in the park.', a:'observing'}]}},
+
+/* ---------------- SPEAKING ---------------- */
+sp1:{ words:[
+  {w:'on the edge of', pos:'phr', vn:'ở rìa, ở ven'},
+  {w:'convenient', pos:'adj', vn:'tiện lợi'},
+  {w:'homesick', pos:'adj', vn:'nhớ nhà'},
+  {w:'a pavement', pos:'n', vn:'vỉa hè (Anh-Anh; Anh-Mỹ: sidewalk)'},
+  {w:'a pedestrian crossing', pos:'n', vn:'vạch sang đường cho người đi bộ'},
+  {w:'feel like home', pos:'phr', vn:'có cảm giác như nhà mình'},
+  {w:'revise (for)', pos:'v', vn:'ôn tập, ôn thi (Anh-Anh)'},
+  {w:'grow up', pos:'phr', vn:'lớn lên'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['edge','convenient','homesick','pavements','pedestrian crossing','feels like home','revising','grew up'],
+  items:[
+   {t:'We live on the ___ of the city, so it takes a long time to get to the centre.', a:'edge'},
+   {t:'Living next to a supermarket is very ___.', a:'convenient'},
+   {t:'In my first month at university, I felt ___ and phoned my parents every day.', a:'homesick'},
+   {t:'The ___ are so narrow that people have to walk in the road.', a:'pavements'},
+   {t:'Always cross the road at a ___, not between parked cars.', a:'pedestrian crossing'},
+   {t:'I’ve lived here for six years, so the city really ___ now.', a:'feels like home'},
+   {t:'I can’t go out tonight: I’m ___ for my exams.', a:'revising'},
+   {t:'I ___ in a small town, but I moved to the city when I was eighteen.', a:'grew up'}]}},
+
+sp2:{ words:[
+  {w:'a covered market', pos:'n', vn:'chợ có mái che'},
+  {w:'a stallholder', pos:'n', vn:'tiểu thương, người bán hàng ở sạp chợ'},
+  {w:'wander off', pos:'phr', vn:'đi lang thang ra chỗ khác (rời khỏi người đi cùng)'},
+  {w:'knock down', pos:'phr', vn:'phá bỏ, đập bỏ (tòa nhà)'},
+  {w:'mixed feelings', pos:'n', vn:'cảm xúc lẫn lộn'},
+  {w:'character', pos:'n', vn:'nét riêng, đặc trưng (của một nơi)'},
+  {w:'a site', pos:'n', vn:'khu đất, địa điểm (xây dựng)'},
+  {w:'as well as', pos:'phr', vn:'cũng như, ngoài… ra còn'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['covered','stallholders','wander off','knocked down','mixed feelings','character','site','as well as'],
+  items:[
+   {t:'When it rains, we shop at the ___ market instead of the street market.', a:'covered'},
+   {t:'Early in the morning, the ___ set out fruit and vegetables on their tables.', a:'stallholders'},
+   {t:'Small children often ___ when their parents are busy shopping.', a:'wander off'},
+   {t:'The old cinema was ___ to make way for a car park.', a:'knocked down'},
+   {t:'I have ___ about the new shopping centre: it’s convenient, but it’s ugly.', a:'mixed feelings'},
+   {t:'The old buildings give the street its ___.', a:'character'},
+   {t:'A new school will be built on the ___ of the old factory.', a:'site'},
+   {t:'The stalls sell coffee and souvenirs ___ food.', a:'as well as'}]}},
+
+sp3:{ words:[
+  {w:'the cost of living', pos:'n', vn:'chi phí sinh hoạt'},
+  {w:'keep up (with)', pos:'phr', vn:'theo kịp'},
+  {w:'demolish', pos:'v', vn:'phá dỡ'},
+  {w:'lively', pos:'adj', vn:'sôi động, nhộn nhịp'},
+  {w:'involve (in)', pos:'v', vn:'cho tham gia (vào)'},
+  {w:'noticeably', pos:'adv', vn:'một cách rõ rệt'},
+  {w:'a share', pos:'n', vn:'tỉ lệ, phần (trong tổng số)'},
+  {w:'your whole life', pos:'phr', vn:'cả đời'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['cost of living','kept up','demolished','lively','involved','noticeably','share','whole lives'],
+  items:[
+   {t:'The ___ in the capital is much higher than in the countryside.', a:'cost of living'},
+   {t:'The number of cars grew quickly, but the roads haven’t ___.', a:'kept up'},
+   {t:'The old stadium was ___ and replaced by flats.', a:'demolished'},
+   {t:'The street is ___ in the evenings, with cafés, music and crowds of people.', a:'lively'},
+   {t:'Residents should be ___ in decisions about their neighbourhood.', a:'involved'},
+   {t:'It’s ___ cooler near the river than in the city centre.', a:'noticeably'},
+   {t:'The ___ of people living in cities is the percentage of the population that is urban.', a:'share'},
+   {t:'My grandparents spent their ___ in the same village.', a:'whole lives'}]}},
+
+/* ---------------- WRITING ---------------- */
+wt1:{ words:[
+  {w:'urban', pos:'adj', vn:'thuộc đô thị, thành thị'},
+  {w:'rural', pos:'adj', vn:'thuộc nông thôn'},
+  {w:'urbanise', pos:'v', vn:'đô thị hóa'},
+  {w:'a proportion', pos:'n', vn:'tỉ lệ, phần (trong tổng số)'},
+  {w:'overtake', pos:'v', vn:'vượt qua (về số liệu)'},
+  {w:'more than double', pos:'phr', vn:'tăng hơn gấp đôi'},
+  {w:'steady', pos:'adj', vn:'đều đặn, ổn định'},
+  {w:'slow (down)', pos:'v', vn:'chậm lại'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['urban','rural','urbanised','proportion','overtaken','more than doubled','steadier','slowed'],
+  items:[
+   {t:'People who live in towns and cities live in ___ areas.', a:'urban'},
+   {t:'In 1990, most people in Vietnam lived in ___ areas: only 19.2% lived in towns and cities.', a:'rural'},
+   {t:'Vietnam ___ faster after 1990 than before.', a:'urbanised'},
+   {t:'By 2020, Brazil had the highest ___ of urban dwellers.', a:'proportion'},
+   {t:'By 2020, Brazil had ___ the United Kingdom.', a:'overtaken'},
+   {t:'Between 1960 and 1990, the South Korean figure ___, from 27.7% to 74.0%.', a:'more than doubled'},
+   {t:'Nigeria’s growth was ___ than China’s: its figure rose by similar amounts in each period.', a:'steadier'},
+   {t:'After 1990, growth in South Korea and Brazil ___: their figures rose much less than before.', a:'slowed'}]}},
+
+wt2:{ words:[
+  {w:'high-rise', pos:'adj', vn:'cao tầng'},
+  {w:'scarce', pos:'adj', vn:'khan hiếm'},
+  {w:'commute', pos:'v', vn:'đi làm hằng ngày (giữa nhà và nơi làm việc)'},
+  {w:'facilities', pos:'n', vn:'tiện ích, cơ sở vật chất (phòng gym, hồ bơi…)'},
+  {w:'cut off (from)', pos:'phr', vn:'bị tách biệt (khỏi)'},
+  {w:'depend on', pos:'phr', vn:'phụ thuộc vào'},
+  {w:'outweigh', pos:'v', vn:'lớn hơn, nặng hơn (về tầm quan trọng)'},
+  {w:'adjust (to)', pos:'v', vn:'thích nghi (với)'}],
+ drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
+  words:['high-rise','scarce','commuting','facilities','cut off','depend on','outweigh','adjust'],
+  items:[
+   {t:'Many people in the city live in ___ buildings with more than twenty floors.', a:'high-rise'},
+   {t:'Land is ___ in city centres, so it is very expensive.', a:'scarce'},
+   {t:'People who live near their office spend less time ___.', a:'commuting'},
+   {t:'The building has excellent ___, including a gym and a swimming pool.', a:'facilities'},
+   {t:'After moving to the twelfth floor, my grandparents felt ___ from the life of the street.', a:'cut off'},
+   {t:'People on the upper floors ___ the lifts, so a broken lift can leave them stuck at home.', a:'depend on'},
+   {t:'In my view, the advantages ___ the disadvantages.', a:'outweigh'},
+   {t:'Older people may find it hard to ___ to life in a flat.', a:'adjust'}]}}
+};
+</script>
+<script>
+const SPEAKING = {
+parts:[
+{
+ id:'sp1', title:'Part 1 · Where you live',
+ method:['Answer directly in the first half-sentence',
+         'Past simple for finished actions and past states (we moved there four years ago; it was too far); past continuous for an action in progress or the background (I was walking…, while I was living there…)',
+         'used to for past habits and past states (there used to be rice fields); would only for repeated past actions (we would fly kites), never for states',
+         'Past perfect for the earlier of two past events (I had never lived away from home before); give one reason or one example, then stop'],
+ items:[
+  {q:'Do you live in a house or an apartment?',
+   fw:[['Direct answer',['an apartment, on the sixth floor']],
+       ['When',['my family moved there about four years ago']],
+       ['Before that',['we lived in a small house on the edge of the city']],
+       ['Stop',['now + before + one reason']]],
+   model:'<span class="ht">An apartment, on the sixth floor</span> of a fairly new building. My family <span class="hg">moved</span> there about four years ago. Before that, we <span class="hg">lived</span> in a small house <span class="hv">on the edge of the city</span>, but it <span class="hg">took</span> my parents more than an hour to get to work, so in the end they decided to move <span class="hv">closer to the centre</span>.',
+   vocab:[['moved','chuyển đến (past simple: hành động đã kết thúc tại một thời điểm xác định — about four years ago)'],['lived','đã sống (past simple cho một trạng thái trong quá khứ nay đã kết thúc)'],['on the edge of the city','ở rìa thành phố'],['it took my parents more than an hour to get to work','bố mẹ tôi mất hơn một tiếng để đi làm (it takes somebody + thời gian + to do)'],['closer to the centre','gần trung tâm hơn']]},
+
+  {q:'Has your neighbourhood changed much since you were a child?',
+   fw:[['Direct answer',['yes, completely']],
+       ['How it used to be',['there used to be rice fields behind our street','we would fly kites there after school']],
+       ['Now',['now there’s a shopping centre and three apartment blocks']],
+       ['Stop',['then + now + a feeling']]],
+   model:'<span class="ht">Yes, completely.</span> When I was a child, <span class="hg">there used to be</span> rice fields behind our street, and my friends and I <span class="hg">would fly</span> kites there after school. <span class="ht">Now</span> there’s a shopping centre and three apartment blocks there. It’s much more <span class="hv">convenient</span>, but I sometimes <span class="hv">miss the open space</span>.',
+   vocab:[['there used to be','trước đây từng có (used to cho trạng thái trong quá khứ nay không còn; không dùng would be cho trạng thái)'],['would fly kites','thường thả diều (would cho hành động lặp lại trong quá khứ, khi bối cảnh quá khứ đã rõ: When I was a child)'],['convenient','tiện lợi'],['miss the open space','nhớ khoảng không gian rộng rãi']]},
+
+  {q:'What do you like most about the area where you live?',
+   fw:[['Direct answer',['the park, definitely']],
+       ['The earlier event',['the council had just opened a new park two minutes away']],
+       ['Habit now',['I still go running there most mornings']],
+       ['Stop',['what + why']]],
+   model:'<span class="ht">The park, definitely.</span> When we moved into our building, the council <span class="hg">had just opened</span> a new park two minutes away, so <span class="hv">the timing was perfect</span>. I still <span class="hg">go</span> running there most mornings, and in the evenings it’s <span class="hv">full of families</span>.',
+   vocab:[['had just opened','vừa mới mở (past perfect: công viên mở trước khi chúng tôi chuyển đến)'],['the timing was perfect','thật đúng lúc'],['go running','đi chạy bộ (present simple cho thói quen hiện tại)'],['full of families','đông các gia đình']]},
+
+  {q:'Is there anything you would like to change about your neighbourhood?',
+   fw:[['Direct answer',['the traffic, without a doubt']],
+       ['A short story',['I was walking to the bus stop when a motorbike almost hit me']],
+       ['What I’d change',['wider pavements','a pedestrian crossing near the primary school']],
+       ['Stop',['problem + example + solution']]],
+   model:'<span class="ht">The traffic, without a doubt.</span> The pavements are so narrow that people often have to walk in the road. Just last week, <span class="hg">I was walking</span> to the bus stop when a motorbike <span class="hg">almost hit</span> me. If I could change one thing, I’d build <span class="hv">wider pavements</span> and a <span class="hv">pedestrian crossing</span> near the primary school.',
+   vocab:[['without a doubt','chắc chắn là vậy'],['I was walking … when a motorbike almost hit me','tôi đang đi bộ thì một chiếc xe máy suýt đâm vào tôi (past continuous cho hành động đang diễn ra, past simple cho hành động xen vào)'],['wider pavements','vỉa hè rộng hơn'],['pedestrian crossing','vạch sang đường cho người đi bộ']]},
+
+  {q:'Did you grow up in the place where you live now?',
+   fw:[['Direct answer',['no, I didn’t']],
+       ['Where and when',['I grew up in a small town about two hours from here','I moved to the city when I was eighteen']],
+       ['The earlier situation',['I had never lived away from my family before']],
+       ['Stop',['where + one feeling']]],
+   model:'<span class="ht">No, I didn’t.</span> I <span class="hg">grew up</span> in a small town about two hours from here, and I <span class="hg">moved</span> to the city when I was eighteen to go to university. At first I <span class="hv">felt homesick</span> all the time, because I <span class="hg">had never lived</span> away from my family before. These days, though, the city <span class="hv">feels like home</span>.',
+   vocab:[['grew up','lớn lên (past simple của grow up)'],['felt homesick','nhớ nhà'],['had never lived away from my family before','trước đó tôi chưa từng sống xa gia đình (past perfect: trải nghiệm tính đến một thời điểm trong quá khứ)'],['feels like home','có cảm giác như nhà mình']]},
+
+  {q:'How did you get to school when you were younger?',
+   fw:[['Direct answer',['by bicycle, mostly']],
+       ['Habit',['my best friend used to wait for me at the corner','we would race each other all the way there']],
+       ['A memory',['one morning, while we were racing, I fell off']],
+       ['Stop',['how + one memory']]],
+   model:'<span class="ht">By bicycle, mostly.</span> My school was about three kilometres away, and my best friend <span class="hg">used to wait</span> for me at the corner of our street. We <span class="hg">would race</span> each other all the way there. One morning, <span class="hg">while we were racing</span>, I <span class="hg">fell off</span> and broke my arm, so my parents drove me to school for the next two months!',
+   vocab:[['used to wait for me','thường đợi tôi (used to cho thói quen trong quá khứ)'],['would race each other','thường đua xe với nhau (would cho hành động lặp lại trong quá khứ)'],['while we were racing, I fell off','khi chúng tôi đang đua thì tôi bị ngã (past continuous + past simple)'],['broke my arm','bị gãy tay']]},
+
+  {q:'Would you like to live in the city centre?',
+   fw:[['Direct answer',['not really']],
+       ['My experience',['I lived in the centre for a year','while I was living there, I found it hard to sleep']],
+       ['Reason',['the street outside was busy until after midnight']],
+       ['Stop',['preference + experience']]],
+   model:'<span class="ht">Not really.</span> I <span class="hg">lived</span> in the centre for a year when I was a student, and <span class="hg">while I was living</span> there, I <span class="hv">found it hard to sleep</span>, because the street outside was busy until after midnight. It was exciting at first, but I prefer <span class="hv">a quieter area</span> now, even if it means a longer journey.',
+   vocab:[['while I was living there','trong thời gian tôi sống ở đó (past continuous: một giai đoạn tạm thời trong quá khứ, làm nền cho câu chuyện)'],['found it hard to sleep','thấy khó ngủ'],['a quieter area','một khu yên tĩnh hơn'],['even if it means a longer journey','dù phải đi xa hơn']]},
+
+  {q:'Is there a place in your area where you like to spend time?',
+   fw:[['Direct answer',['yes, a small café at the end of my street']],
+       ['How it started',['I first went there when I was revising for my final exams']],
+       ['By the time…',['by the time I finished my exams, I’d become friends with the owner']],
+       ['Stop',['place + why it matters']]],
+   model:'<span class="ht">Yes, a small café at the end of my street.</span> I first went there when <span class="hg">I was revising</span> for my final exams, because it was quiet and the Wi-Fi was good. <span class="ht">By the time</span> I finished my exams, <span class="hg">I’d become</span> friends with the owner, and I <span class="hg">still go</span> there almost every weekend.',
+   vocab:[['when I was revising','khi tôi đang ôn thi (past continuous: hoàn cảnh nền)'],['By the time I finished my exams, I’d become friends with the owner','đến lúc thi xong thì tôi đã thành bạn của chủ quán (by the time + past simple, mệnh đề chính dùng past perfect; I’d = I had)'],['still go','vẫn đến (present simple cho thói quen hiện tại)']]}
+ ]
+},
+{
+ id:'sp2', title:'Part 2 · Cue card',
+ method:['1 minute to plan, then speak for 1.5–2 minutes',
+         'Four stages, roughly 15 s · 25 s · 45 s · 35 s',
+         'used to for what the place was like (it used to be…); would for repeated actions in the past (my grandmother would take me…); past continuous for the background (while she was buying…, while I was away…)',
+         'Past perfect for the earlier of two past events (by the time I came home, they had already started…); present tenses for what the place is like now'],
+ cue:{t:'Describe a place in your town or city that has changed.',
+      b:['where this place is','what it used to be like','how it has changed'],
+      end:'and explain how you feel about these changes.',
+      src:'Cue card written for this course in the standard Part 2 format. It is not taken from a specific exam or exam period.'},
+ alt:['Describe a building in your town that you like.','Describe a neighbourhood you lived in when you were younger.','Describe a park or public space that you often visit.'],
+ items:[
+  {q:'Full model answer · 213 words',
+   fw:[['1 · Open · 15 s',['the old covered market in the centre of my home town','about five minutes from the house where I grew up']],
+       ['2 · What it used to be like · 25 s',['it used to be a dark, noisy building','my grandmother would take me there every Sunday morning','while she was buying vegetables']],
+       ['3 · How it has changed · 45 s',['while I was away at university, they knocked it down','by the time I came home for the summer, they had already started','much cleaner and brighter']],
+       ['4 · How I feel · 35 s',['I have mixed feelings, to be honest','the woman who used to sell my grandmother vegetables','lost a bit of its character']]],
+   model:'<span class="ht">The place I’d like to talk about is</span> the old covered market in the centre of my home town, about five minutes from the house where I grew up. When I was a child, <span class="hg">it used to be</span> a dark, noisy building with hundreds of tiny stalls. My grandmother <span class="hg">would take</span> me there every Sunday morning, and <span class="hg">while she was buying</span> vegetables, I <span class="hg">would wander off</span> to look at the toys and the goldfish. <span class="ht">A few years ago, however,</span> the local authorities decided that the building was unsafe, and <span class="hg">while I was away</span> at university, they <span class="hv">knocked it down</span>. <span class="hg">By the time I came home</span> for the summer, they <span class="hg">had already started</span> building a new market on the same site. The new building is much cleaner and brighter. It has air conditioning, proper drains and a car park underneath, and the stalls upstairs sell coffee and souvenirs as well as food. <span class="ht">As for how I feel,</span> <span class="hv">I have mixed feelings</span>, to be honest. It’s safer and more pleasant for everyone, but the rents are higher, so some of the old <span class="hv">stallholders</span>, including the woman who <span class="hg">used to sell</span> my grandmother vegetables, have had to leave. So for me it’s <span class="hv">lost a bit of its character</span>, although I know that younger people love it.',
+   vocab:[['The place I’d like to talk about is','Nơi tôi muốn kể là… (câu mở bài Part 2)'],['it used to be a dark, noisy building','trước đây nó từng là một tòa nhà tối và ồn ào (used to cho trạng thái trong quá khứ)'],['would take me there','thường đưa tôi đến đó (would cho hành động lặp lại trong quá khứ)'],['while she was buying vegetables, I would wander off','trong lúc bà đang mua rau, tôi thường đi lang thang (past continuous làm nền)'],['knocked it down','phá bỏ nó'],['By the time I came home for the summer, they had already started','đến lúc tôi về nhà nghỉ hè thì họ đã bắt đầu… (past perfect: việc xảy ra trước một thời điểm trong quá khứ)'],['stallholders','tiểu thương, người bán hàng ở chợ'],['I have mixed feelings','tôi có cảm xúc lẫn lộn'],['lost a bit of its character','mất đi phần nào nét riêng']]}
+ ]
+},
+{
+ id:'sp3', title:'Part 3 · Housing, planning and city life',
+ method:['Talk about people in general, not only about yourself',
+         'State a position, then explain it with a reason and an example',
+         'Past tenses to compare then and now (people used to…, the share rose from… to…); present tenses for the situation today',
+         'Use a real source only if you are sure of it, and name it (according to UN figures…; in Seoul, a stream that had been covered by roads…)'],
+ items:[
+  {q:'Why do so many people move from the countryside to cities?',
+   fw:[['1 · Position',['mainly for work and education']],
+       ['2 · Reason',['most well-paid jobs and the best universities are in cities']],
+       ['3 · How it used to be',['people in my grandparents’ generation used to spend their whole lives in the same village','they would only travel to the city for a wedding or a hospital visit']],
+       ['4 · Balance',['the cost of living in cities is much higher']]],
+   model:'<span class="ht">Mainly for work and education.</span> <span class="hg">Most well-paid jobs and the best universities are</span> in cities, so young people <span class="hg">feel</span> they have little choice. <span class="ht">It wasn’t always like this.</span> People in my grandparents’ generation <span class="hg">used to spend</span> their whole lives in the same village, and they <span class="hg">would only travel</span> to the city for a wedding or a hospital visit. <span class="ht">That said,</span> the <span class="hv">cost of living</span> in cities is much higher, so moving <span class="hv">isn’t always the better choice</span>.',
+   vocab:[['Most well-paid jobs and the best universities are','phần lớn việc làm lương cao và các trường đại học tốt nhất đều… (chủ ngữ ghép → are)'],['used to spend their whole lives in the same village','từng sống cả đời ở cùng một ngôi làng (used to cho thói quen/trạng thái trong quá khứ)'],['would only travel to the city','chỉ lên thành phố… (would cho hành động lặp lại trong quá khứ)'],['cost of living','chi phí sinh hoạt'],['isn’t always the better choice','không phải lúc nào cũng là lựa chọn tốt hơn']]},
+
+  {q:'How have cities in your country changed in recent decades?',
+   fw:[['1 · Position',['enormously, especially since the 1990s']],
+       ['2 · A fact with a source',['according to UN figures','from about a fifth in 1990 to more than a third in 2020']],
+       ['3 · A local example',['there used to be small workshops at the end of my street','now there are two blocks of flats']],
+       ['4 · Downside',['the roads haven’t kept up','traffic has become much heavier']]],
+   model:'<span class="ht">Enormously, especially since the 1990s.</span> <span class="ht">According to UN figures,</span> the share of Vietnamese people living in urban areas <span class="hg">rose</span> from about a fifth in 1990 to more than a third in 2020. You can see it in my own neighbourhood: there <span class="hg">used to be</span> small workshops at the end of my street, and now there are two blocks of flats. <span class="ht">The downside is that</span> the roads <span class="hg">haven’t kept up</span>, so <span class="hv">traffic has become much heavier</span>.',
+   vocab:[['According to UN figures','theo số liệu của Liên Hợp Quốc (nêu rõ nguồn khi đưa số liệu)'],['rose from about a fifth in 1990 to more than a third in 2020','tăng từ khoảng một phần năm năm 1990 lên hơn một phần ba năm 2020 (past simple cho thay đổi trong một giai đoạn đã kết thúc)'],['there used to be','trước đây từng có'],['the roads haven’t kept up','đường sá không theo kịp'],['traffic has become much heavier','giao thông đông đúc hơn nhiều']]},
+
+  {q:'Is it better for a city to build tall apartment blocks or to spread outwards?',
+   fw:[['1 · Position',['I don’t think height is the real issue']],
+       ['2 · A famous example',['Pruitt–Igoe, a housing estate in St Louis','for years, people blamed its problems on its design']],
+       ['3 · The other side',['later research pointed to a lack of money for maintenance']],
+       ['4 · My view',['something in between','medium-sized buildings']]],
+   model:'<span class="ht">I don’t think height is the real issue.</span> <span class="ht">A famous example is</span> Pruitt–Igoe, a housing estate in St Louis, in the United States, that <span class="hg">was demolished</span> in the 1970s. For years, people <span class="hg">blamed</span> its problems on its design, but later research <span class="hg">pointed</span> to <span class="hv">a lack of money for maintenance</span>, and to poverty. <span class="ht">Personally, I think</span> the best option is something in between: <span class="hv">medium-sized buildings</span> that <span class="hg">house</span> plenty of people but still <span class="hg">keep</span> the streets lively.',
+   vocab:[['was demolished','bị phá dỡ (bị động ở past simple)'],['blamed its problems on its design','đổ lỗi các vấn đề của nó cho thiết kế (blame something on something)'],['a lack of money for maintenance','thiếu tiền bảo trì'],['medium-sized buildings','những tòa nhà cỡ vừa'],['house','cung cấp chỗ ở (house dùng như động từ; buildings số nhiều → house, keep)']]},
+
+  {q:'What can be done to make city neighbourhoods more pleasant to live in?',
+   fw:[['1 · Position',['quite a lot, and it doesn’t always cost much']],
+       ['2 · Small changes',['planting trees, putting in benches','closing some streets to cars at weekends']],
+       ['3 · A famous example',['in Seoul, a stream that had been covered by roads for decades','it opened to the public in 2005']],
+       ['4 · Condition',['residents need to be involved from the start']]],
+   model:'<span class="ht">Quite a lot, and it doesn’t always cost much.</span> Planting trees, putting in benches or closing some streets to cars at weekends <span class="hg">can make</span> a big difference. <span class="ht">A famous example is</span> Seoul, where a stream that <span class="hg">had been covered</span> by roads for decades <span class="hg">was brought</span> back to the surface. It <span class="hg">opened</span> to the public in 2005, and the area beside it is now <span class="hv">noticeably cooler</span> than nearby roads and home to many more kinds of fish, birds and insects. <span class="ht">That said,</span> <span class="hv">residents need to be involved from the start</span>, because they know better than anyone what their street needs.',
+   vocab:[['can make a big difference','có thể tạo ra khác biệt lớn (chủ ngữ là một chuỗi V-ing, xem như một ý → động từ khuyết thiếu can)'],['had been covered','đã bị che phủ (past perfect bị động: việc bị che phủ xảy ra trước khi dòng suối được khôi phục)'],['was brought back to the surface','được đưa trở lại mặt đất'],['noticeably cooler','mát hơn rõ rệt'],['residents need to be involved from the start','người dân cần được tham gia ngay từ đầu']]}
+ ],
+ extra:['Should governments try to limit the number of people moving to big cities?','Do you think people will still want to live in big cities in the future?']
+}
+]
+};
+</script>
+<script>
+const WRITING = {
+tasks:[
+{
+ id:'wt1', title:'Writing Task 1',
+ prompt:'The table below shows the percentage of the population living in urban areas in six countries in 1960, 1990 and 2020.',
+ instr:'Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.',
+ chart:'',
+ table:{title:'Percentage of the population living in urban areas, 1960–2020', head:['Country','1960','1990','2020'], rows:[['Brazil','44.7','74.9','86.9'],['China','19.7','26.2','63.5'],['Nigeria','14.2','35.2','59.8'],['South Korea','27.7','74.0','81.2'],['United Kingdom','78.6','78.1','82.9'],['Vietnam','15.3','19.2','35.6']], note:'Each country uses its own definition of an urban area, so comparisons between countries are approximate. Source: UN Department of Economic and Social Affairs, World Urbanization Prospects 2025, via Our World in Data; figures rounded to one decimal place.'},
+ steps:['Read the title and the headings: each figure is the percentage of a country’s population living in urban areas, as that country defines them, for six countries in three years',
+        'Find the main features for the overview: the urban share rose substantially in five of the six countries, while the United Kingdom’s figure changed relatively little; South Korea saw the largest increase, and Brazil had the highest figure by 2020',
+        'Group the countries by when they changed most: the United Kingdom, South Korea and Brazil, which were already largely urban by 1990, in Body 1; China, Nigeria and Vietnam, which were still mainly rural in 1990, in Body 2',
+        'Use past tenses precisely: past simple for the figure in a given year (was, stood at), past continuous for two changes happening at the same time (while the British figure was hardly changing, those for South Korea and Brazil were rising rapidly), past perfect with by (by 1990 the figure had more than doubled; by 2020 Brazil had overtaken…)'],
+ outline:[
+  {p:'Introduction', s:[
+   {fn:'Paraphrase the prompt', k:['the table shows','living in urban areas']}
+  ]},
+  {p:'Overview · no details', s:[
+   {fn:'Main trend and the exception', k:['rose substantially in five of the six countries','changed relatively little']},
+   {fn:'Biggest increase and highest figure', k:['saw the largest increase','the highest proportion of urban dwellers']}
+  ]},
+  {p:'Body 1 · the United Kingdom, South Korea and Brazil', s:[
+   {fn:'Starting point', k:['by far the most urbanised country']},
+   {fn:'Two changes at the same time', k:['was hardly changing','were rising rapidly']},
+   {fn:'Change by 1990', k:['had more than doubled','had grown from']},
+   {fn:'After 1990', k:['growth in both countries slowed','had overtaken the United Kingdom']}
+  ]},
+  {p:'Body 2 · China, Nigeria and Vietnam', s:[
+   {fn:'Still mainly rural in 1990', k:['still mainly rural']},
+   {fn:'China', k:['had risen relatively slowly','more than doubled']},
+   {fn:'Nigeria', k:['growth was steadier']},
+   {fn:'Vietnam', k:['the only country in which less than half']}
+  ]}
+ ],
+ model:'<p><span class="ht">The table shows</span> the percentage of people <span class="hv">living in urban areas</span> in six countries in 1960, 1990 and 2020.</p>'
+  +'<p><span class="ht">Overall,</span> the <span class="hv">urban share</span> <span class="hv">rose substantially in five of the six countries</span>, while the figure for the United Kingdom <span class="hv">changed relatively little</span>. South Korea <span class="hv">saw the largest increase</span>, and by 2020 Brazil had <span class="hv">the highest proportion of urban dwellers</span>.</p>'
+  +'<p>In 1960, the United Kingdom <span class="hg">was</span> <span class="hv">by far the most urbanised country</span> in the table, with 78.6% of its population living in towns and cities, and its figure was <span class="hv">almost the same</span> in 1990, at 78.1%. <span class="ht">While</span> the British figure <span class="hg">was hardly changing</span>, those for South Korea and Brazil <span class="hg">were rising rapidly</span>. <span class="ht">By 1990,</span> the South Korean figure <span class="hg">had more than doubled</span>, from 27.7% to 74.0%, and the Brazilian figure <span class="hg">had grown from</span> 44.7% to 74.9%. <span class="ht">After that,</span> <span class="hv">growth in both countries slowed</span>, but by 2020 Brazil, at 86.9%, <span class="hg">had overtaken the United Kingdom</span> (82.9%), with South Korea close behind at 81.2%.</p>'
+  +'<p><span class="ht">The other three countries</span> were <span class="hv">still mainly rural</span> in 1990. China’s urban share <span class="hg">had risen relatively slowly</span>, from 19.7% to 26.2%, but over the next thirty years it <span class="hv">more than doubled</span>, reaching 63.5%. Nigeria’s <span class="hv">growth was steadier</span>: its figure, the lowest in 1960 at 14.2%, increased to 35.2% in 1990 and 59.8% in 2020. Vietnam also urbanised faster after 1990, but at 35.6% in 2020 it was <span class="hv">the only country in which less than half</span> of the population lived in urban areas.</p>',
+ wc:'242 words'
+},
+{
+ id:'wt2', title:'Writing Task 2',
+ prompt:'In many cities, a growing number of people live in tall apartment buildings rather than in houses.',
+ instr:'What are the advantages and disadvantages of living in high-rise buildings? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.',
+ steps:['“What are the advantages and disadvantages?” has two jobs: explain the main advantages and explain the main disadvantages. You do not have to say which side is stronger, but a short, clear view in the conclusion does no harm',
+        'Give the advantages and the disadvantages a body paragraph each; develop every point with a reason or a result (because…, so…) and add a specific example',
+        'Personal examples are allowed (“from your own knowledge or experience”): tell them in past tenses — used to and would for past habits (we used to play…, our parents would call us in), the past perfect for the earlier of two past events (they had lived there for forty years before they moved), the past continuous for a background situation (while they were getting used to the flat…)',
+        'Do not invent statistics: “a single tower can contain hundreds of homes” is a safe general point; “70% of residents are lonely” is a made-up number'],
+ outline:[
+  {p:'Introduction', s:[
+   {fn:'Paraphrase the prompt', k:['tall apartment buildings rather than in houses']},
+   {fn:'Outline both sides', k:['some clear advantages','it also has drawbacks']}
+  ]},
+  {p:'Body 1 · advantages', s:[
+   {fn:'Land and location', k:['makes good use of limited land','spend less time commuting']},
+   {fn:'Facilities', k:['a gym, a swimming pool or a security guard']},
+   {fn:'Views and noise', k:['better views and less street noise']}
+  ]},
+  {p:'Body 2 · disadvantages', s:[
+   {fn:'Families with young children', k:['no garden to play in','used to play','would call us in']},
+   {fn:'Older people', k:['had lived in a house with a garden','were getting used to the flat']},
+   {fn:'Dependence on lifts', k:['depend on lifts']}
+  ]},
+  {p:'Conclusion', s:[
+   {fn:'Summary and a short view', k:['in conclusion','depends largely on who lives there']}
+  ]}
+ ],
+ model:'<p>In many cities, more and more people now live in <span class="hv">tall apartment buildings rather than in houses</span>. This way of life has <span class="hv">some clear advantages</span>, particularly for people who work in city centres, but <span class="hv">it also has drawbacks</span>, especially for families with young children and for older people.</p>'
+  +'<p><span class="ht">The main advantage of high-rise living is that it</span> <span class="hv">makes good use of limited land</span>. Because a single tower can contain hundreds of homes, more people can live close to their jobs, schools and shops, so they <span class="hv">spend less time commuting</span>. <span class="ht">In addition,</span> many modern apartment buildings offer facilities that few people could afford in a house of their own, such as <span class="hv">a gym, a swimming pool or a security guard</span> at the entrance. Residents of the upper floors also often enjoy <span class="hv">better views and less street noise</span> than people living at street level.</p>'
+  +'<p><span class="ht">On the other hand, high-rise living has several drawbacks.</span> <span class="ht">Firstly,</span> it can be difficult for families with young children, who have <span class="hv">no garden to play in</span>. In the house where I grew up, my brother and I <span class="hg">used to play</span> in the garden every evening, and our parents <span class="hg">would call us in</span> when it got dark; children in a tall building usually need an adult to take them down to a playground. <span class="ht">Secondly,</span> older people may find it hard to adjust. My grandparents, for example, <span class="hg">had lived in a house with a garden</span> for more than forty years before they <span class="hg">moved</span> into a flat on the twelfth floor, and while they <span class="hg">were getting used to the flat</span>, they <span class="hv">felt cut off</span> from the life of the street. <span class="ht">Finally,</span> residents <span class="hv">depend on lifts</span>, so when a lift breaks down, people on the upper floors can find it very difficult to leave the building.</p>'
+  +'<p><span class="ht">In conclusion,</span> tall buildings allow cities to house large numbers of people close to where they work, and they often offer excellent facilities, but they are less suitable for young families and for many older residents. In my view, whether the advantages outweigh the disadvantages <span class="hg">depends</span> largely on who lives there and on how well the building is designed and managed.</p>',
+ wc:'355 words'
+}
+],
+
+templates:[
+ {h:'Task 1 · Table · introduction and overview', rows:[
+   ['Introduction','The table shows the percentage of people living in ____ in ____ countries in ____, ____ and ____.'],
+   ['Overview: the main trend','Overall, the urban share rose substantially in five of the six countries, while the figure for ____ changed relatively little.'],
+   ['Overview: biggest change and highest value','____ saw the largest increase, and by ____ ____ had the highest proportion of ____.'],
+   ['A percentage, not a number of people','78.6% means 78.6 per cent of the population, not 78.6 million people: write the urban share, the percentage of people living in urban areas, the British figure.'],
+   ['No numbers in the overview','The overview names the main trend, the exception and the biggest change or highest value; the figures go in the body paragraphs.']]},
+ {h:'Task 1 · Table · past tenses for changes over time', rows:[
+   ['Past simple: the figure in one year','In 1960, ____ was by far the most urbanised country in the table, with ____% of its population living in towns and cities.'],
+   ['Past continuous: two changes at the same time','While the ____ figure was hardly changing, those for ____ and ____ were rising rapidly.'],
+   ['Past perfect with by','By 1990, the ____ figure had more than doubled, from ____% to ____%. · By 2020, ____ had overtaken ____.'],
+   ['Size of a change','more than doubled · almost tripled · rose relatively slowly · grew steadily · changed relatively little'],
+   ['The exception','At ____% in 2020, ____ was the only country in which less than half of the population lived in urban areas.']]},
+ {h:'Task 2 · Advantages and disadvantages', rows:[
+   ['Introduction','In many ____, more and more people ____. This has some clear advantages, particularly ____, but it also has drawbacks, especially ____.'],
+   ['Advantages','The main advantage of ____ is that ____. Because ____, ____. In addition, ____.'],
+   ['Disadvantages','On the other hand, ____ has several drawbacks. Firstly, ____. Secondly, ____. Finally, ____.'],
+   ['A personal example in past tenses','In the house where I grew up, we used to ____, and our parents would ____. · My grandparents had lived ____ for ____ years before they moved ____.'],
+   ['Conclusion','In conclusion, ____, but ____. In my view, whether the advantages outweigh the disadvantages depends largely on ____.']]},
+ {h:'Past simple vs past continuous · used to and would · past perfect', rows:[
+   ['Past simple: finished actions and past states','Most of the shops closed in the 1980s. · In 1960, the figure was 78.6%.'],
+   ['Past continuous: a background situation or an action in progress','I was living with my sister until last month. · Someone stole my bike while I was visiting a friend.'],
+   ['Both together','While we were looking at old maps (longer background action), we noticed (shorter action) that Station Road had changed.'],
+   ['used to: past habits and past states','I used to pay £600 a month. · There used to be a stream here. · Station Road used to be the main shopping street.'],
+   ['would: repeated past actions only, not states','People would drive to the supermarket every week. · NOT: There would be a stream here (a state → used to).'],
+   ['Past perfect: the earlier of two past events, or with by','By the time the station closed, most of the shops had already gone. · By 2020, Brazil had overtaken the United Kingdom.']]}
+]
+};
+</script>
+<script>
+const REVIEW = { items:[
+/* ---------- VOCABULARY 1–25 · from this session's pre-teach lists ---------- */
+{g:'V', q:'The station is only five minutes away, so it’s within walking ______ of the flat.', o:['distance','distant','difference','direction'], a:0, w:'“Within walking distance (of)” = đủ gần để đi bộ tới; “distant” là tính từ (xa xôi).'},
+{g:'V', q:'The rent doesn’t include ______ for electricity, water and the internet.', o:['bills','bells','bulls','balls'], a:0, w:'“Bills” = các hóa đơn (điện, nước, internet…).'},
+{g:'V', q:'Most landlords ask for a ______ before you move in, and return it when you leave if nothing is damaged.', o:['deposit','dessert','desert','despite'], a:0, w:'“Deposit” = tiền đặt cọc, được trả lại khi trả nhà nếu không có hư hỏng.'},
+{g:'V', q:'The flat is ______, so you don’t need to buy a bed or a sofa.', o:['furnished','furniture','furious','famous'], a:0, w:'“Furnished” (tính từ) = có sẵn đồ đạc; “furniture” là danh từ (đồ đạc).'},
+{g:'V', q:'In the 1990s, the council decided to ______ the old riverside district and give its empty buildings new uses.', o:['regenerate','regret','regulate','register'], a:0, w:'“Regenerate” = cải tạo, làm hồi sinh một khu vực xuống cấp; “regulate” = điều tiết, quản lý bằng quy định.'},
+{g:'V', q:'The old church has been ______ into a library.', o:['converted','conversed','convinced','conveyed'], a:0, w:'“Convert (into)” = chuyển đổi công năng thành; “convinced” = bị thuyết phục.'},
+{g:'V', q:'The night market has more than a hundred ______ selling food and clothes.', o:['stalls','stales','stools','stairs'], a:0, w:'“Stall” = quầy hàng, sạp hàng; “stool” = ghế đẩu.'},
+{g:'V', q:'You can’t trust that website: the information on it isn’t ______.', o:['reliable','relevant','reluctant','religious'], a:0, w:'“Reliable” = đáng tin cậy; “relevant” = liên quan; “reluctant” = miễn cưỡng.'},
+{g:'V', q:'The museum is closed for ______ and will reopen next spring.', o:['renovation','reservation','revolution','resignation'], a:0, w:'“Renovation” = việc sửa sang, cải tạo tòa nhà; “reservation” = việc đặt chỗ trước.'},
+{g:'V', q:'A map for each decade lets the audience see the changes at a ______.', o:['glance','glass','glove','globe'], a:0, w:'“At a glance” = chỉ cần liếc qua là thấy.'},
+{g:'V', q:'Buses, trams and underground trains are all forms of mass ______.', o:['transit','transition','transmit','translate'], a:0, w:'“Mass transit” = giao thông công cộng chở được nhiều người cùng lúc; “transition” = sự chuyển tiếp.'},
+{g:'V', q:'The new law is strictly ______: drivers who break it are fined immediately.', o:['enforced','endorsed','enclosed','endured'], a:0, w:'“Enforce” = thực thi luật, lệnh cấm; “endorse” = tán thành, ủng hộ.'},
+{g:'V', q:'We had no furniture yet, so we used two boxes and an old door as a ______ table.', o:['makeshift','make-up','makeover','maker'], a:0, w:'“Makeshift” = tạm bợ, dựng tạm từ những thứ có sẵn.'},
+{g:'V', q:'An ______ railway runs above the street on tall concrete pillars.', o:['elevated','elevator','elevation','elevate'], a:0, w:'“Elevated” (tính từ) = trên cao; “elevator” là danh từ (thang máy, Anh-Mỹ).'},
+{g:'V', q:'Since the river was cleaned up, ______ such as fish, birds and insects has returned.', o:['wildlife','wildness','wilderness','wildfire'], a:0, w:'“Wildlife” = động vật hoang dã (danh từ không đếm được → has); “wilderness” = vùng hoang dã.'},
+{g:'V', q:'Strict ______ rules mean that only houses can be built in this area, not shops or offices.', o:['zoning','zooming','zipping','zeroing'], a:0, w:'“Zoning” = quy hoạch phân vùng: quy định khu nào được xây loại công trình gì.'},
+{g:'V', q:'Years of ______ left the school without enough teachers or books.', o:['underfunding','understanding','undertaking','underlining'], a:0, w:'“Underfunding” = tình trạng được cấp không đủ kinh phí.'},
+{g:'V', q:'If nobody repairs the roof, the building will ______ quickly.', o:['deteriorate','determine','decorate','dedicate'], a:0, w:'“Deteriorate” = xuống cấp; “determine” = xác định, quyết định.'},
+{g:'V', q:'At night the business district is ______: there is nobody on the streets.', o:['deserted','deserved','desired','dessert'], a:0, w:'“Deserted” = vắng tanh, không một bóng người; “deserved” = xứng đáng.'},
+{g:'V', q:'The main shopping street has been ______, so cars can no longer drive along it.', o:['pedestrianised','pedestrians','penalised','personalised'], a:0, w:'“Pedestrianised” = (phố) chỉ dành cho người đi bộ, cấm xe.'},
+{g:'V', q:'In my first month at university, I felt ______ and phoned my parents every day.', o:['homesick','homeland','homemade','homework'], a:0, w:'“Homesick” = nhớ nhà; “homemade” = tự làm ở nhà.'},
+{g:'V', q:'The old buildings give the street its ______.', o:['character','charity','charter','chapter'], a:0, w:'“Character” (của một nơi) = nét riêng, đặc trưng; “charity” = hội từ thiện.'},
+{g:'V', q:'The ______ of living in the capital is much higher than in the countryside.', o:['cost','coast','cast','cause'], a:0, w:'“The cost of living” = chi phí sinh hoạt.'},
+{g:'V', q:'By 2020, Brazil had the highest ______ of urban dwellers in the table.', o:['proportion','proposition','promotion','protection'], a:0, w:'“Proportion” = tỉ lệ, phần trong tổng số; “proposition” = đề xuất.'},
+{g:'V', q:'In my view, the advantages of living in a tall building ______ the disadvantages.', o:['outweigh','outwit','outlaw','outline'], a:0, w:'“Outweigh” = lớn hơn, nặng hơn (về tầm quan trọng); “outline” = phác thảo.'},
+
+/* ---------- GRAMMAR 26–50 · past simple vs past continuous · used to and would · past perfect ---------- */
+{g:'G', q:'When I was a child, there ______ rice fields behind our street.', o:['used to be','would be','were being','are used to be'], a:0, w:'Trạng thái trong quá khứ nay không còn → used to be. Would chỉ dùng cho hành động lặp lại, không dùng cho trạng thái (cánh đồng tồn tại ở đó là một trạng thái).'},
+{g:'G', q:'When we were children, my friends and I ______ fly kites in the fields after school.', o:['would','were','had','are used to'], a:0, w:'Hành động lặp lại trong quá khứ, bối cảnh quá khứ đã rõ (When we were children) → would + động từ nguyên mẫu.'},
+{g:'G', q:'I ______ to the bus stop when a motorbike almost hit me.', o:['was walking','am walking','have walked','would walk'], a:0, w:'Hành động đang diễn ra (was walking) thì một hành động ngắn xen vào (hit, quá khứ đơn).'},
+{g:'G', q:'While I ______ in the city centre, I found it hard to sleep.', o:['was living','am living','have lived','would live'], a:0, w:'While + quá khứ tiếp diễn cho một giai đoạn tạm thời làm nền trong quá khứ; mệnh đề chính ở quá khứ (found).'},
+{g:'G', q:'At first I felt homesick, because I ______ away from my family before.', o:['had never lived','have never lived','never live','was never living'], a:0, w:'Trải nghiệm tính đến một thời điểm trong quá khứ (lúc mới chuyển đi) → quá khứ hoàn thành: had never lived.'},
+{g:'G', q:'By the time I finished my exams, I ______ friends with the café owner.', o:['had become','have become','become','am becoming'], a:0, w:'By the time + quá khứ đơn; việc xảy ra trước mốc đó dùng quá khứ hoàn thành: had become.'},
+{g:'G', q:'When we moved into our building, the council ______ a new park two minutes away.', o:['had just opened','has just opened','just opens','is just opening'], a:0, w:'Công viên mở trước khi chúng tôi chuyển đến (moved) → quá khứ hoàn thành: had just opened.'},
+{g:'G', q:'Did you ______ walk to school when you were younger?', o:['use to','used to','using to','uses to'], a:0, w:'Sau did (câu hỏi và câu phủ định) dùng use to: Did you use to…? / I didn’t use to…'},
+{g:'G', q:'When I was younger, I ______ hate vegetables, but now I love them.', o:['used to','would','was','am used to'], a:0, w:'Hate là động từ chỉ trạng thái → dùng used to; would không dùng cho trạng thái.'},
+{g:'G', q:'People in my grandparents’ generation ______ spend their whole lives in the same village.', o:['used to','were used to','are used to','use to'], a:0, w:'Used to + động từ nguyên mẫu = thói quen/trạng thái trong quá khứ. Be used to + V-ing có nghĩa khác (quen với việc gì).'},
+{g:'G', q:'I’ve only been here for a month, so I’m not ______ living in such a big city yet.', o:['used to','use to','using to','usual to'], a:0, w:'Be used to + V-ing = quen với việc gì: I’m not used to living… (khác với used to + động từ nguyên mẫu cho thói quen trong quá khứ).'},
+{g:'G', q:'Someone stole my bike while I ______ a friend in the city centre.', o:['was visiting','am visiting','have visited','would visit'], a:0, w:'While + quá khứ tiếp diễn cho hành động đang diễn ra khi việc khác xảy ra (stole).'},
+{g:'G', q:'When Daniel was a student, he ______ pay £600 a month for a room.', o:['used to','would to','was used to','uses to'], a:0, w:'Used to + động từ nguyên mẫu (used to pay). Would không đi với to; was used to phải đi với V-ing.'},
+{g:'G', q:'The station didn’t close until 1990, and by then most of the shops ______.', o:['had already gone','have already gone','already go','are already going'], a:0, w:'By then (= đến năm 1990, một mốc trong quá khứ) → việc xảy ra trước mốc đó dùng quá khứ hoàn thành: had already gone.'},
+{g:'G', q:'A big supermarket ______ on the edge of town in 1979.', o:['opened','has opened','opens','is opening'], a:0, w:'Thời điểm xác định trong quá khứ (in 1979) → quá khứ đơn: opened. Không dùng hiện tại hoàn thành với mốc thời gian quá khứ.'},
+{g:'G', q:'We ______ in a small house before we moved to this flat.', o:['lived','have lived','live','are living'], a:0, w:'Trạng thái trong quá khứ đã kết thúc (trước khi chuyển nhà) → quá khứ đơn: lived.'},
+{g:'G', q:'While my grandmother ______ vegetables, I would wander off to look at the goldfish.', o:['was buying','is buying','has bought','buys'], a:0, w:'While + quá khứ tiếp diễn làm nền cho hành động khác trong quá khứ.'},
+{g:'G', q:'By the 1970s, the ships ______ coming, because they had become too big for the river.', o:['had stopped','have stopped','stop','are stopping'], a:0, w:'By the 1970s (mốc trong quá khứ) → quá khứ hoàn thành: had stopped.'},
+{g:'G', q:'There ______ a supermarket here when I was a child.', o:['didn’t use to be','wouldn’t be','wasn’t being','isn’t used to be'], a:0, w:'Trạng thái trong quá khứ ở dạng phủ định → didn’t use to be. Would không dùng cho trạng thái; there + be không dùng thì tiếp diễn ở đây.'},
+{g:'G', q:'How long ______ there before they moved to the city?', o:['had they lived','have they lived','do they live','are they living'], a:0, w:'Khoảng thời gian kéo dài đến trước một việc trong quá khứ (moved) → câu hỏi ở quá khứ hoàn thành: had they lived.'},
+{g:'G', q:'The phone rang while we ______ dinner.', o:['were having','are having','have had','would have'], a:0, w:'Hành động đang diễn ra (were having dinner) bị một hành động ngắn xen vào (rang).'},
+{g:'G', q:'What ______ when the fire alarm went off?', o:['were you doing','are you doing','have you done','do you do'], a:0, w:'Hỏi về việc đang diễn ra vào một thời điểm trong quá khứ → quá khứ tiếp diễn: were you doing.'},
+{g:'G', q:'Last week someone ______ my bike from outside the library.', o:['stole','stealed','stolen','stoled'], a:0, w:'Steal là động từ bất quy tắc: steal – stole – stolen. Stolen là quá khứ phân từ, phải đi với have/be.'},
+{g:'G', q:'By 2020, Brazil ______ the United Kingdom.', o:['had overtaken','has overtaken','overtakes','is overtaking'], a:0, w:'By + mốc thời gian trong quá khứ (By 2020) → quá khứ hoàn thành: had overtaken.'},
+{g:'G', q:'Between 1960 and 1990, the South Korean figure ______ from 27.7% to 74.0%.', o:['rose','raised','had raised','has risen'], a:0, w:'Rise (rose – risen) là nội động từ: con số tự tăng. Raise là ngoại động từ, cần tân ngữ (raise prices). Giai đoạn đã kết thúc → quá khứ đơn.'}
+]};
+/* ---------- band 6+ criteria (official IELTS band descriptors, updated May 2023) ---------- */
+const CRIT_SRC = 'Trích nguyên văn từ IELTS Writing / Speaking Band Descriptors (bản cập nhật 05/2023, ielts.org). Phần tiếng Việt là giải thích của giáo viên, không phải bản dịch chính thức.';
+const CRIT = {
+ wt1:[
+  {c:'Task Achievement', b6:'Key features which are selected are covered and adequately highlighted. A relevant overview is attempted. Information is appropriately selected and supported using figures/data.',
+   b7:'It presents a clear overview, the data are appropriately categorised, and main trends or differences are identified.',
+   vi:'Phải có đoạn overview (không số liệu) nêu đặc điểm chính. Với bảng số liệu, đừng chép lại từng ô: overview nói xu hướng chung (phần lớn tăng hay giảm), ngoại lệ đáng chú ý (ở đây là Anh, gần như không đổi) và nước tăng nhiều nhất hoặc cao nhất; thân bài gom các nước có cùng xu hướng và chỉ chọn số liệu tiêu biểu (điểm đầu, điểm cuối, chỗ vượt nhau). Bảng này cho tỉ lệ phần trăm dân số, không phải số người: viết the urban share / the figure, đừng viết “78.6 million people”. Overview sai sự thật hoặc so sánh sai (vd. viết “tripled” khi thực ra chỉ tăng hơn gấp đôi) đều làm mất điểm.',
+   m:'Overview gồm hai câu và không có số liệu: (1) tỉ lệ dân số sống ở đô thị tăng mạnh ở năm trong sáu nước, còn Anh thay đổi tương đối ít; (2) Hàn Quốc tăng nhiều nhất và đến năm 2020 Brazil có tỉ lệ cao nhất. Thân bài 1 gom ba nước đã đô thị hóa phần lớn vào năm 1990: Anh cao nhất bảng năm 1960 (78,6%) và gần như không đổi năm 1990 (78,1%); trong cùng giai đoạn Hàn Quốc tăng từ 27,7% lên 74,0% và Brazil từ 44,7% lên 74,9%; sau năm 1990 hai nước này tăng chậm lại, nhưng đến năm 2020 Brazil (86,9%) đã vượt Anh (82,9%), còn Hàn Quốc theo sát ở mức 81,2%. Thân bài 2 gom ba nước năm 1990 vẫn chủ yếu là nông thôn: Trung Quốc tăng chậm từ 19,7% lên 26,2% rồi tăng hơn gấp đôi, lên 63,5%; Nigeria, thấp nhất năm 1960 (14,2%), tăng đều lên 35,2% rồi 59,8%; Việt Nam từ 15,3% lên 19,2% rồi 35,6%, là nước duy nhất có dưới một nửa dân số sống ở đô thị năm 2020. Số liệu lấy từ World Urbanization Prospects 2025 của Vụ Kinh tế và Xã hội Liên Hợp Quốc (UN DESA) qua Our World in Data, làm tròn đến một chữ số thập phân. Mỗi nước dùng định nghĩa “khu vực đô thị” riêng, nên so sánh giữa các nước chỉ mang tính tương đối (ghi chú dưới bảng đã nói rõ). Bài mẫu không đoán nguyên nhân (công nghiệp hóa, việc làm…) vì bảng không cho thông tin đó.'},
+  {c:'Coherence & Cohesion', b6:'Information and ideas are generally arranged coherently and there is a clear overall progression. Cohesive devices are used to some good effect but cohesion within and/or between sentences may be faulty or mechanical due to misuse, overuse or omission.',
+   b7:'Information and ideas are logically organised and there is a clear progression throughout the response. A few lapses may occur. A range of cohesive devices including reference and substitution is used flexibly but with some inaccuracies or some over/under use.',
+   vi:'Chia đoạn rõ ràng, từ nối đúng chỗ, không nhồi. Band 7 cần thêm phép quy chiếu/thay thế (those for South Korea and Brazil, both countries, its figure…) thay vì lặp lại danh từ.',
+   m:'4 đoạn: mở bài · overview · thân bài 1 (Anh, Hàn Quốc và Brazil) · thân bài 2 (Trung Quốc, Nigeria và Việt Nam). Từ nối: Overall (overview), while (đối lập trong một câu, và nối hai xu hướng diễn ra cùng lúc), By 1990 và After that (chuyển giai đoạn), but (đối lập), with (thêm số liệu vào cuối câu: with South Korea close behind at 81.2%). Quy chiếu và thay thế: “the British figure”, “those for South Korea and Brazil” (those = the figures), “the South Korean figure”, “the Brazilian figure”, “both countries”, “The other three countries”, “its figure” (= của Nigeria), “it” (= Việt Nam) thay vì lặp lại “the percentage of the population living in urban areas in…”.'},
+  {c:'Lexical Resource', b6:'The resource is generally adequate and appropriate for the task. The meaning is generally clear in spite of a rather restricted range or a lack of precision in word choice.',
+   b7:'The resource is sufficient to allow some flexibility and precision. There is some ability to use less common and/or idiomatic items. An awareness of style and collocation is evident, though inappropriacies occur.',
+   vi:'Từ vựng đủ để so sánh và mô tả thay đổi, nghĩa rõ. Muốn lên 7 cần chọn đúng mức độ (rising rapidly ≠ rising relatively slowly ≠ changing relatively little; more than doubled ≠ tripled), dùng cụm so sánh chính xác (by far the most urbanised country, the highest proportion of urban dwellers, close behind at 81.2%, the only country in which less than half…) và đổi cách gọi thay vì lặp “the percentage of the population living in urban areas…” trong mọi câu.',
+   m:'Từ vựng mô tả và so sánh chính xác (tô vàng): living in urban areas, urban share, rose substantially in five of the six countries, changed relatively little, saw the largest increase, the highest proportion of urban dwellers, by far the most urbanised country, almost the same, growth in both countries slowed, still mainly rural, more than doubled, growth was steadier, the only country in which less than half. Đổi cách gọi để tránh lặp: the percentage of people living in urban areas → the urban share → the British / South Korean / Brazilian figure → those for….'},
+  {c:'Grammatical Range & Accuracy', b6:'A mix of simple and complex sentence forms is used but flexibility is limited. Examples of more complex structures are not marked by the same level of accuracy as in simple structures.',
+   b7:'A variety of complex structures is used with some flexibility and accuracy. Grammar and punctuation are generally well controlled, and error-free sentences are frequent.',
+   vi:'Phải có cả câu đơn và câu phức. Band 6 vẫn có lỗi ở câu phức; band 7 phần lớn câu không lỗi. Bài này luyện các thì quá khứ để mô tả số liệu theo thời gian: quá khứ đơn cho số liệu của một năm (In 1960, the United Kingdom was…), quá khứ tiếp diễn cho hai thay đổi diễn ra song song (While the British figure was hardly changing, those for South Korea and Brazil were rising rapidly) và quá khứ hoàn thành với By + mốc thời gian (By 1990, the South Korean figure had more than doubled; by 2020 Brazil… had overtaken the United Kingdom); hiện tại đơn chỉ dùng cho câu nói bảng làm gì (The table shows…).',
+   m:'Quá khứ đơn, quá khứ tiếp diễn và quá khứ hoàn thành (tô xanh): quá khứ đơn cho số liệu của một năm (In 1960, the United Kingdom was…); quá khứ tiếp diễn cho hai thay đổi diễn ra cùng lúc (While the British figure was hardly changing, those for South Korea and Brazil were rising rapidly); quá khứ hoàn thành với By + mốc thời gian (By 1990, the South Korean figure had more than doubled; the Brazilian figure had grown from…; by 2020 Brazil… had overtaken the United Kingdom) và để nhìn lại cả giai đoạn trước một mốc (China’s urban share had risen relatively slowly, tức là tính đến năm 1990). Hiện tại đơn chỉ dùng cho câu nói bảng làm gì (The table shows). Câu phức: while nối hai xu hướng đối lập, mệnh đề quan hệ (the only country in which less than half of the population lived in urban areas), cụm with và cụm V-ing bổ sung số liệu (with 78.6% of its population living in towns and cities; reaching 63.5%).'}
+ ],
+ wt2:[
+  {c:'Task Response', b6:'The main parts of the prompt are addressed (though some may be more fully covered than others). A position is presented that is directly relevant to the prompt, although the conclusions drawn may be unclear, unjustified or repetitive. Main ideas are relevant, but some may be insufficiently developed or may lack clarity.',
+   b7:'The main parts of the prompt are appropriately addressed. A clear and developed position is presented. Main ideas are extended and supported but there may be a tendency to over-generalise or there may be a lack of focus and precision in supporting ideas/material.',
+   vi:'Đề “What are the advantages and disadvantages…?” có hai việc: trình bày ưu điểm và trình bày nhược điểm, mỗi bên đều được giải thích + ví dụ cụ thể. Chỉ nói một bên, hoặc liệt kê nhiều ý mà không giải thích, thì phần chính của đề bị trả lời chưa đầy đủ. Đề không hỏi bên nào lớn hơn, nên không bắt buộc phải nói bên nào thắng, nhưng bài vẫn cần một cách nhìn rõ ràng và nhất quán từ mở bài đến kết bài. Đề cho phép dùng ví dụ từ kiến thức hoặc trải nghiệm của bạn, nên được kể chuyện cá nhân, nhưng không bịa số liệu.',
+   m:'Mở bài diễn đạt lại đề và báo trước cả hai phía: có ưu điểm rõ ràng, nhất là với người làm việc ở trung tâm, nhưng cũng có nhược điểm, nhất là với gia đình có con nhỏ và người lớn tuổi. Thân bài 1 trình bày ưu điểm: tận dụng quỹ đất hạn chế, nên nhiều người được sống gần chỗ làm, trường học, cửa hàng và đỡ mất thời gian đi lại; nhiều tòa nhà có tiện ích mà ít ai tự có được ở nhà riêng (phòng gym, hồ bơi, bảo vệ); tầng cao thường có tầm nhìn đẹp và ít tiếng ồn từ đường phố. Thân bài 2 trình bày nhược điểm, kèm ví dụ cá nhân kể bằng các thì quá khứ: trẻ nhỏ không có vườn để chơi (ở ngôi nhà nơi người viết lớn lên, người viết và anh/em trai used to play trong vườn mỗi tối); người lớn tuổi khó thích nghi (ông bà had lived trong một ngôi nhà có vườn hơn bốn mươi năm rồi mới chuyển lên căn hộ tầng mười hai); và cư dân phụ thuộc vào thang máy. Kết bài tóm tắt hai phía và nêu một nhận định ngắn: ưu điểm có lớn hơn nhược điểm hay không phụ thuộc phần lớn vào ai sống ở đó và tòa nhà được thiết kế, quản lý tốt đến đâu. Bài không dùng số liệu: dạng đề này chấm lập luận, không cần thống kê, và không nên bịa số.'},
+  {c:'Coherence & Cohesion', b6:'Information and ideas are generally arranged coherently and there is a clear overall progression. Cohesive devices are used to some good effect but cohesion within and/or between sentences may be faulty or mechanical due to misuse, overuse or omission. Paragraphing may not always be logical and/or the central topic may not always be clear.',
+   b7:'Information and ideas are logically organised and there is a clear progression throughout the response. A range of cohesive devices including reference and substitution is used flexibly but with some inaccuracies or some over/under use. Paragraphing is generally used effectively to support overall coherence, and the sequencing of ideas within a paragraph is generally logical.',
+   vi:'Mỗi đoạn một ý trung tâm, câu chủ đề ở đầu đoạn; từ nối dùng tự nhiên, không máy móc.',
+   m:'4 đoạn: mở bài · ưu điểm · nhược điểm · kết bài. Câu mở mỗi đoạn thân báo trước nội dung (tô xanh dương): “The main advantage of high-rise living is that it…” và “On the other hand, high-rise living has several drawbacks.”; kết bài mở bằng “In conclusion,…”. Từ nối: In addition (thêm ý), Firstly, Secondly, Finally (liệt kê nhược điểm), for example (ví dụ), Because… và so (nguyên nhân – kết quả), while (hai việc cùng lúc), but (đối lập). Quy chiếu: this way of life (= sống trong căn hộ cao tầng), it (= high-rise living), who (thay cho families with young children), they (= tall buildings, ở kết bài).'},
+  {c:'Lexical Resource', b6:'The resource is generally adequate and appropriate for the task. The meaning is generally clear in spite of a rather restricted range or a lack of precision in word choice.',
+   b7:'The resource is sufficient to allow some flexibility and precision. There is some ability to use less common and/or idiomatic items. An awareness of style and collocation is evident, though inappropriacies occur.',
+   vi:'Dùng từ đúng chủ đề, đúng văn phong học thuật.',
+   m:'tall apartment buildings rather than in houses, some clear advantages, it also has drawbacks, makes good use of limited land, spend less time commuting, a gym, a swimming pool or a security guard, better views and less street noise, no garden to play in, felt cut off, depend on lifts (tô vàng); thêm: high-rise living, facilities that few people could afford in a house of their own, residents of the upper floors, find it hard to adjust, when a lift breaks down, house large numbers of people, whether the advantages outweigh the disadvantages.'},
+  {c:'Grammatical Range & Accuracy', b6:'A mix of simple and complex sentence forms is used but flexibility is limited. Examples of more complex structures are not marked by the same level of accuracy as in simple structures.',
+   b7:'A variety of complex structures is used with some flexibility and accuracy. Grammar and punctuation are generally well controlled, and error-free sentences are frequent.',
+   vi:'Kết hợp câu đơn với câu phức; ưu tiên câu phức mà bạn viết đúng được.',
+   m:'Các thì quá khứ trong ví dụ cá nhân (tô xanh): used to và would cho thói quen trong quá khứ (my brother and I used to play in the garden every evening, and our parents would call us in when it got dark); quá khứ hoàn thành cho việc xảy ra trước một việc khác trong quá khứ (My grandparents, for example, had lived in a house with a garden for more than forty years before they moved…); quá khứ tiếp diễn làm nền (while they were getting used to the flat, they felt cut off…). Hiện tại đơn cho sự thật chung (a single tower can contain hundreds of homes; residents depend on lifts; whether the advantages outweigh the disadvantages depends largely on…). Câu phức: mệnh đề nguyên nhân với Because, mệnh đề quan hệ (families with young children, who have no garden to play in; facilities that few people could afford in a house of their own), mệnh đề thời gian với when, before và while.'}
+ ],
+ speaking:[
+  {c:'Fluency & Coherence', b6:'Able to keep going and demonstrates a willingness to produce long turns. Coherence may be lost at times as a result of hesitation, repetition and/or self-correction. Uses a range of spoken discourse markers, connectives and cohesive features though not always appropriately.',
+   b7:'Able to keep going and readily produce long turns without noticeable effort. Some hesitation, repetition and/or self-correction may occur, often mid-sentence and indicate problems with accessing appropriate language. However, these will not affect coherence. Flexible use of spoken discourse markers, connectives and cohesive features.',
+   vi:'Nói dài, không dừng ở một câu. Dùng từ nối khi nói (I’d say, That said, On top of that, So…).'},
+  {c:'Lexical Resource', b6:'Resource sufficient to discuss topics at length. Vocabulary use may be inappropriate but meaning is clear. Generally able to paraphrase successfully.',
+   b7:'Resource flexibly used to discuss a variety of topics. Some ability to use less common and idiomatic items and an awareness of style and collocation is evident though inappropriacies occur. Effective use of paraphrase as required.',
+   vi:'Đủ từ để nói lâu về chủ đề; không lặp lại từ trong câu hỏi mà diễn đạt lại.'},
+  {c:'Grammatical Range & Accuracy', b6:'Produces a mix of short and complex sentence forms and a variety of structures with limited flexibility. Though errors frequently occur in complex structures, these rarely impede communication.',
+   b7:'A range of structures flexibly used. Error-free sentences are frequent. Both simple and complex sentences are used effectively despite some errors. A few basic errors persist.',
+   vi:'Trộn câu ngắn với câu phức: câu điều kiện, mệnh đề quan hệ, bị động, so sánh.'},
+  {c:'Pronunciation', b6:'Uses a range of phonological features, but control is variable. Chunking is generally appropriate, but rhythm may be affected by a lack of stress-timing and/or a rapid speech rate. Some effective use of intonation and stress, but this is not sustained. Can generally be understood throughout without much effort.',
+   b7:'Displays all the positive features of band 6, and some, but not all, of the positive features of band 8.',
+   vi:'Ngắt cụm từ hợp lý, nhấn trọng âm từ khoá, người nghe hiểu mà không phải cố. Hãy đọc to câu mẫu theo từng cụm (chunk).'}
+ ]
+};
+const SPK_WHERE = {
+ sp1:'Part 1: trả lời 2–4 câu — ý chính, lý do, một chi tiết cụ thể. Đây là phần thể hiện “keep going” (Fluency) ngay từ đầu.',
+ sp2:'Part 2: nói đủ 2 phút theo các gợi ý trên thẻ, dùng used to cho việc nơi đó trước kia ra sao (it used to be a dark, noisy building), would cho hành động lặp lại trong quá khứ (My grandmother would take me there every Sunday morning), quá khứ tiếp diễn làm nền (while she was buying vegetables; while I was away at university), quá khứ hoàn thành cho việc xảy ra trước một mốc trong quá khứ (By the time I came home for the summer, they had already started building a new market) và hiện tại đơn cho nơi đó bây giờ (The new building is much cleaner and brighter), kết bằng cảm nhận của mình về những thay đổi đó — thể hiện “long turns” và nhiều cấu trúc ngữ pháp.',
+ sp3:'Part 3: 4 bước — quan điểm · giải thích + ví dụ cụ thể · phản biện · kết có điều kiện. Câu mẫu khoảng 70–90 từ: đủ dài để thể hiện “discuss topics at length” (band 6). Lưu ý: điểm Speaking là trung bình của cả 3 phần.'
+};
+function critTable(rows, withModel){
+  return `<div class="tablewrap"><table class="crit"><thead><tr><th style="width:150px">Tiêu chí</th><th>Band 6 · official</th><th>Band 7 · official</th><th style="width:26%">Nghĩa là gì${withModel?' · bài mẫu làm thế nào':''}</th></tr></thead>
+   <tbody>${rows.map(r=>`<tr><td><b>${esc(r.c)}</b></td><td class="q6">“${esc(r.b6)}”</td><td class="q7">“${esc(r.b7)}”</td>
+   <td>${esc(r.vi)}${withModel&&r.m?`<div class="cm"><b>Trong bài mẫu:</b> ${esc(r.m)}</div>`:''}</td></tr>`).join('')}</tbody></table></div>
+   <p class="ex">${CRIT_SRC} Một bài chỉ được chấm band 6 khi đáp ứng <b>đầy đủ</b> các đặc điểm tích cực của band 6 (“A script must fully fit the positive features of the descriptor at a particular level”).</p>`;
+}
+function critBox(key, title, withModel){
+  return `<details class="box critbox"><summary>🎯 ${title}</summary>${critTable(CRIT[key], withModel)}</details>`;
+}
+/* Listening & Academic Reading: ielts.org “IELTS scoring in detail” gives average raw marks out of 40:
+   band 6 ≈ 23/40, band 7 ≈ 30/40 (varies slightly by test version). Scaled to one part/passage. */
+function targetChip(n){
+  const b6=Math.round(n*23/40), b7=Math.round(n*30/40);
+  return `<span class="target" title="Quy đổi theo tỉ lệ từ bảng điểm chính thức của ielts.org: band 6 ≈ 23/40, band 7 ≈ 30/40 (thay đổi nhẹ theo từng đề).">🎯 Band 6 ≈ ${b6}/${n} · Band 7 ≈ ${b7}/${n}</span>`;
+}
+</script>
+<script>
+/* =========================== TABS =========================== */
+const TABS=[
+ {id:'listening',ic:'🎧',label:'Listening',sub:'4 parts · 40 questions'},
+ {id:'reading',  ic:'📖',label:'Reading',  sub:'3 passages · 40 questions'},
+ {id:'writing',  ic:'✍️',label:'Writing',  sub:'Task 1 + Task 2'},
+ {id:'speaking', ic:'🗣',label:'Speaking', sub:'Parts 1 · 2 · 3'},
+ {id:'review',   ic:'🧠',label:'Review',   sub:'50 questions'}
+];
+$('#tabbar').innerHTML = TABS.map((t,i)=>`<button class="tab" role="tab" data-t="${t.id}" aria-selected="${i===0}">
+  <span class="dot">${t.ic}</span><span>${t.label}<br><span style="font-size:12px;opacity:.75;font-weight:500">${t.sub}</span></span></button>`).join('');
+$('#tabbar').addEventListener('click',e=>{
+  const b=e.target.closest('.tab'); if(!b)return;
+  $$('.tab').forEach(x=>x.setAttribute('aria-selected', x===b));
+  TABS.forEach(t=>$('#pane-'+t.id).hidden = t.id!==b.dataset.t);
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+/* ==================== first-level sub-tab shell ==================== */
+function shell(paneId, title, lead, items){
+  const pane=$('#pane-'+paneId);
+  pane.innerHTML = `<div><h2>${title}</h2><p class="lead">${lead}</p></div>
+    <div class="subtabs" id="st-${paneId}">${items.map((s,i)=>`<button type="button" data-s="${i}" aria-pressed="${i===0}">${s.tab}</button>`).join('')}</div>
+    ${items.map((s,i)=>`<div class="stack" data-sp="${i}" ${i?'hidden':''}>${s.html}</div>`).join('')}`;
+  $('#st-'+paneId).addEventListener('click',e=>{
+    const b=e.target.closest('button'); if(!b)return;
+    $$('#st-'+paneId+' button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    $$('[data-sp]',pane).forEach(x=>x.hidden = x.dataset.sp!==b.dataset.s);
+    pane.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  return pane;
+}
+const bullets = a => `<div class="bl">${a.map(x=>`<div>${x}</div>`).join('')}</div>`;
+function framework(fw){
+  return `<div class="fw">${fw.map(r=>`<div class="fwr">
+    <div class="fwm"><b></b>${esc(r[0])}</div>
+    <div class="kw">${r[1].map(k=>`<span>${esc(k)}</span>`).join('')}</div></div>`).join('')}</div>`;
+}
+
+/* =========================== LISTENING =========================== */
+(function(){
+  const subs=[];
+  LISTENING.parts.forEach((p,pi)=>{
+    const {html:qs,n} = renderGroups(p.groups, p.id);
+    const from=p.groups[0].from, to=from+n-1;
+    subs.push({tab:`Part ${pi+1}`, html:`
+      <div class="box">
+        <h3>🎧 ${esc(p.title)}</h3>
+        <p class="lead">${esc(p.blurb)}</p>
+      </div>
+      <div class="audiobar">${audioSlot(p.id)}</div>
+      ${steps(p.id,[
+        {tab:'Vocabulary', html: preteach(PRE[p.id], p.id)},
+        {tab:`Listening test · Q${from}–${to}`, html:`
+          <div class="qpanel" id="pan-${p.id}">
+            <div class="exheader"><h4>Questions ${from}–${to}</h4>${targetChip(n)}<span class="score" data-score></span></div>
+            ${qs}
+            <div class="row"><button class="btn sun" data-submit type="button">✅ Submit &amp; show answers</button>
+              <button class="btn ghost" data-reset-test type="button">Reset</button></div>
+          </div>`},
+        {tab:'🔒 Transcript', html:`
+          <div id="src-${p.id}" class="passage flow">
+            <div data-locked class="locked"><div style="font-size:34px">🔒</div>
+              <b>Transcript locked</b><p>It opens as soon as you submit the ${n} questions in step 2.</p></div>
+            <div data-afterlock hidden>
+              <h3>Transcript · ${esc(p.title)}</h3>
+              <div class="tscript">${p.transcript.map(l=>`<p>${l.s?`<span class="spk">${esc(l.s)}:</span>`:''}${esc(l.t)}</p>`).join('')}</div>
+            </div>
+          </div>`}
+      ])}`});
+  });
+  const pane = shell('listening','🎧 Listening · 4 parts · 40 questions',
+    'Each part runs in three steps: learn the words, sit the test, then open the transcript. The audio player stays at the top of the part.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  LISTENING.parts.forEach(p=> wireTest($('#pan-'+p.id), '#src-'+p.id, `.steps[data-steps="${p.id}"] button[data-k="2"]`) );
+})();
+
+/* =========================== READING =========================== */
+(function(){
+  const subs=[];
+  READING.passages.forEach((p,pi)=>{
+    const {html:qs,n} = renderGroups(p.groups, p.id);
+    const from=p.groups[0].from, to=from+n-1;
+    subs.push({tab:`Passage ${pi+1}`, html:`
+      <div class="box"><h3>📖 ${esc(p.title)}</h3></div>
+      ${steps(p.id,[
+        {tab:'Vocabulary', html: preteach(PRE[p.id], p.id)},
+        {tab:`Reading test · Q${from}–${to}`, html:`
+          <div class="split">
+            <div class="passage" id="src-${p.id}">
+              <h3>${esc(p.title)}</h3>
+              <div class="ptxt">${p.paras.map(x=>`<p><span class="pl">${x.l}</span>${esc(x.t)}</p>`).join('')}</div>
+              <p class="srcnote"><b>Source</b> ${p.source}</p>
+            </div>
+            <div class="qpanel" id="pan-${p.id}">
+              <div class="exheader"><h4>Questions ${from}–${to}</h4>${targetChip(n)}<span class="score" data-score></span></div>
+              ${qs}
+              <div class="row"><button class="btn sun" data-submit type="button">✅ Submit &amp; show answers</button>
+                <button class="btn ghost" data-reset-test type="button">Reset</button></div>
+            </div>
+          </div>`}
+      ])}`});
+  });
+  const pane = shell('reading','📖 Reading · 3 passages · 40 questions',
+    'Two steps per passage: learn the words, then sit the test with the text beside the questions. Submitting shows the answers, the Vietnamese explanation and a 🔎 button that highlights the supporting line.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  READING.passages.forEach(p=> wireTest($('#pan-'+p.id), '#src-'+p.id) );
+})();
+
+/* =========================== WRITING =========================== */
+(function(){
+  const subs=[];
+  WRITING.tasks.forEach(t=>{
+    subs.push({tab:t.title, html:`
+      ${steps(t.id,[
+        {tab:'Vocabulary', html: preteach(PRE[t.id], t.id)},
+        {tab:'Question', html:`
+          <div class="box">
+            <h3>✍️ ${esc(t.title)}</h3>
+            <div class="prompt">${esc(t.prompt)}<b>${esc(t.instr)}</b></div>
+            ${t.chart?`<div class="chartbox">${t.chart}</div>`:''}
+            ${t.table?`${t.table.title?`<p class="tabletitle" style="text-align:center;font-family:var(--f-head);font-weight:700;margin:4px 0 6px">${esc(t.table.title)}</p>`:''}<div class="tablewrap"><table class="datatable"><thead><tr>${t.table.head.map((h,i)=>`<th${i?' style="text-align:center"':''}>${esc(h)}</th>`).join('')}</tr></thead>
+              <tbody>${t.table.rows.map(r=>`<tr>${r.map((c,i)=>`<td${i?' style="text-align:center;font-weight:600"':''}>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+              <p class="ex" style="text-align:center">${esc(t.table.note)}</p>`:''}
+            <h4>Four steps</h4>
+            ${bullets(t.steps.map(esc))}
+          </div>
+          ${critBox(t.id, 'Tiêu chí chấm band 6+ cho '+t.title+' (bấm để mở)', false)}`},
+        {tab:'Outline', html:`
+          <div class="box blurbox" data-blur>
+            <div class="cover">👁 Outline hidden<br><span style="font-weight:500;color:var(--muted)">Write your own outline first, then open this one</span></div>
+            <h3>Outline · sentence by sentence</h3>
+            <p class="lead">One row per sentence of the model: what that sentence has to do, and the keywords it is built from.</p>
+            <div class="tablewrap"><table><thead><tr><th style="width:150px">Paragraph</th><th style="width:230px">Sentence · its job</th><th style="width:130px">Your keywords</th><th>Keywords in the model</th></tr></thead>
+            <tbody>${t.outline.map(o=>o.s.map((sn,i)=>`<tr>
+              ${i===0?`<td rowspan="${o.s.length}" style="border-right:1px solid var(--line)"><b>${esc(o.p)}</b></td>`:''}
+              <td><span class="snum">${i+1}</span>${esc(sn.fn)}</td><td></td>
+              <td style="color:var(--ok)">${bullets(sn.k.map(k=>`<span style="font-weight:600">${esc(k)}</span>`))}</td></tr>`).join('')).join('')}</tbody></table></div>
+          </div>`},
+        {tab:'Model answer', html:`
+          <div class="box blurbox" data-blur>
+            <div class="cover">📄 Model answer hidden<br><span style="font-weight:500;color:var(--muted)">Open it only after you have finished writing</span></div>
+            <div class="exheader"><h3>Model answer · ${esc(t.wc)}</h3></div>
+            ${LEGEND}
+            <div class="mdl">${t.model}</div>
+          </div>
+          ${critBox(t.id, 'Vì sao bài mẫu đạt band 6+ · đối chiếu từng tiêu chí', true)}`}
+      ])}`});
+  });
+  subs.push({tab:'🧩 Sentence templates', html:`
+    <div class="box"><h3>Frames that work on any prompt</h3>
+      <p class="lead">Learn the frame, change the content in the gaps. Underlined words stay as they are.</p></div>
+    ${WRITING.templates.map(t=>`<div class="box"><h4>${esc(t.h)}</h4>
+      <div class="tablewrap"><table><tbody>${t.rows.map(r=>`<tr><td style="width:200px"><b>${esc(r[0])}</b></td><td class="ex" style="font-style:normal;color:var(--fg)">${r[1]}</td></tr>`).join('')}</tbody></table></div></div>`).join('')}`});
+
+  const pane = shell('writing','✍️ Writing · Task 1 + Task 2',
+    'Four steps per task: words, question, outline, model answer. The outline and the model stay blurred until you open them, and the model is colour-coded by vocabulary, grammar and sentence frame.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  $$('[data-blur]',pane).forEach(b=> $('.cover',b).onclick=()=>b.classList.add('open') );
+  wireLegend(pane);
+})();
+
+/* =========================== SPEAKING =========================== */
+(function(){
+  const qHead = (it,i)=>`<div class="box">
+      <h4>${i!=null?`${i}. `:''}${esc(it.q)}</h4>
+      <div><span class="sub">Framework · choose the words you want</span>${framework(it.fw)}</div>
+    </div>`;
+  const qModel = (it,i)=>`<div class="box">
+      ${i!=null?`<h4>${i}. ${esc(it.q)}</h4>`:''}
+      <div class="blurbox" data-blur><div class="cover">🗣 Say your own answer first, then open the model</div>
+        ${LEGEND}
+        <div class="mdl" style="margin-top:10px">${it.model}</div>
+        <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th style="width:44%">Word / phrase in the model</th><th>Vietnamese meaning</th></tr></thead>
+          <tbody>${it.vocab.map(v=>`<tr><td class="word">${esc(v[0])}</td><td><span class="vn">${esc(v[1])}</span></td></tr>`).join('')}</tbody></table></div>
+      </div></div>`;
+  const both = (it,i)=>`<div class="box">
+      <h4>${i!=null?`${i}. `:''}${esc(it.q)}</h4>
+      <div><span class="sub">Framework · choose the words you want</span>${framework(it.fw)}</div>
+      <div class="blurbox" data-blur><div class="cover">🗣 Say your own answer first, then open the model</div>
+        ${LEGEND}
+        <div class="mdl" style="margin-top:10px">${it.model}</div>
+        <div class="tablewrap" style="margin-top:10px"><table><thead><tr><th style="width:44%">Word / phrase in the model</th><th>Vietnamese meaning</th></tr></thead>
+          <tbody>${it.vocab.map(v=>`<tr><td class="word">${esc(v[0])}</td><td><span class="vn">${esc(v[1])}</span></td></tr>`).join('')}</tbody></table></div>
+      </div></div>`;
+
+  const subs=[];
+  SPEAKING.parts.forEach((p,pi)=>{
+    const how=`<div class="box"><h3>🗣 ${esc(p.title)}</h3>
+      <h4>How to answer</h4>${bullets(p.method.map(esc))}
+      ${SPK_WHERE[p.id]?`<p class="ex" style="margin-top:10px">🎯 ${esc(SPK_WHERE[p.id])}</p>`:''}</div>
+      ${critBox('speaking', 'Tiêu chí chấm Speaking band 6+ (bấm để mở)', false)}`;
+    let st=[{tab:'Vocabulary', html: preteach(PRE[p.id], p.id)}];
+    if(p.cue){
+      st.push({tab:'Cue card', html:`
+        <div class="box" style="background:var(--hero);border:none;color:#fff">
+          <div style="font-family:var(--f-head);font-size:21px;font-weight:700;line-height:1.3">${esc(p.cue.t)}</div>
+          <div style="color:#cfe6e6;font-size:15.5px;line-height:1.7;margin-top:8px">You should say:<br>${p.cue.b.map(x=>'· '+esc(x)).join('<br>')}</div>
+          <div style="color:var(--sun);font-weight:700;margin-top:8px">${esc(p.cue.end)}</div>
+          <div style="font-size:13px;color:#a8c9c9;margin-top:10px">${esc(p.cue.src)}</div></div>
+        ${qHead(p.items[0], null)}
+        <div class="box"><h4>Cue cards from the same group</h4><div class="chips">${p.alt.map(a=>`<span>${esc(a)}</span>`).join('')}</div></div>`});
+      st.push({tab:'Model answer', html: qModel(p.items[0], null)});
+    } else {
+      const half=Math.ceil(p.items.length/2);
+      const g1=p.items.slice(0,half), g2=p.items.slice(half);
+      st.push({tab:`Questions 1–${half}`, html: g1.map((it,i)=>both(it,i+1)).join('')});
+      st.push({tab:`Questions ${half+1}–${p.items.length}`, html:
+        g2.map((it,i)=>both(it,half+i+1)).join('') +
+        (p.extra?`<div class="box"><h4>Two questions to answer on your own</h4><div class="chips">${p.extra.map(a=>`<span>${esc(a)}</span>`).join('')}</div></div>`:'')});
+    }
+    subs.push({tab:`Part ${pi+1}`, html: how + steps(p.id, st)});
+  });
+  const pane = shell('speaking','🗣 Speaking · Part 1 · 2 · 3',
+    'Words first, then the questions in short sets. Each question gives a framework of moves with several wordings to choose from; the model answer is blurred until you have spoken, and colour-coded when you open it.',
+    subs);
+  $$('.box[data-kind]',pane).forEach(wireBank);
+  $$('[data-blur]',pane).forEach(b=> $('.cover',b).onclick=()=>b.classList.add('open') );
+  wireLegend(pane);
+})();
+
+/* =========================== REVIEW =========================== */
+(function(){
+  const all=REVIEW.items.map((it,i)=>{
+    const ord=shuffle(it.o.map((_,j)=>j));
+    return {...it, n:i+1, o:ord.map(j=>it.o[j]), a:ord.indexOf(it.a)};
+  });
+  const sets=[{tab:'Vocabulary · 1–25', items:all.filter(x=>x.g==='V')},
+              {tab:'Grammar · 26–50',   items:all.filter(x=>x.g==='G')}];
+  const block=(key,items)=>`<div class="side">
+    <div class="sticky">
+      <div class="box">
+        <div class="exheader"><h4>Progress</h4><span class="score" data-sc>0 / ${items.length}</span></div>
+        <div class="bar"><i data-bar></i></div>
+        <div class="row" style="margin-top:10px"><button class="btn ghost" data-reveal type="button">Show all answers</button>
+          <button class="btn ghost" data-reset type="button">Reset</button></div>
+        <div class="rvgrid" data-grid style="margin-top:10px">${items.map(it=>`<button type="button" data-g="${it.n}">${it.n}</button>`).join('')}</div>
+        <p class="lead" style="font-size:13px">Grey = not answered · green = correct · red = wrong. Tap a number to jump to that question.</p>
+      </div>
+    </div>
+    <div class="stack" data-list>${items.map(it=>`<div class="qrow" data-n="${it.n}" data-a="${it.a}">
+      <div class="qh"><span class="qn">${it.n}</span><div class="qbody">
+        <p>${esc(it.q)}</p>
+        <div class="opts" style="margin-top:7px">${it.o.map((o,j)=>`<button class="opt" data-o="${j}" type="button">${String.fromCharCode(65+j)}. ${esc(o)}</button>`).join('')}</div>
+        <div class="fb"><div class="why">${esc(it.w)}</div></div>
+      </div></div></div>`).join('')}</div>
+  </div>`;
+  const pane = shell('review','🧠 Review · 50 questions',
+    'Two sets: vocabulary in questions 1–25, grammar in questions 26–50. Tap an option; a wrong answer shows the explanation at once.',
+    sets.map(s=>({tab:s.tab, html:block(s.tab,s.items)})));
+
+  $$('.side',pane).forEach(root=>{
+    const rows=$$('.qrow',root), cells=$$('[data-grid] button',root);
+    const byN=n=>rows.find(r=>r.dataset.n===String(n));
+    const upd=()=>{ const done=rows.filter(r=>r.classList.contains('marked')).length;
+      const ok=rows.filter(r=>r.classList.contains('ok')).length;
+      $('[data-sc]',root).textContent=`${ok} / ${rows.length} correct · ${done} done`;
+      $('[data-sc]',root).classList.toggle('good', ok===rows.length);
+      $('[data-bar]',root).style.width=(done/rows.length*100)+'%'; };
+    const mark=(r,pick)=>{ if(r.classList.contains('marked'))return;
+      const a=+r.dataset.a, i=rows.indexOf(r);
+      r.classList.add('marked', pick===a?'ok':'no');
+      $$('.opt',r).forEach(o=>{o.disabled=true; if(+o.dataset.o===a)o.classList.add('ok'); else if(+o.dataset.o===pick)o.classList.add('no');});
+      cells[i].classList.add(pick===a?'ok':'no'); upd(); };
+    $('[data-list]',root).addEventListener('click',e=>{ const o=e.target.closest('.opt'); if(!o||o.disabled)return; mark(o.closest('.qrow'),+o.dataset.o); });
+    $('[data-grid]',root).addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b)return;
+      byN(b.dataset.g).scrollIntoView({behavior:'smooth',block:'center'}); });
+    $('[data-reveal]',root).onclick=()=>rows.forEach(r=>mark(r,+r.dataset.a));
+    $('[data-reset]',root).onclick=()=>{ rows.forEach(r=>{r.classList.remove('marked','ok','no');
+        $$('.opt',r).forEach(o=>{o.disabled=false;o.classList.remove('ok','no');});});
+      cells.forEach(c=>c.classList.remove('ok','no')); upd(); };
+    upd();
+  });
+})();
+</script>
+<!-- Road to IELTS: tên học viên, theo dõi tiến độ, Homework -->
+<script src="../../data/lessons.js"></script>
+<script src="../../data/config.js"></script>
+<script src="../../assets/rti-core.js"></script>
+<script src="../../assets/rti-lesson.js" data-root="../../"></script>
+</body>
+</html>

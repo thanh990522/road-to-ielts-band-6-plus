@@ -72,8 +72,9 @@ window.LESSONS = [
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
   "homework": { "status": "soon", "path": null },
-  "status": "coming",
-  "path": null,
+  "status": "published",
+  "path": "lessons/topic-02-home-neighbourhood-city-life/",
+  "publishedAt": "2026-12-30",
   "slug": "topic-02-home-neighbourhood-city-life"
  },
  {
