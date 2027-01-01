@@ -88,18 +88,18 @@ window.LESSONS = [
   "grammar": "Present perfect simple vs continuous · for, since, yet, already, still",
   "listening": [
    "P1 Registering with a recruitment agency",
-   "P2 An induction at a new office",
-   "P3 A project on working from home",
-   "P4 Lecture: how the working week was invented"
+   "P2 First day at a new company",
+   "P3 A survey on working while studying",
+   "P4 Lecture: the invention of the week"
   ],
   "reading": [
    "P1 The end of the nine-to-five",
    "P2 Does remote work actually work?",
-   "P3 Measuring productivity"
+   "P3 Counting the work: a short history of measuring productivity"
   ],
   "speaking": [
    "Part 1 Work and study",
-   "Part 2 Describe a job you would like to do",
+   "Part 2 Describe a job you would like to do in the future",
    "Part 3 Careers, training and the workplace"
   ],
   "writing": [
@@ -109,8 +109,9 @@ window.LESSONS = [
   "review": "50 questions · 25 vocab + 25 grammar",
   "questions": 130,
   "homework": { "status": "soon", "path": null },
-  "status": "coming",
-  "path": null,
+  "status": "published",
+  "path": "lessons/topic-03-work-study-the-changing-workplace/",
+  "publishedAt": "2027-01-01",
   "slug": "topic-03-work-study-the-changing-workplace"
  },
  {

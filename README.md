@@ -31,7 +31,7 @@ Mỗi bài nằm trong `lessons/topic-NN-<tên-chủ-đề>/index.html`. Tên đ
 |---|---|
 | 1 | `lessons/topic-01-people-identity-relationships/` ✅ |
 | 2 | `lessons/topic-02-home-neighbourhood-city-life/` ✅ |
-| 3 | `lessons/topic-03-work-study-the-changing-workplace/` |
+| 3 | `lessons/topic-03-work-study-the-changing-workplace/` ✅ |
 | 4 | `lessons/topic-04-food-diet-daily-routine/` ✅ |
 
 ## Thêm một bài mới (ví dụ bài 1)
