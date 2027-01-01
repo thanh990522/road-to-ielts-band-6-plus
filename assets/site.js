@@ -63,7 +63,7 @@
         <h3>${esc(latest.topic)}</h3>
         <p class="vi">${esc(latest.vi)}</p>
         <div class="gram"><b>Trọng tâm ngữ pháp</b>${esc(latest.grammar)}</div>
-        <p class="muted">${latest.questions} câu hỏi · ${esc(latest.review)} · có audio mp3 cho cả 4 part Listening.</p>
+        <p class="muted">${latest.questions} câu hỏi · ${esc(latest.review)} · ${latest.audio==='mp3' ? 'có audio mp3 cho cả 4 part Listening.' : 'Listening chưa có file mp3: trình duyệt đọc transcript bằng giọng máy.'}</p>
         <div class="prog" data-prog="${esc(latest.slug)}"></div>
         <div class="feature-cta">
           <a class="btn btn-primary" href="${esc(latest.path)}">Vào học bài ${latest.n} ${svg('arrow')}</a>

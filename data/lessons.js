@@ -5,6 +5,8 @@
      2. đổi status của bài đó thành "published" và điền path: "lessons/<slug>/" và publishedAt: "YYYY-MM-DD"
      (bài có publishedAt mới nhất sẽ hiện ở mục "Bài mới nhất")
    homework: status "soon" = sắp có · "open" = đang mở (điền path tới trang bài tập) · "closed" = đã đóng
+   audio: "mp3" = bài có file mp3 cho cả 4 part Listening (lessons/<slug>/audio/lp1.mp3 … lp4.mp3);
+     không có trường này = bài chưa có mp3, trình duyệt đọc transcript bằng giọng máy
    status: "published" = đã có · "coming" = sắp cập nhật · "planned" = trong lộ trình */
 window.LESSONS = [
  {
@@ -144,7 +146,8 @@ window.LESSONS = [
   "status": "published",
   "path": "lessons/topic-04-food-diet-daily-routine/",
   "slug": "topic-04-food-diet-daily-routine",
-  "publishedAt": "2026-12-05"
+  "publishedAt": "2026-12-05",
+  "audio": "mp3"
  },
  {
   "n": 5,
@@ -179,7 +182,8 @@ window.LESSONS = [
   "status": "published",
   "path": "lessons/topic-05-travel-holidays-transport/",
   "slug": "topic-05-travel-holidays-transport",
-  "publishedAt": "2026-12-07"
+  "publishedAt": "2026-12-07",
+  "audio": "mp3"
  },
  {
   "n": 6,

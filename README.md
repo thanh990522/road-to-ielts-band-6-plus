@@ -29,8 +29,8 @@ Mỗi bài nằm trong `lessons/topic-NN-<tên-chủ-đề>/index.html`. Tên đ
 
 | Buổi | Thư mục |
 |---|---|
-| 1 | `lessons/topic-01-people-identity-relationships/` |
-| 2 | `lessons/topic-02-home-neighbourhood-city-life/` |
+| 1 | `lessons/topic-01-people-identity-relationships/` ✅ |
+| 2 | `lessons/topic-02-home-neighbourhood-city-life/` ✅ |
 | 3 | `lessons/topic-03-work-study-the-changing-workplace/` |
 | 4 | `lessons/topic-04-food-diet-daily-routine/` ✅ |
 
@@ -38,7 +38,7 @@ Mỗi bài nằm trong `lessons/topic-NN-<tên-chủ-đề>/index.html`. Tên đ
 
 1. Đổi tên file bài thành `index.html` và đặt vào `lessons/topic-01-people-identity-relationships/`.
    Nếu bài có audio, đặt các file mp3 vào thư mục `audio/` bên cạnh (bài dùng đường dẫn `audio/lp1.mp3` …).
-   Bài 5 trở đi: khi chưa có mp3 (`const HAS_MP3 = false;` trong file bài), trình duyệt đọc transcript bằng giọng máy (Web Speech API). Khi có mp3, đặt vào `audio/` và đổi thành `true`.
+   Khi bài chưa có mp3 (`const HAS_MP3 = false;` trong file bài), trình duyệt đọc transcript bằng giọng máy (Web Speech API). Khi có mp3, đặt vào `audio/`, đổi thành `true` và thêm `"audio": "mp3"` vào mục của bài trong `data/lessons.js` (trang chủ dựa vào trường này để ghi “có audio mp3”).
 2. Mở `data/lessons.js`, tìm mục `"n": 1`, sửa:
    ```js
    "status": "published",
