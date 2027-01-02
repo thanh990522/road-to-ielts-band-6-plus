@@ -900,10 +900,10 @@ lp2:{ words:[
   {w:'demand (for)', pos:'n', vn:'nhu cầu (đối với)'},
   {w:'a stall', pos:'n', vn:'quầy hàng, sạp hàng'},
   {w:'reduced', pos:'adj', vn:'được giảm (giá, giá thuê)'},
-  {w:'a footbridge', pos:'n', vn:'cầu đi bộ'},
+  {w:'restore', pos:'v', vn:'phục hồi, trùng tu (công trình cũ)'},
   {w:'a customs house', pos:'n', vn:'trạm hải quan (nơi kiểm tra hàng hóa trên tàu)'}],
  drill:{ title:'Gap fill · 8 items', instr:'Tap a word, then tap the gap. Eight words, eight gaps — the order is shuffled.',
-  words:['regenerate','campaigned','converted','demand','stalls','reduced','footbridge','customs'],
+  words:['regenerate','campaigned','converted','demand','stalls','reduced','restored','customs'],
   items:[
    {t:'In the 1990s, the city council decided to ___ the old riverside district.', a:'regenerate'},
    {t:'Parents ___ for a safer crossing outside the school.', a:'campaigned'},
@@ -911,7 +911,7 @@ lp2:{ words:[
    {t:'The bakery sells out by ten every morning, because there is so much ___ for its bread.', a:'demand'},
    {t:'The night market has more than a hundred ___ selling food and clothes.', a:'stalls'},
    {t:'Students can visit the museum at a ___ price.', a:'reduced'},
-   {t:'A new ___ lets pedestrians and cyclists cross the river without using the busy road bridge.', a:'footbridge'},
+   {t:'The old castle was badly damaged in the war, but it has now been ___ to how it looked in 1700.', a:'restored'},
    {t:'Ships’ cargoes used to be checked in the ___ house.', a:'customs'}]}},
 
 lp3:{ words:[
@@ -933,7 +933,7 @@ lp3:{ words:[
    {t:'You can’t trust that website: the information on it isn’t ___.', a:'reliable'},
    {t:'There has been a steady ___ in the number of people shopping in the town centre.', a:'decline'},
    {t:'The map shows the main changes ___, without any need to read the text.', a:'at a glance'},
-   {t:'The new hospital was built on the ___, where land is cheaper.', a:'edge of town'}]}},
+   {t:'Our school is on the ___, so there are fields and farms just behind it.', a:'edge of town'}]}},
 
 lp4:{ words:[
   {w:'outwards', pos:'adv', vn:'ra phía ngoài'},
@@ -1375,7 +1375,7 @@ templates:[
 <script>
 const REVIEW = { items:[
 /* ---------- VOCABULARY 1–25 · from this session's pre-teach lists ---------- */
-{g:'V', q:'The station is only five minutes away, so it’s within walking ______ of the flat.', o:['distance','distant','difference','direction'], a:0, w:'“Within walking distance (of)” = đủ gần để đi bộ tới; “distant” là tính từ (xa xôi).'},
+{g:'V', q:'My neighbour often works the night ______, so I try to be quiet in the mornings.', o:['shift','shirt','shelf','sheet'], a:0, w:'“Night shift” = ca đêm (work the night shift / work night shifts); “shirt” = áo sơ mi; “shelf” = cái kệ; “sheet” = tờ giấy, ga trải giường.'},
 {g:'V', q:'The rent doesn’t include ______ for electricity, water and the internet.', o:['bills','bells','bulls','balls'], a:0, w:'“Bills” = các hóa đơn (điện, nước, internet…).'},
 {g:'V', q:'Most landlords ask for a ______ before you move in, and return it when you leave if nothing is damaged.', o:['deposit','dessert','desert','despite'], a:0, w:'“Deposit” = tiền đặt cọc, được trả lại khi trả nhà nếu không có hư hỏng.'},
 {g:'V', q:'The flat is ______, so you don’t need to buy a bed or a sofa.', o:['furnished','furniture','furious','famous'], a:0, w:'“Furnished” (tính từ) = có sẵn đồ đạc; “furniture” là danh từ (đồ đạc).'},
@@ -1413,18 +1413,18 @@ const REVIEW = { items:[
 {g:'G', q:'When I was younger, I ______ hate vegetables, but now I love them.', o:['used to','would','was','am used to'], a:0, w:'Hate là động từ chỉ trạng thái → dùng used to; would không dùng cho trạng thái.'},
 {g:'G', q:'People in my grandparents’ generation ______ spend their whole lives in the same village.', o:['used to','were used to','are used to','use to'], a:0, w:'Used to + động từ nguyên mẫu = thói quen/trạng thái trong quá khứ. Be used to + V-ing có nghĩa khác (quen với việc gì).'},
 {g:'G', q:'I’ve only been here for a month, so I’m not ______ living in such a big city yet.', o:['used to','use to','using to','usual to'], a:0, w:'Be used to + V-ing = quen với việc gì: I’m not used to living… (khác với used to + động từ nguyên mẫu cho thói quen trong quá khứ).'},
-{g:'G', q:'Someone stole my bike while I ______ a friend in the city centre.', o:['was visiting','am visiting','have visited','would visit'], a:0, w:'While + quá khứ tiếp diễn cho hành động đang diễn ra khi việc khác xảy ra (stole).'},
+{g:'G', q:'The phone rang while I ______ a shower.', o:['was having','am having','have had','would have'], a:0, w:'While + quá khứ tiếp diễn cho hành động đang diễn ra thì một việc khác xen vào (the phone rang, quá khứ đơn): was having.'},
 {g:'G', q:'When Daniel was a student, he ______ pay £600 a month for a room.', o:['used to','would to','was used to','uses to'], a:0, w:'Used to + động từ nguyên mẫu (used to pay). Would không đi với to; was used to phải đi với V-ing.'},
-{g:'G', q:'The station didn’t close until 1990, and by then most of the shops ______.', o:['had already gone','have already gone','already go','are already going'], a:0, w:'By then (= đến năm 1990, một mốc trong quá khứ) → việc xảy ra trước mốc đó dùng quá khứ hoàn thành: had already gone.'},
-{g:'G', q:'A big supermarket ______ on the edge of town in 1979.', o:['opened','has opened','opens','is opening'], a:0, w:'Thời điểm xác định trong quá khứ (in 1979) → quá khứ đơn: opened. Không dùng hiện tại hoàn thành với mốc thời gian quá khứ.'},
+{g:'G', q:'When we arrived at the cinema, the film ______, so we missed the beginning.', o:['had already started','has already started','already starts','is already starting'], a:0, w:'Phim bắt đầu trước khi chúng tôi đến (arrived, quá khứ) → việc xảy ra trước dùng quá khứ hoàn thành: had already started.'},
+{g:'G', q:'My grandparents ______ their first house in 1975.', o:['bought','have bought','buy','are buying'], a:0, w:'Thời điểm xác định trong quá khứ (in 1975) → quá khứ đơn: bought. Không dùng hiện tại hoàn thành với mốc thời gian quá khứ.'},
 {g:'G', q:'We ______ in a small house before we moved to this flat.', o:['lived','have lived','live','are living'], a:0, w:'Trạng thái trong quá khứ đã kết thúc (trước khi chuyển nhà) → quá khứ đơn: lived.'},
 {g:'G', q:'While my grandmother ______ vegetables, I would wander off to look at the goldfish.', o:['was buying','is buying','has bought','buys'], a:0, w:'While + quá khứ tiếp diễn làm nền cho hành động khác trong quá khứ.'},
-{g:'G', q:'By the 1970s, the ships ______ coming, because they had become too big for the river.', o:['had stopped','have stopped','stop','are stopping'], a:0, w:'By the 1970s (mốc trong quá khứ) → quá khứ hoàn thành: had stopped.'},
+{g:'G', q:'By the time the police arrived, the thieves ______.', o:['had escaped','have escaped','escape','are escaping'], a:0, w:'By the time + quá khứ đơn (arrived) → việc đã xong trước mốc đó dùng quá khứ hoàn thành: had escaped.'},
 {g:'G', q:'There ______ a supermarket here when I was a child.', o:['didn’t use to be','wouldn’t be','wasn’t being','isn’t used to be'], a:0, w:'Trạng thái trong quá khứ ở dạng phủ định → didn’t use to be. Would không dùng cho trạng thái; there + be không dùng thì tiếp diễn ở đây.'},
 {g:'G', q:'How long ______ there before they moved to the city?', o:['had they lived','have they lived','do they live','are they living'], a:0, w:'Khoảng thời gian kéo dài đến trước một việc trong quá khứ (moved) → câu hỏi ở quá khứ hoàn thành: had they lived.'},
 {g:'G', q:'The phone rang while we ______ dinner.', o:['were having','are having','have had','would have'], a:0, w:'Hành động đang diễn ra (were having dinner) bị một hành động ngắn xen vào (rang).'},
 {g:'G', q:'What ______ when the fire alarm went off?', o:['were you doing','are you doing','have you done','do you do'], a:0, w:'Hỏi về việc đang diễn ra vào một thời điểm trong quá khứ → quá khứ tiếp diễn: were you doing.'},
-{g:'G', q:'Last week someone ______ my bike from outside the library.', o:['stole','stealed','stolen','stoled'], a:0, w:'Steal là động từ bất quy tắc: steal – stole – stolen. Stolen là quá khứ phân từ, phải đi với have/be.'},
+{g:'G', q:'Last week someone ______ my phone from my bag while I was on the bus.', o:['stole','stealed','stolen','stoled'], a:0, w:'Steal là động từ bất quy tắc: steal – stole – stolen. Stolen là quá khứ phân từ, phải đi với have/be.'},
 {g:'G', q:'By 2020, Brazil ______ the United Kingdom.', o:['had overtaken','has overtaken','overtakes','is overtaking'], a:0, w:'By + mốc thời gian trong quá khứ (By 2020) → quá khứ hoàn thành: had overtaken.'},
 {g:'G', q:'Between 1960 and 1990, the South Korean figure ______ from 27.7% to 74.0%.', o:['rose','raised','had raised','has risen'], a:0, w:'Rise (rose – risen) là nội động từ: con số tự tăng. Raise là ngoại động từ, cần tân ngữ (raise prices). Giai đoạn đã kết thúc → quá khứ đơn.'}
 ]};
